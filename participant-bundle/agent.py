@@ -5,17 +5,17 @@ Run it:
     python agent.py                  # listens on port 5008
     PORT=5010 python agent.py        # or pick a port
 
-Play a match against a baseline (three terminals):
-    python agent.py                                    # your bot on port 5008
-    PORT=5009 python baseline-bots/baseline_random.py  # opponent on port 5009
-    python judge_engine.py --deals 200                 # judge (uses those two ports)
+Play a match against a baseline (three windows):
+    python agent.py                                 # your bot on port 5008
+    python baseline-bots/baseline_random.py         # opponent on port 5009
+    python judge_engine.py                          # judge (uses those two ports)
 
 Check that the tournament can run it:
-    python check_agent.py
+    python test_agent.py
 
-What to edit:
-    1. PARTICIPANT and AGENT_NAME below.
-    2. The three functions between "YOUR CODE HERE" and "END OF YOUR CODE".
+TODO:
+    1. Assign your agent a unique PARTICIPANT and AGENT_NAME below.
+    2. Implement the three functions between "YOUR CODE HERE" and "END OF YOUR CODE".
 
 Everything under "SERVER PLUMBING" talks to the judge. You normally never
 need to change it, and if you break it the judge can't talk to your bot.
