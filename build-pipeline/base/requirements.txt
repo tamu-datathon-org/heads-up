@@ -1,0 +1,10 @@
+# Every package a participant agent may use. Team images are built offline,
+# so anything missing here fails the build with "not in the allowed set".
+#
+# Keep fastapi/uvicorn identical to participant-bundle/requirements.txt, so a
+# team that leaves that file unchanged installs nothing new.
+fastapi==0.156.1
+uvicorn==0.54.0
+
+# Add more only after the challenges team agrees, then rebuild and re-pin the base image, e.g.:
+# numpy==2.3.4
