@@ -8,7 +8,7 @@ Run it:
 Play a match against a baseline (three windows):
     python agent.py                                 # your bot on port 5008
     python baseline-bots/baseline_random.py         # opponent on port 5009
-    python judge_engine.py                          # judge (uses those two ports)
+    python judge_engine.py                          # judge: both halves (uses those two ports)
 
 Check that the tournament can run it:
     python test_agent.py
@@ -44,6 +44,9 @@ def new_half(config: AgentConfig, memory: dict) -> None:
     `memory` is a fresh, empty dict every half. Store anything you want to
     remember between hands in it, e.g. memory["opp_raises"] = 0.
     `config` holds the match settings (starting_stack, big_blind, ...).
+
+    In the tournament, each half runs in a brand-new copy of your server,
+    so nothing you learn in one half carries over to the other half.
     """
     memory["hands_played"] = 0
 
@@ -109,8 +112,12 @@ def on_hand_end(result: HandResult, memory: dict) -> None:
 #
 # Why "async def"? It makes the server handle ONE request at a time, so your
 # functions never run twice at once. Your own functions stay normal "def".
-# Keep your per-half state in `memory`: other global variables are NOT reset
-# between halves.
+#
+# Keep your per-half state in `memory`. In the tournament every half runs in
+# a fresh server process, so everything starts over. When you test locally,
+# though, one process can play both halves and only `memory` is wiped, NOT
+# other global variables. Using `memory` makes your bot behave the same way
+# in both places.
 
 app = FastAPI()
 MEMORY: dict = {}                                   # your memory for this half
@@ -158,7 +165,7 @@ async def info():
 
 @app.post("/new-half")
 async def route_new_half(body: dict, x_agent_token: str | None = Header(None)):
-    """Wipe memory and call your new_half()."""
+    """Wipe memory and call your new_half(). The body is {"config": {...}}."""
     refused = _refuse(x_agent_token, "/new-half")
     if refused:
         return refused

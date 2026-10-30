@@ -1,21 +1,37 @@
 """
-judge_engine.py - plays a duplicate match between two bots running as web
-servers, then prints a readable report.
+judge_engine.py - referees Short Deck PLO5 bots that run as web servers.
 
-Start two bots, then the judge:
-    python agent.py                              # agent1 on port 5008
-    python baseline_random.py          # agent2 on port 5009
-    python judge_engine.py --deals 200
-
-Duplicate format: a match is two halves on the SAME deals.
+A MATCH between agent1 and agent2 is two HALVES played on the SAME deals:
     Half 1: agent1 sits in seat 0, agent2 in seat 1.
     Half 2: the agents swap seats; the cards stay with the seats.
-Each bot plays exactly the hands its opponent played, which cancels most of
-the card luck.
+So each bot ends up holding exactly the cards its opponent held. This
+"duplicate" format cancels most of the card luck.
 
-Verdict: the judge computes agent1's average result in big blinds per deal
-with a 95% confidence interval. Entirely above 0 -> AGENT1_WIN, entirely
-below 0 -> AGENT2_WIN, otherwise CHOP (half a win each).
+Why the tournament plays each half separately
+---------------------------------------------
+At a showdown a bot sees its opponent's hole cards. If ONE bot process played
+both halves, then in half 2 it could recognise a board from half 1 and know
+exactly what its opponent is holding (it held those cards itself).
+
+So the tournament runs every half in its OWN Kubernetes pod, with fresh bot
+containers that have no shared storage and no network access. Both pods get
+the same secret seed (from new_match_seed()), so they deal the same cards.
+Nothing a bot learns in one half can reach the other half.
+
+This file supports both ways of running:
+
+    # One half, exactly what a tournament pod does:
+    python judge_engine.py --half 1 --json h1.json
+    python judge_engine.py --half 2 --json h2.json
+    python judge_engine.py combine h1.json h2.json      # pair them -> verdict
+
+    # Local practice: leave out --half to play both halves back to back
+    # against the same two running bots (convenient, not leak-proof).
+    python judge_engine.py --deals 200
+
+Verdict: agent1's average result in big blinds per deal, with a 95%
+confidence interval. Entirely above 0 -> AGENT1_WIN, entirely below 0 ->
+AGENT2_WIN, otherwise CHOP (half a win each).
 
 Time: each bot gets TIME_BANK_SECONDS of thinking time per half. The first
 NETWORK_GRACE_SECONDS of every request is free, so network overhead is not
@@ -24,6 +40,10 @@ charged. A single request may take at most ACTION_TIMEOUT_SECONDS.
 Hand results are not sent one request at a time: the judge attaches them to
 the bot's next /act request (and sends any leftovers to /hand-end when a
 half ends). That cuts the number of requests by about a third.
+
+For the tournament's internal judge: import play_half() and store
+HalfResult.to_dict() (in Postgres, for example). Later, load both halves
+with HalfResult.from_dict() and call combine_halves() to get the verdict.
 
 Standard library only (the judge does not need FastAPI).
 """
@@ -35,6 +55,7 @@ import http.client
 import json
 import math
 import os
+import secrets
 import socket
 import statistics
 import sys
@@ -72,6 +93,27 @@ MAX_STORED_ERRORS = 10
 AGENT1_WIN = "AGENT1_WIN"
 AGENT2_WIN = "AGENT2_WIN"
 CHOP = "CHOP"
+HALF_DONE = "HALF_DONE"  # last line after a single half (no verdict yet)
+
+# Marks a JSON file as a half result, so `combine` can reject other files.
+HALF_RESULT_KIND = "half_result"
+
+
+def new_match_seed() -> str:
+    """A fresh, unguessable match seed for the tournament scheduler.
+
+    Make ONE seed per match and give the same value to both half pods (that
+    is what makes them deal the same cards). Never show it to the bots: with
+    the seed, a bot could recreate every deal.
+    """
+    return secrets.token_hex(16)
+
+
+def agent1_seat_for_half(half: int) -> int:
+    """agent1 sits in seat 0 during half 1 and seat 1 during half 2."""
+    if half not in (1, 2):
+        raise ValueError(f"half must be 1 or 2, got {half!r}")
+    return 0 if half == 1 else 1
 
 
 # ---------------------------------------------------------------------------
@@ -80,7 +122,7 @@ CHOP = "CHOP"
 
 @dataclass
 class AgentStats:
-    """Bookkeeping for one bot in one half-match.
+    """Bookkeeping for one bot in one half.
 
     time_seconds is the thinking time charged to the bot's time bank: the
     wall-clock time of each request minus NETWORK_GRACE_SECONDS.
@@ -111,6 +153,20 @@ class AgentStats:
             data["time_seconds"] = round(self.time_seconds, 6)
             data["wall_seconds"] = round(self.wall_seconds, 6)
         return data
+
+    @classmethod
+    def from_dict(cls, d: dict[str, Any]) -> "AgentStats":
+        """Rebuild stats from to_dict() output (missing timing becomes 0)."""
+        return cls(
+            time_seconds=float(d.get("time_seconds", 0.0)),
+            wall_seconds=float(d.get("wall_seconds", 0.0)),
+            calls=int(d.get("calls", 0)),
+            skipped_calls=int(d.get("skipped_calls", 0)),
+            timed_out=bool(d.get("timed_out", False)),
+            errors=int(d.get("errors", 0)),
+            forfeited=bool(d.get("forfeited", False)),
+            error_messages=[str(m) for m in d.get("error_messages", [])],
+        )
 
 
 def coerce_action(raw: Any) -> Optional[Action]:
@@ -299,12 +355,15 @@ class HttpAgentHandle:
                     f"{self._info.get('agent_name', '?')} ({self.base_url})")
         return self.base_url
 
-    def start_half(self, half: int, seat: int) -> None:
-        """Reset stats and tell the bot to start fresh. A failure forfeits the half."""
-        self.stats = AgentStats()
+    def start_half(self) -> None:
+        """Reset stats and tell the bot to start fresh. A failure forfeits the half.
+
+        The bot is told only the match settings: not which half this is and
+        not its seat. (Its position in each hand is in obs.is_button.)
+        """
+        self.stats = AgentStats()  # a NEW object, so the last half's stats stay intact
         self._pending_results = []
-        reply = self._post("new_half", "/new-half",
-                           {"half": half, "seat": seat, "config": self.config.to_dict()})
+        reply = self._post("new_half", "/new-half", {"config": self.config.to_dict()})
         if reply is None:
             self.stats.forfeited = True
 
@@ -350,27 +409,97 @@ class HttpAgentHandle:
 
 @dataclass
 class HalfResult:
-    """One half-match: per-deal nets (chips) for each seat, stats, logs."""
+    """One half of a match, recorded from the AGENTS' point of view.
 
-    half: int
-    match_seed: Any
+    This is the unit of work in the tournament: one pod plays one half and
+    stores this object (via to_dict()). Nets are stored per agent, not per
+    seat, so pairing the two halves later is simple:
+        agent1's result on deal d = half1.nets_agent1[d] + half2.nets_agent1[d]
+
+    nets_agent1[d] is agent1's chips won (+) or lost (-) on deal d.
+    nets_agent2[d] is always -nets_agent1[d] (poker here is zero-sum).
+    """
+
+    half: int                      # 1 or 2
+    match_seed: str
     num_deals: int
-    nets_seat0: list[int]
-    nets_seat1: list[int]
-    stats: tuple[AgentStats, AgentStats]
+    agent1_seat: int               # 0 in half 1, 1 in half 2
+    nets_agent1: list[int]
+    nets_agent2: list[int]
+    stats_agent1: AgentStats
+    stats_agent2: AgentStats
+    agent1_name: str = "agent1"
+    agent2_name: str = "agent2"
     elapsed_seconds: float = 0.0
     logs: Optional[list[dict[str, Any]]] = None
+
+    def to_dict(self, include_timing: bool = True, include_logs: bool = True) -> dict[str, Any]:
+        """JSON-friendly data. include_timing=False gives identical output
+        for identical halves."""
+        data: dict[str, Any] = {
+            "kind": HALF_RESULT_KIND,
+            "half": self.half,
+            "match_seed": self.match_seed,
+            "num_deals": self.num_deals,
+            "agent1_seat": self.agent1_seat,
+            "agent1_name": self.agent1_name,
+            "agent2_name": self.agent2_name,
+            "total_chips": {"agent1": sum(self.nets_agent1), "agent2": sum(self.nets_agent2)},
+            "agent_stats": {
+                "agent1": self.stats_agent1.to_dict(include_timing),
+                "agent2": self.stats_agent2.to_dict(include_timing),
+            },
+            "nets_agent1": list(self.nets_agent1),
+            "nets_agent2": list(self.nets_agent2),
+        }
+        if include_timing:
+            data["elapsed_seconds"] = round(self.elapsed_seconds, 3)
+        if include_logs and self.logs is not None:
+            data["logs"] = self.logs
+        return data
+
+    def to_json(self, include_timing: bool = True, include_logs: bool = True,
+                indent: Optional[int] = None) -> str:
+        """The half result as a JSON string."""
+        return json.dumps(self.to_dict(include_timing, include_logs), indent=indent)
+
+    @classmethod
+    def from_dict(cls, d: dict[str, Any]) -> "HalfResult":
+        """Rebuild a HalfResult from to_dict() output (e.g. a Postgres row or
+        a --json file). Raises ValueError if it doesn't look like one."""
+        if d.get("kind") != HALF_RESULT_KIND:
+            raise ValueError("not a half result (did you pass a full-match JSON?)")
+        nets1 = [int(x) for x in d["nets_agent1"]]
+        nets2 = [int(x) for x in d["nets_agent2"]]
+        num_deals = int(d["num_deals"])
+        if len(nets1) != num_deals or len(nets2) != num_deals:
+            raise ValueError("number of nets does not match num_deals")
+        stats = d.get("agent_stats", {})
+        return cls(
+            half=int(d["half"]),
+            match_seed=str(d["match_seed"]),
+            num_deals=num_deals,
+            agent1_seat=int(d["agent1_seat"]),
+            nets_agent1=nets1,
+            nets_agent2=nets2,
+            stats_agent1=AgentStats.from_dict(stats.get("agent1", {})),
+            stats_agent2=AgentStats.from_dict(stats.get("agent2", {})),
+            agent1_name=str(d.get("agent1_name", "agent1")),
+            agent2_name=str(d.get("agent2_name", "agent2")),
+            elapsed_seconds=float(d.get("elapsed_seconds", 0.0)),
+            logs=d.get("logs"),
+        )
 
 
 @dataclass
 class MatchResult:
-    """A finished duplicate match, scored from agent1's point of view.
+    """A finished duplicate match (two halves), scored from agent1's view.
 
     paired_bb[d] is agent1's result on deal d over both halves, in big blinds
     (agent2's is the negative). verdict is AGENT1_WIN, AGENT2_WIN or CHOP.
     """
 
-    match_seed: Any
+    match_seed: str
     num_deals: int
     paired_bb: list[float]
     mean_bb: float
@@ -382,6 +511,8 @@ class MatchResult:
     reason: str
     half_totals: dict[str, dict[str, int]]
     agent_stats: dict[str, list[AgentStats]]
+    agent1_name: str = "agent1"
+    agent2_name: str = "agent2"
     elapsed_seconds: float = 0.0
     logs: Optional[dict[str, list[dict[str, Any]]]] = None
 
@@ -389,8 +520,11 @@ class MatchResult:
         """JSON-friendly data. include_timing=False gives identical output
         for identical matches."""
         data: dict[str, Any] = {
+            "kind": "match_result",
             "match_seed": self.match_seed,
             "num_deals": self.num_deals,
+            "agent1_name": self.agent1_name,
+            "agent2_name": self.agent2_name,
             "verdict": self.verdict,
             "points": self.points,
             "reason": self.reason,
@@ -439,15 +573,22 @@ def _hand_log(half: int, deal_index: int, button: int, game: Game) -> dict[str, 
 # Playing and scoring
 # ---------------------------------------------------------------------------
 
-def play_half(bot_seat0: HttpAgentHandle, bot_seat1: HttpAgentHandle, match_seed: Any,
-              num_deals: int = NUM_DEALS, keep_logs: bool = False, half: int = 1) -> HalfResult:
-    """Play one half: tell both bots to start fresh, then play num_deals hands."""
-    bots = (bot_seat0, bot_seat1)
-    for seat, bot in enumerate(bots):
-        bot.start_half(half, seat)
+def play_half(agent1: HttpAgentHandle, agent2: HttpAgentHandle, match_seed: Any, half: int,
+              num_deals: int = NUM_DEALS, keep_logs: bool = False) -> HalfResult:
+    """Play ONE half: tell both bots to start fresh, then play num_deals hands.
 
-    nets0: list[int] = []
-    nets1: list[int] = []
+    `half` decides the seats: in half 1 agent1 is seat 0, in half 2 agent1
+    is seat 1. Both halves of a match must use the same match_seed and
+    num_deals, so they deal the same cards.
+    """
+    match_seed = str(match_seed)            # store it the same way every time
+    a1_seat = agent1_seat_for_half(half)    # also checks that half is 1 or 2
+    # bots[seat] is the bot sitting in that seat.
+    bots = (agent1, agent2) if a1_seat == 0 else (agent2, agent1)
+    for bot in bots:
+        bot.start_half()
+
+    nets_by_seat: tuple[list[int], list[int]] = ([], [])
     logs: Optional[list[dict[str, Any]]] = [] if keep_logs else None
     start = time.perf_counter()
 
@@ -458,8 +599,8 @@ def play_half(bot_seat0: HttpAgentHandle, bot_seat1: HttpAgentHandle, match_seed
             seat = game.to_act
             game.apply(bots[seat].act(game.observation(seat)))
         res = game.result()
-        nets0.append(res.nets[0])
-        nets1.append(res.nets[1])
+        nets_by_seat[0].append(res.nets[0])
+        nets_by_seat[1].append(res.nets[1])
         for seat in (0, 1):
             bots[seat].hand_end(game.hand_result(seat))
         if logs is not None:
@@ -468,9 +609,20 @@ def play_half(bot_seat0: HttpAgentHandle, bot_seat1: HttpAgentHandle, match_seed
     for bot in bots:
         bot.flush_hand_results()  # deliver the last hands of the half
 
-    return HalfResult(half, match_seed, num_deals, nets0, nets1,
-                      (bot_seat0.stats, bot_seat1.stats),
-                      time.perf_counter() - start, logs)
+    return HalfResult(
+        half=half,
+        match_seed=match_seed,
+        num_deals=num_deals,
+        agent1_seat=a1_seat,
+        nets_agent1=nets_by_seat[a1_seat],
+        nets_agent2=nets_by_seat[1 - a1_seat],
+        stats_agent1=agent1.stats,
+        stats_agent2=agent2.stats,
+        agent1_name=agent1.describe(),
+        agent2_name=agent2.describe(),
+        elapsed_seconds=time.perf_counter() - start,
+        logs=logs,
+    )
 
 
 def decide_verdict(ci_low: float, ci_high: float) -> tuple[str, dict[str, float], str]:
@@ -486,17 +638,26 @@ def decide_verdict(ci_low: float, ci_high: float) -> tuple[str, dict[str, float]
 
 
 def combine_halves(half1: HalfResult, half2: HalfResult) -> MatchResult:
-    """Pair the halves (agent1 in seat 0, then seat 1) and score agent1."""
-    if half1.match_seed != half2.match_seed or half1.num_deals != half2.num_deals:
-        raise ValueError("halves must use the same seed and number of deals")
+    """Pair half 1 and half 2 of the same match and score agent1.
+
+    Raises ValueError if the two halves don't belong together (wrong order,
+    different seed, or different number of deals).
+    """
+    if half1.half != 1 or half2.half != 2:
+        raise ValueError(f"expected half 1 then half 2, got half {half1.half} then half {half2.half}")
+    if half1.match_seed != half2.match_seed:
+        raise ValueError("the halves used different seeds, so they did not deal the same cards")
+    if half1.num_deals != half2.num_deals:
+        raise ValueError("the halves played a different number of deals")
     n = half1.num_deals
 
-    # agent1's chips on deal d = seat 0 in half 1 + seat 1 in half 2.
-    paired_chips = [half1.nets_seat0[d] + half2.nets_seat1[d] for d in range(n)]
+    # agent1 held seat 0's cards in half 1 and seat 1's cards in half 2.
+    # Adding both results for the same deal cancels most of the card luck.
+    paired_chips = [half1.nets_agent1[d] + half2.nets_agent1[d] for d in range(n)]
     paired_bb = [c / BIG_BLIND for c in paired_chips]
 
     mean = sum(paired_chips) / BIG_BLIND / n if n else 0.0
-    std = statistics.stdev(paired_bb) if n > 1 else 0.0
+    std = statistics.stdev(paired_bb) if n > 1 else 0.0  # sample std (ddof = 1)
     stderr = std / math.sqrt(n) if n else 0.0
     ci = (mean - CHOP_Z * stderr, mean + CHOP_Z * stderr)
     verdict, points, reason = decide_verdict(*ci)
@@ -517,13 +678,15 @@ def combine_halves(half1: HalfResult, half2: HalfResult) -> MatchResult:
         points=points,
         reason=reason,
         half_totals={
-            "half1": {"agent1": sum(half1.nets_seat0), "agent2": sum(half1.nets_seat1)},
-            "half2": {"agent1": sum(half2.nets_seat1), "agent2": sum(half2.nets_seat0)},
+            "half1": {"agent1": sum(half1.nets_agent1), "agent2": sum(half1.nets_agent2)},
+            "half2": {"agent1": sum(half2.nets_agent1), "agent2": sum(half2.nets_agent2)},
         },
         agent_stats={
-            "agent1": [half1.stats[0], half2.stats[1]],
-            "agent2": [half1.stats[1], half2.stats[0]],
+            "agent1": [half1.stats_agent1, half2.stats_agent1],
+            "agent2": [half1.stats_agent2, half2.stats_agent2],
         },
+        agent1_name=half1.agent1_name,
+        agent2_name=half1.agent2_name,
         elapsed_seconds=half1.elapsed_seconds + half2.elapsed_seconds,
         logs=logs,
     )
@@ -531,24 +694,82 @@ def combine_halves(half1: HalfResult, half2: HalfResult) -> MatchResult:
 
 def play_match(agent1: HttpAgentHandle, agent2: HttpAgentHandle, match_seed: Any,
                num_deals: int = NUM_DEALS, keep_logs: bool = False) -> MatchResult:
-    """Play a full duplicate match. Each bot starts fresh at each half."""
-    half1 = play_half(agent1, agent2, match_seed, num_deals, keep_logs, half=1)
-    half2 = play_half(agent2, agent1, match_seed, num_deals, keep_logs, half=2)
+    """LOCAL PRACTICE ONLY: play both halves back to back, then score them.
+
+    The same two bot processes play both halves, so a bot could remember
+    half 1's cards in half 2. That's fine for testing your own bot, but the
+    tournament never does this: it plays each half in a separate pod.
+    """
+    half1 = play_half(agent1, agent2, match_seed, 1, num_deals, keep_logs)
+    half2 = play_half(agent1, agent2, match_seed, 2, num_deals, keep_logs)
     return combine_halves(half1, half2)
 
 
 # ---------------------------------------------------------------------------
-# The readable report
+# The readable reports
 # ---------------------------------------------------------------------------
 
-def format_report(result: MatchResult, agent1_name: str = "agent1",
-                  agent2_name: str = "agent2") -> str:
-    """The text the CLI prints. The last line is always
+def _stats_line(label: str, s: AgentStats) -> str:
+    """One line describing a bot's time, calls, errors and penalties."""
+    flags = []
+    if s.forfeited:
+        flags.append("FORFEITED")
+    if s.timed_out:
+        flags.append(f"TIME BANK EMPTY ({s.skipped_calls} calls skipped)")
+    extra = ("  " + ", ".join(flags)) if flags else ""
+    return (f"  {label}: thinking {s.time_seconds:.2f}s of {TIME_BANK_SECONDS:g}s "
+            f"(wall {s.wall_seconds:.2f}s), calls {s.calls}, errors {s.errors}{extra}")
+
+
+def _first_error_lines(name: str, stats: list[AgentStats]) -> list[str]:
+    """The first error (with traceback) a bot produced, if any."""
+    first = next((s.error_messages[0] for s in stats if s.error_messages), None)
+    if not first:
+        return []
+    return [f"First error from {name}:"] + ["  " + line for line in first.rstrip().splitlines()]
+
+
+def _speed_line(hands: int, seconds: float) -> list[str]:
+    """How fast the hands were played (skipped when no timing is known)."""
+    if seconds <= 0:
+        return []
+    return [f"Speed: {hands} hands in {seconds:.2f}s ({hands / seconds:,.0f} hands/s)"]
+
+
+def format_half_report(result: HalfResult) -> str:
+    """The text printed after a single half. The last line is 'RESULT: HALF_DONE'.
+
+    One half alone does not decide anything: its chip count is mostly card
+    luck. Combine it with the other half to get a verdict.
+    """
+    n = result.num_deals
+    a1 = sum(result.nets_agent1)
+    a2 = sum(result.nets_agent2)
+    lines = [
+        f"agent1 = {result.agent1_name}  (seat {result.agent1_seat})",
+        f"agent2 = {result.agent2_name}  (seat {1 - result.agent1_seat})",
+        "",
+        f"Half {result.half}: {n} deals, seed {result.match_seed}",
+        f"Chips: agent1 {a1:+d} ({a1 / BIG_BLIND / n:+.3f} bb/deal), agent2 {a2:+d}",
+        "(One half is mostly card luck; combine both halves for the verdict.)",
+        "Faults:",
+        _stats_line("agent1", result.stats_agent1),
+        _stats_line("agent2", result.stats_agent2),
+    ]
+    lines += _first_error_lines("agent1", [result.stats_agent1])
+    lines += _first_error_lines("agent2", [result.stats_agent2])
+    lines += _speed_line(n, result.elapsed_seconds)
+    lines.append(f"RESULT: {HALF_DONE}")
+    return "\n".join(lines)
+
+
+def format_report(result: MatchResult) -> str:
+    """The text printed after a full match. The last line is always
     'RESULT: AGENT1_WIN', 'RESULT: AGENT2_WIN' or 'RESULT: CHOP'."""
     hands = 2 * result.num_deals
     lines = [
-        f"agent1 = {agent1_name}",
-        f"agent2 = {agent2_name}",
+        f"agent1 = {result.agent1_name}",
+        f"agent2 = {result.agent2_name}",
         "",
         f"Duplicate match: {result.num_deals} deals ({hands} hands), seed {result.match_seed}",
         f"agent1: {result.mean_bb:+.3f} bb/deal  (std {result.std_bb:.2f}, stderr {result.stderr_bb:.3f})",
@@ -562,27 +783,14 @@ def format_report(result: MatchResult, agent1_name: str = "agent1",
     lines.append("Faults:")
     for name, halves in result.agent_stats.items():
         for i, s in enumerate(halves, start=1):
-            flags = []
-            if s.forfeited:
-                flags.append("FORFEITED")
-            if s.timed_out:
-                flags.append(f"TIME BANK EMPTY ({s.skipped_calls} calls skipped)")
-            extra = ("  " + ", ".join(flags)) if flags else ""
-            lines.append(f"  {name} half{i}: thinking {s.time_seconds:.2f}s of "
-                         f"{TIME_BANK_SECONDS:g}s (wall {s.wall_seconds:.2f}s), "
-                         f"calls {s.calls}, errors {s.errors}{extra}")
+            lines.append(_stats_line(f"{name} half{i}", s))
     for name, halves in result.agent_stats.items():
-        first = next((s.error_messages[0] for s in halves if s.error_messages), None)
-        if first:
-            lines.append(f"First error from {name}:")
-            lines.extend("  " + line for line in first.rstrip().splitlines())
-    if result.elapsed_seconds > 0:
-        speed = hands / result.elapsed_seconds
-        lines.append(f"Speed: {hands} hands in {result.elapsed_seconds:.2f}s ({speed:,.0f} hands/s)")
+        lines += _first_error_lines(name, halves)
+    lines += _speed_line(hands, result.elapsed_seconds)
 
     headline = {
-        AGENT1_WIN: f"AGENT1 WINS  ({agent1_name})",
-        AGENT2_WIN: f"AGENT2 WINS  ({agent2_name})",
+        AGENT1_WIN: f"AGENT1 WINS  ({result.agent1_name})",
+        AGENT2_WIN: f"AGENT2 WINS  ({result.agent2_name})",
         CHOP: "CHOP  (too close to call - half a win each)",
     }[result.verdict]
     bar = "=" * 60
@@ -601,7 +809,7 @@ def format_report(result: MatchResult, agent1_name: str = "agent1",
 # Command line
 # ---------------------------------------------------------------------------
 
-EXIT_OK = 0          # the match finished (whatever the verdict)
+EXIT_OK = 0          # the half or match finished (whatever the verdict)
 EXIT_BAD_ARGS = 2
 EXIT_CANNOT_RUN = 3  # e.g. neither bot could be reached
 
@@ -612,23 +820,46 @@ def bot_url(value: str) -> str:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    """Command-line options. Each falls back to an environment variable,
-    which is how the tournament's Kubernetes Job configures the judge."""
-    p = argparse.ArgumentParser(description="Play a duplicate Short Deck PLO5 match between two bot servers.")
+    """Options for playing. Each falls back to an environment variable,
+    which is how a tournament pod configures the judge."""
+    p = argparse.ArgumentParser(
+        description="Play Short Deck PLO5 between two bot servers.",
+        epilog="To score two saved halves: python judge_engine.py combine h1.json h2.json",
+    )
     p.add_argument("--agent1", default=os.environ.get("AGENT1_URL", str(AGENT1_DEFAULT_PORT)),
                    help=f"agent1's URL or port (env AGENT1_URL, default {AGENT1_DEFAULT_PORT})")
     p.add_argument("--agent2", default=os.environ.get("AGENT2_URL", str(AGENT2_DEFAULT_PORT)),
                    help=f"agent2's URL or port (env AGENT2_URL, default {AGENT2_DEFAULT_PORT})")
+    p.add_argument("--half", default=os.environ.get("HALF"),
+                   help="play only half 1 or 2, like a tournament pod (env HALF); "
+                        "leave it out to play both halves")
     p.add_argument("--seed", default=os.environ.get("MATCH_SEED", "1"),
                    help="match seed (env MATCH_SEED, default 1); same seed = same cards")
-    p.add_argument("--deals", type=int, default=NUM_DEALS, help=f"deals per match (default {NUM_DEALS})")
+    p.add_argument("--deals", type=int, default=NUM_DEALS, help=f"deals per half (default {NUM_DEALS})")
     p.add_argument("--json", metavar="PATH", help="also write the full result as JSON")
     p.add_argument("--logs", action="store_true", help="include every hand in the JSON")
     return p
 
 
-def main(argv: Optional[list[str]] = None) -> int:
-    """Run one match and return an exit code.
+def build_combine_parser() -> argparse.ArgumentParser:
+    """Options for `python judge_engine.py combine h1.json h2.json`."""
+    p = argparse.ArgumentParser(prog="judge_engine.py combine",
+                                description="Pair two saved halves and print the verdict.")
+    p.add_argument("half1", help="JSON written by --half 1 --json PATH")
+    p.add_argument("half2", help="JSON written by --half 2 --json PATH")
+    p.add_argument("--json", metavar="PATH", help="also write the match result as JSON")
+    return p
+
+
+def _write_json(path: Optional[str], text: str) -> None:
+    """Write text to path if a path was given."""
+    if path:
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(text)
+
+
+def main_play(argv: list[str]) -> int:
+    """Play one half (--half) or a full local match, and print a report.
 
     Tokens (only needed if the bots set AGENT_TOKEN) come from the
     AGENT1_TOKEN and AGENT2_TOKEN environment variables.
@@ -637,6 +868,12 @@ def main(argv: Optional[list[str]] = None) -> int:
     if args.deals < 1:
         print("--deals must be at least 1", file=sys.stderr)
         return EXIT_BAD_ARGS
+    half: Optional[int] = None
+    if args.half not in (None, ""):
+        if str(args.half) not in ("1", "2"):
+            print(f"--half must be 1 or 2, got {args.half!r}", file=sys.stderr)
+            return EXIT_BAD_ARGS
+        half = int(args.half)
 
     config = AgentConfig(num_hands=args.deals)
     try:
@@ -647,7 +884,7 @@ def main(argv: Optional[list[str]] = None) -> int:
         return EXIT_BAD_ARGS
 
     # A bot that never comes up still "plays": it forfeits and its seat
-    # plays check-or-fold, so the match can still be scored.
+    # plays check-or-fold, so the half can still be scored.
     healthy = []
     for name, bot in (("agent1", bot1), ("agent2", bot2)):
         print(f"waiting for {name} at {bot.base_url} ...", flush=True)
@@ -656,21 +893,50 @@ def main(argv: Optional[list[str]] = None) -> int:
             print(f"WARNING: {name} did not answer; it will forfeit.", flush=True)
         healthy.append(ok)
     if not any(healthy):
-        print("neither bot is reachable; no match was played", file=sys.stderr)
+        print("neither bot is reachable; nothing was played", file=sys.stderr)
         return EXIT_CANNOT_RUN
 
-    warmup()  # build the hand-ranking table before the match starts
+    warmup()  # build the hand-ranking table before play starts
     try:
-        result = play_match(bot1, bot2, args.seed, args.deals, keep_logs=args.logs)
+        if half is not None:
+            half_result = play_half(bot1, bot2, args.seed, half, args.deals, keep_logs=args.logs)
+            _write_json(args.json, half_result.to_json(indent=2))
+            report = format_half_report(half_result)
+        else:
+            match_result = play_match(bot1, bot2, args.seed, args.deals, keep_logs=args.logs)
+            _write_json(args.json, match_result.to_json(indent=2))
+            report = format_report(match_result)
     except Exception:
         traceback.print_exc()
         return EXIT_CANNOT_RUN
 
-    if args.json:
-        with open(args.json, "w", encoding="utf-8") as f:
-            f.write(result.to_json(indent=2))
-    print(format_report(result, bot1.describe(), bot2.describe()), flush=True)
+    print(report, flush=True)
     return EXIT_OK
+
+
+def main_combine(argv: list[str]) -> int:
+    """Load two saved halves, score them, and print the match report."""
+    args = build_combine_parser().parse_args(argv)
+    try:
+        halves = []
+        for path in (args.half1, args.half2):
+            with open(path, encoding="utf-8") as f:
+                halves.append(HalfResult.from_dict(json.load(f)))
+        result = combine_halves(halves[0], halves[1])
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        print(f"cannot combine: {exc}", file=sys.stderr)
+        return EXIT_BAD_ARGS
+    _write_json(args.json, result.to_json(indent=2))
+    print(format_report(result), flush=True)
+    return EXIT_OK
+
+
+def main(argv: Optional[list[str]] = None) -> int:
+    """Entry point: `combine ...` scores saved halves; anything else plays."""
+    argv = sys.argv[1:] if argv is None else argv
+    if argv and argv[0] == "combine":
+        return main_combine(argv[1:])
+    return main_play(argv)
 
 
 if __name__ == "__main__":
