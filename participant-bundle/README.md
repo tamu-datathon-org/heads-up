@@ -5,13 +5,13 @@ Your bot is **one file, `agent.py`**. It is a complete FastAPI HTTP web server. 
 ## Files
 | File | What it is |
 |---|---|
-| `agent.py` | **Your bot** with starter code. Your agent's file name **MUST BE** agent.py. |
+| `agent.py` | **Your bot** with starter code. Your agent's file name **MUST BE** agent.py and it **MUST BE** in the root of your repo (i.e. don't move it) |
 | `game.py` | The rules and game state (editing this has no effect on the evaluation platform's match referee's game). |
 | `evaluator.py` | Cards and hand ranking helper tool (same as above, but its helpers are useful). |
 | `judge_engine.py` | A local judge that referees a local match between two running bots and prints the result. |
 | `baseline-bots/` | Directory of dummy practice opponents, built from the same template as `agent.py`. |
 | `test_agent.py` | Tests for your bot. Add your own at the bottom. |
-| `requirements.txt` | Add all dependencies your bot requires here. Keep in mind that your Docker image will be built with this. |
+| `requirements.txt` | Add all dependencies your bot requires here. Keep in mind that your Docker image will be built with this. Also must be in the root of your repo (don't move it). |
 | `requirements-dev.txt` | Dependencies for local testing. |
 | `.dockerignore` | The size of the Docker image of your agent is limited. Ignore files that your agent does not need. |
 
