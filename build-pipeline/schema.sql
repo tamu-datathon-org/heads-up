@@ -17,6 +17,8 @@
 --   matches          one row per pairing of two agents in a run
 --   half_results     two rows per match: half 1 and half 2, each played in
 --                    its own Kubernetes pod and reported by the internal judge
+--   half_logs        every hand of a half (cards, actions, nets), for replays;
+--                    kept apart from half_results so that table stays small
 --   standings        a VIEW (a saved query, not a table): the leaderboard
 -- =============================================================================
 
@@ -29,6 +31,7 @@ SET LOCAL client_min_messages = warning;
 -- 0. Remove the old schema (children first, so foreign keys don't complain)
 -- -----------------------------------------------------------------------------
 DROP VIEW  IF EXISTS standings;
+DROP TABLE IF EXISTS half_logs       CASCADE;
 DROP TABLE IF EXISTS half_results    CASCADE;
 DROP TABLE IF EXISTS matches         CASCADE;
 DROP TABLE IF EXISTS tournament_runs CASCADE;
@@ -167,6 +170,16 @@ CREATE TABLE half_results (
 CREATE INDEX half_results_unfinished
     ON half_results (status, match_id)
     WHERE status IN ('pending', 'running', 'failed');
+
+-- -----------------------------------------------------------------------------
+-- 4b. half_logs: every hand of a half, for replaying and debugging
+-- -----------------------------------------------------------------------------
+-- The judge writes HalfResult.logs here (about 1 MB of JSON per half, which
+-- Postgres compresses). One row per half, replaced if the half is replayed.
+CREATE TABLE half_logs (
+    half_id  BIGINT PRIMARY KEY REFERENCES half_results (half_id) ON DELETE CASCADE,
+    hands    JSONB  NOT NULL   -- list of judge_engine._hand_log() records
+);
 
 -- -----------------------------------------------------------------------------
 -- 5. standings: the leaderboard (a view, so it is always up to date)
