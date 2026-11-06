@@ -13,7 +13,9 @@ Your bot is **one file, `agent.py`**. It is a complete FastAPI HTTP web server. 
 | `test_agent.py` | Tests for your bot. Add your own at the bottom. |
 | `requirements.txt` | Add all dependencies your bot requires here. Keep in mind that your Docker image will be built with this. Also must be in the root of your repo (don't move it). |
 | `requirements-dev.txt` | Dependencies for local testing. |
-| `.dockerignore` | The size of the Docker image of your agent is limited. Ignore files that your agent does not need. |
+| `.dockerignore` | Files left out of your bot's Docker image. The image size is limited, so list big files your bot doesn't need while playing. |
+| `docker/` | The Dockerfiles the tournament builds your bot with (don't edit them; edits have no effect on the real build). |
+| `tools/check_build.sh` | Builds your bot exactly like the tournament does and smoke-tests it. **Run this before you submit.** |
 
 ## 1. The game in one paragraph
 The variant of poker that your agent must play is *Heads-Up Short Deck 5-card Pot-Limit Omaha*.
@@ -78,7 +80,21 @@ Then check your bot for tournament compatibility:
 ```
 python -m pytest -q
 ```
-Keep in mind your bot also needs to build as a Docker image to work.
+
+Then check that it **builds and runs as a Docker image**, exactly like the tournament builds it (needs [Docker](https://docs.docker.com/get-docker/); on Windows use WSL or Git Bash):
+```
+./tools/check_build.sh
+```
+It builds the base image and your bot, checks the image size, then starts your bot with match restrictions (no network, read-only files) and plays a few sample hands. It ends with `ALL CHECKS PASSED` or tells you what to fix. The first run downloads PyTorch, so it takes a few minutes.
+
+## 5b. Submit
+1. Commit and **push** your bot to your **public** GitHub repo.
+2. Get the full commit ID: `git rev-parse HEAD` (40 characters), or copy it from the commit's page on GitHub.
+3. Submit your team name, repo URL and that commit ID in the form.
+
+The tournament builds **exactly that commit**. Anything you push afterwards is ignored unless you edit your form response with a new commit ID.
+
+**If your build fails** (for example, the smoke test fails or the image is too big), your bot can't play. Run `./tools/check_build.sh` on the exact commit you submit.
 
 ## 6. How a match is scored
 - **Duplicate format:** a match is two halves of 1000 deals on the **same cards**. In half 1 you sit in one seat; in half 2 you sit in the other seat and get the cards your opponent had. This cancels most of the card luck. Look into duplicate dealing for more information.
@@ -94,4 +110,12 @@ Keep in mind your bot also needs to build as a Docker image to work.
 - **Hand results arrive late:** to save time, the judge delivers finished hands together with your next decision request. `on_hand_end()` still runs once per hand, always before `choose_action()` sees the next hand.
 - **Keep the server plumbing working.** If you change the routes or the reply format, the judge can't talk to your bot, and every failed call counts as an error.
 - **No outside connections:** your bot has no network access during a match, and files it writes are thrown away after each half.
-- **Libraries:** standard library plus FastAPI, unless the organizers say otherwise.
+- **Files:** your bot's files are read-only during a match. Only `/tmp` is writable (512 MB), and it's wiped after each half.
+- **Libraries:** any library pip can install is allowed. List them in `requirements.txt`. The only limit is size: **your image may add at most 3 GB on top of the base image.** Some tips:
+  - The base image already includes **numpy** and **PyTorch (CPU version)**. List `torch` without a version to reuse it; other versions also work but count toward your 3 GB.
+  - **There is no GPU.** If you ask for a different PyTorch version, the build installs the CPU version automatically. Don't use GPU packages (anything with a `[cuda]` extra, `jax[cuda]`, `tensorflow[and-cuda]`): they're huge and useless here.
+  - **TensorFlow** works (`tensorflow`, about 2 GB), but takes most of your 3 GB.
+  - **FastAPI and uvicorn are fixed** at the versions in `requirements.txt`. Asking for other versions makes the build fail.
+  - Big libraries load slowly. Your server must answer within 15 seconds of starting, so check that `import`s plus loading your model fit.
+- **Threads:** the base image limits PyTorch/numpy to 1 thread (`OMP_NUM_THREADS=1`), because many bots share the machine. Your bot gets about 1 CPU.
+- **Model files:** commit them to your repo normally. Each file must be under GitHub's 100 MB limit. **Git LFS files are not downloaded.**
