@@ -60,7 +60,10 @@ def main() -> int:
     settings.require("database_url", "judge_image", "db_cidr")
     kube = sch.Kube(settings)
     with sch.connect(settings) as conn:
-        image = conn.execute("SELECT image_digest FROM agents WHERE team_slug = 'starter'").fetchone()[0]
+        row = conn.execute("SELECT image_digest FROM agents WHERE is_active ORDER BY agent_id LIMIT 1").fetchone()
+    if row is None:
+        sys.exit("the agents table has no active agent to test with; build one first")
+    image = row[0]
 
     names = ("iso-bot1", "iso-bot2", "iso-judge")
     selector = f"app=heads-up,run-id={TEST_RUN_ID}"
