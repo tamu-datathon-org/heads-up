@@ -1,1 +1,6 @@
 .DS_Store
+
+# local match results
+evaluation/local/out/
+evaluation/local/scheduler.env
+evaluation/scheduler/.venv/

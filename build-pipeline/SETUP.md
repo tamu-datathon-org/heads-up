@@ -79,14 +79,19 @@ VM's credentials to anyone who asks. A participant's `pip install` (during
 the build) or their bot (during a match) could ask it. These rules drop that
 traffic from containers, while the VM itself can still use it.
 
-```bash
-# Docker containers, including build steps
-sudo iptables -I DOCKER-USER -d 169.254.169.254 -j DROP
-# k3s pods (10.42.0.0/16 is k3s's default pod network)
-sudo iptables -I FORWARD -s 10.42.0.0/16 -d 169.254.169.254 -j DROP
+The same address is also the VM's DNS server, so containers must still be able
+to reach its port 53. Otherwise a build can't look up `pypi.org` and every
+`pip install` fails. DNS hands out no credentials; those are on port 80.
 
-# Keep the rules after a reboot
-sudo apt-get install -y iptables-persistent && sudo netfilter-persistent save
+`block-metadata.sh` adds the rules, and `block-metadata.service` runs it again
+at every boot. (Saving the rules with `iptables-persistent` doesn't work here:
+the saved file includes Docker's and k3s's rules, which fail to load at boot,
+so nothing gets loaded, our block included.)
+
+```bash
+sudo install -m 755 block-metadata.sh /usr/local/sbin/
+sudo install -m 644 block-metadata.service /etc/systemd/system/
+sudo systemctl daemon-reload && sudo systemctl enable --now block-metadata
 ```
 
 Check that it works. Both commands should print `blocked`:
@@ -95,6 +100,10 @@ docker run --rm busybox sh -c 'wget -T 3 -qO- http://169.254.169.254/ >/dev/null
 printf 'FROM busybox\nRUN wget -T 3 -qO- http://169.254.169.254/ >/dev/null 2>&1 && echo OPEN || echo blocked\n' \
   | docker build --no-cache --progress plain - 2>&1 | grep -E 'OPEN|blocked'
 ```
+And check that DNS still works. This should print an address for pypi.org:
+```bash
+docker run --rm busybox nslookup pypi.org
+```
 
 After k3s is installed, check pods too. k3s adds its own firewall rules, so
 this proves the block still applies; it should also print `blocked`:
@@ -102,7 +111,7 @@ this proves the block still applies; it should also print `blocked`:
 sudo k3s kubectl run mdtest --rm -i --restart=Never --image=busybox -- \
   sh -c 'wget -T 3 -qO- http://169.254.169.254/ >/dev/null 2>&1 && echo OPEN || echo blocked'
 ```
-If it prints `OPEN`, rerun the `FORWARD` rule above after k3s has started.
+If it prints `OPEN`, run `sudo systemctl restart block-metadata` now that k3s is up.
 The match pods' NetworkPolicy (section 9) is the second layer of protection.
 
 ## 4. Postgres (once, then whenever you want a clean database)

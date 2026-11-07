@@ -1,0 +1,7 @@
+# Lets the k3d cluster pull "localhost:5002/..." images. Inside the cluster,
+# localhost is the cluster node itself, so pulls are redirected to the local
+# registry container by its name on the cluster's Docker network.
+mirrors:
+  "localhost:5002":
+    endpoint:
+      - http://heads-up-local-registry:5000

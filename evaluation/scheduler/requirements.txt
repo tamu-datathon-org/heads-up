@@ -1,0 +1,5 @@
+# Dependencies for scheduler.py (runs on the VM, or your machine for local testing).
+#     python3 -m venv evaluation/scheduler/.venv
+#     evaluation/scheduler/.venv/bin/pip install -r evaluation/scheduler/requirements.txt
+kubernetes>=31,<36
+psycopg[binary]>=3.2,<4

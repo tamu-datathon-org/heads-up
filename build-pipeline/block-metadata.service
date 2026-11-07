@@ -1,0 +1,13 @@
+[Unit]
+Description=Block containers and pods from the GCP metadata server
+# Run before any container or pod can start.
+Before=docker.service k3s.service
+After=network-pre.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/block-metadata.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
