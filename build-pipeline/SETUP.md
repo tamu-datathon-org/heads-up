@@ -79,9 +79,16 @@ VM's credentials to anyone who asks. A participant's `pip install` (during
 the build) or their bot (during a match) could ask it. These rules drop that
 traffic from containers, while the VM itself can still use it.
 
+The same address is also the VM's DNS server, so containers must still be able
+to reach its port 53. Otherwise a build can't look up `pypi.org` and every
+`pip install` fails. DNS hands out no credentials; those are on port 80.
+
 ```bash
 # Docker containers, including build steps
 sudo iptables -I DOCKER-USER -d 169.254.169.254 -j DROP
+# ...but allow DNS. -I puts a rule first, so these must come after the DROP.
+sudo iptables -I DOCKER-USER -d 169.254.169.254 -p udp --dport 53 -j ACCEPT
+sudo iptables -I DOCKER-USER -d 169.254.169.254 -p tcp --dport 53 -j ACCEPT
 # k3s pods (10.42.0.0/16 is k3s's default pod network)
 sudo iptables -I FORWARD -s 10.42.0.0/16 -d 169.254.169.254 -j DROP
 
@@ -94,6 +101,10 @@ Check that it works. Both commands should print `blocked`:
 docker run --rm busybox sh -c 'wget -T 3 -qO- http://169.254.169.254/ >/dev/null 2>&1 && echo OPEN || echo blocked'
 printf 'FROM busybox\nRUN wget -T 3 -qO- http://169.254.169.254/ >/dev/null 2>&1 && echo OPEN || echo blocked\n' \
   | docker build --no-cache --progress plain - 2>&1 | grep -E 'OPEN|blocked'
+```
+And check that DNS still works. This should print an address for pypi.org:
+```bash
+docker run --rm busybox nslookup pypi.org
 ```
 
 After k3s is installed, check pods too. k3s adds its own firewall rules, so
