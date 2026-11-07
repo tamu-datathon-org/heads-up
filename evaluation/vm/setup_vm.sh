@@ -1,9 +1,15 @@
 #!/usr/bin/env bash
 # setup_vm.sh - turn a fresh Ubuntu 24.04 GCP VM into a tournament machine.
 #
-# Run it from the repo checkout, as your normal user (it uses sudo itself):
+# Run it from the repo checkout, as your normal user (it uses sudo itself).
+# SSH in with `-A` so the VM can use your GitHub key for the private repo:
+#     mkdir -p -m 700 ~/.ssh && ssh-keyscan github.com >> ~/.ssh/known_hosts
 #     git clone -b evaluation-scheduler git@github.com:tamu-datathon-org/heads-up.git ~/heads-up
-#     ~/heads-up/evaluation/vm/setup_vm.sh
+#     GCP_PROJECT=<project> AR_LOCATION=<region> ~/heads-up/evaluation/vm/setup_vm.sh
+#
+# GCP_PROJECT and AR_LOCATION pick the Artifact Registry (repo AGENTS_REPO,
+# default poker-agents) that images go to; the VM's service account needs
+# write access to it. If the registry has no base image yet, it is built here.
 #
 # What it sets up, in order:
 #   1. packages: git, Python venv, Postgres, Docker
@@ -12,21 +18,25 @@
 #   4. Postgres: the `poker` database, the restricted `judge` login, tables,
 #      and access for judge pods
 #   5. a Python venv with the scheduler's and builder's libraries
-#   6. the judge image, built here (so it's linux/amd64) and pushed to the registry
+#   6. the base image (if the registry lacks one) and the judge image, built
+#      here (so they're linux/amd64) and pushed to the registry
 #   7. the cluster: namespace, network rules, judge password
 #   8. checks that the block and DNS behave
 #
 # Settings and passwords go in ~/heads-up.env (created once, then reused).
-# Safe to run again: every step checks what's already done.
+# Safe to run again: every step checks what's already done, and the tables
+# are only created if they don't exist (schema.sql would delete all data).
 set -euo pipefail
 
 REPO=$(cd "$(dirname "$0")/../.." && pwd)
 ENV_FILE=$HOME/heads-up.env
+# On a re-run, the settings file wins.
+if [ -f "$ENV_FILE" ]; then set -a; . "$ENV_FILE"; set +a; fi
 GCP_PROJECT=${GCP_PROJECT:-tamu-datathon-26}
 AR_LOCATION=${AR_LOCATION:-us-south1}
 AGENTS_REPO=${AGENTS_REPO:-poker-agents}
 REGISTRY=$AR_LOCATION-docker.pkg.dev/$GCP_PROJECT/$AGENTS_REPO
-BASE_IMAGE=${BASE_IMAGE:-$REGISTRY/agent_base@sha256:6e00cf7be28243eb7107bf0123ee3fc1ed02d96f1297ae450b11cf75011348f4}
+export GCP_PROJECT AR_LOCATION AGENTS_REPO   # kept across the docker-group restart
 POD_CIDR=10.42.0.0/16    # k3s's default pod network
 
 step() { printf '\n==> %s\n' "$*"; }
@@ -85,7 +95,6 @@ DB_CIDR=$VM_IP/32
 GCP_PROJECT=$GCP_PROJECT
 AR_LOCATION=$AR_LOCATION
 AGENTS_REPO=$AGENTS_REPO
-BASE_IMAGE=$BASE_IMAGE
 MAX_ADDED_BYTES=3221225472
 SMOKE_CPUS=1
 SMOKE_MEMORY=4g
@@ -107,7 +116,11 @@ fi
 if [ -z "$(pg -c "SELECT 1 FROM pg_database WHERE datname = 'poker'")" ]; then
     pg -c "CREATE DATABASE poker OWNER poker;"
 fi
-psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -q -f "$REPO/build-pipeline/schema.sql"
+if [ -z "$(psql "$DATABASE_URL" -qAtc "SELECT to_regclass('agents')")" ]; then
+    psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -q -f "$REPO/build-pipeline/schema.sql"
+else
+    echo "tables already exist; leaving them (and their data) alone"
+fi
 # The judge login is created by the superuser: `poker` may not create logins.
 pg -d poker -v judge_password="'$JUDGE_PW'" -f - < "$REPO/evaluation/db/judge_role.sql"
 
@@ -127,8 +140,23 @@ step "5/8 Python venv"
 grep -q 'venv/bin/activate' ~/.bashrc || echo 'source ~/venv/bin/activate' >> ~/.bashrc
 
 # --- 6. Judge image -------------------------------------------------------------
-step "6/8 judge image"
+step "6/8 base and judge images"
 gcloud auth configure-docker "$AR_LOCATION-docker.pkg.dev" --quiet
+if [ -z "${BASE_IMAGE:-}" ]; then
+    if docker pull -q "$REGISTRY/agent_base:v1" >/dev/null 2>&1; then
+        echo "using the registry's base image"
+    else
+        echo "building the base image (Python, FastAPI, numpy, CPU torch; a few minutes)"
+        docker pull -q python:3.12-slim >/dev/null
+        PY=$(docker inspect --format '{{index .RepoDigests 0}}' python:3.12-slim)
+        docker build -q --build-arg PYTHON_IMAGE="$PY" -t "$REGISTRY/agent_base:v1" \
+            - < "$REPO/build-pipeline/Dockerfile.base"
+        docker push -q "$REGISTRY/agent_base:v1"
+    fi
+    BASE_IMAGE=$(docker inspect --format '{{index .RepoDigests 0}}' "$REGISTRY/agent_base:v1")
+    echo "BASE_IMAGE=$BASE_IMAGE" >> "$ENV_FILE"
+fi
+echo "base:  $BASE_IMAGE"
 docker build -q --build-context bundle="$REPO/participant-bundle" \
     -t "$REGISTRY/tournament-judge:v1" "$REPO/evaluation/judge"
 docker push -q "$REGISTRY/tournament-judge:v1"
@@ -136,7 +164,7 @@ JUDGE_IMAGE=$(docker inspect --format '{{index .RepoDigests 0}}' "$REGISTRY/tour
 sed -i '/^JUDGE_IMAGE=/d' "$ENV_FILE"
 echo "JUDGE_IMAGE=$JUDGE_IMAGE" >> "$ENV_FILE"
 export JUDGE_IMAGE
-echo "$JUDGE_IMAGE"
+echo "judge: $JUDGE_IMAGE"
 
 # --- 7. Cluster -----------------------------------------------------------------
 step "7/8 cluster"
