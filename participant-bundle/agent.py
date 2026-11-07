@@ -11,7 +11,8 @@ Play a match against a baseline (three windows):
     python judge_engine.py                          # judge: both halves (uses those two ports)
 
 Check that the tournament can run it:
-    python test_agent.py
+    python -m pytest -q              # tests in test_agent.py
+    ./tools/check_build.sh           # builds and smoke-tests it like the tournament
 
 TODO:
     1. Assign your agent a unique PARTICIPANT and AGENT_NAME below.
@@ -25,11 +26,17 @@ import os
 import traceback
 
 import uvicorn
-from fastapi import FastAPI, Header
+from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 
-from evaluator import card_rank, card_suit, cards_to_str, omaha_score  # handy helpers, see evaluator.py
+from evaluator import card_rank, card_suit, cards_to_str, omaha_score, warmup  # handy helpers, see evaluator.py
 from game import Action, AgentConfig, HandResult, Observation, Street
+
+# Build omaha_score's lookup table now, while the server starts, instead of
+# during your first decision (where it would eat into your time bank).
+# Do any other slow setup (loading a model, ...) here too: the server must
+# answer within 15 seconds of starting.
+warmup()
 
 # rename as your team/bot's name
 PARTICIPANT = "TotallyAwesomeDatathonParticipant"
@@ -110,8 +117,9 @@ def on_hand_end(result: HandResult, memory: dict) -> None:
 #                       on_hand_end() runs for each hand, then you answer an action
 #   POST /hand-end   -> the judge sends the last finished hands of a half
 #
-# Why "async def"? It makes the server handle ONE request at a time, so your
-# functions never run twice at once. Your own functions stay normal "def".
+# Why "async def"? The routes run on one thread and call your functions
+# directly, so your functions never run twice at once. Your own functions
+# stay normal "def" (don't make them async).
 #
 # Keep your per-half state in `memory`. In the tournament every half runs in
 # a fresh server process, so everything starts over. When you test locally,
@@ -125,13 +133,24 @@ STATUS = {"started": False}                         # has /new-half been called?
 TOKEN = os.environ.get("AGENT_TOKEN") or None       # set by the tournament
 
 
-def _refuse(token: str | None, path: str) -> JSONResponse | None:
-    """Return an error response if the token is wrong or the half hasn't started."""
-    if TOKEN and token != TOKEN:
-        return JSONResponse({"error": "bad or missing X-Agent-Token"}, status_code=401)
+async def _read_request(request: Request, path: str) -> tuple[dict, JSONResponse | None]:
+    """Check the token (and that the half has started) BEFORE reading the body.
+
+    Checking first means a request without the right token costs your bot
+    almost nothing, so nobody else can slow it down by sending junk.
+    Returns (body, None) when the request is fine, or ({}, error response).
+    """
+    if TOKEN and request.headers.get("x-agent-token") != TOKEN:
+        return {}, JSONResponse({"error": "bad or missing X-Agent-Token"}, status_code=401)
     if not STATUS["started"] and path != "/new-half":
-        return JSONResponse({"error": "call /new-half first"}, status_code=409)
-    return None
+        return {}, JSONResponse({"error": "call /new-half first"}, status_code=409)
+    try:
+        body = await request.json()
+    except ValueError:
+        body = None
+    if not isinstance(body, dict):
+        return {}, JSONResponse({"error": "the request body must be a JSON object"}, status_code=400)
+    return body, None
 
 
 def _error_info(exc: Exception) -> dict:
@@ -164,9 +183,9 @@ async def info():
 
 
 @app.post("/new-half")
-async def route_new_half(body: dict, x_agent_token: str | None = Header(None)):
+async def route_new_half(request: Request):
     """Wipe memory and call your new_half(). The body is {"config": {...}}."""
-    refused = _refuse(x_agent_token, "/new-half")
+    body, refused = await _read_request(request, "/new-half")
     if refused:
         return refused
     MEMORY.clear()
@@ -179,10 +198,10 @@ async def route_new_half(body: dict, x_agent_token: str | None = Header(None)):
 
 
 @app.post("/act")
-async def route_act(body: dict, x_agent_token: str | None = Header(None)):
+async def route_act(request: Request):
     """Deliver finished hands, then turn the JSON into an Observation, call
     choose_action(), and send the answer back."""
-    refused = _refuse(x_agent_token, "/act")
+    body, refused = await _read_request(request, "/act")
     if refused:
         return refused
     hand_end_errors = _deliver_results(body.get("hand_results"))
@@ -202,9 +221,9 @@ async def route_act(body: dict, x_agent_token: str | None = Header(None)):
 
 
 @app.post("/hand-end")
-async def route_hand_end(body: dict, x_agent_token: str | None = Header(None)):
+async def route_hand_end(request: Request):
     """Call on_hand_end() for the last finished hands of a half."""
-    refused = _refuse(x_agent_token, "/hand-end")
+    body, refused = await _read_request(request, "/hand-end")
     if refused:
         return refused
     return {"ok": True, "hand_end_errors": _deliver_results(body.get("results"))}

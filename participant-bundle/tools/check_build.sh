@@ -30,7 +30,12 @@
 
 set -uo pipefail
 
-ROOT="$(pwd)"
+# Git Bash on Windows rewrites arguments that look like Unix paths (/tmp,
+# /smoke/smoke_test.py) into Windows paths before Docker sees them. Stop it.
+export MSYS_NO_PATHCONV=1 MSYS2_ARG_CONV_EXCL='*'
+
+# On Git Bash, "pwd -W" gives the Windows form (C:/...) that docker.exe understands.
+ROOT="$(pwd -W 2>/dev/null || pwd)"
 BASE_TAG="poker-agent-base:local"
 BOT_TAG="poker-agent-check:latest"
 MAX_ADDED_BYTES=3221225472            # 3 GiB, the tournament cap
@@ -69,12 +74,12 @@ docker info >/dev/null 2>&1 || fail "Docker isn't running (start Docker Desktop,
 step "Building the base image ($BASE_TAG). The first time takes a few minutes..."
 # The base needs no files, so it is built from an empty context ("-" reads
 # the Dockerfile from standard input).
-docker build "${PLATFORM_ARGS[@]}" -t "$BASE_TAG" - < "$ROOT/docker/Dockerfile.base" \
+docker build ${PLATFORM_ARGS[@]+"${PLATFORM_ARGS[@]}"} -t "$BASE_TAG" - < "$ROOT/docker/Dockerfile.base" \
   || fail "the base image did not build (this is not your bot's fault; tell the organizers)"
 
 # --- 2. Your bot ---------------------------------------------------------------
 step "Building your bot on top of the base image..."
-docker build "${PLATFORM_ARGS[@]}" -f "$ROOT/docker/Dockerfile.agent" -t "$BOT_TAG" "$ROOT" \
+docker build ${PLATFORM_ARGS[@]+"${PLATFORM_ARGS[@]}"} -f "$ROOT/docker/Dockerfile.agent" -t "$BOT_TAG" "$ROOT" \
   || fail "your bot's image did not build. Read the error above (often a typo or a bad version in requirements.txt)."
 
 # --- 3. Size -------------------------------------------------------------------

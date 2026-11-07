@@ -52,6 +52,7 @@ from __future__ import annotations
 
 import argparse
 import http.client
+import io
 import json
 import math
 import os
@@ -88,6 +89,10 @@ from game import (
 )
 
 MAX_STORED_ERRORS = 10
+
+# Largest reply (status line + headers + body) the judge will read from a bot.
+# Real replies are a few KB at most (an action plus any on_hand_end tracebacks).
+MAX_RESPONSE_BYTES = 1_000_000
 
 # Verdict strings (also printed on the final "RESULT:" line).
 AGENT1_WIN = "AGENT1_WIN"
@@ -188,6 +193,64 @@ def coerce_action(raw: Any) -> Optional[Action]:
 
 
 # ---------------------------------------------------------------------------
+# HTTP with a hard deadline
+# ---------------------------------------------------------------------------
+# A plain socket timeout limits each single read, not the whole reply, so a
+# bot that sends one byte every 0.9 s could hold the judge for as long as it
+# liked. These classes give every request ONE total deadline and cap the
+# reply size: once the deadline passes, the next read raises TimeoutError.
+
+class ResponseTooLarge(ValueError):
+    """The bot's reply was longer than MAX_RESPONSE_BYTES."""
+
+
+class _DeadlineReader(io.RawIOBase):
+    """Reads from a socket, never past a deadline or past max_bytes."""
+
+    def __init__(self, sock: socket.socket, deadline: float, max_bytes: int) -> None:
+        super().__init__()
+        self._sock = sock
+        self._deadline = deadline
+        self._left = max_bytes
+
+    def readable(self) -> bool:
+        return True
+
+    def readinto(self, buffer) -> int:
+        remaining = self._deadline - time.monotonic()
+        if remaining <= 0:
+            raise TimeoutError("the reply did not finish before the deadline")
+        if self._left <= 0:
+            raise ResponseTooLarge(f"reply is longer than {MAX_RESPONSE_BYTES} bytes")
+        self._sock.settimeout(remaining)
+        view = memoryview(buffer)[:self._left]
+        n = self._sock.recv_into(view)
+        self._left -= n
+        return n
+
+
+class _DeadlineSocket:
+    """Stands in for the socket when http.client builds a response reader."""
+
+    def __init__(self, sock: socket.socket, deadline: float, max_bytes: int) -> None:
+        self._reader = _DeadlineReader(sock, deadline, max_bytes)
+
+    def makefile(self, mode: str, *args: Any, **kwargs: Any) -> io.BufferedReader:
+        return io.BufferedReader(self._reader)
+
+
+class _DeadlineHTTPConnection(http.client.HTTPConnection):
+    """An HTTPConnection whose replies must arrive in full before `deadline`
+    (a time.monotonic() value set before each request)."""
+
+    deadline: float = math.inf
+
+    def response_class(self, sock: socket.socket, *args: Any, **kwargs: Any) -> http.client.HTTPResponse:
+        return http.client.HTTPResponse(_DeadlineSocket(sock, self.deadline, MAX_RESPONSE_BYTES),
+                                        *args, **kwargs)
+
+
+# ---------------------------------------------------------------------------
 # Talking to one bot
 # ---------------------------------------------------------------------------
 
@@ -221,7 +284,7 @@ class HttpAgentHandle:
         self.config = config
         self.token = token
         self.stats = AgentStats()
-        self._conn: Optional[http.client.HTTPConnection] = None
+        self._conn: Optional[_DeadlineHTTPConnection] = None
         self._info: dict[str, Any] = {}
         self._pending_results: list[dict[str, Any]] = []  # finished hands not yet sent
 
@@ -237,15 +300,20 @@ class HttpAgentHandle:
                  timeout: float) -> tuple[int, Any]:
         """Send one request on a reused (keep-alive) connection.
 
+        The whole exchange (connecting, sending, and reading the full reply)
+        must finish within `timeout` seconds, and the reply may be at most
+        MAX_RESPONSE_BYTES long.
+
         Returns (status code, parsed JSON). Raises OSError / TimeoutError /
         ValueError on network or format problems.
         """
         if self._conn is None:
-            self._conn = http.client.HTTPConnection(self.host, self.port, timeout=timeout)
+            self._conn = _DeadlineHTTPConnection(self.host, self.port, timeout=timeout)
         else:
             self._conn.timeout = timeout
             if self._conn.sock is not None:
                 self._conn.sock.settimeout(timeout)
+        self._conn.deadline = time.monotonic() + timeout
         headers = {"Content-Type": "application/json"}
         if self.token:
             headers["X-Agent-Token"] = self.token

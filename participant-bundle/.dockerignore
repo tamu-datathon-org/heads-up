@@ -1,4 +1,20 @@
+# Files left out of your bot's Docker image. Add big files your bot doesn't
+# need while playing (datasets, training checkpoints, notebooks, ...).
+
+# Version control and local Python environments
+.git
+.gitignore
+venv
+.venv
+env
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.DS_Store
+
+# Only needed for local testing, not during a match
 /baseline-bots
+/docker
 README.md
 requirements-dev.txt
 test_agent.py

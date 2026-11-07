@@ -22,6 +22,7 @@ BUNDLE = HERE if os.path.isfile(os.path.join(HERE, "game.py")) else os.path.dirn
 sys.path.insert(0, BUNDLE)  # so agent.py can import game.py and evaluator.py
 
 from game import Action, AgentConfig, Game, make_deal  # noqa: E402
+from judge_engine import coerce_action  # noqa: E402  (reads answers exactly like the judge)
 
 TOKEN = "test-token"
 AUTH = {"X-Agent-Token": TOKEN}
@@ -72,9 +73,9 @@ def play_hands(client, num_hands, seed="test", raise_rate=0.3):
                 reply = r.json()
                 assert reply.get("hand_end_errors", []) == [], \
                     f"on_hand_end crashed: {reply['hand_end_errors'][0]['traceback']}"
-                assert reply["action"] in [a.name for a in obs.legal_actions], \
+                action = coerce_action(reply["action"])
+                assert action in obs.legal_actions, \
                     f"choose_action returned {reply['action']!r}; legal were {[a.name for a in obs.legal_actions]}"
-                action = Action[reply["action"]]
                 chosen.append(action)
             else:
                 # Random opponent that raises sometimes, so your bot faces bets.
@@ -146,6 +147,22 @@ def test_token_is_checked(bot):
     body = {"half": 1, "seat": 0, "config": {}}
     assert client.post("/new-half", json=body).status_code == 401
     assert client.post("/new-half", json=body, headers={"X-Agent-Token": "wrong"}).status_code == 401
+
+
+def test_bad_token_is_refused_before_the_body_is_read(bot):
+    # Without the right token the bot must answer 401 without parsing the body,
+    # so junk sent by anyone else can't slow your bot down.
+    _, client = bot
+    junk = b"this is not JSON" * 1000
+    assert client.post("/act", content=junk).status_code == 401
+    assert client.post("/act", content=junk, headers={"X-Agent-Token": "wrong"}).status_code == 401
+
+
+def test_malformed_body_is_rejected(bot):
+    _, client = bot
+    start_half(client)
+    assert client.post("/act", content=b"not json", headers=AUTH).status_code == 400
+    assert client.post("/act", json=[1, 2, 3], headers=AUTH).status_code == 400
 
 
 def test_act_before_new_half_is_refused(bot):

@@ -16,6 +16,7 @@ Your bot is **one file, `agent.py`**. It is a complete FastAPI HTTP web server. 
 | `.dockerignore` | Files left out of your bot's Docker image. The image size is limited, so list big files your bot doesn't need while playing. |
 | `docker/` | The Dockerfiles the tournament builds your bot with (don't edit them; edits have no effect on the real build). |
 | `tools/check_build.sh` | Builds your bot exactly like the tournament does and smoke-tests it. **Run this before you submit.** |
+| `tools/smoke_test.py` | The quick "does this bot work?" check that `check_build.sh` (and the tournament build) runs inside your image. |
 
 ## 1. The game in one paragraph
 The variant of poker that your agent must play is *Heads-Up Short Deck 5-card Pot-Limit Omaha*.
@@ -56,6 +57,10 @@ python judge_engine.py --deals 200          # the judge: both halves, 200 deals 
 ```
 The judge prints a report that ends with `RESULT: AGENT1_WIN`, `RESULT: AGENT2_WIN` or `RESULT: CHOP`. If your bot crashes, the report shows your traceback.
 
+Every baseline bot listens on port 5009 by default. To run two at once, give one another port, e.g. `PORT=5010 python baseline-bots/baseline_always_pot.py`, and point the judge at it with `--agent2 5010`.
+
+When you run it yourself, `agent.py` listens on every network interface, so other machines on the same network (e.g. hackathon Wi-Fi) can reach it. Set `AGENT_TOKEN=<some secret>` when you start it if that worries you; the judge then needs the same value in `AGENT1_TOKEN` (or `AGENT2_TOKEN`).
+
 Useful judge options:
 - `--agent1 5008 --agent2 5009` picks the bots by port (or a full URL like `http://localhost:5008`).
 - `--seed 7` uses different cards. The same seed always gives the same cards. The actual tournament uses a secret, randomly generated seed for every match.
@@ -87,7 +92,7 @@ Then check that it **builds and runs as a Docker image**, exactly like the tourn
 ```
 It builds the base image and your bot, checks the image size, then starts your bot with match restrictions (no network, read-only files) and plays a few sample hands. It ends with `ALL CHECKS PASSED` or tells you what to fix. The first run downloads PyTorch, so it takes a few minutes.
 
-## 5b. Submit
+## 6. Submit
 1. Commit and **push** your bot to your **public** GitHub repo.
 2. Get the full commit ID: `git rev-parse HEAD` (40 characters), or copy it from the commit's page on GitHub.
 3. Submit your team name, repo URL and that commit ID in the form.
@@ -96,16 +101,16 @@ The tournament builds **exactly that commit**. Anything you push afterwards is i
 
 **If your build fails** (for example, the smoke test fails or the image is too big), your bot can't play. Run `./tools/check_build.sh` on the exact commit you submit.
 
-## 6. How a match is scored
+## 7. How a match is scored
 - **Duplicate format:** a match is two halves of 1000 deals on the **same cards**. In half 1 you sit in one seat; in half 2 you sit in the other seat and get the cards your opponent had. This cancels most of the card luck. Look into duplicate dealing for more information.
 - **Each half is played separately.** The tournament runs each half in its own fresh environment, with no shared storage and no network access. You can't use what you saw in one half (like your opponent's cards at showdown) in the other half.
 - **Score:** your average result in big blinds per deal over both halves, with a 95% confidence interval.
 - **Verdict:** you **win** (1 point) if the whole interval is above 0, **lose** (0 points) if it is below 0, and **chop** (0.5 points each) if it includes 0.
 
-## 7. Rules your bot must follow
+## 8. Rules your bot must follow
 - **Time:** **8 seconds of thinking per half** (1000 hands), which is roughly 4–7 ms per decision on average. Network time doesn't count: the first 1 ms of every request is free. A single decision may take at most **1 second**. If your time runs out, your bot plays check-or-fold for the rest of the half.
-- **Startup:** your server must be answering within **15 seconds** of starting. Do slow setup (like building lookup tables) at startup rather than during your first decision, but keep it under that limit. Your server starts once per half.
-- **Errors:** crashing, returning something that is not an action, or making an illegal move each count as one error. After **5 errors in a half**, your bot is replaced by check-or-fold for the rest of that half.
+- **Startup:** your server must be answering within **15 seconds** of starting. Do slow setup (like building lookup tables) at startup rather than during your first decision, but keep it under that limit. `agent.py` already calls `warmup()` at startup to build `omaha_score`'s table; put your own setup next to it. Your server starts once per half.
+- **Errors:** crashing, returning something that is not an action, or making an illegal move each count as one error. After **5 errors in a half**, your bot **forfeits** that half, and **a forfeit loses the whole match** (0 points), whatever the chip count. A bot that never answers `/new-half` forfeits too. Every crash inside `on_hand_end()` counts as its own error, and finished hands arrive in batches, so one bug there can forfeit you within a few hands. Run `python -m pytest -q` to catch these. (Running out of time bank is **not** an error: your bot just checks or folds for the rest of the half.)
 - **Port:** the tournament sets the `PORT` environment variable. Keep the last lines of `agent.py` that read it, otherwise your agent's port is hardcoded and won't run on our evaluation pipeline.
 - **Hand results arrive late:** to save time, the judge delivers finished hands together with your next decision request. `on_hand_end()` still runs once per hand, always before `choose_action()` sees the next hand.
 - **Keep the server plumbing working.** If you change the routes or the reply format, the judge can't talk to your bot, and every failed call counts as an error.
