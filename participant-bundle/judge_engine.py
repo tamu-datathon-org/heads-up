@@ -31,7 +31,8 @@ This file supports both ways of running:
 
 Verdict: agent1's average result in big blinds per deal, with a 95%
 confidence interval. Entirely above 0 -> AGENT1_WIN, entirely below 0 ->
-AGENT2_WIN, otherwise CHOP (half a win each).
+AGENT2_WIN, otherwise CHOP (half a win each). A bot that forfeits either
+half loses the match whatever the chips say (BOTH_FORFEIT if both did).
 
 Time: each bot gets TIME_BANK_SECONDS of thinking time per half. The first
 NETWORK_GRACE_SECONDS of every request is free, so network overhead is not
@@ -98,6 +99,7 @@ MAX_RESPONSE_BYTES = 1_000_000
 AGENT1_WIN = "AGENT1_WIN"
 AGENT2_WIN = "AGENT2_WIN"
 CHOP = "CHOP"
+BOTH_FORFEIT = "BOTH_FORFEIT"  # both agents forfeited a half: both lose, 0 points each
 HALF_DONE = "HALF_DONE"  # last line after a single half (no verdict yet)
 
 # Marks a JSON file as a half result, so `combine` can reject other files.
@@ -737,6 +739,28 @@ def combine_halves(half1: HalfResult, half2: HalfResult) -> MatchResult:
     ci = (mean - CHOP_Z * stderr, mean + CHOP_Z * stderr)
     verdict, points, reason = decide_verdict(*ci)
 
+    # A forfeit in EITHER half loses the whole match, whatever the chips say
+    # (the same rule the tournament applies). The bb numbers stay for reference.
+    forfeited_in = {
+        name: [h.half for h, s in ((half1, s1), (half2, s2)) if s.forfeited]
+        for name, s1, s2 in (("agent1", half1.stats_agent1, half2.stats_agent1),
+                             ("agent2", half1.stats_agent2, half2.stats_agent2))
+    }
+    losers = [name for name, halves in forfeited_in.items() if halves]
+    if losers:
+        detail = "; ".join(
+            f"{name} forfeited " + " and ".join(f"half {h}" for h in forfeited_in[name])
+            for name in losers)
+        if len(losers) == 2:
+            verdict, points = BOTH_FORFEIT, {"agent1": 0.0, "agent2": 0.0}
+            reason = f"{detail}, so both lose"
+        elif losers == ["agent1"]:
+            verdict, points = AGENT2_WIN, {"agent1": 0.0, "agent2": 1.0}
+            reason = f"{detail}, so agent1 loses"
+        else:
+            verdict, points = AGENT1_WIN, {"agent1": 1.0, "agent2": 0.0}
+            reason = f"{detail}, so agent2 loses"
+
     logs = None
     if half1.logs is not None and half2.logs is not None:
         logs = {"half1": half1.logs, "half2": half2.logs}
@@ -840,7 +864,8 @@ def format_half_report(result: HalfResult) -> str:
 
 def format_report(result: MatchResult) -> str:
     """The text printed after a full match. The last line is always
-    'RESULT: AGENT1_WIN', 'RESULT: AGENT2_WIN' or 'RESULT: CHOP'."""
+    'RESULT: AGENT1_WIN', 'RESULT: AGENT2_WIN', 'RESULT: CHOP' or
+    'RESULT: BOTH_FORFEIT'."""
     hands = 2 * result.num_deals
     lines = [
         f"agent1 = {result.agent1_name}",
@@ -867,6 +892,7 @@ def format_report(result: MatchResult) -> str:
         AGENT1_WIN: f"AGENT1 WINS  ({result.agent1_name})",
         AGENT2_WIN: f"AGENT2 WINS  ({result.agent2_name})",
         CHOP: "CHOP  (too close to call - half a win each)",
+        BOTH_FORFEIT: "BOTH FORFEITED  (both agents lose)",
     }[result.verdict]
     bar = "=" * 60
     lines += [

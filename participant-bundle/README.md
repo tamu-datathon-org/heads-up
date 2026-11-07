@@ -55,7 +55,7 @@ python agent.py                             # your bot, on port 5008
 python baseline-bots/baseline_random.py     # an opponent, on port 5009
 python judge_engine.py --deals 200          # the judge: both halves, 200 deals each (default 1000)
 ```
-The judge prints a report that ends with `RESULT: AGENT1_WIN`, `RESULT: AGENT2_WIN` or `RESULT: CHOP`. If your bot crashes, the report shows your traceback.
+The judge prints a report that ends with `RESULT: AGENT1_WIN`, `RESULT: AGENT2_WIN` or `RESULT: CHOP` (or `RESULT: BOTH_FORFEIT` if both bots forfeited). A bot that forfeits either half loses the match, whatever the chips say, just like in the tournament. If your bot crashes, the report shows your traceback.
 
 Every baseline bot listens on port 5009 by default. To run two at once, give one another port, e.g. `PORT=5010 python baseline-bots/baseline_always_pot.py`, and point the judge at it with `--agent2 5010`.
 
