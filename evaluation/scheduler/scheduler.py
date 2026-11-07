@@ -22,15 +22,13 @@ Commands:
     run <run> [--parallel K]   play every unfinished half, K at a time
     status <run>               progress and standings
 
-Settings (environment variables; evaluation/local/scheduler.env has local values):
+Settings (environment variables; evaluation/vm/setup_vm.sh writes them to ~/heads-up.env):
     DATABASE_URL         the scheduler's own login (full access)
     JUDGE_DATABASE_URL   the restricted login judge pods use; its host must be an IP
     DB_CIDR              Postgres's address for the NetworkPolicy, e.g. 10.128.0.30/32
     JUDGE_IMAGE          the judge image, by digest
-    K8S_CONTEXT          kubeconfig context (default: the current one)
-    NAMESPACE            Kubernetes namespace (default: heads-up)
-    CRICTL               command that runs crictl on the node, e.g. "sudo k3s crictl"
-    CRICTL_CREDS         optional "user:password" for a private registry (prepull)
+    CRICTL_CREDS         "user:password" for pulling from the registry (prepull), e.g.
+                         oauth2accesstoken:$(gcloud auth print-access-token)
     BOT_CPU, BOT_MEMORY, JUDGE_CPU, JUDGE_MEMORY
                          per-pod CPU and memory (default 1 / 4Gi / 1 / 512Mi)
     LOG_DIR              where each pod's output is saved (default ./scheduler-logs)
@@ -42,7 +40,6 @@ import argparse
 import itertools
 import os
 import secrets
-import shlex
 import subprocess
 import sys
 import time
@@ -68,6 +65,8 @@ POD_DEADLINE = 1800            # seconds any pod may live: a backstop against le
 FINISHED_JOB_TTL = 3600        # finished Jobs (and their bots) are deleted after this if we didn't
 POLL_SECONDS = 2
 LABELS = {"app": "heads-up"}
+NAMESPACE = "heads-up"
+CRICTL = ["sudo", "k3s", "crictl"]   # pulls images onto the k3s node
 JUDGE_DB_SECRET = "judge-db"
 
 # A container that is stuck in one of these states will not start by itself.
@@ -85,9 +84,6 @@ class Settings:
     judge_database_url: str
     db_cidr: str
     judge_image: str
-    namespace: str
-    k8s_context: str | None
-    crictl: list[str]
     crictl_creds: str | None
     bot_cpu: str
     bot_memory: str
@@ -103,9 +99,6 @@ class Settings:
             judge_database_url=env("JUDGE_DATABASE_URL", ""),
             db_cidr=env("DB_CIDR", ""),
             judge_image=env("JUDGE_IMAGE", ""),
-            namespace=env("NAMESPACE", "heads-up"),
-            k8s_context=env("K8S_CONTEXT") or None,
-            crictl=shlex.split(env("CRICTL", "sudo k3s crictl")),
             crictl_creds=env("CRICTL_CREDS") or None,
             bot_cpu=env("BOT_CPU", "1"),
             bot_memory=env("BOT_MEMORY", "4Gi"),
@@ -133,11 +126,11 @@ class Kube:
     """The three Kubernetes APIs the scheduler uses."""
 
     def __init__(self, settings: Settings) -> None:
-        config.load_kube_config(context=settings.k8s_context)
+        config.load_kube_config()
         self.core = client.CoreV1Api()
         self.batch = client.BatchV1Api()
         self.net = client.NetworkingV1Api()
-        self.ns = settings.namespace
+        self.ns = NAMESPACE
 
 
 def apply(create, replace, namespace: str | None, body) -> None:
@@ -338,7 +331,7 @@ def pull_images(settings: Settings, images) -> list[str]:
     creds = ["--creds", settings.crictl_creds] if settings.crictl_creds else []
     failed = []
     for i, image in enumerate(sorted(images), 1):
-        result = subprocess.run([*settings.crictl, "pull", *creds, image], capture_output=True, text=True)
+        result = subprocess.run([*CRICTL, "pull", *creds, image], capture_output=True, text=True)
         status = "ok" if result.returncode == 0 else "FAILED"
         log(f"[{i}/{len(images)}] {status}  {image}")
         if result.returncode != 0:

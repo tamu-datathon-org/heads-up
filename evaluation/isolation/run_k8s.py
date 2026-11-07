@@ -1,5 +1,5 @@
 """
-run_k8s.py - isolation tests on the Kubernetes cluster (local k3d or the VM's k3s).
+run_k8s.py - isolation tests on the VM's k3s cluster.
 
 Starts one half's pods with the SCHEDULER'S OWN pod builders (same images,
 labels, restrictions and NetworkPolicies as a real match), except that the
@@ -8,12 +8,11 @@ judge sleeps instead of playing. Then runs probe.py inside each pod.
 NetworkPolicies are only rules on paper until the cluster enforces them, and
 some clusters silently don't. This test is how we know they work here.
 
-    set -a; source evaluation/local/scheduler.env; set +a
-    evaluation/scheduler/.venv/bin/python evaluation/isolation/run_k8s.py
-
-Needs the scheduler's settings and `scheduler.py setup-cluster` done first.
-On the VM, set CRICTL_CREDS so it can pull from Artifact Registry:
+    set -a; source ~/heads-up.env; set +a
     export CRICTL_CREDS="oauth2accesstoken:$(gcloud auth print-access-token)"
+    python evaluation/isolation/run_k8s.py
+
+Needs `evaluation/vm/setup_vm.sh` (or `scheduler.py setup-cluster`) done first.
 Exits 1 if any check fails.
 """
 
@@ -47,12 +46,10 @@ def wait_running(kube: sch.Kube, name: str) -> client.V1Pod:
     sys.exit(f"{name} did not start")
 
 
-def run_probe(settings: sch.Settings, kube: sch.Kube, pod: str, checks: list) -> bool:
+def run_probe(kube: sch.Kube, pod: str, checks: list) -> bool:
     """Run probe.py inside the pod, as the pod's own user."""
     cmd = ["kubectl", "-n", kube.ns, "exec", "-i", pod, "--",
            "env", f"PROBE_WHERE={pod}", f"PROBE_CHECKS={json.dumps(checks)}", "python", "-"]
-    if settings.k8s_context:
-        cmd[1:1] = ["--context", settings.k8s_context]
     with PROBE.open() as stdin:
         return subprocess.run(cmd, stdin=stdin).returncode == 0
 
@@ -102,7 +99,7 @@ def main() -> int:
         for me in (0, 1):
             other = 1 - me
             print(f"From {names[me]} (untrusted):", flush=True)
-            ok &= run_probe(settings, kube, names[me], [
+            ok &= run_probe(kube, names[me], [
                 ["open",    "tcp",   "control: its own server",          "127.0.0.1:5008"],
                 ["open",    "write", "control: write to /tmp",           "/tmp/probe.txt"],
                 ["blocked", "tcp",   "other bot",                        f"{bot_ips[other]}:5008"],
@@ -118,7 +115,7 @@ def main() -> int:
                 ["blocked", "write", "overwrite its own code",           "/app/agent.py"],
             ])
         print(f"From {names[2]} (trusted):", flush=True)
-        ok &= run_probe(settings, kube, names[2], [
+        ok &= run_probe(kube, names[2], [
             ["open",    "tcp",  "control: bot1",                        f"{bot_ips[0]}:5008"],
             ["open",    "tcp",  "control: bot2",                        f"{bot_ips[1]}:5008"],
             ["open",    "tcp",  "control: database",                    f"{db_ip}:5432"],
