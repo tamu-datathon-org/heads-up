@@ -341,6 +341,13 @@ class HttpAgentHandle:
                 status, data = self._request("GET", "/", None, timeout=2.0)
                 if status == 200:
                     self._info = data if isinstance(data, dict) else {}
+                    # Close this connection so the first real request opens a
+                    # fresh one. Why: the judge may now wait up to
+                    # STARTUP_TIMEOUT_SECONDS for the OTHER bot, and this bot's
+                    # server closes idle connections after a few seconds
+                    # (uvicorn: 5 s). Reusing that dead connection made
+                    # /new-half fail, so a healthy bot forfeited the half.
+                    self._close()
                     return True
             except Exception:
                 pass
