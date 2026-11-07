@@ -1,0 +1,2 @@
+# The judge's only dependency besides the standard library (see judge.Dockerfile).
+psycopg[binary]>=3.2,<4
