@@ -12,6 +12,8 @@ some clusters silently don't. This test is how we know they work here.
     evaluation/scheduler/.venv/bin/python evaluation/isolation/run_k8s.py
 
 Needs the scheduler's settings and `scheduler.py setup-cluster` done first.
+On the VM, set CRICTL_CREDS so it can pull from Artifact Registry:
+    export CRICTL_CREDS="oauth2accesstoken:$(gcloud auth print-access-token)"
 Exits 1 if any check fails.
 """
 
@@ -64,6 +66,10 @@ def main() -> int:
     if row is None:
         sys.exit("the agents table has no active agent to test with; build one first")
     image = row[0]
+    # The cluster has no registry credentials; pull onto the node first, like
+    # `scheduler.py prepull` (on the VM, set CRICTL_CREDS for a private registry).
+    if sch.pull_images(settings, {image, settings.judge_image}):
+        sys.exit("could not pull the test images onto the node")
 
     names = ("iso-bot1", "iso-bot2", "iso-judge")
     selector = f"app=heads-up,run-id={TEST_RUN_ID}"

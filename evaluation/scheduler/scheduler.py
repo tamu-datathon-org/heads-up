@@ -331,14 +331,10 @@ def cmd_plan(settings: Settings, run_name: str, deals: int) -> int:
 # prepull
 # ---------------------------------------------------------------------------
 
-def cmd_prepull(settings: Settings, run_name: str) -> int:
-    settings.require("judge_image")
-    with connect(settings) as conn:
-        run_id = run_id_for(conn, run_name)
-        images = {settings.judge_image}
-        for a, b in conn.execute("SELECT agent1_image, agent2_image FROM matches WHERE run_id = %s",
-                                 (run_id,)):
-            images.update((a, b))
+def pull_images(settings: Settings, images) -> list[str]:
+    """Pull images onto the node with crictl; returns the ones that failed.
+    The cluster itself has no registry credentials, so pods only start from
+    images pulled here first."""
     creds = ["--creds", settings.crictl_creds] if settings.crictl_creds else []
     failed = []
     for i, image in enumerate(sorted(images), 1):
@@ -348,6 +344,18 @@ def cmd_prepull(settings: Settings, run_name: str) -> int:
         if result.returncode != 0:
             failed.append(image)
             print(result.stderr.strip(), file=sys.stderr)
+    return failed
+
+
+def cmd_prepull(settings: Settings, run_name: str) -> int:
+    settings.require("judge_image")
+    with connect(settings) as conn:
+        run_id = run_id_for(conn, run_name)
+        images = {settings.judge_image}
+        for a, b in conn.execute("SELECT agent1_image, agent2_image FROM matches WHERE run_id = %s",
+                                 (run_id,)):
+            images.update((a, b))
+    failed = pull_images(settings, images)
     if failed:
         log(f"{len(failed)} image(s) failed to pull; their matches would fail")
         return 1
