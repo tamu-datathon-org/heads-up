@@ -12,6 +12,7 @@ Commands
     python build_submissions.py build submissions.csv --dry-run  only check the CSV, build nothing
     python build_submissions.py build submissions.csv --only "Ace High" --force
                                                              rebuild one team, even if unchanged
+    python build_submissions.py build submissions.csv --clean  WIPE the database, then build everyone
     python build_submissions.py list                          show the agents table
     python build_submissions.py remove "Ace High"             delete a team's row
     python build_submissions.py export-sql seed.sql           save the agents table as SQL
@@ -56,6 +57,7 @@ import psycopg
 
 HERE = Path(__file__).resolve().parent
 BUILD_SCRIPT = HERE / "build_agent.sh"
+SCHEMA_FILE = HERE / "schema.sql"
 
 DEFAULT_JOBS = 8                 # builds running at the same time
 DEFAULT_TIMEOUT = 3600           # seconds before one team's whole build is stopped
@@ -307,6 +309,32 @@ def print_table(subs: list[Submission]) -> None:
 # Commands
 # ---------------------------------------------------------------------------
 
+def wipe_database(conn: psycopg.Connection, assume_yes: bool) -> bool:
+    """--clean: run schema.sql, which DELETES every tournament table
+    (agents, runs, matches, results) and creates them again, empty.
+
+    Asks for confirmation first unless --yes was given. Returns False if
+    the user said no.
+    """
+    if not SCHEMA_FILE.is_file():
+        sys.exit(f"--clean needs {SCHEMA_FILE}, which is missing")
+    teams = conn.execute("SELECT count(*) FROM agents").fetchone()[0]
+    matches = conn.execute("SELECT count(*) FROM matches").fetchone()[0]
+    print(f"--clean will DELETE all {teams} agent(s) and {matches} match(es) from the database,")
+    print("then build every team in the CSV from scratch. (Images in Artifact Registry are kept.)")
+    if not assume_yes:
+        try:
+            answer = input("Type 'yes' to continue: ")
+        except EOFError:          # no keyboard attached (e.g. run from a script)
+            answer = ""
+        if answer.strip().lower() != "yes":
+            return False
+    # schema.sql runs inside its own BEGIN/COMMIT, so a failure changes nothing.
+    conn.execute(SCHEMA_FILE.read_text(encoding="utf-8"))
+    print("database wiped and recreated from schema.sql")
+    return True
+
+
 def cmd_build(args: argparse.Namespace) -> int:
     """Build every submission that needs it."""
     subs = read_submissions(Path(args.csv))
@@ -326,6 +354,11 @@ def cmd_build(args: argparse.Namespace) -> int:
         return 1
 
     # --only: build just the named teams (by team name or slug).
+    # --clean wipes EVERY team, so it makes no sense with --only.
+    if args.clean and args.only:
+        print("--clean rebuilds everyone; it can't be combined with --only")
+        return 2
+
     if args.only:
         wanted = {slugify(name) for name in args.only}
         unknown = wanted - {s.slug for s in subs}
@@ -335,6 +368,10 @@ def cmd_build(args: argparse.Namespace) -> int:
         subs = [s for s in subs if s.slug in wanted]
 
     conn = None if args.dry_run else connect()
+    if conn is not None and args.clean:
+        if not wipe_database(conn, args.yes):
+            print("cancelled; nothing was changed")
+            return 1
     existing = current_commits(conn) if conn else {}
 
     # Decide what to do with each valid row.
@@ -485,6 +522,9 @@ def build_parser() -> argparse.ArgumentParser:
     b.add_argument("--only", action="append", metavar="TEAM", help="only this team (repeatable)")
     b.add_argument("--force", action="store_true", help="rebuild even if this commit is already built")
     b.add_argument("--dry-run", action="store_true", help="check the CSV and show the plan; build nothing")
+    b.add_argument("--clean", action="store_true",
+                   help="WIPE the whole database (runs schema.sql), then build every team fresh")
+    b.add_argument("--yes", action="store_true", help="with --clean: don't ask for confirmation")
     b.add_argument("--timeout", type=float, default=DEFAULT_TIMEOUT, help="seconds per team (default 3600)")
     b.add_argument("--log-dir", default="build-logs", help="where logs go (default build-logs/)")
     b.set_defaults(func=cmd_build)
