@@ -83,17 +83,15 @@ The same address is also the VM's DNS server, so containers must still be able
 to reach its port 53. Otherwise a build can't look up `pypi.org` and every
 `pip install` fails. DNS hands out no credentials; those are on port 80.
 
-```bash
-# Docker containers, including build steps
-sudo iptables -I DOCKER-USER -d 169.254.169.254 -j DROP
-# ...but allow DNS. -I puts a rule first, so these must come after the DROP.
-sudo iptables -I DOCKER-USER -d 169.254.169.254 -p udp --dport 53 -j ACCEPT
-sudo iptables -I DOCKER-USER -d 169.254.169.254 -p tcp --dport 53 -j ACCEPT
-# k3s pods (10.42.0.0/16 is k3s's default pod network)
-sudo iptables -I FORWARD -s 10.42.0.0/16 -d 169.254.169.254 -j DROP
+`block-metadata.sh` adds the rules, and `block-metadata.service` runs it again
+at every boot. (Saving the rules with `iptables-persistent` doesn't work here:
+the saved file includes Docker's and k3s's rules, which fail to load at boot,
+so nothing gets loaded, our block included.)
 
-# Keep the rules after a reboot
-sudo apt-get install -y iptables-persistent && sudo netfilter-persistent save
+```bash
+sudo install -m 755 block-metadata.sh /usr/local/sbin/
+sudo install -m 644 block-metadata.service /etc/systemd/system/
+sudo systemctl daemon-reload && sudo systemctl enable --now block-metadata
 ```
 
 Check that it works. Both commands should print `blocked`:
@@ -113,7 +111,7 @@ this proves the block still applies; it should also print `blocked`:
 sudo k3s kubectl run mdtest --rm -i --restart=Never --image=busybox -- \
   sh -c 'wget -T 3 -qO- http://169.254.169.254/ >/dev/null 2>&1 && echo OPEN || echo blocked'
 ```
-If it prints `OPEN`, rerun the `FORWARD` rule above after k3s has started.
+If it prints `OPEN`, run `sudo systemctl restart block-metadata` now that k3s is up.
 The match pods' NetworkPolicy (section 9) is the second layer of protection.
 
 ## 4. Postgres (once, then whenever you want a clean database)
