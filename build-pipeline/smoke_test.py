@@ -128,6 +128,29 @@ def wait_for_startup(port: int, limit: float) -> dict:
     )
 
 
+def listen_addresses(port: int) -> list[str] | None:
+    """The addresses the server listens on for `port`, read from /proc/net/tcp
+    and /proc/net/tcp6 (hex, e.g. '00000000' = 0.0.0.0). None if that can't be
+    read (not Linux, or the server is in another network namespace)."""
+    found = []
+    readable = False
+    for path in ("/proc/net/tcp", "/proc/net/tcp6"):
+        try:
+            with open(path, encoding="ascii") as f:
+                lines = f.readlines()[1:]
+        except OSError:
+            continue
+        readable = True
+        for line in lines:
+            fields = line.split()
+            if len(fields) < 4 or fields[3] != "0A":   # 0A = LISTEN
+                continue
+            address, _, hex_port = fields[1].partition(":")
+            if int(hex_port, 16) == port:
+                found.append(address)
+    return found if readable and found else None
+
+
 def run_checks(port: int, startup_limit: float) -> list[str]:
     """Run every check. Returns lines describing what passed; raises on failure."""
     passed = []
@@ -137,6 +160,16 @@ def run_checks(port: int, startup_limit: float) -> list[str]:
     info = wait_for_startup(port, startup_limit)
     name = f"{info.get('participant', '?')} / {info.get('agent_name', '?')}"
     passed.append(f"GET / answered after {time.monotonic() - started:.1f} s: {name}")
+
+    # 1b. In the tournament the judge runs in ANOTHER pod, so the server must
+    #     listen on every address (0.0.0.0), not just 127.0.0.1.
+    addresses = listen_addresses(port)
+    if addresses is not None:
+        if not any(set(a) == {"0"} for a in addresses):
+            raise SmokeTestFailure(
+                f"the server listens on port {port} only on a local address, so the judge can't reach it. "
+                'Start it with host="0.0.0.0" (as in the template\'s uvicorn.run call).')
+        passed.append(f"listens on all addresses (port {port})")
 
     # 2. Start a half (the judge sends only the match settings).
     config = {"starting_stack": 80, "big_blind": 2, "small_blind": 1,

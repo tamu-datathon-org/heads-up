@@ -1,7 +1,7 @@
 # docker/judge.Dockerfile - the internal judge (judge-core.py) as an image.
 #
 # One tournament pod runs this image to referee ONE half of a match: it talks
-# to the two agent containers in the same pod and writes the result to Postgres.
+# to the two agent pods (through their Services) and writes the result to Postgres.
 #
 # Build it from the folder that holds judge-core.py (push_judge.sh does this):
 #     docker build -f docker/judge.Dockerfile -t judge .

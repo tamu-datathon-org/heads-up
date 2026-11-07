@@ -2,17 +2,23 @@
 scheduler.py - runs a round-robin tournament as Kubernetes Jobs on k3s.
 
 Every pairing of two agents is one MATCH, and every match has two HALVES
-(the seats swap between them). Each half runs as its own Kubernetes Job,
-in one pod with three containers:
+(the seats swap between them). Each half runs as THREE pods, each with its
+own network stack, so one bot can't touch the other bot or the judge:
 
-    agent1   the first bot's image (by digest), listening on $PORT
-    agent2   the second bot's image, on a different $PORT
-    judge    judge-core.py: plays the half against both bots over localhost
-             and saves the result (and the match verdict) in Postgres
+    <half>-agent1   pod: the first bot's image (by digest), on port 8080
+    <half>-agent2   pod: the second bot's image, on port 8080
+    <half>          Job (judge pod): judge-core.py plays the half against both
+                    bots over the pod network and saves the result (and the
+                    match verdict) in Postgres
 
-The agents are "native sidecars" (init containers with restartPolicy:
-Always). Kubernetes starts them before the judge and stops them by itself
-when the judge exits, so the Job ends as soon as the half is over.
+plus two Services (<half>-agent1/2: a fixed IP for each bot that only ever
+points at THAT half's bot pod) and two NetworkPolicies: the bots accept
+traffic only from their own judge and can send nothing anywhere; the judge
+can reach only its two bots and Postgres. Every object carries the label
+poker/half-id=<half>, which is how they are found and deleted together.
+
+The Job is created suspended. Once both bots have started, the scheduler
+resumes it, so (as before) the judge always starts after the bots.
 
 What the scheduler does, and what the judge does
 ------------------------------------------------
@@ -20,10 +26,11 @@ What the scheduler does, and what the judge does
     ---------                              ----------------------
     creates the run, matches (with the     reads the seed, claims the half,
     secret seed) and half_results rows     plays it, saves it, decides the match
-    starts one Job per half
+    starts each half's objects, resumes
+    the judge once both bots have started
     notices pods that died without         (couldn't report: killed, out of
     reporting, records why, retries them    memory, deadline, image missing)
-    saves each pod's logs, deletes the Job
+    saves each pod's logs, deletes the half's objects
 
 Postgres is the single source of truth, so the scheduler can be stopped
 (Ctrl-C) and started again at any time: it picks up the Jobs that are still
@@ -63,7 +70,7 @@ import subprocess
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime
 from itertools import combinations
 from pathlib import Path
@@ -80,6 +87,9 @@ NAMESPACE = os.environ.get("MATCH_NAMESPACE", "poker-matches")
 DB_SECRET = "judge-db"          # Secret holding DATABASE_URL for the judge container
 APP_LABEL = "poker-match"
 L_RUN, L_MATCH, L_HALF = "poker/run-id", "poker/match-id", "poker/half"
+L_HALF_ID = "poker/half-id"     # = the Job's name; on every object of one half
+L_ROLE = "poker/role"           # judge, agent1 or agent2 (pods and Services)
+AGENTS = ("agent1", "agent2")
 
 # Per-container resources. Agents get the same limits as the build's smoke
 # test (SMOKE_CPUS=1, SMOKE_MEMORY=4g), with requests == limits so every bot
@@ -88,18 +98,32 @@ AGENT_CPU, AGENT_MEMORY = "1", "4Gi"
 AGENT_TMP_SIZE = "512Mi"        # same as the smoke test's tmpfs
 JUDGE_CPU, JUDGE_MEMORY = "1", "1Gi"
 
-# Each half gets two random ports from this range. A bot only learns its own
-# port, so it can't simply guess the other bot's port and take it first.
-PORT_RANGE = (20000, 60000)
+# Every bot has its own pod (and network stack), so they all use the same port.
+AGENT_PORT = 8080
 
-DEFAULT_PARALLEL = 30           # pods at once: 30 x 3 CPUs = 90 of the VM's 96
+DEFAULT_PARALLEL = 30           # halves at once: 30 x 3 CPUs = 90 of the VM's 96
 DEFAULT_MAX_ATTEMPTS = 3        # launches per half before it needs a human
-DEFAULT_DEADLINE = 900          # seconds before Kubernetes kills a half's pod
+DEFAULT_DEADLINE = 900          # seconds before Kubernetes kills a half's judge
+DEFAULT_START_TIMEOUT = 180     # seconds for both bot pods to start before the half is retried
 DEFAULT_POLL = 5.0              # seconds between checks
+PODS_PER_HALF = 3
 
 # A pod stuck in one of these states will never start, so give up on it.
 FATAL_WAIT_REASONS = {"ErrImagePull", "ImagePullBackOff", "InvalidImageName",
-                      "CreateContainerConfigError", "CreateContainerError"}
+                      "CreateContainerConfigError", "CreateContainerError", "RunContainerError"}
+# A container that "ended" for one of these reasons never actually ran.
+NEVER_RAN_REASONS = {"StartError", "ContainerCannotRun"}
+
+# Settings shared by every match pod.
+POD_HARDENING = {
+    "automountServiceAccountToken": False,   # no Kubernetes API access
+    "enableServiceLinks": False,             # no env vars listing other halves' Services
+    "terminationGracePeriodSeconds": 5,
+    "securityContext": {"runAsNonRoot": True, "runAsUser": 10001, "runAsGroup": 10001,
+                        "seccompProfile": {"type": "RuntimeDefault"}},
+}
+CONTAINER_HARDENING = {"allowPrivilegeEscalation": False, "readOnlyRootFilesystem": True,
+                       "capabilities": {"drop": ["ALL"]}}
 
 FINISHED_MATCH = ("done", "failed")   # 'failed' = decided by a forfeit (it HAS a result)
 
@@ -202,26 +226,56 @@ def cmd_setup(args: argparse.Namespace) -> int:
         "metadata": {"name": DB_SECRET, "namespace": NAMESPACE},
         "data": {"DATABASE_URL": base64.b64encode(db_url.encode()).decode()},
     })
-    # Match pods talk to each other over localhost (not affected by this). The
-    # only traffic allowed out of a pod is to Postgres; nothing may come in.
-    # NOTE: the policy covers the whole pod, so the agents can also reach the
-    # Postgres port; they just don't have the password (it is only in the
-    # judge container's environment).
+    # Default: no pod in the namespace may send or receive anything. Each half
+    # then opens exactly judge <-> its own two bots (half_policies), and the
+    # policy below lets judges (only) reach Postgres. Bots get nothing else.
     kube_apply({
         "apiVersion": "networking.k8s.io/v1", "kind": "NetworkPolicy",
         "metadata": {"name": "match-pods", "namespace": NAMESPACE},
+        "spec": {"podSelector": {}, "policyTypes": ["Ingress", "Egress"], "ingress": [], "egress": []},
+    })
+    kube_apply({
+        "apiVersion": "networking.k8s.io/v1", "kind": "NetworkPolicy",
+        "metadata": {"name": "judge-postgres", "namespace": NAMESPACE},
         "spec": {
-            "podSelector": {},
-            "policyTypes": ["Ingress", "Egress"],
-            "ingress": [],
+            "podSelector": {"matchLabels": {L_ROLE: "judge"}},
+            "policyTypes": ["Egress"],
             "egress": [{"to": [{"ipBlock": {"cidr": f"{db_host}/32"}}],
                         "ports": [{"protocol": "TCP", "port": db_port}]}],
         },
     })
-    print(f"namespace {NAMESPACE}: restricted pod security, NetworkPolicy, secret {DB_SECRET}")
-    print(f"pods will reach Postgres at {db_host}:{db_port}")
+    print(f"namespace {NAMESPACE}: restricted pod security, NetworkPolicies, secret {DB_SECRET}")
+    print(f"judges will reach Postgres at {db_host}:{db_port}; bots can reach nothing but their judge")
     print("Postgres must accept connections from pods: see eval-infra/SCHEDULER.md, step 2.")
+    check_node_limits(DEFAULT_PARALLEL)
     return 0
+
+
+def check_node_limits(parallel: int) -> None:
+    """Warn about kubelet settings that let one bot hurt everyone else:
+    no per-pod process limit (a fork bomb fills the node's process table),
+    or too few pod slots for `parallel` halves of 3 pods each."""
+    try:
+        nodes = kube_json("get", "nodes")["items"]
+    except SchedulerError as exc:
+        print(f"WARNING: could not read the nodes to check kubelet limits: {exc}")
+        return
+    for node in nodes:
+        name = node["metadata"]["name"]
+        proc = kubectl("get", "--raw", f"/api/v1/nodes/{name}/proxy/configz", check=False)
+        if proc.returncode != 0:
+            print(f"WARNING: could not read node {name}'s kubelet config; check pod-max-pids by hand "
+                  "(SCHEDULER.md, step 2b).")
+            continue
+        config = json.loads(proc.stdout).get("kubeletconfig", {})
+        pids = config.get("podPidsLimit", -1)
+        if not pids or pids <= 0:
+            print(f"WARNING: node {name} has no per-pod process limit, so one bot's fork bomb can stall "
+                  "every match on the node. Set kubelet-arg pod-max-pids (SCHEDULER.md, step 2b).")
+        max_pods = config.get("maxPods", 110)
+        if parallel * PODS_PER_HALF + 10 > max_pods:
+            print(f"WARNING: node {name} allows {max_pods} pods; --parallel {parallel} needs "
+                  f"{parallel * PODS_PER_HALF} plus system pods. Lower --parallel or raise max-pods.")
 
 
 # ---------------------------------------------------------------------------
@@ -398,57 +452,104 @@ def load_halves(conn: psycopg.Connection, run_id: int) -> list[Half]:
     return [Half(*r) for r in rows]
 
 
-def agent_container(name: str, image: str, port: int, token: str) -> dict:
+def half_name(run_id: int, h: Half) -> str:
+    """A new, unique name for one launch of a half (Job, and prefix of its other objects)."""
+    return f"r{run_id}-m{h.match_id}-h{h.half}-{secrets.token_hex(3)}"
+
+
+def half_labels(run_id: int, h: Half, name: str) -> dict:
+    return {"app": APP_LABEL, L_RUN: str(run_id), L_MATCH: str(h.match_id), L_HALF: str(h.half),
+            L_HALF_ID: name}
+
+
+def memory_tmp(name: str, size: str) -> dict:
+    # Memory-backed like the smoke test's tmpfs; counts against the container's memory limit.
+    return {"name": name, "emptyDir": {"medium": "Memory", "sizeLimit": size}}
+
+
+def agent_service(name: str, labels: dict, role: str) -> dict:
+    """A fixed address for one bot. It only ever sends traffic to the pod with
+    THIS half's id and role, even if that pod dies and its IP is given to
+    another pod, so the judge can't end up talking to some other bot."""
     return {
-        "name": name,
-        "image": image,
-        "imagePullPolicy": "IfNotPresent",
-        # restartPolicy: Always on an init container = a native sidecar: it starts
-        # before the judge and is stopped automatically when the judge exits.
-        "restartPolicy": "Always",
-        "env": [{"name": "PORT", "value": str(port)},
-                {"name": "AGENT_TOKEN", "value": token}],
-        "resources": {"requests": {"cpu": AGENT_CPU, "memory": AGENT_MEMORY},
-                      "limits": {"cpu": AGENT_CPU, "memory": AGENT_MEMORY}},
-        "securityContext": {"allowPrivilegeEscalation": False, "readOnlyRootFilesystem": True,
-                            "capabilities": {"drop": ["ALL"]}},
-        "volumeMounts": [{"name": f"{name}-tmp", "mountPath": "/tmp"}],
+        "apiVersion": "v1", "kind": "Service",
+        "metadata": {"name": f"{name}-{role}", "namespace": NAMESPACE, "labels": {**labels, L_ROLE: role}},
+        "spec": {
+            "type": "ClusterIP",
+            "selector": {L_HALF_ID: name, L_ROLE: role},
+            "ports": [{"name": "http", "protocol": "TCP", "port": AGENT_PORT, "targetPort": AGENT_PORT}],
+        },
     }
 
 
-def build_job(run_id: int, h: Half, judge: str, deadline: int) -> dict:
-    """The Job manifest for one half. Every call makes new ports and tokens."""
-    rng = random.SystemRandom()
-    port1, port2 = rng.sample(range(*PORT_RANGE), 2)
-    token1, token2 = secrets.token_urlsafe(24), secrets.token_urlsafe(24)
-    name = f"r{run_id}-m{h.match_id}-h{h.half}-{secrets.token_hex(3)}"
-    labels = {"app": APP_LABEL, L_RUN: str(run_id), L_MATCH: str(h.match_id), L_HALF: str(h.half)}
+def half_policies(name: str, labels: dict) -> list[dict]:
+    """The two NetworkPolicies that let ONLY this half's judge talk to ONLY
+    this half's bots. Together with the namespace's default deny (setup):
+      * a bot accepts connections only from its own judge, on AGENT_PORT,
+        and can't open any connection itself (no DNS, no Postgres, no other bot);
+      * the judge can reach its own two bots (plus Postgres, from setup)."""
+    agents = {"matchLabels": {L_HALF_ID: name},
+              "matchExpressions": [{"key": L_ROLE, "operator": "In", "values": list(AGENTS)}]}
+    judge = {"matchLabels": {L_HALF_ID: name, L_ROLE: "judge"}}
+    port = [{"protocol": "TCP", "port": AGENT_PORT}]
 
-    def tmp(name_: str, size: str) -> dict:
-        # Memory-backed like the smoke test's tmpfs; counts against the container's memory limit.
-        return {"name": name_, "emptyDir": {"medium": "Memory", "sizeLimit": size}}
+    def policy(suffix: str, spec: dict) -> dict:
+        return {"apiVersion": "networking.k8s.io/v1", "kind": "NetworkPolicy",
+                "metadata": {"name": f"{name}-{suffix}", "namespace": NAMESPACE, "labels": labels},
+                "spec": spec}
 
+    return [
+        policy("agents", {"podSelector": agents, "policyTypes": ["Ingress", "Egress"],
+                          "ingress": [{"from": [{"podSelector": judge}], "ports": port}],
+                          "egress": []}),
+        policy("judge", {"podSelector": judge, "policyTypes": ["Egress"],
+                         "egress": [{"to": [{"podSelector": agents}], "ports": port}]}),
+    ]
+
+
+def agent_pod(name: str, labels: dict, role: str, image: str, token: str, lifetime: int) -> dict:
+    return {
+        "apiVersion": "v1", "kind": "Pod",
+        "metadata": {"name": f"{name}-{role}", "namespace": NAMESPACE, "labels": {**labels, L_ROLE: role}},
+        "spec": {
+            # Always: a bot that crashes is restarted (with back-off), as the old
+            # sidecar containers were. The scheduler deletes the pod after the half.
+            "restartPolicy": "Always",
+            "activeDeadlineSeconds": lifetime,    # safety net if the scheduler is gone
+            **POD_HARDENING,
+            "containers": [{
+                "name": "agent",
+                "image": image,
+                "imagePullPolicy": "IfNotPresent",
+                "env": [{"name": "PORT", "value": str(AGENT_PORT)},
+                        {"name": "AGENT_TOKEN", "value": token}],
+                "ports": [{"name": "http", "containerPort": AGENT_PORT, "protocol": "TCP"}],
+                "resources": {"requests": {"cpu": AGENT_CPU, "memory": AGENT_MEMORY},
+                              "limits": {"cpu": AGENT_CPU, "memory": AGENT_MEMORY}},
+                "securityContext": CONTAINER_HARDENING,
+                "volumeMounts": [{"name": "tmp", "mountPath": "/tmp"}],
+            }],
+            "volumes": [memory_tmp("tmp", AGENT_TMP_SIZE)],
+        },
+    }
+
+
+def judge_job(name: str, labels: dict, h: Half, judge: str, deadline: int,
+              urls: dict[str, str], tokens: dict[str, str]) -> dict:
     return {
         "apiVersion": "batch/v1",
         "kind": "Job",
         "metadata": {"name": name, "namespace": NAMESPACE, "labels": labels},
         "spec": {
+            "suspend": True,                      # resumed once both bots have started
             "backoffLimit": 0,                    # the scheduler decides about retries
-            "activeDeadlineSeconds": deadline,    # a hung half is killed
+            "activeDeadlineSeconds": deadline,    # a hung half is killed (counted from the resume)
             "ttlSecondsAfterFinished": 86400,     # safety net; the scheduler deletes Jobs itself
             "template": {
-                "metadata": {"labels": labels},
+                "metadata": {"labels": {**labels, L_ROLE: "judge"}},
                 "spec": {
                     "restartPolicy": "Never",
-                    "automountServiceAccountToken": False,
-                    "enableServiceLinks": False,
-                    "terminationGracePeriodSeconds": 5,
-                    "securityContext": {"runAsNonRoot": True, "runAsUser": 10001, "runAsGroup": 10001,
-                                        "seccompProfile": {"type": "RuntimeDefault"}},
-                    "initContainers": [
-                        agent_container("agent1", h.agent1_image, port1, token1),
-                        agent_container("agent2", h.agent2_image, port2, token2),
-                    ],
+                    **POD_HARDENING,
                     "containers": [{
                         "name": "judge",
                         "image": judge,
@@ -456,27 +557,65 @@ def build_job(run_id: int, h: Half, judge: str, deadline: int) -> dict:
                         "env": [
                             {"name": "MATCH_ID", "value": str(h.match_id)},
                             {"name": "HALF", "value": str(h.half)},
-                            {"name": "AGENT1_URL", "value": f"http://127.0.0.1:{port1}"},
-                            {"name": "AGENT2_URL", "value": f"http://127.0.0.1:{port2}"},
-                            {"name": "AGENT1_TOKEN", "value": token1},
-                            {"name": "AGENT2_TOKEN", "value": token2},
+                            {"name": "AGENT1_URL", "value": urls["agent1"]},
+                            {"name": "AGENT2_URL", "value": urls["agent2"]},
+                            {"name": "AGENT1_TOKEN", "value": tokens["agent1"]},
+                            {"name": "AGENT2_TOKEN", "value": tokens["agent2"]},
                             {"name": "JOB_NAME", "value": name},
                             {"name": "DATABASE_URL", "valueFrom": {"secretKeyRef": {
                                 "name": DB_SECRET, "key": "DATABASE_URL"}}},
                         ],
                         "resources": {"requests": {"cpu": JUDGE_CPU, "memory": JUDGE_MEMORY},
                                       "limits": {"cpu": JUDGE_CPU, "memory": JUDGE_MEMORY}},
-                        "securityContext": {"allowPrivilegeEscalation": False, "readOnlyRootFilesystem": True,
-                                            "capabilities": {"drop": ["ALL"]}},
-                        "volumeMounts": [{"name": "judge-tmp", "mountPath": "/tmp"}],
+                        "securityContext": CONTAINER_HARDENING,
+                        "volumeMounts": [{"name": "tmp", "mountPath": "/tmp"}],
                     }],
-                    # Each container gets its OWN /tmp, so the bots can't read each other's files.
-                    "volumes": [tmp("agent1-tmp", AGENT_TMP_SIZE), tmp("agent2-tmp", AGENT_TMP_SIZE),
-                                tmp("judge-tmp", "64Mi")],
+                    "volumes": [memory_tmp("tmp", "64Mi")],
                 },
             },
         },
     }
+
+
+def half_objects(run_id: int, h: Half, judge: str, deadline: int, start_timeout: int,
+                 name: str, urls: dict[str, str]) -> list[dict]:
+    """Everything for one half except the Services: 2 NetworkPolicies, 2 bot
+    pods, the suspended judge Job. Every call makes new tokens."""
+    labels = half_labels(run_id, h, name)
+    tokens = {role: secrets.token_urlsafe(24) for role in AGENTS}
+    images = {"agent1": h.agent1_image, "agent2": h.agent2_image}
+    # A bot pod may wait up to start_timeout for the judge to be resumed, then
+    # the judge has `deadline`; the bot pod outlives both.
+    lifetime = deadline + start_timeout + 60
+    return (half_policies(name, labels)
+            + [agent_pod(name, labels, role, images[role], tokens[role], lifetime) for role in AGENTS]
+            + [judge_job(name, labels, h, judge, deadline, urls, tokens)])
+
+
+def kube_create(objs: list[dict]) -> None:
+    kubectl("create", "-f", "-", stdin=json.dumps({"apiVersion": "v1", "kind": "List", "items": objs}))
+
+
+def launch_half(run_id: int, h: Half, judge: str, deadline: int, start_timeout: int) -> str:
+    """Create one half's objects and return its name. The Job starts suspended.
+
+    Order: Services first (their IPs go into the judge's settings), then the
+    policies (so the bots never run unprotected), then the bot pods, then the
+    Job. If anything fails, whatever was created is deleted again."""
+    name = half_name(run_id, h)
+    labels = half_labels(run_id, h, name)
+    try:
+        kube_create([agent_service(name, labels, role) for role in AGENTS])
+        services = kube_json("get", "services", "-n", NAMESPACE, "-l", f"{L_HALF_ID}={name}")["items"]
+        ips = {s["metadata"]["labels"].get(L_ROLE): s["spec"].get("clusterIP") for s in services}
+        if any(not ips.get(role) or ips[role] == "None" for role in AGENTS):
+            raise SchedulerError(f"Services for {name} have no cluster IP: {ips}")
+        urls = {role: f"http://{ips[role]}:{AGENT_PORT}" for role in AGENTS}
+        kube_create(half_objects(run_id, h, judge, deadline, start_timeout, name, urls))
+    except SchedulerError:
+        delete_half(name)
+        raise
+    return name
 
 
 # ---------------------------------------------------------------------------
@@ -490,7 +629,10 @@ class JobInfo:
     finished: bool
     succeeded: bool
     reason: str                   # why it failed, if it did
-    pod: Optional[dict]
+    pod: Optional[dict]           # the judge's pod (none while the Job is suspended)
+    suspended: bool = False
+    created: float = 0.0          # when the Job was created (Unix time)
+    agents: dict = field(default_factory=dict)   # "agent1"/"agent2" -> that bot's pod
 
 
 def job_condition(job: dict) -> tuple[bool, bool, str]:
@@ -535,33 +677,144 @@ def fatal_wait(pod: Optional[dict]) -> str:
     return ""
 
 
-def list_jobs(run_id: int) -> dict[str, JobInfo]:
-    selector = f"{L_RUN}={run_id}"
-    jobs = kube_json("get", "jobs", "-n", NAMESPACE, "-l", selector)["items"]
-    pods = kube_json("get", "pods", "-n", NAMESPACE, "-l", selector)["items"]
-    pod_by_job = {p["metadata"]["labels"].get("job-name"): p for p in pods}
+def parse_time(stamp: Optional[str]) -> float:
+    """Kubernetes timestamps look like 2026-11-07T12:00:00Z."""
+    if not stamp:
+        return time.time()
+    return datetime.fromisoformat(stamp.replace("Z", "+00:00")).timestamp()
+
+
+def list_jobs(run_id: int) -> tuple[dict[str, JobInfo], set[str]]:
+    """Every half of the run that has a Job, plus the names of 'orphan' halves:
+    bot pods, Services or policies whose Job is gone (e.g. the scheduler was
+    stopped in the middle of creating a half). One kubectl call for all of it."""
+    items = kube_json("get", "jobs,pods,services,networkpolicies", "-n", NAMESPACE,
+                      "-l", f"{L_RUN}={run_id}")["items"]
+    jobs = [i for i in items if i["kind"] == "Job"]
+    judge_pods: dict[str, dict] = {}
+    agent_pods: dict[str, dict[str, dict]] = {}
+    for p in (i for i in items if i["kind"] == "Pod"):
+        labels = p["metadata"].get("labels", {})
+        if labels.get("job-name"):
+            judge_pods[labels["job-name"]] = p
+        elif labels.get(L_ROLE) in AGENTS and labels.get(L_HALF_ID):
+            agent_pods.setdefault(labels[L_HALF_ID], {})[labels[L_ROLE]] = p
+
     out = {}
     for job in jobs:
         meta = job["metadata"]
         finished, succeeded, reason = job_condition(job)
         key = (int(meta["labels"][L_MATCH]), int(meta["labels"][L_HALF]))
-        out[meta["name"]] = JobInfo(meta["name"], key, finished, succeeded, reason, pod_by_job.get(meta["name"]))
-    return out
+        out[meta["name"]] = JobInfo(
+            meta["name"], key, finished, succeeded, reason, judge_pods.get(meta["name"]),
+            suspended=bool(job.get("spec", {}).get("suspend")),
+            created=parse_time(meta.get("creationTimestamp")),
+            agents=agent_pods.get(meta["name"], {}))
+
+    orphans = set()
+    for i in items:
+        labels = i["metadata"].get("labels", {})
+        half_id = labels.get(L_HALF_ID)
+        # Judge pods are removed together with their Job by Kubernetes itself.
+        if half_id and half_id not in out and i["kind"] != "Job" and not labels.get("job-name"):
+            orphans.add(half_id)
+    return out, orphans
+
+
+def agent_started(pod: Optional[dict]) -> bool:
+    """True once the bot's container has really run (it may have crashed since:
+    that is the bot's own fault, and the judge will see it)."""
+    cs = container_states(pod).get("agent")
+    if not cs:
+        return False
+    if "running" in cs.get("state", {}):
+        return True
+    for term in (cs.get("state", {}).get("terminated"), cs.get("lastState", {}).get("terminated")):
+        if term and term.get("reason") not in NEVER_RAN_REASONS:
+            return True
+    return False
+
+
+def pod_not_started(pod: Optional[dict]) -> str:
+    """Why a bot pod hasn't started yet, e.g. 'Pending: 0/1 nodes are available: ...'."""
+    if pod is None:
+        return "pod missing"
+    status = pod.get("status", {})
+    for cond in status.get("conditions") or []:
+        if cond.get("type") == "PodScheduled" and cond.get("status") != "True":
+            return f"not scheduled: {cond.get('reason', '')} {cond.get('message', '')[:200]}".strip()
+    cs = container_states(pod).get("agent", {})
+    waiting = cs.get("state", {}).get("waiting") or {}
+    return f"{status.get('phase', '?')}" + (f", {waiting.get('reason')}" if waiting.get("reason") else "")
+
+
+def agent_start_problem(job: JobInfo, start_timeout: int) -> str:
+    """Non-empty if a SUSPENDED half can't start for a reason that is not a
+    bot's fault (image missing, pod rejected or evicted, never scheduled).
+    Such a half is retried with no blame."""
+    for role in AGENTS:
+        pod = job.agents.get(role)
+        stuck = fatal_wait(pod)
+        if stuck:
+            return f"{role} pod: {stuck}"
+        if pod is not None and pod.get("status", {}).get("phase") == "Failed":
+            status = pod["status"]
+            return f"{role} pod failed before the half: {status.get('reason', '')} {status.get('message', '')}"
+    if time.time() - job.created > start_timeout and not all(agent_started(job.agents.get(r)) for r in AGENTS):
+        waiting = "; ".join(f"{r}: {pod_not_started(job.agents.get(r))}"
+                            for r in AGENTS if not agent_started(job.agents.get(r)))
+        return f"the bots did not start within {start_timeout}s ({waiting})"
+    return ""
+
+
+def agent_pod_lost(job: JobInfo) -> dict[str, str]:
+    """Bots whose POD (not their program) died during the half, e.g. evicted
+    by the node. The judge can't tell that apart from a crashed bot, so the
+    scheduler takes the blame off them afterwards. Running out of the bot's
+    own /tmp is still the bot's fault."""
+    lost = {}
+    for role, pod in job.agents.items():
+        status = pod.get("status", {})
+        if status.get("phase") != "Failed":
+            continue
+        message = f"{status.get('reason', 'Failed')}: {status.get('message', '')}".strip(": ")
+        if "emptydir" in message.lower() or "ephemeral" in message.lower():
+            continue
+        lost[role] = message
+    return lost
+
+
+def resume_job(name: str) -> None:
+    proc = kubectl("patch", "job", "-n", NAMESPACE, name, "--type", "merge",
+                   "-p", '{"spec":{"suspend":false}}', check=False)
+    if proc.returncode != 0:   # tried again next tick
+        print(f"  {name}: could not resume the judge: {proc.stderr.strip()}", flush=True)
 
 
 def save_logs(job: JobInfo, log_dir: Path) -> None:
-    """Keep each container's log next to the run (the pod is deleted afterwards)."""
-    if not job.pod:
-        return
+    """Keep each pod's log next to the run (the pods are deleted afterwards)."""
     log_dir.mkdir(parents=True, exist_ok=True)
-    pod_name = job.pod["metadata"]["name"]
-    for container, tail in (("judge", "-1"), ("agent1", "300"), ("agent2", "300")):
+    pods = [("judge", job.pod, "judge", "-1")] + [(role, job.agents.get(role), "agent", "300") for role in AGENTS]
+    for label, pod, container, tail in pods:
+        if pod is None:
+            continue
+        pod_name = pod["metadata"]["name"]
         proc = kubectl("logs", "-n", NAMESPACE, pod_name, "-c", container, f"--tail={tail}", check=False)
         text = proc.stdout if proc.returncode == 0 else f"(no log: {proc.stderr.strip()})\n"
-        (log_dir / f"{job.name}.{container}.log").write_text(text, encoding="utf-8")
+        # A bot that crashed and was restarted: keep the end of the crashed run too.
+        if container_states(pod).get(container, {}).get("restartCount", 0) > 0:
+            prev = kubectl("logs", "-n", NAMESPACE, pod_name, "-c", container, "--previous",
+                           f"--tail={tail}", check=False)
+            if prev.returncode == 0:
+                text = f"===== before the last restart =====\n{prev.stdout}\n===== current =====\n{text}"
+        (log_dir / f"{job.name}.{label}.log").write_text(text, encoding="utf-8")
 
 
-def delete_job(name: str) -> None:
+def delete_half(name: str) -> None:
+    """Delete a half's Job, bot pods, Services and policies (all carry its half-id)."""
+    kubectl("delete", "jobs,pods,services,networkpolicies", "-n", NAMESPACE, "-l", f"{L_HALF_ID}={name}",
+            "--wait=false", "--ignore-not-found", check=False)
+    # Jobs made before half-ids existed only have their name.
     kubectl("delete", "job", "-n", NAMESPACE, name, "--wait=false", "--ignore-not-found", check=False)
 
 
@@ -582,6 +835,37 @@ def record_infra_failure(conn: psycopg.Connection, key: tuple[int, int], reason:
          WHERE match_id = %s AND half = %s AND status IN ('pending', 'running')
         """, (f"scheduler: {reason}", *key))
     return cur.rowcount > 0
+
+
+def unblame_half(conn: psycopg.Connection, key: tuple[int, int], lost: dict[str, str]) -> bool:
+    """A bot's pod was killed by the node during the half (evicted, ...), so if
+    the judge blamed that bot, the blame is wrong. Turn the half into a no-blame
+    failure (it is retried) and reopen the match. The other half is untouched:
+    once this one is replayed (or if the other half has a real forfeit), the
+    match is decided again as usual. Returns True if anything changed."""
+    with conn.transaction():
+        row = conn.execute(
+            "SELECT h.status, h.failed_agent FROM half_results h JOIN matches m USING (match_id) "
+            "WHERE h.match_id = %s AND h.half = %s FOR UPDATE", key).fetchone()
+        if row is None or row[0] != "failed" or not row[1]:
+            return False
+        blamed = set(AGENTS) if row[1] == "both" else {row[1]}
+        if not blamed & set(lost):
+            return False   # the bot that was blamed is not the one whose pod died
+        reason = "; ".join(f"{role} pod died: {msg}" for role, msg in sorted(lost.items()))
+        conn.execute(
+            "UPDATE half_results SET failed_agent = NULL, "
+            "error = 'scheduler: blame removed (' || %s || ')' || E'\\n' || COALESCE(error, '') "
+            "WHERE match_id = %s AND half = %s", (reason, *key))
+        conn.execute(
+            """
+            UPDATE matches
+               SET status = 'running', verdict = NULL, points_agent1 = NULL, points_agent2 = NULL,
+                   mean_bb = NULL, std_bb = NULL, stderr_bb = NULL, ci_low = NULL, ci_high = NULL,
+                   reason = NULL, result = NULL, forfeited_agent = NULL, finished_at = NULL
+             WHERE match_id = %s
+            """, (key[0],))
+    return True
 
 
 def combine_match(match_id: int) -> str:
@@ -633,7 +917,7 @@ def progress_line(conn: psycopg.Connection, run_id: int, active: int) -> str:
     total = sum(counts.values())
     finished = counts.get("done", 0) + counts.get("failed", 0)
     return (f"[{datetime.now():%H:%M:%S}] matches {finished}/{total} finished "
-            f"({counts.get('done', 0)} played, {counts.get('failed', 0)} by forfeit) | {active} pod(s) running")
+            f"({counts.get('done', 0)} played, {counts.get('failed', 0)} by forfeit) | {active} half(s) running")
 
 
 def cmd_run(args: argparse.Namespace) -> int:
@@ -651,6 +935,8 @@ def cmd_run(args: argparse.Namespace) -> int:
         if missing:
             raise SchedulerError(f"{len(missing)} image(s) are not in k3s; fix them or rerun prepull")
 
+    check_node_limits(args.parallel)
+
     conn.execute("UPDATE tournament_runs SET status = 'running' WHERE run_id = %s AND status <> 'running'",
                  (run.run_id,))
     log_dir = Path(args.log_dir) / run.name
@@ -662,7 +948,7 @@ def cmd_run(args: argparse.Namespace) -> int:
     signal.signal(signal.SIGINT, on_signal)
     signal.signal(signal.SIGTERM, on_signal)
 
-    print(f"run {run.name!r}: up to {args.parallel} pods at once, {args.max_attempts} attempts per half; "
+    print(f"run {run.name!r}: up to {args.parallel} halves at once, {args.max_attempts} attempts per half; "
           f"logs in {log_dir}/", flush=True)
     last_progress, last_progress_at = "", 0.0
 
@@ -675,37 +961,57 @@ def cmd_run(args: argparse.Namespace) -> int:
             conn = connect()
             continue
 
-        jobs = list_jobs(run.run_id)
+        jobs, orphans = list_jobs(run.run_id)
 
-        # 1. Finished Jobs (and pods that can never start): reconcile, keep logs, delete.
+        # 0. Leftovers of halves whose Job is gone (e.g. stopped mid-launch).
+        for name in orphans:
+            delete_half(name)
+
+        # 1. Halves waiting for their bots: resume the judge once both bots run,
+        #    or give up (no blame) if a bot pod can't start.
+        # 2. Finished halves (and pods that can never start): reconcile, keep logs, delete.
+        handled = set()
         for job in jobs.values():
-            stuck = "" if job.finished else fatal_wait(job.pod)
-            if not job.finished and not stuck:
-                continue
+            if job.suspended and not job.finished:
+                stuck = agent_start_problem(job, args.start_timeout)
+                if not stuck:
+                    if all(agent_started(job.agents.get(r)) for r in AGENTS):
+                        resume_job(job.name)
+                    continue
+            else:
+                stuck = "" if job.finished else fatal_wait(job.pod)
+                if not job.finished and not stuck:
+                    continue
+            handled.add(job.name)
             save_logs(job, log_dir)
             if stuck or not job.succeeded:
                 reason = stuck or "; ".join(p for p in (job.reason, describe_pod_failure(job.pod)) if p)
                 record_infra_failure(conn, job.key, reason or "the pod failed")
-            delete_job(job.name)
+            lost = agent_pod_lost(job)
+            if lost and unblame_half(conn, job.key, lost):
+                print(f"  m{job.key[0]} h{job.key[1]} {job.name}: a bot's pod died during the half "
+                      f"({'; '.join(f'{r}: {m}' for r, m in lost.items())}); blame removed, will retry",
+                      flush=True)
+            delete_half(job.name)
             print(f"  m{job.key[0]} h{job.key[1]} {job.name}: {half_outcome(conn, job.key)}", flush=True)
-        active_keys = {j.key for j in jobs.values() if not j.finished and not fatal_wait(j.pod)}
+        active_keys = {j.key for j in jobs.values() if j.name not in handled}
 
         halves = load_halves(conn, run.run_id)
 
-        # 2. Halves the DB thinks are running but no Job is running (the
+        # 3. Halves the DB thinks are running but no Job is running (the
         #    scheduler was restarted after a Job vanished): treat as infra failures.
         for h in halves:
             if h.status == "running" and h.key not in active_keys:
                 if record_infra_failure(conn, h.key, "no Kubernetes Job is running this half"):
                     print(f"  {h.label}: orphaned (no Job); will retry", flush=True)
 
-        # 3. Verdicts the judge couldn't write.
+        # 4. Verdicts the judge couldn't write.
         for match_id in decidable_but_open(halves):
             print(f"  m{match_id}: deciding the match: {combine_match(match_id)}", flush=True)
 
         halves = load_halves(conn, run.run_id)
 
-        # 4. Launch what is ready, up to the parallel limit.
+        # 5. Launch what is ready, up to the parallel limit.
         def ready(h: Half) -> bool:
             if h.match_status in FINISHED_MATCH or h.key in active_keys:
                 return False
@@ -722,16 +1028,16 @@ def cmd_run(args: argparse.Namespace) -> int:
                 # attempt (the judge counts it itself when it does claim the half).
                 conn.execute("UPDATE half_results SET status = 'pending' WHERE match_id = %s AND half = %s "
                              "AND status = 'failed' AND failed_agent IS NULL", h.key)
-            manifest = build_job(run.run_id, h, judge, args.deadline)
-            proc = kubectl("create", "-f", "-", stdin=json.dumps(manifest), check=False)
-            if proc.returncode != 0:
-                print(f"  {h.label}: could not create the Job: {proc.stderr.strip()}", flush=True)
+            try:
+                name = launch_half(run.run_id, h, judge, args.deadline, args.start_timeout)
+            except SchedulerError as exc:
+                print(f"  {h.label}: could not create the half: {exc}", flush=True)
                 break   # probably the API server; try again next tick
             active_keys.add(h.key)
             retry = f" (retry, attempt {h.attempts + 1})" if h.status == "failed" else ""
-            print(f"  {h.label}: started {manifest['metadata']['name']}{retry}", flush=True)
+            print(f"  {h.label}: started {name}{retry}", flush=True)
 
-        # 5. Progress, and are we done?
+        # 6. Progress, and are we done?
         line = progress_line(conn, run.run_id, len(active_keys))
         if line.split("] ", 1)[1] != last_progress or time.monotonic() - last_progress_at > 60:
             print(line, flush=True)
@@ -768,7 +1074,7 @@ def cmd_status(args: argparse.Namespace) -> int:
     conn = connect()
     run = get_run(conn, args.run)
     print(f"run {run.name!r} (id {run.run_id}): {run.status}, {run.num_deals} deals per half")
-    print(progress_line(conn, run.run_id, sum(1 for j in list_jobs(run.run_id).values() if not j.finished)))
+    print(progress_line(conn, run.run_id, sum(1 for j in list_jobs(run.run_id)[0].values() if not j.finished)))
     halves = load_halves(conn, run.run_id)
     counts: dict[str, int] = {}
     for h in halves:
@@ -806,9 +1112,10 @@ def cmd_standings(args: argparse.Namespace) -> int:
 def cmd_cancel(args: argparse.Namespace) -> int:
     conn = connect()
     run = get_run(conn, args.run)
-    kubectl("delete", "jobs", "-n", NAMESPACE, "-l", f"{L_RUN}={run.run_id}", "--wait=false", check=False)
+    kubectl("delete", "jobs,pods,services,networkpolicies", "-n", NAMESPACE, "-l", f"{L_RUN}={run.run_id}",
+            "--wait=false", check=False)
     conn.execute("UPDATE tournament_runs SET status = 'cancelled' WHERE run_id = %s", (run.run_id,))
-    print(f"run {run.name!r} cancelled and its Jobs deleted")
+    print(f"run {run.name!r} cancelled and its pods, Jobs, Services and policies deleted")
     return 0
 
 
@@ -817,7 +1124,13 @@ def cmd_print_job(args: argparse.Namespace) -> int:
     run = get_run(conn, args.run)
     for h in load_halves(conn, run.run_id):
         if h.key == (args.match_id, args.half):
-            print(json.dumps(build_job(run.run_id, h, judge_image(), args.deadline), indent=2))
+            name = half_name(run.run_id, h)
+            labels = half_labels(run.run_id, h, name)
+            # The real IPs are only known once the Services exist.
+            urls = {role: f"http://<cluster IP of Service {name}-{role}>:{AGENT_PORT}" for role in AGENTS}
+            objs = ([agent_service(name, labels, role) for role in AGENTS]
+                    + half_objects(run.run_id, h, judge_image(), args.deadline, args.start_timeout, name, urls))
+            print(json.dumps({"apiVersion": "v1", "kind": "List", "items": objs}, indent=2))
             return 0
     raise SchedulerError(f"no half {args.half} of match {args.match_id} in run {run.name!r}")
 
@@ -846,11 +1159,14 @@ def build_parser() -> argparse.ArgumentParser:
     r = sub.add_parser("run", help="play every half of a run (resumable)")
     r.add_argument("run")
     r.add_argument("--parallel", type=int, default=DEFAULT_PARALLEL,
-                   help=f"pods at once (default {DEFAULT_PARALLEL}; each uses 3 CPUs)")
+                   help=f"halves at once (default {DEFAULT_PARALLEL}; each is 3 pods using 3 CPUs)")
     r.add_argument("--max-attempts", type=int, default=DEFAULT_MAX_ATTEMPTS,
                    help=f"launches per half when no bot is to blame (default {DEFAULT_MAX_ATTEMPTS})")
     r.add_argument("--deadline", type=int, default=DEFAULT_DEADLINE,
-                   help=f"seconds before a half's pod is killed (default {DEFAULT_DEADLINE})")
+                   help=f"seconds before a half's judge is killed (default {DEFAULT_DEADLINE})")
+    r.add_argument("--start-timeout", type=int, default=DEFAULT_START_TIMEOUT,
+                   help=f"seconds for both bot pods to start before the half is retried "
+                        f"with no blame (default {DEFAULT_START_TIMEOUT})")
     r.add_argument("--poll", type=float, default=DEFAULT_POLL, help="seconds between checks")
     r.add_argument("--log-dir", default=str(HERE / "match-logs"), help="where pod logs are kept")
     r.add_argument("--skip-image-check", action="store_true", help="don't check/pull images first")
@@ -863,11 +1179,13 @@ def build_parser() -> argparse.ArgumentParser:
         s.add_argument("run")
         s.set_defaults(func=func)
 
-    j = sub.add_parser("print-job", help="print one half's Job manifest (nothing is submitted)")
+    j = sub.add_parser("print-job", help="print one half's manifests: Services, policies, bot pods, "
+                                         "judge Job (nothing is submitted)")
     j.add_argument("run")
     j.add_argument("--match-id", type=int, required=True)
     j.add_argument("--half", type=int, choices=(1, 2), required=True)
     j.add_argument("--deadline", type=int, default=DEFAULT_DEADLINE)
+    j.add_argument("--start-timeout", type=int, default=DEFAULT_START_TIMEOUT)
     j.set_defaults(func=cmd_print_job)
     return p
 
