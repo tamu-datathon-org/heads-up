@@ -52,6 +52,7 @@
 # -u: using an unset variable is an error. -o pipefail: a pipeline fails if
 # any command in it fails. (No -e: every important step checks its own result.)
 set -uo pipefail
+export LC_ALL=C
 
 # ---------------------------------------------------------------------------
 # Settings
@@ -145,7 +146,7 @@ fail() {
 # Lowercase, turn every run of other characters into one "-", trim the ends.
 # build_submissions.py uses the SAME rule; keep the two in sync.
 slugify() {
-  printf '%s' "$1" \
+  LC_ALL=C printf '%s' "$1" \
     | tr '[:upper:]' '[:lower:]' \
     | sed -E 's/[^a-z0-9]+/-/g; s/^-+//; s/-+$//'
 }
@@ -167,9 +168,12 @@ fi
 
 [ -n "$GCP_PROJECT" ] || fail 1 "GCP_PROJECT is not set (see build.env.example)"
 [ -n "$BASE_IMAGE" ]  || fail 1 "BASE_IMAGE is not set (see build.env.example)"
-[[ "$BASE_IMAGE" == *@sha256:* ]] || fail 1 "BASE_IMAGE must be pinned by digest (...@sha256:...), got '$BASE_IMAGE'"
+[[ "$BASE_IMAGE" =~ ^[^[:space:]@]+@sha256:[0-9a-f]{64}$ ]] || fail 1 "BASE_IMAGE must be pinned by digest (...@sha256:...), got '$BASE_IMAGE'"
 [ -f "$DOCKERFILE" ] || fail 1 "missing $DOCKERFILE"
 [ -f "$SMOKE_TEST" ] || fail 1 "missing $SMOKE_TEST"
+
+[[ "$MAX_ADDED_BYTES" =~ ^[0-9]+$ ]] || fail 1 "MAX_ADDED_BYTES must be nonnegative integer bytes"
+[[ "$BUILD_TIMEOUT" =~ ^[1-9][0-9]*$ ]] || fail 1 "BUILD_TIMEOUT must be positive integer seconds"
 
 # Team name -> slug. Docker image names allow at most a few hundred
 # characters, but short names keep logs readable; the form allows 40.
@@ -228,7 +232,7 @@ fi
 # exists in someone else's fork. We only accept commits that are reachable
 # from one of this repo's own branches or tags.
 # (GIT_NO_LAZY_FETCH=1 stops git from quietly downloading a missing commit.)
-if ! GIT_NO_LAZY_FETCH=1 git -C "$REPO_DIR" rev-list --all | grep -qx "$COMMIT_SHA"; then
+if ! GIT_NO_LAZY_FETCH=1 git -C "$REPO_DIR" rev-list --all | grep -x "$COMMIT_SHA" >/dev/null; then
   fail 6 "commit $COMMIT_SHA is not on any branch or tag of $REPO_URL (was it pushed to this repo?)"
 fi
 

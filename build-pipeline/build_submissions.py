@@ -41,6 +41,9 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import math
+import shutil
+import uuid
 import os
 import re
 import signal
@@ -174,9 +177,9 @@ def connect() -> psycopg.Connection:
     return conn
 
 
-def current_commits(conn: psycopg.Connection) -> dict[str, str]:
-    """{team_slug: commit_sha} for every team already in the database."""
-    return dict(conn.execute("SELECT team_slug, commit_sha FROM agents").fetchall())
+def current_commits(conn: psycopg.Connection) -> dict[str, tuple[str, str]]:
+    """Repository and commit identity for every registered team."""
+    return {slug: (url, sha) for slug, url, sha in conn.execute("SELECT team_slug, repo_url, commit_sha FROM agents").fetchall()}
 
 
 def save_agent(conn: psycopg.Connection, sub: Submission, image_ref: str) -> None:
@@ -250,7 +253,7 @@ def read_result(log_path: Path, returncode: int) -> dict:
                     result = json.loads(line[len("RESULT_JSON "):])
                 except ValueError:
                     pass
-    if result is None:
+    if returncode != 0 or not isinstance(result, dict):
         return {"status": "failed", "exit_code": returncode,
                 "message": "build_agent.sh stopped without reporting a result (see the log)"}
     return result
@@ -259,6 +262,13 @@ def read_result(log_path: Path, returncode: int) -> dict:
 def preflight(base_image: str) -> None:
     """Check Docker works and download the base image once, before the
     parallel builds start (otherwise every build would download it at once)."""
+    for command in ("docker", "git", "timeout", "python3"):
+        if shutil.which(command) is None:
+            sys.exit(f"required command not found: {command}")
+    if not os.environ.get("GCP_PROJECT"):
+        sys.exit("GCP_PROJECT is not set")
+    if not re.fullmatch(r"[^\s@]+@sha256:[0-9a-f]{64}", base_image):
+        sys.exit("BASE_IMAGE must be pinned to a full sha256 digest")
     if not BUILD_SCRIPT.is_file():
         sys.exit(f"missing {BUILD_SCRIPT}")
     if subprocess.run(["docker", "info"], capture_output=True).returncode != 0:
@@ -266,7 +276,7 @@ def preflight(base_image: str) -> None:
     if not base_image:
         sys.exit("BASE_IMAGE is not set (see build.env.example)")
     print(f"pulling base image {base_image} ...", flush=True)
-    if subprocess.run(["docker", "pull", "--quiet", base_image]).returncode != 0:
+    if subprocess.run(["docker", "pull", "--platform", "linux/amd64", "--quiet", base_image]).returncode != 0:
         sys.exit("could not pull the base image (check BASE_IMAGE and 'gcloud auth configure-docker')")
 
 
@@ -367,6 +377,10 @@ def cmd_build(args: argparse.Namespace) -> int:
             return 1
         subs = [s for s in subs if s.slug in wanted]
 
+    if not args.dry_run:
+        if any(os.environ.get(k) == "1" for k in ("NO_PUSH", "SKIP_SMOKE")):
+            sys.exit("batch registration requires pushing and smoke testing; unset NO_PUSH and SKIP_SMOKE")
+        preflight(os.environ.get("BASE_IMAGE", ""))
     conn = None if args.dry_run else connect()
     if conn is not None and args.clean:
         if not wipe_database(conn, args.yes):
@@ -379,7 +393,7 @@ def cmd_build(args: argparse.Namespace) -> int:
     for sub in subs:
         if sub.status == INVALID:
             continue
-        if existing.get(sub.slug) == sub.commit_sha and not args.force:
+        if existing.get(sub.slug) == (sub.repo_url, sub.commit_sha) and not args.force:
             sub.status, sub.notes = SKIPPED, ["already built at this commit (use --force to rebuild)"]
         elif args.dry_run:
             sub.status = PLANNED
@@ -387,11 +401,10 @@ def cmd_build(args: argparse.Namespace) -> int:
             to_build.append(sub)
 
     # Every run gets its own folder of logs: build-logs/2026-11-04_101500/
-    run_dir = Path(args.log_dir) / datetime.now().strftime("%Y-%m-%d_%H%M%S")
+    run_dir = Path(args.log_dir) / (datetime.now().strftime("%Y-%m-%d_%H%M%S") + "_" + uuid.uuid4().hex[:8])
     run_dir.mkdir(parents=True, exist_ok=True)
 
     if to_build:
-        preflight(os.environ.get("BASE_IMAGE", ""))
         print(f"building {len(to_build)} team(s), {args.jobs} at a time; logs in {run_dir}/", flush=True)
         done = 0
         with ThreadPoolExecutor(max_workers=args.jobs) as pool:
@@ -418,14 +431,24 @@ def cmd_build(args: argparse.Namespace) -> int:
 
 
 def record_result(conn: Optional[psycopg.Connection], sub: Submission, result: dict,
-                  existing: dict[str, str]) -> None:
+                  existing: dict[str, tuple[str, str]]) -> None:
     """Store one finished build: save it in Postgres if it worked."""
     sub.exit_code = result.get("exit_code")
     sub.message = str(result.get("message", ""))
     sub.added_bytes = result.get("added_bytes")
     digest = result.get("image_digest") or ""
 
-    if result.get("status") == "ok" and digest and conn is not None:
+    expected_repo = f"{os.environ.get('AR_LOCATION', 'us-south1')}-docker.pkg.dev/{os.environ.get('GCP_PROJECT', '')}/{os.environ.get('AGENTS_REPO', 'poker-agents')}/{sub.slug}"
+    valid = (result.get("exit_code") == 0
+             and result.get("team_slug") == sub.slug
+             and result.get("commit_sha") == sub.commit_sha
+             and result.get("image_ref") == f"{expected_repo}:{sub.commit_sha}"
+             and isinstance(digest, str)
+             and re.fullmatch(re.escape(expected_repo) + r"@sha256:[0-9a-f]{64}", digest)
+             and type(sub.added_bytes) is int and sub.added_bytes >= 0)
+    if result.get("status") == "ok" and not valid:
+        sub.message = "invalid or mismatched build result"
+    if result.get("status") == "ok" and valid and conn is not None:
         sub.image_digest = digest
         if result.get("team_slug") and result["team_slug"] != sub.slug:
             sub.notes.append(f"warning: script slug {result['team_slug']!r} differs from runner slug")
@@ -436,14 +459,14 @@ def record_result(conn: Optional[psycopg.Connection], sub: Submission, result: d
             return
         sub.status = BUILT
         if sub.slug in existing:
-            sub.notes.append(f"replaced previous build (commit {existing[sub.slug][:7]})")
+            sub.notes.append(f"replaced previous build (commit {existing[sub.slug][1][:7]})")
         return
 
     sub.status = FAILED
     if result.get("status") == "ok" and not digest:
         sub.message = "build succeeded but no image digest was reported (was NO_PUSH=1 set?)"
     if sub.slug in existing:
-        sub.notes.append(f"KEPT previous working image (commit {existing[sub.slug][:7]})")
+        sub.notes.append(f"KEPT previous working image (commit {existing[sub.slug][1][:7]})")
 
 
 def cmd_list(args: argparse.Namespace) -> int:
@@ -546,6 +569,9 @@ def main(argv: Optional[list[str]] = None) -> int:
     args = build_parser().parse_args(argv)
     if getattr(args, "jobs", 1) < 1:
         print("--jobs must be at least 1")
+        return 2
+    if hasattr(args, "timeout") and (not math.isfinite(args.timeout) or args.timeout <= 0):
+        print("--timeout must be finite and positive")
         return 2
     return args.func(args)
 

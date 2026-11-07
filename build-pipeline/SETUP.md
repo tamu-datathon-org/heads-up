@@ -243,3 +243,26 @@ Set these up so a bot that passed the smoke test behaves the same in a match:
   capabilities, `seccompProfile: RuntimeDefault`,
   `automountServiceAccountToken: false`, limits of 1 CPU / 4 Gi (same as
   `SMOKE_CPUS` / `SMOKE_MEMORY`), and a NetworkPolicy that denies agent egress.
+
+## Pipeline regression checks and VM acceptance
+
+Run `python3 -m unittest -v test_pipeline` and `bash -n build_agent.sh`
+from this directory. These checks need no cloud credentials. The deployment
+host requires Linux, Docker Engine running, GNU `timeout`, Git, Python 3.10+
+and `requirements-builder.txt` installed. macOS does not ship GNU `timeout`.
+Batch registration rejects `NO_PUSH=1` and `SKIP_SMOKE=1`; use the standalone
+shell script for those debugging modes.
+
+On the VM, load `build.env`, then validate a three-column, headerless CSV
+with `python build_submissions.py build submissions.csv --dry-run`.
+Build one known participant with `--only TEAM`. Confirm its digest exists
+in Artifact Registry and matches `SELECT team_slug, repo_url, commit_sha,
+image_digest FROM agents`. Pull that exact digest before using it in matches.
+Rerun the same CSV and confirm SKIPPED. Submit a deliberately invalid
+requirements file at a new commit and confirm FAILED while the old database
+row remains unchanged. Restore the valid submission, then build the full CSV.
+A repository URL change at the same commit must trigger a rebuild.
+
+Local regression tests do not establish registry authentication, VM firewall
+behavior, real Docker builds, or Postgres integration; complete the VM checks
+before accepting tournament submissions.
