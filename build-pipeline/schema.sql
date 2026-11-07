@@ -118,6 +118,10 @@ CREATE TABLE matches (
     reason         TEXT,               -- e.g. 'interval [+0.120, +0.410] is entirely above 0'
     result         JSONB,              -- MatchResult.to_dict(include_logs=False)
 
+    -- Set when status = 'failed': the agent that forfeited a half and so lost
+    -- the match ('both' = both lost, 0 points each). Written by judge-core.py.
+    forfeited_agent TEXT               CHECK (forfeited_agent IN ('agent1', 'agent2', 'both')),
+
     created_at     TIMESTAMPTZ NOT NULL DEFAULT now(),
     finished_at    TIMESTAMPTZ,
 
@@ -153,6 +157,10 @@ CREATE TABLE half_results (
     agent2_chips  INTEGER,    -- always -agent1_chips
     result        JSONB,      -- HalfResult.to_dict(include_logs=False); feed to HalfResult.from_dict()
     error         TEXT,       -- why the half failed, if it did (pod crash, judge error, ...)
+    -- Which bot forfeited this half ('both' = both did). NULL on a 'failed'
+    -- half means nobody's bot was to blame (pod/judge/DB trouble): the
+    -- scheduler retries those halves.
+    failed_agent  TEXT        CHECK (failed_agent IN ('agent1', 'agent2', 'both')),
 
     started_at    TIMESTAMPTZ,
     finished_at   TIMESTAMPTZ,
@@ -175,31 +183,34 @@ CREATE INDEX half_results_unfinished
 -- from agent2's side (agent2's bb/deal is the negative of agent1's). Then we
 -- add up each agent's results within each run.
 --
+-- "Finished" includes matches decided by a forfeit (status 'failed'): the
+-- forfeiting agent has 0 points and its opponent 1. Win/chop/loss are read
+-- from the points, so a double forfeit (0 and 0) is a loss for both. Forfeits
+-- have no bb/deal (NULL), which AVG skips.
+--
 --     SELECT * FROM standings WHERE run_name = 'final';
 CREATE VIEW standings AS
 WITH sides AS (
-    SELECT run_id, agent1_id AS agent_id, points_agent1 AS points, mean_bb AS bb_per_deal,
-           verdict = 'AGENT1_WIN' AS won, verdict = 'AGENT2_WIN' AS lost, verdict = 'CHOP' AS chopped
-    FROM matches WHERE status = 'done'
+    SELECT run_id, agent1_id AS agent_id, points_agent1 AS points, mean_bb AS bb_per_deal
+    FROM matches WHERE status IN ('done', 'failed') AND points_agent1 IS NOT NULL
     UNION ALL
-    SELECT run_id, agent2_id, points_agent2, -mean_bb,
-           verdict = 'AGENT2_WIN', verdict = 'AGENT1_WIN', verdict = 'CHOP'
-    FROM matches WHERE status = 'done'
+    SELECT run_id, agent2_id, points_agent2, -mean_bb
+    FROM matches WHERE status IN ('done', 'failed') AND points_agent2 IS NOT NULL
 )
 SELECT r.run_id,
        r.name                                  AS run_name,
        a.team_slug,
        a.team_name,
        COUNT(*)                                AS matches_played,
-       SUM(s.won::int)                         AS wins,
-       SUM(s.chopped::int)                     AS chops,
-       SUM(s.lost::int)                        AS losses,
+       SUM((s.points = 1)::int)                AS wins,
+       SUM((s.points = 0.5)::int)              AS chops,
+       SUM((s.points = 0)::int)                AS losses,
        SUM(s.points)                           AS points,
        ROUND(AVG(s.bb_per_deal)::numeric, 3)   AS avg_bb_per_deal  -- tie-breaker
 FROM sides s
 JOIN agents a          ON a.agent_id = s.agent_id
 JOIN tournament_runs r ON r.run_id   = s.run_id
 GROUP BY r.run_id, r.name, a.team_slug, a.team_name
-ORDER BY r.run_id, points DESC, avg_bb_per_deal DESC;
+ORDER BY r.run_id, points DESC, avg_bb_per_deal DESC NULLS LAST;
 
 COMMIT;
