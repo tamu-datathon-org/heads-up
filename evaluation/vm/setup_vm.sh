@@ -9,7 +9,13 @@
 #
 # GCP_PROJECT and AR_LOCATION pick the Artifact Registry (repo AGENTS_REPO,
 # default poker-agents) that images go to; the VM's service account needs
-# write access to it. If the registry has no base image yet, it is built here.
+# write access to it. If BASE_IMAGE isn't given, the registry's agent_base:v1
+# is used, or built here if the registry has none.
+#
+# On a machine already set up by build-pipeline/SETUP.md (the event VM), load
+# its build.env first, so the existing `poker` login and BASE_IMAGE are reused:
+#     set -a; . ~/heads-up/build-pipeline/build.env; set +a
+#     ~/heads-up/evaluation/vm/setup_vm.sh
 #
 # What it sets up, in order:
 #   1. packages: git, Python venv, Postgres, Docker
@@ -26,6 +32,8 @@
 # Settings and passwords go in ~/heads-up.env (created once, then reused).
 # Safe to run again: every step checks what's already done, and the tables
 # are only created if they don't exist (schema.sql would delete all data).
+# Run it again after reloading schema.sql (e.g. `build_submissions.py --clean`):
+# that drops the judge login's grants, and this restores them.
 set -euo pipefail
 
 REPO=$(cd "$(dirname "$0")/../.." && pwd)
@@ -43,7 +51,8 @@ step() { printf '\n==> %s\n' "$*"; }
 
 # --- 1. Packages --------------------------------------------------------------
 step "1/8 packages"
-if ! command -v docker >/dev/null || ! command -v psql >/dev/null; then
+if ! command -v docker >/dev/null || ! command -v psql >/dev/null \
+   || ! python3 -c 'import ensurepip' 2>/dev/null; then
     sudo apt-get update -q
     sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q git python3-venv postgresql curl
     command -v docker >/dev/null || curl -fsSL https://get.docker.com | sudo sh
@@ -56,6 +65,11 @@ fi
 
 # --- 2. Metadata-server block ---------------------------------------------------
 step "2/8 metadata-server block"
+# The older SETUP.md saved the rules with iptables-persistent; at boot those
+# come back without the DNS exception. This service replaces them.
+if systemctl is-enabled -q netfilter-persistent 2>/dev/null; then
+    sudo systemctl disable -q netfilter-persistent
+fi
 sudo install -m 755 "$REPO/build-pipeline/block-metadata.sh" /usr/local/sbin/
 sudo install -m 644 "$REPO/build-pipeline/block-metadata.service" /etc/systemd/system/
 sudo systemctl daemon-reload
@@ -84,21 +98,29 @@ sudo systemctl restart block-metadata
 # --- 4. Postgres ----------------------------------------------------------------
 step "4/8 Postgres"
 VM_IP=$(ip -4 route get 1.1.1.1 | awk '{for (i = 1; i < NF; i++) if ($i == "src") print $(i + 1)}')
+pg() { sudo -u postgres psql -v ON_ERROR_STOP=1 -qAt "$@"; }
 if [ ! -f "$ENV_FILE" ]; then
-    POKER_PW=$(openssl rand -hex 16)
+    if [ -z "${DATABASE_URL:-}" ]; then
+        if [ -n "$(pg -c "SELECT 1 FROM pg_roles WHERE rolname = 'poker'")" ]; then
+            echo "Postgres already has a 'poker' login. Load its DATABASE_URL first, e.g.:" >&2
+            echo "  set -a; . $REPO/build-pipeline/build.env; set +a; $0" >&2
+            exit 1
+        fi
+        DATABASE_URL=postgresql://poker:$(openssl rand -hex 16)@localhost:5432/poker
+    fi
     JUDGE_PW=$(openssl rand -hex 16)
     umask 077
     cat > "$ENV_FILE" <<EOF
-DATABASE_URL=postgresql://poker:$POKER_PW@localhost:5432/poker
+DATABASE_URL=$DATABASE_URL
 JUDGE_DATABASE_URL=postgresql://judge:$JUDGE_PW@$VM_IP:5432/poker
 DB_CIDR=$VM_IP/32
 GCP_PROJECT=$GCP_PROJECT
 AR_LOCATION=$AR_LOCATION
 AGENTS_REPO=$AGENTS_REPO
-MAX_ADDED_BYTES=3221225472
-SMOKE_CPUS=1
-SMOKE_MEMORY=4g
-BUILD_TIMEOUT=1800
+MAX_ADDED_BYTES=${MAX_ADDED_BYTES:-3221225472}
+SMOKE_CPUS=${SMOKE_CPUS:-1}
+SMOKE_MEMORY=${SMOKE_MEMORY:-4g}
+BUILD_TIMEOUT=${BUILD_TIMEOUT:-1800}
 LOG_DIR=$HOME/scheduler-logs
 EOF
     umask 022
@@ -107,8 +129,6 @@ fi
 set -a; . "$ENV_FILE"; set +a
 POKER_PW=$(sed -E 's|.*//poker:([^@]+)@.*|\1|' <<<"$DATABASE_URL")
 JUDGE_PW=$(sed -E 's|.*//judge:([^@]+)@.*|\1|' <<<"$JUDGE_DATABASE_URL")
-
-pg() { sudo -u postgres psql -v ON_ERROR_STOP=1 -qAt "$@"; }
 if [ -z "$(pg -c "SELECT 1 FROM pg_roles WHERE rolname = 'poker'")" ]; then
     pg -c "CREATE USER poker WITH PASSWORD '$POKER_PW';"
 fi
@@ -117,6 +137,11 @@ if [ -z "$(pg -c "SELECT 1 FROM pg_database WHERE datname = 'poker'")" ]; then
 fi
 if [ -z "$(psql "$DATABASE_URL" -qAtc "SELECT to_regclass('agents')")" ]; then
     psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -q -f "$REPO/build-pipeline/schema.sql"
+elif [ -z "$(psql "$DATABASE_URL" -qAtc "SELECT to_regclass('half_logs')")" ]; then
+    echo "This database was made by an older schema.sql (it has no half_logs table)." >&2
+    echo "Reload it, which DELETES all tournament data, then run this script again:" >&2
+    echo "  psql \"\$DATABASE_URL\" -v ON_ERROR_STOP=1 -f $REPO/build-pipeline/schema.sql" >&2
+    exit 1
 else
     echo "tables already exist; leaving them (and their data) alone"
 fi
@@ -153,8 +178,9 @@ if [ -z "${BASE_IMAGE:-}" ]; then
         docker push -q "$REGISTRY/agent_base:v1"
     fi
     BASE_IMAGE=$(docker inspect --format '{{index .RepoDigests 0}}' "$REGISTRY/agent_base:v1")
-    echo "BASE_IMAGE=$BASE_IMAGE" >> "$ENV_FILE"
 fi
+sed -i '/^BASE_IMAGE=/d' "$ENV_FILE"
+echo "BASE_IMAGE=$BASE_IMAGE" >> "$ENV_FILE"
 echo "base:  $BASE_IMAGE"
 docker build -q --build-context bundle="$REPO/participant-bundle" \
     -t "$REGISTRY/tournament-judge:v1" "$REPO/evaluation/judge"

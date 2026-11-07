@@ -531,6 +531,12 @@ def cmd_run(settings: Settings, run_name: str, parallel: int) -> int:
     kube = Kube(settings)
     with connect(settings) as conn:
         run_id = run_id_for(conn, run_name)
+        # Reloading schema.sql (e.g. build_submissions.py --clean) drops the
+        # judge's grants, and then every half would fail on "permission denied".
+        if not conn.execute("SELECT to_regclass('half_logs') IS NOT NULL AND "
+                            "has_table_privilege('judge', 'half_logs', 'INSERT')").fetchone()[0]:
+            sys.exit("the judge login can't write results (schema.sql was reloaded?): "
+                     "run evaluation/vm/setup_vm.sh again to restore its grants")
         conn.execute("UPDATE tournament_runs SET status = 'running' WHERE run_id = %s", (run_id,))
         log(f"run {run_name!r}: up to {parallel} halves at a time")
         last = None
