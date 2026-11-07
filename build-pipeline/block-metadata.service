@@ -1,14 +1,11 @@
 [Unit]
 Description=Block containers and pods from the GCP metadata server
-# Docker creates the DOCKER-USER chain, and k3s adds its own rules to FORWARD
-# at startup. Our rules have to go in after both, or they end up below theirs.
-After=docker.service k3s.service
-Wants=docker.service
+# Run before any container or pod can start.
+Before=docker.service k3s.service
+After=network-pre.target
 
 [Service]
 Type=oneshot
-# k3s reports "started" a little before it finishes writing its rules.
-ExecStartPre=/bin/sleep 20
 ExecStart=/usr/local/sbin/block-metadata.sh
 RemainAfterExit=yes
 
