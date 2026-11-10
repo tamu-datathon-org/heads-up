@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:31228 ...
+waiting for agent2 at http://127.0.0.1:26263 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:31228)  (seat 0)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:26263)  (seat 1)
+
+Half 1: 1000 deals, seed 1e67a93e0bdd1d7911a1bceb4497e5c3
+Chips: agent1 -1875 (-0.938 bb/deal), agent2 +1875
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.48s of 8s (wall 8.23s), calls 3112, errors 0
+  agent2: thinking 3.58s of 8s (wall 6.51s), calls 3116, errors 0
+Speed: 1000 hands in 15.16s (66 hands/s)
+RESULT: HALF_DONE
+saved match 484 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:35810 ...
+waiting for agent2 at http://127.0.0.1:23347 ...
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:35810)  (seat 1)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:23347)  (seat 0)
+
+Half 2: 1000 deals, seed d1e1b08a9b3d91bbffd8bf26c3679bfb
+Chips: agent1 -282 (-0.141 bb/deal), agent2 +282
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.80s of 8s (wall 4.50s), calls 2798, errors 0
+  agent2: thinking 4.41s of 8s (wall 7.11s), calls 3004, errors 0
+Speed: 1000 hands in 12.07s (83 hands/s)
+RESULT: HALF_DONE
+saved match 1774 half 2; waiting for the other half
+RESULT: HALF_DONE

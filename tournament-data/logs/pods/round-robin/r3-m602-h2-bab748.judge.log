@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:29223 ...
+waiting for agent2 at http://127.0.0.1:53178 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:29223)  (seat 1)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:53178)  (seat 0)
+
+Half 2: 1000 deals, seed f09be6ae421cbe2a7c98d0c0c5bbf908
+Chips: agent1 +3039 (+1.520 bb/deal), agent2 -3039
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.87s of 8s (wall 6.66s), calls 2961, errors 0
+  agent2: thinking 7.63s of 8s (wall 10.82s), calls 3195, errors 0
+Speed: 1000 hands in 17.97s (56 hands/s)
+RESULT: HALF_DONE
+saved match 602 half 2; waiting for the other half
+RESULT: HALF_DONE

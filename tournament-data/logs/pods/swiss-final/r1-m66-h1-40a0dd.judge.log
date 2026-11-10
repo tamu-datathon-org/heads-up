@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:24504 ...
+waiting for agent2 at http://127.0.0.1:46044 ...
+agent1 = hanuman / jai_poker (http://127.0.0.1:24504)  (seat 0)
+agent2 = Team Ace / RangeHunter (http://127.0.0.1:46044)  (seat 1)
+
+Half 1: 1000 deals, seed 1739ddb508fab05b0a806d6d0ed0ebb8
+Chips: agent1 +2705 (+1.353 bb/deal), agent2 -2705
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.01s of 8s (wall 4.90s), calls 2969, errors 0
+  agent2: thinking 2.05s of 8s (wall 4.78s), calls 2885, errors 0
+Speed: 1000 hands in 10.07s (99 hands/s)
+RESULT: HALF_DONE
+saved match 66 half 1; waiting for the other half
+RESULT: HALF_DONE

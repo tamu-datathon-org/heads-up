@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:57373 ...
+waiting for agent2 at http://127.0.0.1:53472 ...
+agent1 = team_max / DeepRL_pop3 (http://127.0.0.1:57373)  (seat 0)
+agent2 = Goop / PokerStink (http://127.0.0.1:53472)  (seat 1)
+
+Half 1: 1000 deals, seed d052fdeed8ccecacb14fd7245a1926c4
+Chips: agent1 +3912 (+1.956 bb/deal), agent2 -3912
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.58s of 8s (wall 5.33s), calls 3817, errors 0
+  agent2: thinking 4.24s of 8s (wall 8.21s), calls 4594, errors 0
+Speed: 1000 hands in 14.16s (71 hands/s)
+RESULT: HALF_DONE
+saved match 26 half 1; waiting for the other half
+RESULT: HALF_DONE

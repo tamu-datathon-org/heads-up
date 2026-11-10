@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:35624 ...
+waiting for agent2 at http://127.0.0.1:34110 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:35624)  (seat 0)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:34110)  (seat 1)
+
+Half 1: 1000 deals, seed da3757ccd28cca6f958621050df58a86
+Chips: agent1 +375 (+0.188 bb/deal), agent2 -375
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.01s of 8s (wall 4.28s), calls 2506, errors 0
+  agent2: thinking 2.34s of 8s (wall 4.59s), calls 2499, errors 0
+Speed: 1000 hands in 9.24s (108 hands/s)
+RESULT: HALF_DONE
+
+agent1 = outliers / outliers-bot (http://127.0.0.1:35624)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:34110)
+
+Duplicate match: 1000 deals (2000 hands), seed da3757ccd28cca6f958621050df58a86
+agent1: +0.438 bb/deal  (std 8.89, stderr 0.281)
+Confidence interval (z=1.96): [-0.113, +0.989] bb/deal
+Reason: interval [-0.113, +0.989] includes 0
+half1: agent1 +375 chips, agent2 -375 chips
+half2: agent1 +501 chips, agent2 -501 chips
+Faults:
+  agent1 half1: thinking 2.01s of 8s (wall 4.28s), calls 2506, errors 0
+  agent1 half2: thinking 1.97s of 8s (wall 4.24s), calls 2501, errors 0
+  agent2 half1: thinking 2.34s of 8s (wall 4.59s), calls 2499, errors 0
+  agent2 half2: thinking 1.98s of 8s (wall 4.24s), calls 2545, errors 0
+Speed: 2000 hands in 18.12s (110 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

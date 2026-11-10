@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:32071 ...
+waiting for agent2 at http://127.0.0.1:46016 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:32071)  (seat 1)
+agent2 = team-gorillas / g0072c16 (http://127.0.0.1:46016)  (seat 0)
+
+Half 2: 1000 deals, seed 1866c29d30b4318ccce0fc1546fea7a2
+Chips: agent1 -872 (-0.436 bb/deal), agent2 +872
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.98s of 8s (wall 6.52s), calls 3749, errors 0
+  agent2: thinking 3.99s of 8s (wall 7.07s), calls 3145, errors 0
+Speed: 1000 hands in 14.12s (71 hands/s)
+RESULT: HALF_DONE
+
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:24762)
+agent2 = team-gorillas / g0072c16 (http://127.0.0.1:36630)
+
+Duplicate match: 1000 deals (2000 hands), seed 1866c29d30b4318ccce0fc1546fea7a2
+agent1: -0.227 bb/deal  (std 11.24, stderr 0.355)
+Confidence interval (z=1.96): [-0.923, +0.470] bb/deal
+Reason: interval [-0.923, +0.470] includes 0
+half1: agent1 +419 chips, agent2 -419 chips
+half2: agent1 -872 chips, agent2 +872 chips
+Faults:
+  agent1 half1: thinking 2.97s of 8s (wall 6.47s), calls 3709, errors 0
+  agent1 half2: thinking 2.98s of 8s (wall 6.52s), calls 3749, errors 0
+  agent2 half1: thinking 3.99s of 8s (wall 7.09s), calls 3177, errors 0
+  agent2 half2: thinking 3.99s of 8s (wall 7.07s), calls 3145, errors 0
+Speed: 2000 hands in 28.18s (71 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

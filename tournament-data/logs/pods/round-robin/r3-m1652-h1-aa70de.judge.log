@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:53507 ...
+waiting for agent2 at http://127.0.0.1:52955 ...
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:53507)  (seat 0)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:52955)  (seat 1)
+
+Half 1: 1000 deals, seed 8a02a2ffbab4d30595a256a458b7e912
+Chips: agent1 -581 (-0.290 bb/deal), agent2 +581
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.34s of 8s (wall 5.56s), calls 3462, errors 0
+  agent2: thinking 2.02s of 8s (wall 5.16s), calls 3242, errors 0
+Speed: 1000 hands in 11.19s (89 hands/s)
+RESULT: HALF_DONE
+
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:53507)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:52955)
+
+Duplicate match: 1000 deals (2000 hands), seed 8a02a2ffbab4d30595a256a458b7e912
+agent1: -1.032 bb/deal  (std 13.45, stderr 0.425)
+Confidence interval (z=1.96): [-1.865, -0.198] bb/deal
+Reason: interval [-1.865, -0.198] is entirely below 0
+half1: agent1 -581 chips, agent2 +581 chips
+half2: agent1 -1482 chips, agent2 +1482 chips
+Faults:
+  agent1 half1: thinking 2.34s of 8s (wall 5.56s), calls 3462, errors 0
+  agent1 half2: thinking 2.43s of 8s (wall 5.41s), calls 3202, errors 0
+  agent2 half1: thinking 2.02s of 8s (wall 5.16s), calls 3242, errors 0
+  agent2 half2: thinking 1.92s of 8s (wall 4.98s), calls 3168, errors 0
+Speed: 2000 hands in 22.05s (91 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Stacklords / Bot_bot (http://127.0.0.1:52955))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

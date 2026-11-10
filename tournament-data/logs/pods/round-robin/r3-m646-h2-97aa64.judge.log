@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:45657 ...
+waiting for agent2 at http://127.0.0.1:51905 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:45657)  (seat 1)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:51905)  (seat 0)
+
+Half 2: 1000 deals, seed f460884d9fa9d26ede81c247c422c884
+Chips: agent1 +486 (+0.243 bb/deal), agent2 -486
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 7.71s of 8s (wall 10.91s), calls 3205, errors 0
+  agent2: thinking 1.60s of 8s (wall 4.70s), calls 3292, errors 0
+Speed: 1000 hands in 16.13s (62 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:43087)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:48184)
+
+Duplicate match: 1000 deals (2000 hands), seed f460884d9fa9d26ede81c247c422c884
+agent1: +0.883 bb/deal  (std 9.46, stderr 0.299)
+Confidence interval (z=1.96): [+0.297, +1.469] bb/deal
+Reason: interval [+0.297, +1.469] is entirely above 0
+half1: agent1 +1280 chips, agent2 -1280 chips
+half2: agent1 +486 chips, agent2 -486 chips
+Faults:
+  agent1 half1: thinking 7.48s of 8s (wall 10.60s), calls 3124, errors 0
+  agent1 half2: thinking 7.71s of 8s (wall 10.91s), calls 3205, errors 0
+  agent2 half1: thinking 1.12s of 8s (wall 4.08s), calls 3327, errors 0
+  agent2 half2: thinking 1.60s of 8s (wall 4.70s), calls 3292, errors 0
+Speed: 2000 hands in 31.29s (64 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (team_montecarlo / MonteCarloAgent (http://127.0.0.1:43087))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

@@ -1,0 +1,4 @@
+run_id,name,format,swiss_rounds,num_deals,status,notes,created_at,finished_at,matches
+1,swiss-final,swiss,8,1000,done,,2026-11-08T19:11:07.052046+00:00,2026-11-08T19:19:24.801858+00:00,256
+2,swiss-final-top8,round_robin,,1000,done,Top-8 round robin final of swiss-final,2026-11-08T19:32:54.672300+00:00,2026-11-08T19:33:44.502972+00:00,28
+3,round-robin,round_robin,,1000,done,"Full round robin of all 65 verified agents, 1000 deals per match",2026-11-08T19:40:22.427373+00:00,2026-11-08T20:28:17.075404+00:00,2080

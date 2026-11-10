@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:44315 ...
+waiting for agent2 at http://127.0.0.1:31868 ...
+agent1 = Starfish / Starfish (http://127.0.0.1:44315)  (seat 1)
+agent2 = Team Mustangs / Sixplus (http://127.0.0.1:31868)  (seat 0)
+
+Half 2: 1000 deals, seed 3077cb510bb06039bb7753a63a41ed09
+Chips: agent1 +131 (+0.066 bb/deal), agent2 -131
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.29s of 8s (wall 5.86s), calls 2770, errors 0
+  agent2: thinking 3.42s of 8s (wall 6.20s), calls 2778, errors 0
+Speed: 1000 hands in 12.49s (80 hands/s)
+RESULT: HALF_DONE
+saved match 2259 half 2; waiting for the other half
+RESULT: HALF_DONE

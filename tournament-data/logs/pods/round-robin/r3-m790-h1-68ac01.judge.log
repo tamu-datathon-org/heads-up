@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:57974 ...
+waiting for agent2 at http://127.0.0.1:27092 ...
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:57974)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:27092)  (seat 1)
+
+Half 1: 1000 deals, seed d057f6ee64bbc3bc40b919e805dad523
+Chips: agent1 +800 (+0.400 bb/deal), agent2 -800
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.42s of 8s (wall 7.95s), calls 2532, errors 0
+  agent2: thinking 4.50s of 8s (wall 7.27s), calls 3063, errors 0
+Speed: 1000 hands in 15.65s (64 hands/s)
+RESULT: HALF_DONE
+saved match 790 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:43532 ...
+waiting for agent2 at http://127.0.0.1:24097 ...
+agent1 = Calypso / Coderot Verity (http://127.0.0.1:43532)  (seat 0)
+agent2 = outliers / outliers-bot (http://127.0.0.1:24097)  (seat 1)
+
+Half 1: 1000 deals, seed a6948f3950cce2d96facff8358a36ad3
+Chips: agent1 +3762 (+1.881 bb/deal), agent2 -3762
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.65s of 8s (wall 7.52s), calls 2868, errors 0
+  agent2: thinking 2.41s of 8s (wall 5.52s), calls 3347, errors 0
+Speed: 1000 hands in 13.52s (74 hands/s)
+RESULT: HALF_DONE
+saved match 233 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,99 @@
+[build] team:   sonion airlines  (slug: sonion-airlines)
+[build] repo:   https://github.com/EthereumEthan/plo-heads-up-agent
+[build] commit: b5ff8d3aaa3215f1ff7ac7f1952048619f5a5c98
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sonion-airlines:b5ff8d3aaa3215f1ff7ac7f1952048619f5a5c98
+[build] downloading repository history...
+[build] checking out b5ff8d3aaa3215f1ff7ac7f1952048619f5a5c98...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 109B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 4.66MB 0.0s done
+#5 DONE 0.0s
+
+#6 [stage-0 2/7] WORKDIR /app
+#6 CACHED
+
+#7 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#7 CACHED
+
+#8 [stage-0 5/7] COPY . /app
+#8 CACHED
+
+#9 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#9 CACHED
+
+#10 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:19195c1517c5cb85a3649e36cc169be17e97c23264b45d3ae46f84431e94904b done
+#12 exporting config sha256:6be2fb85280c2850cd5eedc760e74a1560edfd38773e601525dc1d48849bb961 done
+#12 exporting attestation manifest sha256:caf25ad21da483978ac90c5d971f961a54739088b784204f11f713364cfc8f7a done
+#12 exporting manifest list sha256:f69a14f16c9869c2a3387a0b7b15185b177d724cf808243e25557a62b3fc653a done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sonion-airlines:b5ff8d3aaa3215f1ff7ac7f1952048619f5a5c98 done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sonion-airlines:b5ff8d3aaa3215f1ff7ac7f1952048619f5a5c98
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sonion-airlines:b5ff8d3aaa3215f1ff7ac7f1952048619f5a5c98 1.0s done
+#12 DONE 1.0s
+[build] size added on top of the base: 282 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.0 s: sonion airlines / MainBot
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: FOLD in 262 ms
+  ok  /act preflop, facing a pot raise: FOLD in 264 ms
+  ok  /act flop, first to act: CHECK_CALL in 297 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): FOLD in 287 ms
+  ok  /act river, facing a half-pot bet: FOLD in 251 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sonion-airlines]
+68bced9e0afa: Waiting
+1f58c04c5848: Waiting
+37fb86c2a767: Waiting
+44136fa355b3: Waiting
+2dc99d2d0a39: Layer already exists
+05e0eee5572e: Waiting
+68bced9e0afa: Waiting
+1f58c04c5848: Waiting
+37fb86c2a767: Waiting
+44136fa355b3: Already exists
+dc0256ae6e41: Layer already exists
+ecfe920d8c59: Waiting
+0b79f4116d0b: Layer already exists
+f51ecee547f6: Waiting
+68bced9e0afa: Layer already exists
+b1b5682bc339: Layer already exists
+6dc4c80c8475: Layer already exists
+d8653c0d28c2: Layer already exists
+67167d1e1025: Layer already exists
+05e0eee5572e: Layer already exists
+c10f966ea67e: Layer already exists
+0e35a4bbd339: Layer already exists
+4f4fb700ef54: Layer already exists
+37fb86c2a767: Layer already exists
+f51ecee547f6: Layer already exists
+1f58c04c5848: Pushed
+ecfe920d8c59: Layer already exists
+b5ff8d3aaa3215f1ff7ac7f1952048619f5a5c98: digest: sha256:f69a14f16c9869c2a3387a0b7b15185b177d724cf808243e25557a62b3fc653a size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sonion-airlines@sha256:f69a14f16c9869c2a3387a0b7b15185b177d724cf808243e25557a62b3fc653a
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "sonion-airlines", "commit_sha": "b5ff8d3aaa3215f1ff7ac7f1952048619f5a5c98", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sonion-airlines:b5ff8d3aaa3215f1ff7ac7f1952048619f5a5c98", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sonion-airlines@sha256:f69a14f16c9869c2a3387a0b7b15185b177d724cf808243e25557a62b3fc653a", "added_bytes": 296542238}

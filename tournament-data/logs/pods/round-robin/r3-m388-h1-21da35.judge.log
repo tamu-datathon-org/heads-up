@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:32551 ...
+waiting for agent2 at http://127.0.0.1:31591 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:32551)  (seat 0)
+agent2 = gcc / Po (http://127.0.0.1:31591)  (seat 1)
+
+Half 1: 1000 deals, seed 100921861b25aed051ca39b1a431aac8
+Chips: agent1 -2286 (-1.143 bb/deal), agent2 +2286
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.30s of 8s (wall 5.18s), calls 3048, errors 0
+  agent2: thinking 2.17s of 8s (wall 4.81s), calls 2856, errors 0
+Speed: 1000 hands in 10.43s (96 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:32551)
+agent2 = gcc / Po (http://127.0.0.1:31591)
+
+Duplicate match: 1000 deals (2000 hands), seed 100921861b25aed051ca39b1a431aac8
+agent1: -1.421 bb/deal  (std 14.46, stderr 0.457)
+Confidence interval (z=1.96): [-2.317, -0.524] bb/deal
+Reason: interval [-2.317, -0.524] is entirely below 0
+half1: agent1 -2286 chips, agent2 +2286 chips
+half2: agent1 -555 chips, agent2 +555 chips
+Faults:
+  agent1 half1: thinking 2.30s of 8s (wall 5.18s), calls 3048, errors 0
+  agent1 half2: thinking 2.20s of 8s (wall 5.08s), calls 3033, errors 0
+  agent2 half1: thinking 2.17s of 8s (wall 4.81s), calls 2856, errors 0
+  agent2 half2: thinking 2.16s of 8s (wall 4.78s), calls 2850, errors 0
+Speed: 2000 hands in 20.70s (97 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (gcc / Po (http://127.0.0.1:31591))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

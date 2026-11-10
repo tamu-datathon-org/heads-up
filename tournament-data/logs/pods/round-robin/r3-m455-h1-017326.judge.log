@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:56039 ...
+waiting for agent2 at http://127.0.0.1:21528 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:56039)  (seat 0)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:21528)  (seat 1)
+
+Half 1: 1000 deals, seed 27a371a4540934f42d58a48a6244c093
+Chips: agent1 -2167 (-1.083 bb/deal), agent2 +2167
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.15s), calls 2154, errors 0  TIME BANK EMPTY (696 calls skipped)
+  agent2: thinking 2.38s of 8s (wall 4.59s), calls 2213, errors 0
+Speed: 1000 hands in 15.10s (66 hands/s)
+RESULT: HALF_DONE
+saved match 455 half 1; waiting for the other half
+RESULT: HALF_DONE

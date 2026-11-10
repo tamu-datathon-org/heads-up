@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:24055 ...
+waiting for agent2 at http://127.0.0.1:26548 ...
+agent1 = byte_me / Blueprint (http://127.0.0.1:24055)  (seat 0)
+agent2 = gcc / Po (http://127.0.0.1:26548)  (seat 1)
+
+Half 1: 1000 deals, seed 6c6d6432931d9b699c893bac7393a27e
+Chips: agent1 -853 (-0.426 bb/deal), agent2 +853
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.09s of 8s (wall 2.25s), calls 2707, errors 0
+  agent2: thinking 1.72s of 8s (wall 4.12s), calls 2723, errors 0
+Speed: 1000 hands in 6.76s (148 hands/s)
+RESULT: HALF_DONE
+saved match 2041 half 1; waiting for the other half
+RESULT: HALF_DONE

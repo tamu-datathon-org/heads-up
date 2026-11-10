@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:58111 ...
+waiting for agent2 at http://127.0.0.1:30076 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:58111)  (seat 1)
+agent2 = three fourths / 3/7 (http://127.0.0.1:30076)  (seat 0)
+
+Half 2: 1000 deals, seed 257526f58bbadf6828daab77f3fc515e
+Chips: agent1 +647 (+0.324 bb/deal), agent2 -647
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.97s of 8s (wall 7.98s), calls 3483, errors 0
+  agent2: thinking 1.75s of 8s (wall 5.34s), calls 3818, errors 0
+Speed: 1000 hands in 13.75s (73 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Xplore / XploreBot (http://127.0.0.1:45577)
+agent2 = three fourths / 3/7 (http://127.0.0.1:30733)
+
+Duplicate match: 1000 deals (2000 hands), seed 257526f58bbadf6828daab77f3fc515e
+agent1: +2.241 bb/deal  (std 12.81, stderr 0.405)
+Confidence interval (z=1.96): [+1.448, +3.035] bb/deal
+Reason: interval [+1.448, +3.035] is entirely above 0
+half1: agent1 +3836 chips, agent2 -3836 chips
+half2: agent1 +647 chips, agent2 -647 chips
+Faults:
+  agent1 half1: thinking 4.91s of 8s (wall 7.99s), calls 3540, errors 0
+  agent1 half2: thinking 4.97s of 8s (wall 7.98s), calls 3483, errors 0
+  agent2 half1: thinking 1.73s of 8s (wall 5.37s), calls 3881, errors 0
+  agent2 half2: thinking 1.75s of 8s (wall 5.34s), calls 3818, errors 0
+Speed: 2000 hands in 27.54s (73 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Xplore / XploreBot (http://127.0.0.1:45577))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

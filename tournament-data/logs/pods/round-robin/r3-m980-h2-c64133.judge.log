@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:24431 ...
+waiting for agent2 at http://127.0.0.1:20282 ...
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:24431)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:20282)  (seat 0)
+
+Half 2: 1000 deals, seed 0968e8f284604b43b9a2605533560337
+Chips: agent1 -122 (-0.061 bb/deal), agent2 +122
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.02s of 8s (wall 1.48s), calls 2972, errors 0
+  agent2: thinking 2.63s of 8s (wall 5.33s), calls 2960, errors 0
+Speed: 1000 hands in 7.22s (139 hands/s)
+RESULT: HALF_DONE
+saved match 980 half 2; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38519 ...
+waiting for agent2 at http://127.0.0.1:42836 ...
+agent1 = SSD / ShortStackSage (http://127.0.0.1:38519)  (seat 0)
+agent2 = team_max / DeepRL_pop3 (http://127.0.0.1:42836)  (seat 1)
+
+Half 1: 1000 deals, seed 4ab93b5ecccc239d5a45683b86f67196
+Chips: agent1 -751 (-0.376 bb/deal), agent2 +751
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.80s of 8s (wall 6.79s), calls 3246, errors 0
+  agent2: thinking 1.93s of 8s (wall 4.95s), calls 3080, errors 0
+Speed: 1000 hands in 12.21s (82 hands/s)
+RESULT: HALF_DONE
+saved match 1117 half 1; waiting for the other half
+RESULT: HALF_DONE

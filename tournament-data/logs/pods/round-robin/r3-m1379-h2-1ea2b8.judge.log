@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38866 ...
+waiting for agent2 at http://127.0.0.1:58901 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:38866)  (seat 1)
+agent2 = outliers / outliers-bot (http://127.0.0.1:58901)  (seat 0)
+
+Half 2: 1000 deals, seed 755d2f2e11ec33bf4440293f48bf22c1
+Chips: agent1 +188 (+0.094 bb/deal), agent2 -188
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.13s of 8s (wall 7.47s), calls 2453, errors 0
+  agent2: thinking 2.37s of 8s (wall 4.72s), calls 2520, errors 0
+Speed: 1000 hands in 12.54s (80 hands/s)
+RESULT: HALF_DONE
+saved match 1379 half 2; waiting for the other half
+RESULT: HALF_DONE

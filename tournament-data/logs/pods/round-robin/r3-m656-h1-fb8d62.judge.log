@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:56409 ...
+waiting for agent2 at http://127.0.0.1:41873 ...
+agent1 = Donut Embezzler / Holey Donut (http://127.0.0.1:56409)  (seat 0)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:41873)  (seat 1)
+
+Half 1: 1000 deals, seed ab3bd72975884a1455f1499338899e83
+Chips: agent1 +3382 (+1.691 bb/deal), agent2 -3382
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.48s of 8s (wall 6.79s), calls 3305, errors 0
+  agent2: thinking 3.34s of 8s (wall 6.96s), calls 3783, errors 0
+Speed: 1000 hands in 14.24s (70 hands/s)
+RESULT: HALF_DONE
+saved match 656 half 1; waiting for the other half
+RESULT: HALF_DONE

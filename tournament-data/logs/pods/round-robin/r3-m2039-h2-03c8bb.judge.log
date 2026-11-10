@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:48060 ...
+waiting for agent2 at http://127.0.0.1:34650 ...
+agent1 = Starfish / Starfish (http://127.0.0.1:48060)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:34650)  (seat 0)
+
+Half 2: 1000 deals, seed a72214574885b1b0cbaeca53cfcd6ea8
+Chips: agent1 +8295 (+4.147 bb/deal), agent2 -8295
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.28s of 8s (wall 7.47s), calls 3293, errors 0
+  agent2: thinking 8.00s of 8s (wall 11.48s), calls 3560, errors 0  TIME BANK EMPTY (302 calls skipped)
+Speed: 1000 hands in 19.50s (51 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Starfish / Starfish (http://127.0.0.1:57543)
+agent2 = bongo / reallybadagent (http://127.0.0.1:36393)
+
+Duplicate match: 1000 deals (2000 hands), seed a72214574885b1b0cbaeca53cfcd6ea8
+agent1: +9.617 bb/deal  (std 16.79, stderr 0.531)
+Confidence interval (z=1.96): [+8.576, +10.657] bb/deal
+Reason: interval [+8.576, +10.657] is entirely above 0
+half1: agent1 +10938 chips, agent2 -10938 chips
+half2: agent1 +8295 chips, agent2 -8295 chips
+Faults:
+  agent1 half1: thinking 4.14s of 8s (wall 7.12s), calls 3073, errors 0
+  agent1 half2: thinking 4.28s of 8s (wall 7.47s), calls 3293, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 11.21s), calls 3264, errors 0  TIME BANK EMPTY (428 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 11.48s), calls 3560, errors 0  TIME BANK EMPTY (302 calls skipped)
+Speed: 2000 hands in 38.39s (52 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Starfish / Starfish (http://127.0.0.1:57543))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

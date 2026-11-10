@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38111 ...
+waiting for agent2 at http://127.0.0.1:45743 ...
+agent1 = byte_me / Blueprint (http://127.0.0.1:38111)  (seat 1)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:45743)  (seat 0)
+
+Half 2: 1000 deals, seed f77a839afeae3c37ddd8d3340d9cda74
+Chips: agent1 +1876 (+0.938 bb/deal), agent2 -1876
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.10s of 8s (wall 2.36s), calls 2801, errors 0
+  agent2: thinking 3.08s of 8s (wall 5.54s), calls 2465, errors 0
+Speed: 1000 hands in 8.27s (121 hands/s)
+RESULT: HALF_DONE
+saved match 111 half 2; waiting for the other half
+RESULT: HALF_DONE

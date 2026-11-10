@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:53631 ...
+waiting for agent2 at http://127.0.0.1:53232 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:53631)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:53232)  (seat 0)
+
+Half 2: 1000 deals, seed 1337e0c0ba4c108b2cc1cfa6241b25ee
+Chips: agent1 -177 (-0.088 bb/deal), agent2 +177
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.97s of 8s (wall 7.51s), calls 2732, errors 0
+  agent2: thinking 2.44s of 8s (wall 4.88s), calls 2588, errors 0
+Speed: 1000 hands in 12.75s (78 hands/s)
+RESULT: HALF_DONE
+saved match 1617 half 2; waiting for the other half
+RESULT: HALF_DONE

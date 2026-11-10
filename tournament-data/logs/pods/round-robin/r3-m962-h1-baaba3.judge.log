@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:25921 ...
+waiting for agent2 at http://127.0.0.1:56005 ...
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:25921)  (seat 0)
+agent2 = jram / joker (http://127.0.0.1:56005)  (seat 1)
+
+Half 1: 1000 deals, seed 1f23456792cb2883ce3db24f99587dfb
+Chips: agent1 +1358 (+0.679 bb/deal), agent2 -1358
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.01s of 8s (wall 1.54s), calls 3117, errors 0
+  agent2: thinking 2.73s of 8s (wall 5.38s), calls 2906, errors 0
+Speed: 1000 hands in 7.32s (137 hands/s)
+RESULT: HALF_DONE
+
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:25921)
+agent2 = jram / joker (http://127.0.0.1:56005)
+
+Duplicate match: 1000 deals (2000 hands), seed 1f23456792cb2883ce3db24f99587dfb
+agent1: +0.952 bb/deal  (std 9.74, stderr 0.308)
+Confidence interval (z=1.96): [+0.348, +1.555] bb/deal
+Reason: interval [+0.348, +1.555] is entirely above 0
+half1: agent1 +1358 chips, agent2 -1358 chips
+half2: agent1 +545 chips, agent2 -545 chips
+Faults:
+  agent1 half1: thinking 0.01s of 8s (wall 1.54s), calls 3117, errors 0
+  agent1 half2: thinking 0.01s of 8s (wall 1.60s), calls 3192, errors 0
+  agent2 half1: thinking 2.73s of 8s (wall 5.38s), calls 2906, errors 0
+  agent2 half2: thinking 2.64s of 8s (wall 5.39s), calls 3007, errors 0
+Speed: 2000 hands in 14.75s (136 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (5-Points / Tulip v3 (http://127.0.0.1:25921))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

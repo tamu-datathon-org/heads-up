@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:20798 ...
+waiting for agent2 at http://127.0.0.1:51267 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:20798)  (seat 0)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:51267)  (seat 1)
+
+Half 1: 1000 deals, seed 0ed894633fca635da91c2220e6213584
+Chips: agent1 +1020 (+0.510 bb/deal), agent2 -1020
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.97s of 8s (wall 4.66s), calls 2878, errors 0
+  agent2: thinking 3.32s of 8s (wall 5.93s), calls 2970, errors 0
+Speed: 1000 hands in 11.00s (91 hands/s)
+RESULT: HALF_DONE
+saved match 408 half 1; waiting for the other half
+RESULT: HALF_DONE

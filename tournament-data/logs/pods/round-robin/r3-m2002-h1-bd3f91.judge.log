@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:51980 ...
+waiting for agent2 at http://127.0.0.1:54627 ...
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:51980)  (seat 0)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:54627)  (seat 1)
+
+Half 1: 1000 deals, seed 85ff1748dbae35b28cebe23495426375
+Chips: agent1 +286 (+0.143 bb/deal), agent2 -286
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.70s of 8s (wall 2.85s), calls 2195, errors 0
+  agent2: thinking 1.15s of 8s (wall 3.26s), calls 2665, errors 0
+Speed: 1000 hands in 6.41s (156 hands/s)
+RESULT: HALF_DONE
+saved match 2002 half 1; waiting for the other half
+RESULT: HALF_DONE

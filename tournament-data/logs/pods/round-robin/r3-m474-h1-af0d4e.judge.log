@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:56096 ...
+waiting for agent2 at http://127.0.0.1:27282 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:56096)  (seat 0)
+agent2 = hack the hackers / hack ag (http://127.0.0.1:27282)  (seat 1)
+
+Half 1: 1000 deals, seed 0a0a132e278cc480911f6eaafb443b04
+Chips: agent1 -1424 (-0.712 bb/deal), agent2 +1424
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.66s of 8s (wall 8.38s), calls 3056, errors 0
+  agent2: thinking 1.53s of 8s (wall 4.34s), calls 2873, errors 0
+Speed: 1000 hands in 13.14s (76 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Xplore / XploreBot (http://127.0.0.1:56096)
+agent2 = hack the hackers / hack ag (http://127.0.0.1:27282)
+
+Duplicate match: 1000 deals (2000 hands), seed 0a0a132e278cc480911f6eaafb443b04
+agent1: -0.610 bb/deal  (std 13.76, stderr 0.435)
+Confidence interval (z=1.96): [-1.463, +0.243] bb/deal
+Reason: interval [-1.463, +0.243] includes 0
+half1: agent1 -1424 chips, agent2 +1424 chips
+half2: agent1 +204 chips, agent2 -204 chips
+Faults:
+  agent1 half1: thinking 5.66s of 8s (wall 8.38s), calls 3056, errors 0
+  agent1 half2: thinking 5.57s of 8s (wall 8.20s), calls 2990, errors 0
+  agent2 half1: thinking 1.53s of 8s (wall 4.34s), calls 2873, errors 0
+  agent2 half2: thinking 1.41s of 8s (wall 4.19s), calls 2863, errors 0
+Speed: 2000 hands in 25.93s (77 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

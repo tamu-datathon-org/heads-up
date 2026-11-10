@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:47687 ...
+waiting for agent2 at http://127.0.0.1:27868 ...
+agent1 = SSD / ShortStackSage (http://127.0.0.1:47687)  (seat 0)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:27868)  (seat 1)
+
+Half 1: 1000 deals, seed 5107fba21fa9d8ccc3d260c5e212c297
+Chips: agent1 +1 (+0.001 bb/deal), agent2 -1
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.74s of 8s (wall 6.57s), calls 2968, errors 0
+  agent2: thinking 1.10s of 8s (wall 3.93s), calls 3203, errors 0
+Speed: 1000 hands in 10.96s (91 hands/s)
+RESULT: HALF_DONE
+saved match 91 half 1; waiting for the other half
+RESULT: HALF_DONE

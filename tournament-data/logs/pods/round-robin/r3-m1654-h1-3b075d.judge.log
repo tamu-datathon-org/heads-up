@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:59885 ...
+waiting for agent2 at http://127.0.0.1:26960 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:59885)  (seat 0)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:26960)  (seat 1)
+
+Half 1: 1000 deals, seed 1f9de2e326176a82d9ba247b30a9b658
+Chips: agent1 +1884 (+0.942 bb/deal), agent2 -1884
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.77s of 8s (wall 3.05s), calls 2646, errors 0
+  agent2: thinking 1.47s of 8s (wall 3.84s), calls 2552, errors 0
+Speed: 1000 hands in 7.26s (138 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:59885)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:26960)
+
+Duplicate match: 1000 deals (2000 hands), seed 1f9de2e326176a82d9ba247b30a9b658
+agent1: +0.258 bb/deal  (std 11.83, stderr 0.374)
+Confidence interval (z=1.96): [-0.476, +0.991] bb/deal
+Reason: interval [-0.476, +0.991] includes 0
+half1: agent1 +1884 chips, agent2 -1884 chips
+half2: agent1 -1369 chips, agent2 +1369 chips
+Faults:
+  agent1 half1: thinking 0.77s of 8s (wall 3.05s), calls 2646, errors 0
+  agent1 half2: thinking 0.68s of 8s (wall 3.03s), calls 2790, errors 0
+  agent2 half1: thinking 1.47s of 8s (wall 3.84s), calls 2552, errors 0
+  agent2 half2: thinking 1.37s of 8s (wall 3.73s), calls 2585, errors 0
+Speed: 2000 hands in 14.37s (139 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

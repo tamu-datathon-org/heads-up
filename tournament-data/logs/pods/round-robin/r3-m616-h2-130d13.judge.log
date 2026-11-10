@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:54422 ...
+waiting for agent2 at http://127.0.0.1:21123 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:54422)  (seat 1)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:21123)  (seat 0)
+
+Half 2: 1000 deals, seed 895c34635712e89bb9bf89609acb90a8
+Chips: agent1 +1147 (+0.574 bb/deal), agent2 -1147
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.73s of 8s (wall 5.51s), calls 2931, errors 0
+  agent2: thinking 7.67s of 8s (wall 10.72s), calls 3050, errors 0
+Speed: 1000 hands in 16.68s (60 hands/s)
+RESULT: HALF_DONE
+saved match 616 half 2; waiting for the other half
+RESULT: HALF_DONE

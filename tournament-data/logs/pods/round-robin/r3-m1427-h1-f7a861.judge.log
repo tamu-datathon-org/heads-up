@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:30249 ...
+waiting for agent2 at http://127.0.0.1:36654 ...
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:30249)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:36654)  (seat 1)
+
+Half 1: 1000 deals, seed e603293c600c959c3f1173a8813c72cb
+Chips: agent1 -2843 (-1.421 bb/deal), agent2 +2843
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.46s of 8s (wall 7.63s), calls 3529, errors 0
+  agent2: thinking 4.51s of 8s (wall 7.60s), calls 3553, errors 0
+Speed: 1000 hands in 15.77s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:30249)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:36654)
+
+Duplicate match: 1000 deals (2000 hands), seed e603293c600c959c3f1173a8813c72cb
+agent1: -2.680 bb/deal  (std 11.58, stderr 0.366)
+Confidence interval (z=1.96): [-3.398, -1.963] bb/deal
+Reason: interval [-3.398, -1.963] is entirely below 0
+half1: agent1 -2843 chips, agent2 +2843 chips
+half2: agent1 -2518 chips, agent2 +2518 chips
+Faults:
+  agent1 half1: thinking 4.46s of 8s (wall 7.63s), calls 3529, errors 0
+  agent1 half2: thinking 4.38s of 8s (wall 7.43s), calls 3440, errors 0
+  agent2 half1: thinking 4.51s of 8s (wall 7.60s), calls 3553, errors 0
+  agent2 half2: thinking 4.47s of 8s (wall 7.50s), calls 3490, errors 0
+Speed: 2000 hands in 31.19s (64 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (AFK / AFK-Adaptive (http://127.0.0.1:36654))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:37759 ...
+waiting for agent2 at http://127.0.0.1:58682 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:37759)  (seat 0)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:58682)  (seat 1)
+
+Half 1: 1000 deals, seed 66ebe61a3a93ba9e6ca1e4b8e3fc0ff8
+Chips: agent1 -3364 (-1.682 bb/deal), agent2 +3364
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.56s of 8s (wall 6.62s), calls 3448, errors 0
+  agent2: thinking 4.60s of 8s (wall 7.64s), calls 3042, errors 0
+Speed: 1000 hands in 14.75s (68 hands/s)
+RESULT: HALF_DONE
+saved match 1581 half 1; waiting for the other half
+RESULT: HALF_DONE

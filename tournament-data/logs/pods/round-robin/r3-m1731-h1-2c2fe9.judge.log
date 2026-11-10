@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:56659 ...
+waiting for agent2 at http://127.0.0.1:53269 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:56659)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:53269)  (seat 1)
+
+Half 1: 1000 deals, seed 4a26e579d67fe5e71a3add3b3b896e6e
+Chips: agent1 +393 (+0.197 bb/deal), agent2 -393
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.92s of 8s (wall 6.78s), calls 3177, errors 0
+  agent2: thinking 1.97s of 8s (wall 4.94s), calls 3333, errors 0
+Speed: 1000 hands in 12.18s (82 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:56659)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:53269)
+
+Duplicate match: 1000 deals (2000 hands), seed 4a26e579d67fe5e71a3add3b3b896e6e
+agent1: +0.082 bb/deal  (std 6.99, stderr 0.221)
+Confidence interval (z=1.96): [-0.352, +0.515] bb/deal
+Reason: interval [-0.352, +0.515] includes 0
+half1: agent1 +393 chips, agent2 -393 chips
+half2: agent1 -230 chips, agent2 +230 chips
+Faults:
+  agent1 half1: thinking 3.92s of 8s (wall 6.78s), calls 3177, errors 0
+  agent1 half2: thinking 4.04s of 8s (wall 6.91s), calls 3135, errors 0
+  agent2 half1: thinking 1.97s of 8s (wall 4.94s), calls 3333, errors 0
+  agent2 half2: thinking 1.93s of 8s (wall 4.89s), calls 3358, errors 0
+Speed: 2000 hands in 24.46s (82 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

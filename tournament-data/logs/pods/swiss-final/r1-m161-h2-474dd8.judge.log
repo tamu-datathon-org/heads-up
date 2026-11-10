@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:34317 ...
+waiting for agent2 at http://127.0.0.1:54881 ...
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:34317)  (seat 1)
+agent2 = hanuman / jai_poker (http://127.0.0.1:54881)  (seat 0)
+
+Half 2: 1000 deals, seed fa88acbb15a41ac6b492ae13b88263c0
+Chips: agent1 +1404 (+0.702 bb/deal), agent2 -1404
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.79s of 8s (wall 4.68s), calls 2885, errors 0
+  agent2: thinking 1.84s of 8s (wall 4.95s), calls 3208, errors 0
+Speed: 1000 hands in 10.05s (100 hands/s)
+RESULT: HALF_DONE
+
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:58057)
+agent2 = hanuman / jai_poker (http://127.0.0.1:53855)
+
+Duplicate match: 1000 deals (2000 hands), seed fa88acbb15a41ac6b492ae13b88263c0
+agent1: -0.257 bb/deal  (std 13.42, stderr 0.424)
+Confidence interval (z=1.96): [-1.088, +0.575] bb/deal
+Reason: interval [-1.088, +0.575] includes 0
+half1: agent1 -1917 chips, agent2 +1917 chips
+half2: agent1 +1404 chips, agent2 -1404 chips
+Faults:
+  agent1 half1: thinking 1.59s of 8s (wall 4.44s), calls 2847, errors 0
+  agent1 half2: thinking 1.79s of 8s (wall 4.68s), calls 2885, errors 0
+  agent2 half1: thinking 1.97s of 8s (wall 4.95s), calls 3051, errors 0
+  agent2 half2: thinking 1.84s of 8s (wall 4.95s), calls 3208, errors 0
+Speed: 2000 hands in 19.84s (101 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

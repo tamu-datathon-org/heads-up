@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46498 ...
+waiting for agent2 at http://127.0.0.1:35909 ...
+agent1 = Team Mustangs / Sixplus (http://127.0.0.1:46498)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:35909)  (seat 1)
+
+Half 1: 1000 deals, seed ce7a5b0e2454d7124c3e353d960c188a
+Chips: agent1 +816 (+0.408 bb/deal), agent2 -816
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.78s of 8s (wall 7.02s), calls 3233, errors 0
+  agent2: thinking 1.84s of 8s (wall 5.04s), calls 3603, errors 0
+Speed: 1000 hands in 12.57s (80 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team Mustangs / Sixplus (http://127.0.0.1:46498)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:35909)
+
+Duplicate match: 1000 deals (2000 hands), seed ce7a5b0e2454d7124c3e353d960c188a
+agent1: +0.112 bb/deal  (std 10.46, stderr 0.331)
+Confidence interval (z=1.96): [-0.536, +0.760] bb/deal
+Reason: interval [-0.536, +0.760] includes 0
+half1: agent1 +816 chips, agent2 -816 chips
+half2: agent1 -592 chips, agent2 +592 chips
+Faults:
+  agent1 half1: thinking 3.78s of 8s (wall 7.02s), calls 3233, errors 0
+  agent1 half2: thinking 3.69s of 8s (wall 7.05s), calls 3359, errors 0
+  agent2 half1: thinking 1.84s of 8s (wall 5.04s), calls 3603, errors 0
+  agent2 half2: thinking 1.73s of 8s (wall 4.98s), calls 3671, errors 0
+Speed: 2000 hands in 25.09s (80 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

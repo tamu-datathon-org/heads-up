@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:39117 ...
+waiting for agent2 at http://127.0.0.1:51357 ...
+agent1 = gcc / Po (http://127.0.0.1:39117)  (seat 0)
+agent2 = Minsky / SDBot (http://127.0.0.1:51357)  (seat 1)
+
+Half 1: 1000 deals, seed e841f8bca11e407b80a1e74ac2689837
+Chips: agent1 +547 (+0.274 bb/deal), agent2 -547
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.46s of 8s (wall 3.56s), calls 2321, errors 0
+  agent2: thinking 3.53s of 8s (wall 5.86s), calls 2327, errors 0
+Speed: 1000 hands in 9.78s (102 hands/s)
+RESULT: HALF_DONE
+
+agent1 = gcc / Po (http://127.0.0.1:39117)
+agent2 = Minsky / SDBot (http://127.0.0.1:51357)
+
+Duplicate match: 1000 deals (2000 hands), seed e841f8bca11e407b80a1e74ac2689837
+agent1: +0.448 bb/deal  (std 13.54, stderr 0.428)
+Confidence interval (z=1.96): [-0.392, +1.288] bb/deal
+Reason: interval [-0.392, +1.288] includes 0
+half1: agent1 +547 chips, agent2 -547 chips
+half2: agent1 +349 chips, agent2 -349 chips
+Faults:
+  agent1 half1: thinking 1.46s of 8s (wall 3.56s), calls 2321, errors 0
+  agent1 half2: thinking 1.58s of 8s (wall 3.71s), calls 2302, errors 0
+  agent2 half1: thinking 3.53s of 8s (wall 5.86s), calls 2327, errors 0
+  agent2 half2: thinking 3.19s of 8s (wall 5.46s), calls 2290, errors 0
+Speed: 2000 hands in 19.28s (104 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

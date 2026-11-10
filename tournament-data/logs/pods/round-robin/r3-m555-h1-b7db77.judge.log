@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:55587 ...
+waiting for agent2 at http://127.0.0.1:40707 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:55587)  (seat 0)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:40707)  (seat 1)
+
+Half 1: 1000 deals, seed 2a3a47249d7293161fa1ed1579599dd8
+Chips: agent1 +507 (+0.254 bb/deal), agent2 -507
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.80s of 8s (wall 4.30s), calls 2538, errors 0
+  agent2: thinking 4.85s of 8s (wall 7.53s), calls 2860, errors 0
+Speed: 1000 hands in 12.21s (82 hands/s)
+RESULT: HALF_DONE
+saved match 555 half 1; waiting for the other half
+RESULT: HALF_DONE

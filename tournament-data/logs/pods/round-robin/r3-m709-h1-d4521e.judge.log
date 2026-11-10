@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:59903 ...
+waiting for agent2 at http://127.0.0.1:55792 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:59903)  (seat 0)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:55792)  (seat 1)
+
+Half 1: 1000 deals, seed 6eb6a8138bbf0580ee147a5f3e3ef1a0
+Chips: agent1 -1573 (-0.786 bb/deal), agent2 +1573
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.03s of 8s (wall 4.75s), calls 3109, errors 0
+  agent2: thinking 3.46s of 8s (wall 5.99s), calls 2528, errors 0
+Speed: 1000 hands in 11.16s (90 hands/s)
+RESULT: HALF_DONE
+saved match 709 half 1; waiting for the other half
+RESULT: HALF_DONE

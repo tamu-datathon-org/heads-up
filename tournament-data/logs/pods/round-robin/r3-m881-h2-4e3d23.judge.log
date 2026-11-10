@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:41361 ...
+waiting for agent2 at http://127.0.0.1:33617 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:41361)  (seat 1)
+agent2 = green-fn / fn-bot (http://127.0.0.1:33617)  (seat 0)
+
+Half 2: 1000 deals, seed 7cc102cad5dd7eb3f2c4b84926fd2621
+Chips: agent1 -413 (-0.206 bb/deal), agent2 +413
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.28s of 8s (wall 6.27s), calls 3290, errors 0
+  agent2: thinking 3.32s of 8s (wall 6.44s), calls 3417, errors 0
+Speed: 1000 hands in 13.19s (76 hands/s)
+RESULT: HALF_DONE
+saved match 881 half 2; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:31305 ...
+waiting for agent2 at http://127.0.0.1:50358 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:31305)  (seat 0)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:50358)  (seat 1)
+
+Half 1: 1000 deals, seed 1fd113905d7964285431cb7709853d5b
+Chips: agent1 -122 (-0.061 bb/deal), agent2 +122
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 7.46s of 8s (wall 10.67s), calls 3206, errors 0
+  agent2: thinking 0.21s of 8s (wall 2.94s), calls 3040, errors 0
+Speed: 1000 hands in 14.07s (71 hands/s)
+RESULT: HALF_DONE
+saved match 604 half 1; waiting for the other half
+RESULT: HALF_DONE

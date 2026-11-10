@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:54797 ...
+waiting for agent2 at http://127.0.0.1:47465 ...
+agent1 = The Conductors / ShortDeckShark (http://127.0.0.1:54797)  (seat 1)
+agent2 = TwoStack / DoubleStack (http://127.0.0.1:47465)  (seat 0)
+
+Half 2: 1000 deals, seed a9a00448d1ac023c0e9ec03baa900d75
+Chips: agent1 +1079 (+0.539 bb/deal), agent2 -1079
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 6.68s of 8s (wall 9.26s), calls 2734, errors 0
+  agent2: thinking 2.46s of 8s (wall 5.00s), calls 2628, errors 0
+Speed: 1000 hands in 14.69s (68 hands/s)
+RESULT: HALF_DONE
+
+agent1 = The Conductors / ShortDeckShark (http://127.0.0.1:43703)
+agent2 = TwoStack / DoubleStack (http://127.0.0.1:21052)
+
+Duplicate match: 1000 deals (2000 hands), seed a9a00448d1ac023c0e9ec03baa900d75
+agent1: +0.702 bb/deal  (std 10.45, stderr 0.330)
+Confidence interval (z=1.96): [+0.054, +1.349] bb/deal
+Reason: interval [+0.054, +1.349] is entirely above 0
+half1: agent1 +324 chips, agent2 -324 chips
+half2: agent1 +1079 chips, agent2 -1079 chips
+Faults:
+  agent1 half1: thinking 6.67s of 8s (wall 9.29s), calls 2803, errors 0
+  agent1 half2: thinking 6.68s of 8s (wall 9.26s), calls 2734, errors 0
+  agent2 half1: thinking 2.68s of 8s (wall 5.31s), calls 2715, errors 0
+  agent2 half2: thinking 2.46s of 8s (wall 5.00s), calls 2628, errors 0
+Speed: 2000 hands in 29.71s (67 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (The Conductors / ShortDeckShark (http://127.0.0.1:43703))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:56949 ...
+waiting for agent2 at http://127.0.0.1:43618 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:56949)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:43618)  (seat 0)
+
+Half 2: 1000 deals, seed d476fccc6ad4b760866c75a4d3b5c0ec
+Chips: agent1 +1766 (+0.883 bb/deal), agent2 -1766
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.11s of 8s (wall 4.23s), calls 2275, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.00s), calls 2000, errors 0  TIME BANK EMPTY (894 calls skipped)
+Speed: 1000 hands in 14.59s (69 hands/s)
+RESULT: HALF_DONE
+
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:52390)
+agent2 = vsm / vsmBOT (http://127.0.0.1:23872)
+
+Duplicate match: 1000 deals (2000 hands), seed d476fccc6ad4b760866c75a4d3b5c0ec
+agent1: +2.139 bb/deal  (std 7.39, stderr 0.234)
+Confidence interval (z=1.96): [+1.681, +2.597] bb/deal
+Reason: interval [+1.681, +2.597] is entirely above 0
+half1: agent1 +2512 chips, agent2 -2512 chips
+half2: agent1 +1766 chips, agent2 -1766 chips
+Faults:
+  agent1 half1: thinking 2.03s of 8s (wall 4.22s), calls 2387, errors 0
+  agent1 half2: thinking 2.11s of 8s (wall 4.23s), calls 2275, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.10s), calls 2101, errors 0  TIME BANK EMPTY (884 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.00s), calls 2000, errors 0  TIME BANK EMPTY (894 calls skipped)
+Speed: 2000 hands in 29.31s (68 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (pokerMAKK / MAKK (http://127.0.0.1:52390))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38047 ...
+waiting for agent2 at http://127.0.0.1:44171 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:38047)  (seat 0)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:44171)  (seat 1)
+
+Half 1: 1000 deals, seed fba521b64a04e005132e13158eaeb3fc
+Chips: agent1 +1836 (+0.918 bb/deal), agent2 -1836
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.37s of 8s (wall 5.64s), calls 3306, errors 0
+  agent2: thinking 5.47s of 8s (wall 9.34s), calls 3866, errors 0
+Speed: 1000 hands in 15.59s (64 hands/s)
+RESULT: HALF_DONE
+saved match 1546 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:23350 ...
+waiting for agent2 at http://127.0.0.1:27211 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:23350)  (seat 0)
+agent2 = three fourths / 3/7 (http://127.0.0.1:27211)  (seat 1)
+
+Half 1: 1000 deals, seed 7c9a17ca29a27d343a97a9f8b79f1f9e
+Chips: agent1 +1505 (+0.752 bb/deal), agent2 -1505
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.18s of 8s (wall 2.93s), calls 3305, errors 0
+  agent2: thinking 2.16s of 8s (wall 5.55s), calls 3559, errors 0
+Speed: 1000 hands in 9.03s (111 hands/s)
+RESULT: HALF_DONE
+saved match 1183 half 1; waiting for the other half
+RESULT: HALF_DONE

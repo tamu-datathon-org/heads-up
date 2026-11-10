@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:59468 ...
+waiting for agent2 at http://127.0.0.1:34325 ...
+agent1 = bongo / reallybadagent (http://127.0.0.1:59468)  (seat 1)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:34325)  (seat 0)
+
+Half 2: 1000 deals, seed 6090e0fa90d334b52e8f20cbfe4340df
+Chips: agent1 -4516 (-2.258 bb/deal), agent2 +4516
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.22s), calls 3287, errors 0  TIME BANK EMPTY (297 calls skipped)
+  agent2: thinking 1.70s of 8s (wall 4.52s), calls 2933, errors 0
+Speed: 1000 hands in 16.26s (62 hands/s)
+RESULT: HALF_DONE
+
+agent1 = bongo / reallybadagent (http://127.0.0.1:54936)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:53799)
+
+Duplicate match: 1000 deals (2000 hands), seed 6090e0fa90d334b52e8f20cbfe4340df
+agent1: -5.090 bb/deal  (std 10.69, stderr 0.338)
+Confidence interval (z=1.96): [-5.753, -4.427] bb/deal
+Reason: interval [-5.753, -4.427] is entirely below 0
+half1: agent1 -5664 chips, agent2 +5664 chips
+half2: agent1 -4516 chips, agent2 +4516 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.99s), calls 3038, errors 0  TIME BANK EMPTY (368 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 11.22s), calls 3287, errors 0  TIME BANK EMPTY (297 calls skipped)
+  agent2 half1: thinking 1.60s of 8s (wall 4.21s), calls 2724, errors 0
+  agent2 half2: thinking 1.70s of 8s (wall 4.52s), calls 2933, errors 0
+Speed: 2000 hands in 31.97s (63 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (HeadsUpBot / hybridX-v8 (http://127.0.0.1:53799))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

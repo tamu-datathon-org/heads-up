@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49330 ...
+waiting for agent2 at http://127.0.0.1:49513 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:49330)  (seat 1)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:49513)  (seat 0)
+
+Half 2: 1000 deals, seed 197966db51c836622caf5d9abc41c652
+Chips: agent1 -1899 (-0.950 bb/deal), agent2 +1899
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.07s of 8s (wall 6.21s), calls 3346, errors 0
+  agent2: thinking 5.95s of 8s (wall 9.30s), calls 3430, errors 0
+Speed: 1000 hands in 16.02s (62 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:35526)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:34594)
+
+Duplicate match: 1000 deals (2000 hands), seed 197966db51c836622caf5d9abc41c652
+agent1: -2.039 bb/deal  (std 16.61, stderr 0.525)
+Confidence interval (z=1.96): [-3.069, -1.010] bb/deal
+Reason: interval [-3.069, -1.010] is entirely below 0
+half1: agent1 -2180 chips, agent2 +2180 chips
+half2: agent1 -1899 chips, agent2 +1899 chips
+Faults:
+  agent1 half1: thinking 2.83s of 8s (wall 5.90s), calls 3305, errors 0
+  agent1 half2: thinking 3.07s of 8s (wall 6.21s), calls 3346, errors 0
+  agent2 half1: thinking 5.71s of 8s (wall 9.07s), calls 3446, errors 0
+  agent2 half2: thinking 5.95s of 8s (wall 9.30s), calls 3430, errors 0
+Speed: 2000 hands in 31.48s (64 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (bruhx4 / RangeRider (http://127.0.0.1:34594))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

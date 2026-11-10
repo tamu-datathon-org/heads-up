@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:28223 ...
+waiting for agent2 at http://127.0.0.1:28017 ...
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:28223)  (seat 1)
+agent2 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:28017)  (seat 0)
+
+Half 2: 1000 deals, seed 7e49868a2a368f23773cb12babf4efd1
+Chips: agent1 +3258 (+1.629 bb/deal), agent2 -3258
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.29s of 8s (wall 7.68s), calls 3645, errors 0
+  agent2: thinking 4.30s of 8s (wall 7.82s), calls 3988, errors 0
+Speed: 1000 hands in 16.09s (62 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:57977)
+agent2 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:50006)
+
+Duplicate match: 1000 deals (2000 hands), seed 7e49868a2a368f23773cb12babf4efd1
+agent1: +3.247 bb/deal  (std 12.08, stderr 0.382)
+Confidence interval (z=1.96): [+2.498, +3.996] bb/deal
+Reason: interval [+2.498, +3.996] is entirely above 0
+half1: agent1 +3236 chips, agent2 -3236 chips
+half2: agent1 +3258 chips, agent2 -3258 chips
+Faults:
+  agent1 half1: thinking 4.18s of 8s (wall 7.48s), calls 3568, errors 0
+  agent1 half2: thinking 4.29s of 8s (wall 7.68s), calls 3645, errors 0
+  agent2 half1: thinking 4.37s of 8s (wall 7.77s), calls 3921, errors 0
+  agent2 half2: thinking 4.30s of 8s (wall 7.82s), calls 3988, errors 0
+Speed: 2000 hands in 31.89s (63 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:57977))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

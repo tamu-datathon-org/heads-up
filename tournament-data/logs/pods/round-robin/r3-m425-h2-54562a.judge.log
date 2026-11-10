@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:40190 ...
+waiting for agent2 at http://127.0.0.1:40114 ...
+agent1 = Team AURA / Aura-Farmer (http://127.0.0.1:40190)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:40114)  (seat 0)
+
+Half 2: 1000 deals, seed 6bbb7630ed408e711b7825f1ac542409
+Chips: agent1 +1780 (+0.890 bb/deal), agent2 -1780
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.00s of 8s (wall 4.14s), calls 2248, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.23s), calls 2229, errors 0  TIME BANK EMPTY (466 calls skipped)
+Speed: 1000 hands in 14.75s (68 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team AURA / Aura-Farmer (http://127.0.0.1:20578)
+agent2 = vsm / vsmBOT (http://127.0.0.1:59624)
+
+Duplicate match: 1000 deals (2000 hands), seed 6bbb7630ed408e711b7825f1ac542409
+agent1: +1.857 bb/deal  (std 8.45, stderr 0.267)
+Confidence interval (z=1.96): [+1.333, +2.381] bb/deal
+Reason: interval [+1.333, +2.381] is entirely above 0
+half1: agent1 +1934 chips, agent2 -1934 chips
+half2: agent1 +1780 chips, agent2 -1780 chips
+Faults:
+  agent1 half1: thinking 1.94s of 8s (wall 4.04s), calls 2206, errors 0
+  agent1 half2: thinking 2.00s of 8s (wall 4.14s), calls 2248, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.17s), calls 2169, errors 0  TIME BANK EMPTY (481 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.23s), calls 2229, errors 0  TIME BANK EMPTY (466 calls skipped)
+Speed: 2000 hands in 29.34s (68 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Team AURA / Aura-Farmer (http://127.0.0.1:20578))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

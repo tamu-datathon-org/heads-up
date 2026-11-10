@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:43125 ...
+waiting for agent2 at http://127.0.0.1:46793 ...
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:43125)  (seat 1)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:46793)  (seat 0)
+
+Half 2: 1000 deals, seed ef993fff9b1544b84a0021a2d5388192
+Chips: agent1 -1327 (-0.663 bb/deal), agent2 +1327
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.43s of 8s (wall 7.58s), calls 3397, errors 0
+  agent2: thinking 3.43s of 8s (wall 6.52s), calls 3091, errors 0
+Speed: 1000 hands in 14.60s (68 hands/s)
+RESULT: HALF_DONE
+saved match 701 half 2; waiting for the other half
+RESULT: HALF_DONE

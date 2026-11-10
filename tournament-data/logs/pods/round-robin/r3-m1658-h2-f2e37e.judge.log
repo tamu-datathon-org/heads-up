@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:24408 ...
+waiting for agent2 at http://127.0.0.1:52346 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:24408)  (seat 1)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:52346)  (seat 0)
+
+Half 2: 1000 deals, seed 7cc4e8e8671fd5bf046a2f9f5589d299
+Chips: agent1 +335 (+0.168 bb/deal), agent2 -335
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.84s of 8s (wall 5.13s), calls 2605, errors 0
+  agent2: thinking 1.55s of 8s (wall 3.97s), calls 2575, errors 0
+Speed: 1000 hands in 9.48s (105 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:28009)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:52150)
+
+Duplicate match: 1000 deals (2000 hands), seed 7cc4e8e8671fd5bf046a2f9f5589d299
+agent1: -0.015 bb/deal  (std 13.20, stderr 0.417)
+Confidence interval (z=1.96): [-0.833, +0.804] bb/deal
+Reason: interval [-0.833, +0.804] includes 0
+half1: agent1 -364 chips, agent2 +364 chips
+half2: agent1 +335 chips, agent2 -335 chips
+Faults:
+  agent1 half1: thinking 2.48s of 8s (wall 4.52s), calls 2328, errors 0
+  agent1 half2: thinking 2.84s of 8s (wall 5.13s), calls 2605, errors 0
+  agent2 half1: thinking 1.29s of 8s (wall 3.46s), calls 2370, errors 0
+  agent2 half2: thinking 1.55s of 8s (wall 3.97s), calls 2575, errors 0
+Speed: 2000 hands in 17.82s (112 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

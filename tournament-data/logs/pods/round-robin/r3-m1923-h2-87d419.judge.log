@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38460 ...
+waiting for agent2 at http://127.0.0.1:30270 ...
+agent1 = Team Ace / RangeHunter (http://127.0.0.1:38460)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:30270)  (seat 0)
+
+Half 2: 1000 deals, seed 298b85ef9b370a63298e528129fad4f5
+Chips: agent1 -1447 (-0.724 bb/deal), agent2 +1447
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.74s of 8s (wall 4.22s), calls 2673, errors 0
+  agent2: thinking 2.19s of 8s (wall 4.82s), calls 2871, errors 0
+Speed: 1000 hands in 9.39s (106 hands/s)
+RESULT: HALF_DONE
+saved match 1923 half 2; waiting for the other half
+RESULT: HALF_DONE

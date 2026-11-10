@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:40846 ...
+waiting for agent2 at http://127.0.0.1:51156 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:40846)  (seat 0)
+agent2 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:51156)  (seat 1)
+
+Half 1: 1000 deals, seed 6b9011359d6624f8c0e69909906964e7
+Chips: agent1 -224 (-0.112 bb/deal), agent2 +224
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 9.93s), calls 1933, errors 0  TIME BANK EMPTY (923 calls skipped)
+  agent2: thinking 4.62s of 8s (wall 6.98s), calls 2531, errors 0
+Speed: 1000 hands in 17.33s (58 hands/s)
+RESULT: HALF_DONE
+saved match 430 half 1; waiting for the other half
+RESULT: HALF_DONE

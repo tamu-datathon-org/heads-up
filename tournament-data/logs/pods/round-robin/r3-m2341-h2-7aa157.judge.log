@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:27066 ...
+waiting for agent2 at http://127.0.0.1:32395 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:27066)  (seat 1)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:32395)  (seat 0)
+
+Half 2: 1000 deals, seed 983d883d4e84d53cee201e431f74d884
+Chips: agent1 +606 (+0.303 bb/deal), agent2 -606
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.13s of 8s (wall 4.91s), calls 3133, errors 0
+  agent2: thinking 0.99s of 8s (wall 3.95s), calls 3386, errors 0
+Speed: 1000 hands in 9.27s (108 hands/s)
+RESULT: HALF_DONE
+
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:50813)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:50020)
+
+Duplicate match: 1000 deals (2000 hands), seed 983d883d4e84d53cee201e431f74d884
+agent1: +0.894 bb/deal  (std 9.86, stderr 0.312)
+Confidence interval (z=1.96): [+0.283, +1.505] bb/deal
+Reason: interval [+0.283, +1.505] is entirely above 0
+half1: agent1 +1182 chips, agent2 -1182 chips
+half2: agent1 +606 chips, agent2 -606 chips
+Faults:
+  agent1 half1: thinking 2.44s of 8s (wall 5.28s), calls 3114, errors 0
+  agent1 half2: thinking 2.13s of 8s (wall 4.91s), calls 3133, errors 0
+  agent2 half1: thinking 1.10s of 8s (wall 4.10s), calls 3365, errors 0
+  agent2 half2: thinking 0.99s of 8s (wall 3.95s), calls 3386, errors 0
+Speed: 2000 hands in 19.14s (104 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (pokerMAKK / MAKK (http://127.0.0.1:50813))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

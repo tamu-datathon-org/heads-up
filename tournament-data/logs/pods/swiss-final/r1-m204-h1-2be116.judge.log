@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:42405 ...
+waiting for agent2 at http://127.0.0.1:23489 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:42405)  (seat 0)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:23489)  (seat 1)
+
+Half 1: 1000 deals, seed 364ead8cdda4c929ee758db441a5bc8c
+Chips: agent1 -1628 (-0.814 bb/deal), agent2 +1628
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.00s of 8s (wall 4.82s), calls 3037, errors 0
+  agent2: thinking 0.01s of 8s (wall 1.62s), calls 3045, errors 0
+Speed: 1000 hands in 6.88s (145 hands/s)
+RESULT: HALF_DONE
+saved match 204 half 1; waiting for the other half
+RESULT: HALF_DONE

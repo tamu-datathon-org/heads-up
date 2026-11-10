@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38695 ...
+waiting for agent2 at http://127.0.0.1:38158 ...
+agent1 = team_max / DeepRL_pop3 (http://127.0.0.1:38695)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:38158)  (seat 1)
+
+Half 1: 1000 deals, seed 2b044a0b8eb84652382485135a341cfb
+Chips: agent1 +250 (+0.125 bb/deal), agent2 -250
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.83s of 8s (wall 5.02s), calls 3263, errors 0
+  agent2: thinking 1.81s of 8s (wall 4.98s), calls 3615, errors 0
+Speed: 1000 hands in 10.48s (95 hands/s)
+RESULT: HALF_DONE
+saved match 1712 half 1; waiting for the other half
+RESULT: HALF_DONE

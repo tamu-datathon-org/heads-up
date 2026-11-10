@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:35473 ...
+waiting for agent2 at http://127.0.0.1:49094 ...
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:35473)  (seat 0)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:49094)  (seat 1)
+
+Half 1: 1000 deals, seed 6fca934e3220825d312ee1bf2df0a92a
+Chips: agent1 +2125 (+1.062 bb/deal), agent2 -2125
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.63s of 8s (wall 5.21s), calls 2602, errors 0
+  agent2: thinking 2.26s of 8s (wall 4.49s), calls 2805, errors 0
+Speed: 1000 hands in 10.03s (100 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:35473)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:49094)
+
+Duplicate match: 1000 deals (2000 hands), seed 6fca934e3220825d312ee1bf2df0a92a
+agent1: +2.316 bb/deal  (std 16.26, stderr 0.514)
+Confidence interval (z=1.96): [+1.307, +3.324] bb/deal
+Reason: interval [+1.307, +3.324] is entirely above 0
+half1: agent1 +2125 chips, agent2 -2125 chips
+half2: agent1 +2506 chips, agent2 -2506 chips
+Faults:
+  agent1 half1: thinking 2.63s of 8s (wall 5.21s), calls 2602, errors 0
+  agent1 half2: thinking 2.68s of 8s (wall 5.06s), calls 2398, errors 0
+  agent2 half1: thinking 2.26s of 8s (wall 4.49s), calls 2805, errors 0
+  agent2 half2: thinking 1.88s of 8s (wall 3.89s), calls 2535, errors 0
+Speed: 2000 hands in 19.29s (104 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:35473))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

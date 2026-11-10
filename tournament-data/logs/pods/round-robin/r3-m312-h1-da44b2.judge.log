@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:20689 ...
+waiting for agent2 at http://127.0.0.1:35970 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:20689)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:35970)  (seat 1)
+
+Half 1: 1000 deals, seed 0d0add2261b7100465f639aba18b0e73
+Chips: agent1 -4317 (-2.159 bb/deal), agent2 +4317
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.31s of 8s (wall 8.01s), calls 4163, errors 0
+  agent2: thinking 1.37s of 8s (wall 4.91s), calls 3858, errors 0
+Speed: 1000 hands in 13.53s (74 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Goop / PokerStink (http://127.0.0.1:20689)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:35970)
+
+Duplicate match: 1000 deals (2000 hands), seed 0d0add2261b7100465f639aba18b0e73
+agent1: -4.499 bb/deal  (std 10.25, stderr 0.324)
+Confidence interval (z=1.96): [-5.134, -3.864] bb/deal
+Reason: interval [-5.134, -3.864] is entirely below 0
+half1: agent1 -4317 chips, agent2 +4317 chips
+half2: agent1 -4681 chips, agent2 +4681 chips
+Faults:
+  agent1 half1: thinking 4.31s of 8s (wall 8.01s), calls 4163, errors 0
+  agent1 half2: thinking 4.25s of 8s (wall 7.92s), calls 4115, errors 0
+  agent2 half1: thinking 1.37s of 8s (wall 4.91s), calls 3858, errors 0
+  agent2 half2: thinking 1.31s of 8s (wall 4.87s), calls 3888, errors 0
+Speed: 2000 hands in 26.90s (74 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (YAK / YAK-Winner (http://127.0.0.1:35970))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

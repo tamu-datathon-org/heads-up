@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33875 ...
+waiting for agent2 at http://127.0.0.1:49569 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:33875)  (seat 1)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:49569)  (seat 0)
+
+Half 2: 1000 deals, seed f7f38d1333f91b7bbd35ac96154ae951
+Chips: agent1 -9677 (-4.838 bb/deal), agent2 +9677
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.28s of 8s (wall 8.40s), calls 4708, errors 0
+  agent2: thinking 5.11s of 8s (wall 8.81s), calls 3705, errors 0
+Speed: 1000 hands in 17.84s (56 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Goop / PokerStink (http://127.0.0.1:49281)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:59499)
+
+Duplicate match: 1000 deals (2000 hands), seed f7f38d1333f91b7bbd35ac96154ae951
+agent1: -9.130 bb/deal  (std 16.28, stderr 0.515)
+Confidence interval (z=1.96): [-10.139, -8.121] bb/deal
+Reason: interval [-10.139, -8.121] is entirely below 0
+half1: agent1 -8583 chips, agent2 +8583 chips
+half2: agent1 -9677 chips, agent2 +9677 chips
+Faults:
+  agent1 half1: thinking 4.34s of 8s (wall 8.53s), calls 4736, errors 0
+  agent1 half2: thinking 4.28s of 8s (wall 8.40s), calls 4708, errors 0
+  agent2 half1: thinking 5.10s of 8s (wall 8.83s), calls 3733, errors 0
+  agent2 half2: thinking 5.11s of 8s (wall 8.81s), calls 3705, errors 0
+Speed: 2000 hands in 35.83s (56 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Calypso / Coderot Verity (http://127.0.0.1:59499))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

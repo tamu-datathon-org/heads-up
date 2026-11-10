@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:30345 ...
+waiting for agent2 at http://127.0.0.1:44316 ...
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:30345)  (seat 1)
+agent2 = Team AURA / Aura-Farmer (http://127.0.0.1:44316)  (seat 0)
+
+Half 2: 1000 deals, seed 7e8a5d358fc00217b85cfc74933b632e
+Chips: agent1 +641 (+0.321 bb/deal), agent2 -641
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.38s of 8s (wall 5.58s), calls 3415, errors 0
+  agent2: thinking 3.10s of 8s (wall 6.32s), calls 3359, errors 0
+Speed: 1000 hands in 12.40s (81 hands/s)
+RESULT: HALF_DONE
+
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:39822)
+agent2 = Team AURA / Aura-Farmer (http://127.0.0.1:28594)
+
+Duplicate match: 1000 deals (2000 hands), seed 7e8a5d358fc00217b85cfc74933b632e
+agent1: -0.038 bb/deal  (std 11.20, stderr 0.354)
+Confidence interval (z=1.96): [-0.733, +0.656] bb/deal
+Reason: interval [-0.733, +0.656] includes 0
+half1: agent1 -718 chips, agent2 +718 chips
+half2: agent1 +641 chips, agent2 -641 chips
+Faults:
+  agent1 half1: thinking 2.38s of 8s (wall 5.60s), calls 3453, errors 0
+  agent1 half2: thinking 2.38s of 8s (wall 5.58s), calls 3415, errors 0
+  agent2 half1: thinking 3.11s of 8s (wall 6.33s), calls 3372, errors 0
+  agent2 half2: thinking 3.10s of 8s (wall 6.32s), calls 3359, errors 0
+Speed: 2000 hands in 24.87s (80 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

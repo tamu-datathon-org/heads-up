@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:42644 ...
+waiting for agent2 at http://127.0.0.1:43862 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:42644)  (seat 1)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:43862)  (seat 0)
+
+Half 2: 1000 deals, seed ba0f679926c7d72e16b7feca3541119e
+Chips: agent1 +1559 (+0.779 bb/deal), agent2 -1559
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.22s of 8s (wall 2.49s), calls 2601, errors 0
+  agent2: thinking 4.94s of 8s (wall 7.52s), calls 2715, errors 0
+Speed: 1000 hands in 10.38s (96 hands/s)
+RESULT: HALF_DONE
+
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:53060)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:20140)
+
+Duplicate match: 1000 deals (2000 hands), seed ba0f679926c7d72e16b7feca3541119e
+agent1: +1.454 bb/deal  (std 12.91, stderr 0.408)
+Confidence interval (z=1.96): [+0.653, +2.254] bb/deal
+Reason: interval [+0.653, +2.254] is entirely above 0
+half1: agent1 +1348 chips, agent2 -1348 chips
+half2: agent1 +1559 chips, agent2 -1559 chips
+Faults:
+  agent1 half1: thinking 0.18s of 8s (wall 2.35s), calls 2524, errors 0
+  agent1 half2: thinking 0.22s of 8s (wall 2.49s), calls 2601, errors 0
+  agent2 half1: thinking 4.86s of 8s (wall 7.39s), calls 2686, errors 0
+  agent2 half2: thinking 4.94s of 8s (wall 7.52s), calls 2715, errors 0
+Speed: 2000 hands in 20.47s (98 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:53060))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

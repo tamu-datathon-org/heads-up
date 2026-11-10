@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:22892 ...
+waiting for agent2 at http://127.0.0.1:30098 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:22892)  (seat 0)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:30098)  (seat 1)
+
+Half 1: 1000 deals, seed 4a21e2064d01985a456b4db6028c5ace
+Chips: agent1 -560 (-0.280 bb/deal), agent2 +560
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.35s of 8s (wall 6.99s), calls 2952, errors 0
+  agent2: thinking 0.22s of 8s (wall 2.60s), calls 2747, errors 0
+Speed: 1000 hands in 10.01s (100 hands/s)
+RESULT: HALF_DONE
+saved match 1154 half 1; waiting for the other half
+RESULT: HALF_DONE

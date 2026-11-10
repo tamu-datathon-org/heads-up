@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47067 ...
+waiting for agent2 at http://127.0.0.1:47457 ...
+agent1 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:47067)  (seat 0)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:47457)  (seat 1)
+
+Half 1: 1000 deals, seed 55b6304268bd00f1efe6f2e3554ec6d1
+Chips: agent1 -27 (-0.013 bb/deal), agent2 +27
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.06s of 8s (wall 6.12s), calls 3175, errors 0
+  agent2: thinking 2.56s of 8s (wall 5.29s), calls 2890, errors 0
+Speed: 1000 hands in 11.86s (84 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:47067)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:47457)
+
+Duplicate match: 1000 deals (2000 hands), seed 55b6304268bd00f1efe6f2e3554ec6d1
+agent1: +0.675 bb/deal  (std 13.13, stderr 0.415)
+Confidence interval (z=1.96): [-0.138, +1.489] bb/deal
+Reason: interval [-0.138, +1.489] includes 0
+half1: agent1 -27 chips, agent2 +27 chips
+half2: agent1 +1378 chips, agent2 -1378 chips
+Faults:
+  agent1 half1: thinking 3.06s of 8s (wall 6.12s), calls 3175, errors 0
+  agent1 half2: thinking 2.83s of 8s (wall 5.88s), calls 3204, errors 0
+  agent2 half1: thinking 2.56s of 8s (wall 5.29s), calls 2890, errors 0
+  agent2 half2: thinking 2.43s of 8s (wall 5.22s), calls 2982, errors 0
+Speed: 2000 hands in 23.39s (86 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

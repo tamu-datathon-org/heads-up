@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:22400 ...
+waiting for agent2 at http://127.0.0.1:51456 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:22400)  (seat 0)
+agent2 = Minsky / SDBot (http://127.0.0.1:51456)  (seat 1)
+
+Half 1: 1000 deals, seed 9acaa44c271a641f1b5a8d20d679aad1
+Chips: agent1 -1153 (-0.577 bb/deal), agent2 +1153
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.05s of 8s (wall 4.37s), calls 2549, errors 0
+  agent2: thinking 2.82s of 8s (wall 5.21s), calls 2395, errors 0
+Speed: 1000 hands in 9.97s (100 hands/s)
+RESULT: HALF_DONE
+saved match 1383 half 1; waiting for the other half
+RESULT: HALF_DONE

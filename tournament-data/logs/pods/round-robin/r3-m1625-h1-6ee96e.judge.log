@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:52254 ...
+waiting for agent2 at http://127.0.0.1:54711 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:52254)  (seat 0)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:54711)  (seat 1)
+
+Half 1: 1000 deals, seed 6be9ca8f7bc0eca14c5ecaccd8e557c2
+Chips: agent1 -338 (-0.169 bb/deal), agent2 +338
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.82s of 8s (wall 4.54s), calls 3071, errors 0
+  agent2: thinking 1.85s of 8s (wall 4.71s), calls 2999, errors 0
+Speed: 1000 hands in 9.68s (103 hands/s)
+RESULT: HALF_DONE
+saved match 1625 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,95 @@
+[build] team:   team_max  (slug: team-max)
+[build] repo:   https://github.com/godharakesh/team_max
+[build] commit: 7833863a5c78f03ea64d7292f444a9f8e444223e
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-max:7833863a5c78f03ea64d7292f444a9f8e444223e
+[build] downloading repository history...
+[build] checking out 7833863a5c78f03ea64d7292f444a9f8e444223e...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#1 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.agent
+#2 transferring dockerfile: 3.12kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 189B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 11.51MB 0.1s done
+#5 DONE 0.1s
+
+#6 [stage-0 2/7] WORKDIR /app
+#6 CACHED
+
+#7 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#7 CACHED
+
+#8 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#8 CACHED
+
+#9 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#9 CACHED
+
+#10 [stage-0 5/7] COPY . /app
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:484c880fde857a49f96b646b2327aa41b266f631b0bb4cd49222e9eb2864897d done
+#12 exporting config sha256:64dcc18978f58765a53e6872f7fb3ff5696162c7edd949551dc7537aa30a21f4 done
+#12 exporting attestation manifest sha256:07486b3d14933e23088965e7e49ef83da48fe6200f81b2d60a0e4f9c1adc4c9d done
+#12 exporting manifest list sha256:d4f32ef0d5f436137bdd3b944a260ff1fbf9203d62d53d9ed8758cca1b84556a done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-max:7833863a5c78f03ea64d7292f444a9f8e444223e done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-max:7833863a5c78f03ea64d7292f444a9f8e444223e
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-max:7833863a5c78f03ea64d7292f444a9f8e444223e 0.2s done
+#12 DONE 0.2s
+[build] size added on top of the base: 40 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.3 s: team_max / DeepRL_pop3
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: CHECK_CALL in 2 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 1 ms
+  ok  /act flop, first to act: CHECK_CALL in 3 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 2 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 2 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-max]
+44136fa355b3: Waiting
+2dc99d2d0a39: Waiting
+68bced9e0afa: Layer already exists
+f82007704539: Waiting
+37fb86c2a767: Waiting
+67167d1e1025: Layer already exists
+0b79f4116d0b: Layer already exists
+0e35a4bbd339: Waiting
+b1b5682bc339: Waiting
+05e0eee5572e: Layer already exists
+37fb86c2a767: Layer already exists
+44136fa355b3: Already exists
+c10f966ea67e: Layer already exists
+dc0256ae6e41: Layer already exists
+4f4fb700ef54: Waiting
+2dc99d2d0a39: Layer already exists
+4f4fb700ef54: Layer already exists
+d90e12f9e1c8: Layer already exists
+fefa73adca8a: Layer already exists
+0e35a4bbd339: Layer already exists
+b1b5682bc339: Layer already exists
+d1dda08ffe2f: Layer already exists
+f82007704539: Pushed
+7833863a5c78f03ea64d7292f444a9f8e444223e: digest: sha256:d4f32ef0d5f436137bdd3b944a260ff1fbf9203d62d53d9ed8758cca1b84556a size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-max@sha256:d4f32ef0d5f436137bdd3b944a260ff1fbf9203d62d53d9ed8758cca1b84556a
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "team-max", "commit_sha": "7833863a5c78f03ea64d7292f444a9f8e444223e", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-max:7833863a5c78f03ea64d7292f444a9f8e444223e", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-max@sha256:d4f32ef0d5f436137bdd3b944a260ff1fbf9203d62d53d9ed8758cca1b84556a", "added_bytes": 42634844}

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:50015 ...
+waiting for agent2 at http://127.0.0.1:31921 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:50015)  (seat 0)
+agent2 = hanuman / jai_poker (http://127.0.0.1:31921)  (seat 1)
+
+Half 1: 1000 deals, seed 5f9fdbe74edc7f8f72e06ed1ca727699
+Chips: agent1 -156 (-0.078 bb/deal), agent2 +156
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.95s of 8s (wall 5.97s), calls 3372, errors 0
+  agent2: thinking 1.89s of 8s (wall 4.95s), calls 3152, errors 0
+Speed: 1000 hands in 11.38s (88 hands/s)
+RESULT: HALF_DONE
+saved match 912 half 1; waiting for the other half
+RESULT: HALF_DONE

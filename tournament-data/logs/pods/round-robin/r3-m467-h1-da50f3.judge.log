@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:29067 ...
+waiting for agent2 at http://127.0.0.1:29915 ...
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:29067)  (seat 0)
+agent2 = vsm / vsmBOT (http://127.0.0.1:29915)  (seat 1)
+
+Half 1: 1000 deals, seed 422feefbf261cc3031f30c035668f7bd
+Chips: agent1 +2457 (+1.228 bb/deal), agent2 -2457
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.66s of 8s (wall 4.76s), calls 2199, errors 0
+  agent2: thinking 8.00s of 8s (wall 9.99s), calls 1990, errors 0  TIME BANK EMPTY (750 calls skipped)
+Speed: 1000 hands in 15.15s (66 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:29067)
+agent2 = vsm / vsmBOT (http://127.0.0.1:29915)
+
+Duplicate match: 1000 deals (2000 hands), seed 422feefbf261cc3031f30c035668f7bd
+agent1: +2.480 bb/deal  (std 7.99, stderr 0.253)
+Confidence interval (z=1.96): [+1.985, +2.975] bb/deal
+Reason: interval [+1.985, +2.975] is entirely above 0
+half1: agent1 +2457 chips, agent2 -2457 chips
+half2: agent1 +2503 chips, agent2 -2503 chips
+Faults:
+  agent1 half1: thinking 2.66s of 8s (wall 4.76s), calls 2199, errors 0
+  agent1 half2: thinking 2.45s of 8s (wall 4.47s), calls 2134, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 9.99s), calls 1990, errors 0  TIME BANK EMPTY (750 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 9.91s), calls 1906, errors 0  TIME BANK EMPTY (784 calls skipped)
+Speed: 2000 hands in 29.90s (67 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Timecasters / Adaptive Equity BB Late (http://127.0.0.1:29067))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

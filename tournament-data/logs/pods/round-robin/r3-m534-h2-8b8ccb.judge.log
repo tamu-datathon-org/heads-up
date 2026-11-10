@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:50563 ...
+waiting for agent2 at http://127.0.0.1:26363 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:50563)  (seat 1)
+agent2 = Starfish / Starfish (http://127.0.0.1:26363)  (seat 0)
+
+Half 2: 1000 deals, seed 160c4b089a2a6e13325d12390787d571
+Chips: agent1 -2388 (-1.194 bb/deal), agent2 +2388
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.76s of 8s (wall 8.47s), calls 3001, errors 0
+  agent2: thinking 3.32s of 8s (wall 5.92s), calls 2795, errors 0
+Speed: 1000 hands in 14.81s (68 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Xplore / XploreBot (http://127.0.0.1:54559)
+agent2 = Starfish / Starfish (http://127.0.0.1:32006)
+
+Duplicate match: 1000 deals (2000 hands), seed 160c4b089a2a6e13325d12390787d571
+agent1: -1.608 bb/deal  (std 12.02, stderr 0.380)
+Confidence interval (z=1.96): [-2.353, -0.863] bb/deal
+Reason: interval [-2.353, -0.863] is entirely below 0
+half1: agent1 -828 chips, agent2 +828 chips
+half2: agent1 -2388 chips, agent2 +2388 chips
+Faults:
+  agent1 half1: thinking 5.76s of 8s (wall 8.45s), calls 2982, errors 0
+  agent1 half2: thinking 5.76s of 8s (wall 8.47s), calls 3001, errors 0
+  agent2 half1: thinking 3.38s of 8s (wall 6.00s), calls 2807, errors 0
+  agent2 half2: thinking 3.32s of 8s (wall 5.92s), calls 2795, errors 0
+Speed: 2000 hands in 29.72s (67 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Starfish / Starfish (http://127.0.0.1:32006))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

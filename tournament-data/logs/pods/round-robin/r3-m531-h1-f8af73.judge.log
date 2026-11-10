@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:58531 ...
+waiting for agent2 at http://127.0.0.1:34834 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:58531)  (seat 0)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:34834)  (seat 1)
+
+Half 1: 1000 deals, seed 92167fde1ba86f7f7cf7f6c3bb92cedf
+Chips: agent1 -779 (-0.390 bb/deal), agent2 +779
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.56s of 8s (wall 8.20s), calls 3032, errors 0
+  agent2: thinking 3.69s of 8s (wall 6.39s), calls 3043, errors 0
+Speed: 1000 hands in 15.06s (66 hands/s)
+RESULT: HALF_DONE
+saved match 531 half 1; waiting for the other half
+RESULT: HALF_DONE

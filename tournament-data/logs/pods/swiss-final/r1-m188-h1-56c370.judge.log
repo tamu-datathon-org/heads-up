@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:23550 ...
+waiting for agent2 at http://127.0.0.1:43700 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:23550)  (seat 0)
+agent2 = green-fn / fn-bot (http://127.0.0.1:43700)  (seat 1)
+
+Half 1: 1000 deals, seed 7bda50e7943ad1bd1c572e81310ef210
+Chips: agent1 -652 (-0.326 bb/deal), agent2 +652
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.88s of 8s (wall 3.59s), calls 3107, errors 0
+  agent2: thinking 2.58s of 8s (wall 5.32s), calls 3083, errors 0
+Speed: 1000 hands in 9.33s (107 hands/s)
+RESULT: HALF_DONE
+saved match 188 half 1; waiting for the other half
+RESULT: HALF_DONE

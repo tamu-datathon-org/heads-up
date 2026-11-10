@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:20850 ...
+waiting for agent2 at http://127.0.0.1:40162 ...
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:20850)  (seat 1)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:40162)  (seat 0)
+
+Half 2: 1000 deals, seed 57e7b5d5599ea6f10e5c41bbe5a90bfc
+Chips: agent1 +1028 (+0.514 bb/deal), agent2 -1028
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.10s of 8s (wall 7.46s), calls 2357, errors 0
+  agent2: thinking 1.41s of 8s (wall 3.74s), calls 2885, errors 0
+Speed: 1000 hands in 11.52s (87 hands/s)
+RESULT: HALF_DONE
+saved match 797 half 2; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:38353 ...
+waiting for agent2 at http://127.0.0.1:38746 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:38353)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:38746)  (seat 1)
+
+Half 1: 1000 deals, seed 60f8bada2ae278cc9ac57ba07ffc0354
+Chips: agent1 -1558 (-0.779 bb/deal), agent2 +1558
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.23s), calls 2225, errors 0  TIME BANK EMPTY (907 calls skipped)
+  agent2: thinking 1.58s of 8s (wall 4.16s), calls 2782, errors 0
+Speed: 1000 hands in 14.79s (68 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:38353)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:38746)
+
+Duplicate match: 1000 deals (2000 hands), seed 60f8bada2ae278cc9ac57ba07ffc0354
+agent1: -1.532 bb/deal  (std 7.03, stderr 0.222)
+Confidence interval (z=1.96): [-1.968, -1.096] bb/deal
+Reason: interval [-1.968, -1.096] is entirely below 0
+half1: agent1 -1558 chips, agent2 +1558 chips
+half2: agent1 -1506 chips, agent2 +1506 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.23s), calls 2225, errors 0  TIME BANK EMPTY (907 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.16s), calls 2163, errors 0  TIME BANK EMPTY (938 calls skipped)
+  agent2 half1: thinking 1.58s of 8s (wall 4.16s), calls 2782, errors 0
+  agent2 half2: thinking 1.47s of 8s (wall 3.98s), calls 2730, errors 0
+Speed: 2000 hands in 29.38s (68 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (YAK / YAK-Winner (http://127.0.0.1:38746))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

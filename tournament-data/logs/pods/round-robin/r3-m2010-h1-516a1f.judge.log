@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:49386 ...
+waiting for agent2 at http://127.0.0.1:50143 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:49386)  (seat 0)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:50143)  (seat 1)
+
+Half 1: 1000 deals, seed 8343cf53eab448eff829d273bd19e1f3
+Chips: agent1 -732 (-0.366 bb/deal), agent2 +732
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.14s of 8s (wall 2.93s), calls 2183, errors 0
+  agent2: thinking 1.79s of 8s (wall 3.42s), calls 1952, errors 0
+Speed: 1000 hands in 6.61s (151 hands/s)
+RESULT: HALF_DONE
+saved match 2010 half 1; waiting for the other half
+RESULT: HALF_DONE

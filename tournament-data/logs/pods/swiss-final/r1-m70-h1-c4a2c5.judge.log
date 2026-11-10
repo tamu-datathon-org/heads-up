@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:23177 ...
+waiting for agent2 at http://127.0.0.1:20010 ...
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:23177)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:20010)  (seat 1)
+
+Half 1: 1000 deals, seed 35aa69fa4c9d13c09de5299fc239a204
+Chips: agent1 +789 (+0.395 bb/deal), agent2 -789
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.44s of 8s (wall 7.95s), calls 2505, errors 0
+  agent2: thinking 0.81s of 8s (wall 3.15s), calls 2579, errors 0
+Speed: 1000 hands in 11.49s (87 hands/s)
+RESULT: HALF_DONE
+
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:23177)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:20010)
+
+Duplicate match: 1000 deals (2000 hands), seed 35aa69fa4c9d13c09de5299fc239a204
+agent1: +0.042 bb/deal  (std 9.63, stderr 0.304)
+Confidence interval (z=1.96): [-0.555, +0.639] bb/deal
+Reason: interval [-0.555, +0.639] includes 0
+half1: agent1 +789 chips, agent2 -789 chips
+half2: agent1 -705 chips, agent2 +705 chips
+Faults:
+  agent1 half1: thinking 5.44s of 8s (wall 7.95s), calls 2505, errors 0
+  agent1 half2: thinking 4.98s of 8s (wall 7.55s), calls 2572, errors 0
+  agent2 half1: thinking 0.81s of 8s (wall 3.15s), calls 2579, errors 0
+  agent2 half2: thinking 0.76s of 8s (wall 3.03s), calls 2551, errors 0
+Speed: 2000 hands in 22.47s (89 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

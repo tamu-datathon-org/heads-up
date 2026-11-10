@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:21393 ...
+waiting for agent2 at http://127.0.0.1:40589 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:21393)  (seat 1)
+agent2 = penberthy-pushers / ShortStackShark (http://127.0.0.1:40589)  (seat 0)
+
+Half 2: 1000 deals, seed ddfe4452c60f6d79ee75ee95d3cc79cc
+Chips: agent1 -1775 (-0.887 bb/deal), agent2 +1775
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.74s of 8s (wall 6.17s), calls 3652, errors 0
+  agent2: thinking 3.31s of 8s (wall 6.25s), calls 3196, errors 0
+Speed: 1000 hands in 12.85s (78 hands/s)
+RESULT: HALF_DONE
+
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:34040)
+agent2 = penberthy-pushers / ShortStackShark (http://127.0.0.1:37518)
+
+Duplicate match: 1000 deals (2000 hands), seed ddfe4452c60f6d79ee75ee95d3cc79cc
+agent1: -2.380 bb/deal  (std 11.20, stderr 0.354)
+Confidence interval (z=1.96): [-3.074, -1.685] bb/deal
+Reason: interval [-3.074, -1.685] is entirely below 0
+half1: agent1 -2984 chips, agent2 +2984 chips
+half2: agent1 -1775 chips, agent2 +1775 chips
+Faults:
+  agent1 half1: thinking 2.84s of 8s (wall 6.20s), calls 3557, errors 0
+  agent1 half2: thinking 2.74s of 8s (wall 6.17s), calls 3652, errors 0
+  agent2 half1: thinking 3.31s of 8s (wall 6.18s), calls 3097, errors 0
+  agent2 half2: thinking 3.31s of 8s (wall 6.25s), calls 3196, errors 0
+Speed: 2000 hands in 25.67s (78 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (penberthy-pushers / ShortStackShark (http://127.0.0.1:37518))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

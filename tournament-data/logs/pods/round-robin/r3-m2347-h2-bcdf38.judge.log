@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:55683 ...
+waiting for agent2 at http://127.0.0.1:47561 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:55683)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:47561)  (seat 0)
+
+Half 2: 1000 deals, seed 0e9e431d8945d85c6a450505a62aa3c1
+Chips: agent1 -882 (-0.441 bb/deal), agent2 +882
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.08s of 8s (wall 4.62s), calls 2871, errors 0
+  agent2: thinking 2.24s of 8s (wall 4.66s), calls 2615, errors 0
+Speed: 1000 hands in 9.66s (103 hands/s)
+RESULT: HALF_DONE
+saved match 2347 half 2; waiting for the other half
+RESULT: HALF_DONE

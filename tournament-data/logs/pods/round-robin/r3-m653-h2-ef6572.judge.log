@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31514 ...
+waiting for agent2 at http://127.0.0.1:34188 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:31514)  (seat 1)
+agent2 = Starfish / Starfish (http://127.0.0.1:34188)  (seat 0)
+
+Half 2: 1000 deals, seed d1f9e3074996f05e86c2462653de2894
+Chips: agent1 -2845 (-1.423 bb/deal), agent2 +2845
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 7.81s of 8s (wall 10.69s), calls 2873, errors 0
+  agent2: thinking 3.54s of 8s (wall 6.19s), calls 2758, errors 0
+Speed: 1000 hands in 17.35s (58 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:20568)
+agent2 = Starfish / Starfish (http://127.0.0.1:32324)
+
+Duplicate match: 1000 deals (2000 hands), seed d1f9e3074996f05e86c2462653de2894
+agent1: -2.167 bb/deal  (std 10.10, stderr 0.319)
+Confidence interval (z=1.96): [-2.792, -1.541] bb/deal
+Reason: interval [-2.792, -1.541] is entirely below 0
+half1: agent1 -1488 chips, agent2 +1488 chips
+half2: agent1 -2845 chips, agent2 +2845 chips
+Faults:
+  agent1 half1: thinking 7.54s of 8s (wall 10.47s), calls 2933, errors 0
+  agent1 half2: thinking 7.81s of 8s (wall 10.69s), calls 2873, errors 0
+  agent2 half1: thinking 3.37s of 8s (wall 5.99s), calls 2761, errors 0
+  agent2 half2: thinking 3.54s of 8s (wall 6.19s), calls 2758, errors 0
+Speed: 2000 hands in 34.28s (58 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Starfish / Starfish (http://127.0.0.1:32324))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

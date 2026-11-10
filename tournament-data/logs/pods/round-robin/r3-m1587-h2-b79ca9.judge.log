@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:56936 ...
+waiting for agent2 at http://127.0.0.1:41211 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:56936)  (seat 1)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:41211)  (seat 0)
+
+Half 2: 1000 deals, seed 614945f49ffee100c92ed25ec37e3155
+Chips: agent1 -730 (-0.365 bb/deal), agent2 +730
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.11s of 8s (wall 5.17s), calls 3362, errors 0
+  agent2: thinking 4.99s of 8s (wall 7.91s), calls 3120, errors 0
+Speed: 1000 hands in 13.55s (74 hands/s)
+RESULT: HALF_DONE
+
+agent1 = YAK / YAK-Winner (http://127.0.0.1:45878)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:43931)
+
+Duplicate match: 1000 deals (2000 hands), seed 614945f49ffee100c92ed25ec37e3155
+agent1: -1.041 bb/deal  (std 10.38, stderr 0.328)
+Confidence interval (z=1.96): [-1.684, -0.398] bb/deal
+Reason: interval [-1.684, -0.398] is entirely below 0
+half1: agent1 -1352 chips, agent2 +1352 chips
+half2: agent1 -730 chips, agent2 +730 chips
+Faults:
+  agent1 half1: thinking 2.18s of 8s (wall 5.18s), calls 3345, errors 0
+  agent1 half2: thinking 2.11s of 8s (wall 5.17s), calls 3362, errors 0
+  agent2 half1: thinking 4.99s of 8s (wall 7.90s), calls 3113, errors 0
+  agent2 half2: thinking 4.99s of 8s (wall 7.91s), calls 3120, errors 0
+Speed: 2000 hands in 27.07s (74 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:43931))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

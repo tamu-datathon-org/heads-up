@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:45540 ...
+waiting for agent2 at http://127.0.0.1:37660 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:45540)  (seat 0)
+agent2 = datajohn / EquityNet (http://127.0.0.1:37660)  (seat 1)
+
+Half 1: 1000 deals, seed 7bd59c018afe427e061059500d9ae12f
+Chips: agent1 -1335 (-0.667 bb/deal), agent2 +1335
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.51s of 8s (wall 7.59s), calls 3438, errors 0
+  agent2: thinking 3.39s of 8s (wall 6.39s), calls 3229, errors 0
+Speed: 1000 hands in 14.47s (69 hands/s)
+RESULT: HALF_DONE
+
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:45540)
+agent2 = datajohn / EquityNet (http://127.0.0.1:37660)
+
+Duplicate match: 1000 deals (2000 hands), seed 7bd59c018afe427e061059500d9ae12f
+agent1: -1.228 bb/deal  (std 10.45, stderr 0.330)
+Confidence interval (z=1.96): [-1.876, -0.580] bb/deal
+Reason: interval [-1.876, -0.580] is entirely below 0
+half1: agent1 -1335 chips, agent2 +1335 chips
+half2: agent1 -1121 chips, agent2 +1121 chips
+Faults:
+  agent1 half1: thinking 4.51s of 8s (wall 7.59s), calls 3438, errors 0
+  agent1 half2: thinking 4.50s of 8s (wall 7.49s), calls 3391, errors 0
+  agent2 half1: thinking 3.39s of 8s (wall 6.39s), calls 3229, errors 0
+  agent2 half2: thinking 3.32s of 8s (wall 6.18s), calls 3045, errors 0
+Speed: 2000 hands in 28.62s (70 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (datajohn / EquityNet (http://127.0.0.1:37660))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

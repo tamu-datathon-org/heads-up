@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:22445 ...
+waiting for agent2 at http://127.0.0.1:36874 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:22445)  (seat 0)
+agent2 = bongo / reallybadagent (http://127.0.0.1:36874)  (seat 1)
+
+Half 1: 1000 deals, seed 0998cb00bf6351cfa3cef05def9d3b18
+Chips: agent1 +9055 (+4.527 bb/deal), agent2 -9055
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.36s of 8s (wall 4.07s), calls 2790, errors 0
+  agent2: thinking 8.00s of 8s (wall 11.07s), calls 3117, errors 0  TIME BANK EMPTY (486 calls skipped)
+Speed: 1000 hands in 15.70s (64 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:22445)
+agent2 = bongo / reallybadagent (http://127.0.0.1:36874)
+
+Duplicate match: 1000 deals (2000 hands), seed 0998cb00bf6351cfa3cef05def9d3b18
+agent1: +8.945 bb/deal  (std 15.90, stderr 0.503)
+Confidence interval (z=1.96): [+7.960, +9.930] bb/deal
+Reason: interval [+7.960, +9.930] is entirely above 0
+half1: agent1 +9055 chips, agent2 -9055 chips
+half2: agent1 +8835 chips, agent2 -8835 chips
+Faults:
+  agent1 half1: thinking 1.36s of 8s (wall 4.07s), calls 2790, errors 0
+  agent1 half2: thinking 0.97s of 8s (wall 3.37s), calls 2516, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 11.07s), calls 3117, errors 0  TIME BANK EMPTY (486 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.62s), calls 2659, errors 0  TIME BANK EMPTY (597 calls skipped)
+Speed: 2000 hands in 30.19s (66 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (TwoStack / DoubleStack (http://127.0.0.1:22445))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

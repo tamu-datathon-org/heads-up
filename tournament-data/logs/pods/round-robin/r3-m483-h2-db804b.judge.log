@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:32909 ...
+waiting for agent2 at http://127.0.0.1:42690 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:32909)  (seat 1)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:42690)  (seat 0)
+
+Half 2: 1000 deals, seed 35506752a815d7add125e8ca8a1c831c
+Chips: agent1 -1955 (-0.978 bb/deal), agent2 +1955
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.59s of 8s (wall 8.72s), calls 3478, errors 0
+  agent2: thinking 4.00s of 8s (wall 6.83s), calls 3062, errors 0
+Speed: 1000 hands in 16.03s (62 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Xplore / XploreBot (http://127.0.0.1:37677)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:49712)
+
+Duplicate match: 1000 deals (2000 hands), seed 35506752a815d7add125e8ca8a1c831c
+agent1: -2.009 bb/deal  (std 12.94, stderr 0.409)
+Confidence interval (z=1.96): [-2.811, -1.207] bb/deal
+Reason: interval [-2.811, -1.207] is entirely below 0
+half1: agent1 -2063 chips, agent2 +2063 chips
+half2: agent1 -1955 chips, agent2 +1955 chips
+Faults:
+  agent1 half1: thinking 5.61s of 8s (wall 8.74s), calls 3482, errors 0
+  agent1 half2: thinking 5.59s of 8s (wall 8.72s), calls 3478, errors 0
+  agent2 half1: thinking 3.98s of 8s (wall 6.80s), calls 3045, errors 0
+  agent2 half2: thinking 4.00s of 8s (wall 6.83s), calls 3062, errors 0
+Speed: 2000 hands in 32.06s (62 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (TeamAntigravity / Counterplay_v3 (http://127.0.0.1:49712))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

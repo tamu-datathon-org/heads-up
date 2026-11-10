@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:52417 ...
+waiting for agent2 at http://127.0.0.1:47946 ...
+agent1 = team-gorillas / g0072c16 (http://127.0.0.1:52417)  (seat 0)
+agent2 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:47946)  (seat 1)
+
+Half 1: 1000 deals, seed 2eb9874af3568aba841e7a04fb2a28bf
+Chips: agent1 +1185 (+0.593 bb/deal), agent2 -1185
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.81s of 8s (wall 6.73s), calls 3008, errors 0
+  agent2: thinking 3.45s of 8s (wall 6.55s), calls 3454, errors 0
+Speed: 1000 hands in 13.71s (73 hands/s)
+RESULT: HALF_DONE
+saved match 1273 half 1; waiting for the other half
+RESULT: HALF_DONE

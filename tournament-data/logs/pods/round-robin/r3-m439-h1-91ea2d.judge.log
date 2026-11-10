@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:42993 ...
+waiting for agent2 at http://127.0.0.1:36616 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:42993)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:36616)  (seat 1)
+
+Half 1: 1000 deals, seed f6c4054bb4a7115b3f30ab552204d0e7
+Chips: agent1 -2254 (-1.127 bb/deal), agent2 +2254
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 9.89s), calls 1888, errors 0  TIME BANK EMPTY (864 calls skipped)
+  agent2: thinking 4.46s of 8s (wall 6.66s), calls 2366, errors 0
+Speed: 1000 hands in 16.97s (59 hands/s)
+RESULT: HALF_DONE
+saved match 439 half 1; waiting for the other half
+RESULT: HALF_DONE

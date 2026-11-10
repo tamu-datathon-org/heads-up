@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:33455 ...
+waiting for agent2 at http://127.0.0.1:39564 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:33455)  (seat 0)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:39564)  (seat 1)
+
+Half 1: 1000 deals, seed 9c36b5bb5eeb26b0091cefb03f740e09
+Chips: agent1 +3508 (+1.754 bb/deal), agent2 -3508
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.08s of 8s (wall 7.04s), calls 3173, errors 0
+  agent2: thinking 3.91s of 8s (wall 7.03s), calls 3127, errors 0
+Speed: 1000 hands in 14.60s (69 hands/s)
+RESULT: HALF_DONE
+saved match 660 half 1; waiting for the other half
+RESULT: HALF_DONE

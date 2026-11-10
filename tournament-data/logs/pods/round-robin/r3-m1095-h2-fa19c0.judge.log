@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46435 ...
+waiting for agent2 at http://127.0.0.1:44675 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:46435)  (seat 1)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:44675)  (seat 0)
+
+Half 2: 1000 deals, seed 9388f240e3f856a6304e73bf50a9b033
+Chips: agent1 -1274 (-0.637 bb/deal), agent2 +1274
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.05s of 8s (wall 4.37s), calls 2565, errors 0
+  agent2: thinking 3.83s of 8s (wall 6.26s), calls 2433, errors 0
+Speed: 1000 hands in 11.00s (91 hands/s)
+RESULT: HALF_DONE
+
+agent1 = outliers / outliers-bot (http://127.0.0.1:27863)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:21690)
+
+Duplicate match: 1000 deals (2000 hands), seed 9388f240e3f856a6304e73bf50a9b033
+agent1: -0.256 bb/deal  (std 13.38, stderr 0.423)
+Confidence interval (z=1.96): [-1.086, +0.574] bb/deal
+Reason: interval [-1.086, +0.574] includes 0
+half1: agent1 +762 chips, agent2 -762 chips
+half2: agent1 -1274 chips, agent2 +1274 chips
+Faults:
+  agent1 half1: thinking 1.95s of 8s (wall 4.27s), calls 2591, errors 0
+  agent1 half2: thinking 2.05s of 8s (wall 4.37s), calls 2565, errors 0
+  agent2 half1: thinking 3.82s of 8s (wall 6.38s), calls 2607, errors 0
+  agent2 half2: thinking 3.83s of 8s (wall 6.26s), calls 2433, errors 0
+Speed: 2000 hands in 22.01s (91 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

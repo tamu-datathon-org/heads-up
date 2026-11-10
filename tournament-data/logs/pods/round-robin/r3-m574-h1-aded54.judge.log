@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:33182 ...
+waiting for agent2 at http://127.0.0.1:24418 ...
+agent1 = 3XKO / ShortDeckHybrid (http://127.0.0.1:33182)  (seat 0)
+agent2 = hack the hackers / hack ag (http://127.0.0.1:24418)  (seat 1)
+
+Half 1: 1000 deals, seed 3658393f768ec02d5768b8a2405bf310
+Chips: agent1 +162 (+0.081 bb/deal), agent2 -162
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.88s of 8s (wall 3.28s), calls 2628, errors 0
+  agent2: thinking 1.25s of 8s (wall 3.42s), calls 2233, errors 0
+Speed: 1000 hands in 7.06s (142 hands/s)
+RESULT: HALF_DONE
+saved match 574 half 1; waiting for the other half
+RESULT: HALF_DONE

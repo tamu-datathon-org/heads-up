@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:50049 ...
+waiting for agent2 at http://127.0.0.1:45989 ...
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:50049)  (seat 1)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:45989)  (seat 0)
+
+Half 2: 1000 deals, seed 8fddad80c198b25a770a358560399a45
+Chips: agent1 +1185 (+0.593 bb/deal), agent2 -1185
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.99s of 8s (wall 4.43s), calls 3591, errors 0
+  agent2: thinking 1.99s of 8s (wall 5.41s), calls 3772, errors 0
+Speed: 1000 hands in 10.31s (97 hands/s)
+RESULT: HALF_DONE
+
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:58034)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:57859)
+
+Duplicate match: 1000 deals (2000 hands), seed 8fddad80c198b25a770a358560399a45
+agent1: +0.187 bb/deal  (std 9.88, stderr 0.312)
+Confidence interval (z=1.96): [-0.425, +0.799] bb/deal
+Reason: interval [-0.425, +0.799] includes 0
+half1: agent1 -811 chips, agent2 +811 chips
+half2: agent1 +1185 chips, agent2 -1185 chips
+Faults:
+  agent1 half1: thinking 0.81s of 8s (wall 4.24s), calls 3567, errors 0
+  agent1 half2: thinking 0.99s of 8s (wall 4.43s), calls 3591, errors 0
+  agent2 half1: thinking 1.99s of 8s (wall 5.39s), calls 3745, errors 0
+  agent2 half2: thinking 1.99s of 8s (wall 5.41s), calls 3772, errors 0
+Speed: 2000 hands in 20.41s (98 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

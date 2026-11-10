@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:22624 ...
+waiting for agent2 at http://127.0.0.1:30194 ...
+agent1 = gcc / Po (http://127.0.0.1:22624)  (seat 1)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:30194)  (seat 0)
+
+Half 2: 1000 deals, seed c16a217ecf85aa3d7fe73661738da3c0
+Chips: agent1 +1462 (+0.731 bb/deal), agent2 -1462
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.89s of 8s (wall 4.43s), calls 2861, errors 0
+  agent2: thinking 2.35s of 8s (wall 4.93s), calls 2874, errors 0
+Speed: 1000 hands in 9.75s (103 hands/s)
+RESULT: HALF_DONE
+
+agent1 = gcc / Po (http://127.0.0.1:37556)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:54523)
+
+Duplicate match: 1000 deals (2000 hands), seed c16a217ecf85aa3d7fe73661738da3c0
+agent1: +1.451 bb/deal  (std 13.73, stderr 0.434)
+Confidence interval (z=1.96): [+0.600, +2.302] bb/deal
+Reason: interval [+0.600, +2.302] is entirely above 0
+half1: agent1 +1440 chips, agent2 -1440 chips
+half2: agent1 +1462 chips, agent2 -1462 chips
+Faults:
+  agent1 half1: thinking 1.92s of 8s (wall 4.47s), calls 2850, errors 0
+  agent1 half2: thinking 1.89s of 8s (wall 4.43s), calls 2861, errors 0
+  agent2 half1: thinking 2.30s of 8s (wall 4.85s), calls 2850, errors 0
+  agent2 half2: thinking 2.35s of 8s (wall 4.93s), calls 2874, errors 0
+Speed: 2000 hands in 19.44s (103 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (gcc / Po (http://127.0.0.1:37556))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

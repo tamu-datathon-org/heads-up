@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49302 ...
+waiting for agent2 at http://127.0.0.1:31114 ...
+agent1 = Starfish / Starfish (http://127.0.0.1:49302)  (seat 1)
+agent2 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:31114)  (seat 0)
+
+Half 2: 1000 deals, seed 9ea1b7d26111e940a0201ec532aae816
+Chips: agent1 +2171 (+1.085 bb/deal), agent2 -2171
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.92s of 8s (wall 6.94s), calls 3240, errors 0
+  agent2: thinking 2.38s of 8s (wall 5.84s), calls 3684, errors 0
+Speed: 1000 hands in 13.28s (75 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Starfish / Starfish (http://127.0.0.1:23102)
+agent2 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:20175)
+
+Duplicate match: 1000 deals (2000 hands), seed 9ea1b7d26111e940a0201ec532aae816
+agent1: +2.396 bb/deal  (std 17.78, stderr 0.562)
+Confidence interval (z=1.96): [+1.294, +3.498] bb/deal
+Reason: interval [+1.294, +3.498] is entirely above 0
+half1: agent1 +2621 chips, agent2 -2621 chips
+half2: agent1 +2171 chips, agent2 -2171 chips
+Faults:
+  agent1 half1: thinking 3.72s of 8s (wall 6.68s), calls 3226, errors 0
+  agent1 half2: thinking 3.92s of 8s (wall 6.94s), calls 3240, errors 0
+  agent2 half1: thinking 2.14s of 8s (wall 5.44s), calls 3519, errors 0
+  agent2 half2: thinking 2.38s of 8s (wall 5.84s), calls 3684, errors 0
+Speed: 2000 hands in 25.88s (77 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Starfish / Starfish (http://127.0.0.1:23102))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

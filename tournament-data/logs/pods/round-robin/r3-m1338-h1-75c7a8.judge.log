@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27398 ...
+waiting for agent2 at http://127.0.0.1:57842 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:27398)  (seat 0)
+agent2 = Rayha Manam / RangeReader (http://127.0.0.1:57842)  (seat 1)
+
+Half 1: 1000 deals, seed 3e4281ab329a20a47f436c2f9d0d2cac
+Chips: agent1 -16 (-0.008 bb/deal), agent2 +16
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.97s of 8s (wall 4.76s), calls 3080, errors 0
+  agent2: thinking 3.79s of 8s (wall 6.96s), calls 3178, errors 0
+Speed: 1000 hands in 12.18s (82 hands/s)
+RESULT: HALF_DONE
+saved match 1338 half 1; waiting for the other half
+RESULT: HALF_DONE

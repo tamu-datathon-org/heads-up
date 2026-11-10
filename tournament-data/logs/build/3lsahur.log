@@ -1,0 +1,96 @@
+[build] team:   3LSahur  (slug: 3lsahur)
+[build] repo:   https://github.com/luis-jan/poker-bot
+[build] commit: 67854f63958b29761617eae6e7beb8e171ba889f
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/3lsahur:67854f63958b29761617eae6e7beb8e171ba889f
+[build] downloading repository history...
+[build] checking out 67854f63958b29761617eae6e7beb8e171ba889f...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#4 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 1.74MB 0.0s done
+#5 DONE 0.0s
+
+#6 [stage-0 2/7] WORKDIR /app
+#6 CACHED
+
+#7 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#7 CACHED
+
+#8 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#8 CACHED
+
+#9 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#9 CACHED
+
+#10 [stage-0 5/7] COPY . /app
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:c53e4391ee1901534215b521f23c881ae10a86faacebfc9777f68cd37b22ed49 done
+#12 exporting config sha256:2718bebd95054daaedff990e1285dc299208beb510a4c3069dfc3bb960ad448f done
+#12 exporting attestation manifest sha256:16374ed92aad8ce0b13bb55bc899df0671f31aac65198482f455db36827702dc done
+#12 exporting manifest list sha256:9841d76ea3b4bb17ce3df594befe7894e0ea988dea2b1eac123a1d5ec9e676c6 done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/3lsahur:67854f63958b29761617eae6e7beb8e171ba889f done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/3lsahur:67854f63958b29761617eae6e7beb8e171ba889f 0.0s done
+#12 DONE 0.1s
+[build] size added on top of the base: 4 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.0 s: 3LSahur / The Larpinator
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: CHECK_CALL in 10 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 2 ms
+  ok  /act flop, first to act: CHECK_CALL in 2 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 2 ms
+  ok  /act river, facing a half-pot bet: RAISE_POT in 3 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/3lsahur]
+05e0eee5572e: Waiting
+67167d1e1025: Waiting
+68bced9e0afa: Waiting
+8be850c48071: Waiting
+44136fa355b3: Already exists
+37fb86c2a767: Layer already exists
+2dc99d2d0a39: Layer already exists
+67167d1e1025: Layer already exists
+0e35a4bbd339: Layer already exists
+68bced9e0afa: Layer already exists
+0b79f4116d0b: Layer already exists
+c10f966ea67e: Layer already exists
+05e0eee5572e: Layer already exists
+b1b5682bc339: Waiting
+4f4fb700ef54: Waiting
+8be850c48071: Waiting
+dc0256ae6e41: Layer already exists
+e0cfe501a320: Layer already exists
+73913bf5e83f: Waiting
+b1b5682bc339: Layer already exists
+4f4fb700ef54: Layer already exists
+59846b6c88f9: Layer already exists
+4f4fb700ef54: Layer already exists
+8be850c48071: Pushed
+73913bf5e83f: Layer already exists
+67854f63958b29761617eae6e7beb8e171ba889f: digest: sha256:9841d76ea3b4bb17ce3df594befe7894e0ea988dea2b1eac123a1d5ec9e676c6 size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/3lsahur@sha256:9841d76ea3b4bb17ce3df594befe7894e0ea988dea2b1eac123a1d5ec9e676c6
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "3lsahur", "commit_sha": "67854f63958b29761617eae6e7beb8e171ba889f", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/3lsahur:67854f63958b29761617eae6e7beb8e171ba889f", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/3lsahur@sha256:9841d76ea3b4bb17ce3df594befe7894e0ea988dea2b1eac123a1d5ec9e676c6", "added_bytes": 5025597}

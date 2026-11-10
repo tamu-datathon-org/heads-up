@@ -1,0 +1,93 @@
+[build] team:   Outliers  (slug: outliers)
+[build] repo:   https://github.com/harishkumar123tamu/outliers
+[build] commit: c0fe5ee1d40dc746d738aa2701ea688b4f93add0
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/outliers:c0fe5ee1d40dc746d738aa2701ea688b4f93add0
+[build] downloading repository history...
+[build] checking out c0fe5ee1d40dc746d738aa2701ea688b4f93add0...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 530.52kB done
+#5 DONE 0.0s
+
+#6 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#6 CACHED
+
+#7 [stage-0 2/7] WORKDIR /app
+#7 CACHED
+
+#8 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#8 CACHED
+
+#9 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#9 CACHED
+
+#10 [stage-0 5/7] COPY . /app
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:89a0e1934c9568cde50fd846d73609c46038f58367fd9b594ebe71419aa2b564 done
+#12 exporting config sha256:8397e3108967f13c9d1fd5f96dce7847c7231fc24e0527accd2a4949903116b7 done
+#12 exporting attestation manifest sha256:1aa12ac81bb15eaf2941aaa3cbd70815794220f503c17436c24fd9fa2261a535 done
+#12 exporting manifest list sha256:3d0ace072db41168da636e8b24182badc834547170310df34d7e2c2b8cec30df done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/outliers:c0fe5ee1d40dc746d738aa2701ea688b4f93add0 done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/outliers:c0fe5ee1d40dc746d738aa2701ea688b4f93add0 0.0s done
+#12 DONE 0.1s
+[build] size added on top of the base: 1 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 3.3 s: outliers / outliers-bot
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: FOLD in 1 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 1 ms
+  ok  /act flop, first to act: CHECK_CALL in 2 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 2 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 2 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/outliers]
+37fb86c2a767: Waiting
+37fb86c2a767: Layer already exists
+68bced9e0afa: Layer already exists
+2dc99d2d0a39: Waiting
+05e0eee5572e: Layer already exists
+67167d1e1025: Waiting
+2dc99d2d0a39: Layer already exists
+67167d1e1025: Layer already exists
+c10f966ea67e: Layer already exists
+dc0256ae6e41: Layer already exists
+0e35a4bbd339: Waiting
+0b79f4116d0b: Layer already exists
+5538254cd40e: Layer already exists
+44136fa355b3: Already exists
+82ecfcc627e9: Waiting
+b1b5682bc339: Waiting
+4f4fb700ef54: Layer already exists
+e0cfe501a320: Layer already exists
+424dac824fe4: Layer already exists
+0e35a4bbd339: Layer already exists
+b1b5682bc339: Layer already exists
+82ecfcc627e9: Pushed
+c0fe5ee1d40dc746d738aa2701ea688b4f93add0: digest: sha256:3d0ace072db41168da636e8b24182badc834547170310df34d7e2c2b8cec30df size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/outliers@sha256:3d0ace072db41168da636e8b24182badc834547170310df34d7e2c2b8cec30df
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "outliers", "commit_sha": "c0fe5ee1d40dc746d738aa2701ea688b4f93add0", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/outliers:c0fe5ee1d40dc746d738aa2701ea688b4f93add0", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/outliers@sha256:3d0ace072db41168da636e8b24182badc834547170310df34d7e2c2b8cec30df", "added_bytes": 1506933}

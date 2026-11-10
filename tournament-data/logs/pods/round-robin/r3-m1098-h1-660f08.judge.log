@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32520 ...
+waiting for agent2 at http://127.0.0.1:57371 ...
+agent1 = TeamPolaris / PolarisAgent (http://127.0.0.1:32520)  (seat 0)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:57371)  (seat 1)
+
+Half 1: 1000 deals, seed 445af8525590fe053f6fdce078ecff78
+Chips: agent1 +909 (+0.455 bb/deal), agent2 -909
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.72s of 8s (wall 5.45s), calls 2890, errors 0
+  agent2: thinking 3.76s of 8s (wall 6.60s), calls 2989, errors 0
+Speed: 1000 hands in 12.46s (80 hands/s)
+RESULT: HALF_DONE
+saved match 1098 half 1; waiting for the other half
+RESULT: HALF_DONE

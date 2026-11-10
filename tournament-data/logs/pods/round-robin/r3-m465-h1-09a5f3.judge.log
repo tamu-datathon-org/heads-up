@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:28366 ...
+waiting for agent2 at http://127.0.0.1:58251 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:28366)  (seat 0)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:58251)  (seat 1)
+
+Half 1: 1000 deals, seed 7666b3e33941683fd199fb7943c046d3
+Chips: agent1 -2322 (-1.161 bb/deal), agent2 +2322
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.13s), calls 2126, errors 0  TIME BANK EMPTY (392 calls skipped)
+  agent2: thinking 1.66s of 8s (wall 3.70s), calls 2152, errors 0
+Speed: 1000 hands in 14.16s (71 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:28366)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:58251)
+
+Duplicate match: 1000 deals (2000 hands), seed 7666b3e33941683fd199fb7943c046d3
+agent1: -2.583 bb/deal  (std 8.85, stderr 0.280)
+Confidence interval (z=1.96): [-3.131, -2.034] bb/deal
+Reason: interval [-3.131, -2.034] is entirely below 0
+half1: agent1 -2322 chips, agent2 +2322 chips
+half2: agent1 -2843 chips, agent2 +2843 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.13s), calls 2126, errors 0  TIME BANK EMPTY (392 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.11s), calls 2112, errors 0  TIME BANK EMPTY (417 calls skipped)
+  agent2 half1: thinking 1.66s of 8s (wall 3.70s), calls 2152, errors 0
+  agent2 half2: thinking 1.63s of 8s (wall 3.59s), calls 2084, errors 0
+Speed: 2000 hands in 28.21s (71 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:58251))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

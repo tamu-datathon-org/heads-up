@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:53769 ...
+waiting for agent2 at http://127.0.0.1:39119 ...
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:53769)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:39119)  (seat 0)
+
+Half 2: 1000 deals, seed e05867cc1795bfef0ed57aae357a0a6f
+Chips: agent1 -261 (-0.131 bb/deal), agent2 +261
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.01s of 8s (wall 1.67s), calls 3363, errors 0
+  agent2: thinking 1.64s of 8s (wall 4.74s), calls 3616, errors 0
+Speed: 1000 hands in 6.91s (145 hands/s)
+RESULT: HALF_DONE
+
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:42649)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:39367)
+
+Duplicate match: 1000 deals (2000 hands), seed e05867cc1795bfef0ed57aae357a0a6f
+agent1: +0.658 bb/deal  (std 8.23, stderr 0.260)
+Confidence interval (z=1.96): [+0.148, +1.169] bb/deal
+Reason: interval [+0.148, +1.169] is entirely above 0
+half1: agent1 +1578 chips, agent2 -1578 chips
+half2: agent1 -261 chips, agent2 +261 chips
+Faults:
+  agent1 half1: thinking 0.01s of 8s (wall 1.63s), calls 3368, errors 0
+  agent1 half2: thinking 0.01s of 8s (wall 1.67s), calls 3363, errors 0
+  agent2 half1: thinking 1.66s of 8s (wall 4.72s), calls 3581, errors 0
+  agent2 half2: thinking 1.64s of 8s (wall 4.74s), calls 3616, errors 0
+Speed: 2000 hands in 13.73s (146 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (5-Points / Tulip v3 (http://127.0.0.1:42649))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

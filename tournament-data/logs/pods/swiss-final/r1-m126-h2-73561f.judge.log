@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:54305 ...
+waiting for agent2 at http://127.0.0.1:39743 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:54305)  (seat 1)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:39743)  (seat 0)
+
+Half 2: 1000 deals, seed 8adbafd8d16f401cdf3767496ddca5e7
+Chips: agent1 -48 (-0.024 bb/deal), agent2 +48
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.93s of 8s (wall 3.69s), calls 3137, errors 0
+  agent2: thinking 4.18s of 8s (wall 6.98s), calls 3187, errors 0
+Speed: 1000 hands in 11.09s (90 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:41141)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:34926)
+
+Duplicate match: 1000 deals (2000 hands), seed 8adbafd8d16f401cdf3767496ddca5e7
+agent1: -0.544 bb/deal  (std 7.97, stderr 0.252)
+Confidence interval (z=1.96): [-1.038, -0.050] bb/deal
+Reason: interval [-1.038, -0.050] is entirely below 0
+half1: agent1 -1040 chips, agent2 +1040 chips
+half2: agent1 -48 chips, agent2 +48 chips
+Faults:
+  agent1 half1: thinking 0.96s of 8s (wall 3.76s), calls 3162, errors 0
+  agent1 half2: thinking 0.93s of 8s (wall 3.69s), calls 3137, errors 0
+  agent2 half1: thinking 4.30s of 8s (wall 7.12s), calls 3196, errors 0
+  agent2 half2: thinking 4.18s of 8s (wall 6.98s), calls 3187, errors 0
+Speed: 2000 hands in 22.44s (89 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (AFK / AFK-Adaptive (http://127.0.0.1:34926))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

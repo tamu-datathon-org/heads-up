@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:43258 ...
+waiting for agent2 at http://127.0.0.1:50195 ...
+agent1 = sonion airlines / MainBot (http://127.0.0.1:43258)  (seat 0)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:50195)  (seat 1)
+
+Half 1: 1000 deals, seed c52be218687ca97a1745c0cac29616dd
+Chips: agent1 -940 (-0.470 bb/deal), agent2 +940
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.03s of 8s (wall 7.15s), calls 3182, errors 0
+  agent2: thinking 0.03s of 8s (wall 1.61s), calls 3261, errors 0
+Speed: 1000 hands in 9.18s (109 hands/s)
+RESULT: HALF_DONE
+saved match 944 half 1; waiting for the other half
+RESULT: HALF_DONE

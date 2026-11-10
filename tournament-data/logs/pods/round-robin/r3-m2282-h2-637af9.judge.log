@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:50943 ...
+waiting for agent2 at http://127.0.0.1:45437 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:50943)  (seat 1)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:45437)  (seat 0)
+
+Half 2: 1000 deals, seed ede8a2c4406539c5827bf2b8dba4387c
+Chips: agent1 +1484 (+0.742 bb/deal), agent2 -1484
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.11s of 8s (wall 0.59s), calls 566, errors 0
+  agent2: thinking 0.00s of 8s (wall 0.71s), calls 1105, errors 0
+Speed: 1000 hands in 1.43s (700 hands/s)
+RESULT: HALF_DONE
+
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:24865)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:21958)
+
+Duplicate match: 1000 deals (2000 hands), seed ede8a2c4406539c5827bf2b8dba4387c
+agent1: +1.490 bb/deal  (std 0.14, stderr 0.004)
+Confidence interval (z=1.96): [+1.481, +1.499] bb/deal
+Reason: interval [+1.481, +1.499] is entirely above 0
+half1: agent1 +1496 chips, agent2 -1496 chips
+half2: agent1 +1484 chips, agent2 -1484 chips
+Faults:
+  agent1 half1: thinking 0.13s of 8s (wall 0.59s), calls 575, errors 0
+  agent1 half2: thinking 0.11s of 8s (wall 0.59s), calls 566, errors 0
+  agent2 half1: thinking 0.00s of 8s (wall 0.74s), calls 1125, errors 0
+  agent2 half2: thinking 0.00s of 8s (wall 0.71s), calls 1105, errors 0
+Speed: 2000 hands in 2.90s (691 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (ChrisC / GTOExploit-v2 (http://127.0.0.1:24865))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

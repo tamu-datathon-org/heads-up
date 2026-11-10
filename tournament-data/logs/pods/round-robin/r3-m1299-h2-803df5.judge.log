@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33626 ...
+waiting for agent2 at http://127.0.0.1:41269 ...
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:33626)  (seat 1)
+agent2 = Team Ace / RangeHunter (http://127.0.0.1:41269)  (seat 0)
+
+Half 2: 1000 deals, seed bf84e8ae60f16b621cc705c6d5f9b745
+Chips: agent1 -784 (-0.392 bb/deal), agent2 +784
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.20s of 8s (wall 7.65s), calls 3602, errors 0
+  agent2: thinking 2.22s of 8s (wall 5.07s), calls 3056, errors 0
+Speed: 1000 hands in 13.18s (76 hands/s)
+RESULT: HALF_DONE
+
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:20616)
+agent2 = Team Ace / RangeHunter (http://127.0.0.1:28899)
+
+Duplicate match: 1000 deals (2000 hands), seed bf84e8ae60f16b621cc705c6d5f9b745
+agent1: -1.178 bb/deal  (std 14.18, stderr 0.449)
+Confidence interval (z=1.96): [-2.057, -0.299] bb/deal
+Reason: interval [-2.057, -0.299] is entirely below 0
+half1: agent1 -1572 chips, agent2 +1572 chips
+half2: agent1 -784 chips, agent2 +784 chips
+Faults:
+  agent1 half1: thinking 4.26s of 8s (wall 7.58s), calls 3451, errors 0
+  agent1 half2: thinking 4.20s of 8s (wall 7.65s), calls 3602, errors 0
+  agent2 half1: thinking 2.20s of 8s (wall 5.10s), calls 3059, errors 0
+  agent2 half2: thinking 2.22s of 8s (wall 5.07s), calls 3056, errors 0
+Speed: 2000 hands in 26.29s (76 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Team Ace / RangeHunter (http://127.0.0.1:28899))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:28311 ...
+waiting for agent2 at http://127.0.0.1:42795 ...
+agent1 = SSD / ShortStackSage (http://127.0.0.1:28311)  (seat 1)
+agent2 = sooz / sooz-hunter (http://127.0.0.1:42795)  (seat 0)
+
+Half 2: 1000 deals, seed 85eb2a0bd68bb256378dedc90b249730
+Chips: agent1 -443 (-0.222 bb/deal), agent2 +443
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.90s of 8s (wall 6.90s), calls 3373, errors 0
+  agent2: thinking 1.17s of 8s (wall 4.38s), calls 3325, errors 0
+Speed: 1000 hands in 11.76s (85 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SSD / ShortStackSage (http://127.0.0.1:31197)
+agent2 = sooz / sooz-hunter (http://127.0.0.1:56930)
+
+Duplicate match: 1000 deals (2000 hands), seed 85eb2a0bd68bb256378dedc90b249730
+agent1: +0.311 bb/deal  (std 12.87, stderr 0.407)
+Confidence interval (z=1.96): [-0.487, +1.109] bb/deal
+Reason: interval [-0.487, +1.109] includes 0
+half1: agent1 +1065 chips, agent2 -1065 chips
+half2: agent1 -443 chips, agent2 +443 chips
+Faults:
+  agent1 half1: thinking 3.85s of 8s (wall 6.82s), calls 3332, errors 0
+  agent1 half2: thinking 3.90s of 8s (wall 6.90s), calls 3373, errors 0
+  agent2 half1: thinking 1.25s of 8s (wall 4.43s), calls 3307, errors 0
+  agent2 half2: thinking 1.17s of 8s (wall 4.38s), calls 3325, errors 0
+Speed: 2000 hands in 23.50s (85 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

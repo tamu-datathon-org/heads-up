@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:31996 ...
+waiting for agent2 at http://127.0.0.1:41811 ...
+agent1 = sonion airlines / MainBot (http://127.0.0.1:31996)  (seat 0)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:41811)  (seat 1)
+
+Half 1: 1000 deals, seed 819cfd350f36de1c194458a9433f797d
+Chips: agent1 +173 (+0.086 bb/deal), agent2 -173
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.64s of 8s (wall 6.59s), calls 2984, errors 0
+  agent2: thinking 4.89s of 8s (wall 7.82s), calls 3110, errors 0
+Speed: 1000 hands in 14.84s (67 hands/s)
+RESULT: HALF_DONE
+saved match 1464 half 1; waiting for the other half
+RESULT: HALF_DONE

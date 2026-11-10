@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32940 ...
+waiting for agent2 at http://127.0.0.1:58347 ...
+agent1 = sonion airlines / MainBot (http://127.0.0.1:32940)  (seat 1)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:58347)  (seat 0)
+
+Half 2: 1000 deals, seed cd583e515fc835ceb15af4cd0c5af366
+Chips: agent1 +1270 (+0.635 bb/deal), agent2 -1270
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.04s of 8s (wall 7.12s), calls 3149, errors 0
+  agent2: thinking 2.14s of 8s (wall 5.08s), calls 3319, errors 0
+Speed: 1000 hands in 12.61s (79 hands/s)
+RESULT: HALF_DONE
+saved match 1501 half 2; waiting for the other half
+RESULT: HALF_DONE

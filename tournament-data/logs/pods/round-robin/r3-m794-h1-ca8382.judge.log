@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:58334 ...
+waiting for agent2 at http://127.0.0.1:40888 ...
+agent1 = Team Ace / RangeHunter (http://127.0.0.1:58334)  (seat 0)
+agent2 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:40888)  (seat 1)
+
+Half 1: 1000 deals, seed ed306c0d854ffbcb02332f67a51c60e5
+Chips: agent1 +1750 (+0.875 bb/deal), agent2 -1750
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.83s of 8s (wall 4.42s), calls 2771, errors 0
+  agent2: thinking 5.64s of 8s (wall 8.54s), calls 2926, errors 0
+Speed: 1000 hands in 13.36s (75 hands/s)
+RESULT: HALF_DONE
+saved match 794 half 1; waiting for the other half
+RESULT: HALF_DONE

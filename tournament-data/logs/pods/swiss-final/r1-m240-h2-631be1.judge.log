@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:53900 ...
+waiting for agent2 at http://127.0.0.1:26929 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:53900)  (seat 1)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:26929)  (seat 0)
+
+Half 2: 1000 deals, seed 3962ed734d1a9140aaca465b287f2281
+Chips: agent1 +415 (+0.207 bb/deal), agent2 -415
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.12s of 8s (wall 7.17s), calls 2151, errors 0
+  agent2: thinking 3.43s of 8s (wall 5.65s), calls 2275, errors 0
+Speed: 1000 hands in 13.19s (76 hands/s)
+RESULT: HALF_DONE
+saved match 240 half 2; waiting for the other half
+RESULT: HALF_DONE

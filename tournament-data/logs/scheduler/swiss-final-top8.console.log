@@ -1,0 +1,130 @@
+run 'swiss-final-top8': up to 30 pods at once, 3 attempts per half; logs in /home/rishabjadhav/heads-up/eval-infra/match-logs/swiss-final-top8/
+  m257 h1 (gcc vs minsky): started r2-m257-h1-a88665
+  m257 h2 (gcc vs minsky): started r2-m257-h2-aa797a
+  m258 h1 (minsky vs team-max): started r2-m258-h1-b79e3b
+  m258 h2 (minsky vs team-max): started r2-m258-h2-bfd9e1
+  m259 h1 (ctrl-alt-defeat vs minsky): started r2-m259-h1-22e6fd
+  m259 h2 (ctrl-alt-defeat vs minsky): started r2-m259-h2-b1550a
+  m260 h1 (3xko vs minsky): started r2-m260-h1-df6c52
+  m260 h2 (3xko vs minsky): started r2-m260-h2-d441f2
+  m261 h1 (nailong vs minsky): started r2-m261-h1-3086af
+  m261 h2 (nailong vs minsky): started r2-m261-h2-bc44e9
+  m262 h1 (minsky vs bruhx4): started r2-m262-h1-ba03a8
+  m262 h2 (minsky vs bruhx4): started r2-m262-h2-ce270b
+  m263 h1 (solosquad-kr vs minsky): started r2-m263-h1-99e397
+  m263 h2 (solosquad-kr vs minsky): started r2-m263-h2-722e8e
+  m264 h1 (team-max vs gcc): started r2-m264-h1-540d52
+  m264 h2 (team-max vs gcc): started r2-m264-h2-d41149
+  m265 h1 (gcc vs ctrl-alt-defeat): started r2-m265-h1-e919ea
+  m265 h2 (gcc vs ctrl-alt-defeat): started r2-m265-h2-1fa701
+  m266 h1 (3xko vs gcc): started r2-m266-h1-49125a
+  m266 h2 (3xko vs gcc): started r2-m266-h2-5e8f99
+  m267 h1 (gcc vs nailong): started r2-m267-h1-86c398
+  m267 h2 (gcc vs nailong): started r2-m267-h2-9bee7e
+  m268 h1 (bruhx4 vs gcc): started r2-m268-h1-ee8ee1
+  m268 h2 (bruhx4 vs gcc): started r2-m268-h2-6e66f8
+  m269 h1 (gcc vs solosquad-kr): started r2-m269-h1-dff32f
+  m269 h2 (gcc vs solosquad-kr): started r2-m269-h2-fce9da
+  m270 h1 (team-max vs ctrl-alt-defeat): started r2-m270-h1-260355
+  m270 h2 (team-max vs ctrl-alt-defeat): started r2-m270-h2-b6584e
+  m271 h1 (team-max vs 3xko): started r2-m271-h1-f7ee9f
+  m271 h2 (team-max vs 3xko): started r2-m271-h2-7635b3
+[19:32:59] matches 0/28 finished (0 played, 0 by forfeit) | 30 pod(s) running
+[19:33:11] matches 7/28 finished (7 played, 0 by forfeit) | 30 pod(s) running
+  m257 h1 r2-m257-h1-a88665: done, agent1 +644 chips  -> match CHOP
+  m257 h2 r2-m257-h2-aa797a: done, agent1 -441 chips  -> match CHOP
+  m258 h1 r2-m258-h1-b79e3b: done, agent1 -701 chips  -> match CHOP
+  m258 h2 r2-m258-h2-bfd9e1: done, agent1 -581 chips  -> match CHOP
+  m259 h1 r2-m259-h1-22e6fd: done, agent1 +246 chips  -> match CHOP
+  m260 h2 r2-m260-h2-d441f2: done, agent1 +508 chips  -> match CHOP
+  m264 h1 r2-m264-h1-540d52: done, agent1 -136 chips  -> match CHOP
+  m265 h1 r2-m265-h1-e919ea: done, agent1 -231 chips  -> match CHOP
+  m266 h2 r2-m266-h2-5e8f99: done, agent1 +947 chips  -> match CHOP
+  m272 h1 (nailong vs team-max): started r2-m272-h1-d1df2c
+  m272 h2 (nailong vs team-max): started r2-m272-h2-e4e1e7
+  m273 h1 (team-max vs bruhx4): started r2-m273-h1-deacd2
+  m273 h2 (team-max vs bruhx4): started r2-m273-h2-bfb2e6
+  m274 h1 (team-max vs solosquad-kr): started r2-m274-h1-5214cd
+  m274 h2 (team-max vs solosquad-kr): started r2-m274-h2-422099
+  m275 h1 (ctrl-alt-defeat vs 3xko): started r2-m275-h1-1bcee2
+  m275 h2 (ctrl-alt-defeat vs 3xko): started r2-m275-h2-72681d
+  m276 h1 (nailong vs ctrl-alt-defeat): started r2-m276-h1-90f3ef
+[19:33:14] matches 13/28 finished (13 played, 0 by forfeit) | 30 pod(s) running
+  m259 h2 r2-m259-h2-b1550a: done, agent1 +799 chips  -> match CHOP
+  m260 h1 r2-m260-h1-df6c52: done, agent1 +830 chips  -> match CHOP
+  m261 h1 r2-m261-h1-3086af: done, agent1 -1035 chips  -> match AGENT2_WIN
+  m261 h2 r2-m261-h2-bc44e9: done, agent1 -1737 chips  -> match AGENT2_WIN
+  m264 h2 r2-m264-h2-d41149: done, agent1 -167 chips  -> match CHOP
+  m265 h2 r2-m265-h2-1fa701: done, agent1 -278 chips  -> match CHOP
+  m266 h1 r2-m266-h1-49125a: done, agent1 -355 chips  -> match CHOP
+  m267 h1 r2-m267-h1-86c398: done, agent1 +1921 chips  -> match CHOP
+  m276 h2 (nailong vs ctrl-alt-defeat): started r2-m276-h2-c75577
+  m277 h1 (bruhx4 vs ctrl-alt-defeat): started r2-m277-h1-e10bd0
+  m277 h2 (bruhx4 vs ctrl-alt-defeat): started r2-m277-h2-c9aab1
+  m278 h1 (solosquad-kr vs ctrl-alt-defeat): started r2-m278-h1-d031e0
+  m278 h2 (solosquad-kr vs ctrl-alt-defeat): started r2-m278-h2-c4bed7
+  m279 h1 (nailong vs 3xko): started r2-m279-h1-7c4e80
+  m279 h2 (nailong vs 3xko): started r2-m279-h2-e990d2
+  m280 h1 (bruhx4 vs 3xko): started r2-m280-h1-2c1d28
+[19:33:17] matches 15/28 finished (15 played, 0 by forfeit) | 30 pod(s) running
+  m262 h1 r2-m262-h1-ba03a8: done, agent1 -747 chips  -> match CHOP
+  m262 h2 r2-m262-h2-ce270b: done, agent1 +918 chips  -> match CHOP
+  m263 h1 r2-m263-h1-99e397: done, agent1 -1182 chips  -> match CHOP
+  m263 h2 r2-m263-h2-722e8e: done, agent1 +943 chips  -> match CHOP
+  m267 h2 r2-m267-h2-9bee7e: done, agent1 -164 chips  -> match CHOP
+  m268 h1 r2-m268-h1-ee8ee1: done, agent1 +55 chips  -> match CHOP
+  m269 h1 r2-m269-h1-dff32f: done, agent1 +637 chips  -> match CHOP
+  m269 h2 r2-m269-h2-fce9da: done, agent1 -375 chips  -> match CHOP
+  m270 h1 r2-m270-h1-260355: done, agent1 +14 chips  -> match CHOP
+  m270 h2 r2-m270-h2-b6584e: done, agent1 +240 chips  -> match CHOP
+  m271 h1 r2-m271-h1-f7ee9f: done, agent1 -298 chips  -> match CHOP
+  m271 h2 r2-m271-h2-7635b3: done, agent1 -59 chips  -> match CHOP
+  m280 h2 (bruhx4 vs 3xko): started r2-m280-h2-191dd7
+  m281 h1 (solosquad-kr vs 3xko): started r2-m281-h1-0ba99b
+  m281 h2 (solosquad-kr vs 3xko): started r2-m281-h2-f6d681
+  m282 h1 (nailong vs bruhx4): started r2-m282-h1-c3b7e6
+  m282 h2 (nailong vs bruhx4): started r2-m282-h2-0cbe68
+  m283 h1 (nailong vs solosquad-kr): started r2-m283-h1-3e70cc
+  m283 h2 (nailong vs solosquad-kr): started r2-m283-h2-bc1244
+  m284 h1 (bruhx4 vs solosquad-kr): started r2-m284-h1-d10011
+  m284 h2 (bruhx4 vs solosquad-kr): started r2-m284-h2-1691f7
+[19:33:21] matches 15/28 finished (15 played, 0 by forfeit) | 27 pod(s) running
+  m268 h2 r2-m268-h2-6e66f8: done, agent1 +698 chips  -> match CHOP
+[19:33:23] matches 15/28 finished (15 played, 0 by forfeit) | 26 pod(s) running
+[19:33:28] matches 17/28 finished (17 played, 0 by forfeit) | 26 pod(s) running
+  m275 h1 r2-m275-h1-1bcee2: done, agent1 +705 chips  -> match CHOP
+[19:33:30] matches 18/28 finished (18 played, 0 by forfeit) | 25 pod(s) running
+  m272 h1 r2-m272-h1-d1df2c: done, agent1 +182 chips  -> match CHOP
+  m272 h2 r2-m272-h2-e4e1e7: done, agent1 -1368 chips  -> match CHOP
+  m274 h1 r2-m274-h1-5214cd: done, agent1 -126 chips  -> match CHOP
+  m274 h2 r2-m274-h2-422099: done, agent1 +1312 chips  -> match CHOP
+  m275 h2 r2-m275-h2-72681d: done, agent1 -67 chips  -> match CHOP
+  m276 h1 r2-m276-h1-90f3ef: done, agent1 -1127 chips  -> match AGENT2_WIN
+[19:33:32] matches 21/28 finished (21 played, 0 by forfeit) | 19 pod(s) running
+  m279 h2 r2-m279-h2-e990d2: done, agent1 -1003 chips  -> match CHOP
+[19:33:35] matches 23/28 finished (23 played, 0 by forfeit) | 18 pod(s) running
+  m273 h1 r2-m273-h1-deacd2: done, agent1 -186 chips  -> match CHOP
+  m273 h2 r2-m273-h2-bfb2e6: done, agent1 -546 chips  -> match CHOP
+  m276 h2 r2-m276-h2-c75577: done, agent1 -843 chips  -> match AGENT2_WIN
+  m278 h1 r2-m278-h1-d031e0: done, agent1 -1449 chips  -> match CHOP
+  m279 h1 r2-m279-h1-7c4e80: done, agent1 -584 chips  -> match CHOP
+  m281 h1 r2-m281-h1-0ba99b: done, agent1 -437 chips  -> match AGENT2_WIN
+  m281 h2 r2-m281-h2-f6d681: done, agent1 -1212 chips  -> match AGENT2_WIN
+[19:33:37] matches 26/28 finished (26 played, 0 by forfeit) | 11 pod(s) running
+  m278 h2 r2-m278-h2-c4bed7: done, agent1 +883 chips  -> match CHOP
+  m280 h1 r2-m280-h1-2c1d28: done, agent1 +311 chips  -> match CHOP
+  m283 h1 r2-m283-h1-3e70cc: done, agent1 +322 chips  -> match CHOP
+  m283 h2 r2-m283-h2-bc1244: done, agent1 -1841 chips  -> match CHOP
+[19:33:39] matches 27/28 finished (27 played, 0 by forfeit) | 7 pod(s) running
+  m277 h1 r2-m277-h1-e10bd0: done, agent1 -413 chips  -> match CHOP
+  m277 h2 r2-m277-h2-c9aab1: done, agent1 -627 chips  -> match CHOP
+  m280 h2 r2-m280-h2-191dd7: done, agent1 +262 chips  -> match CHOP
+  m284 h2 r2-m284-h2-1691f7: done, agent1 -207 chips  -> match CHOP
+[19:33:41] matches 28/28 finished (28 played, 0 by forfeit) | 3 pod(s) running
+  m282 h1 r2-m282-h1-c3b7e6: done, agent1 +1114 chips  -> match CHOP
+  m282 h2 r2-m282-h2-0cbe68: done, agent1 -1178 chips  -> match CHOP
+  m284 h1 r2-m284-h1-d10011: done, agent1 +1451 chips  -> match CHOP
+[19:33:44] matches 28/28 finished (28 played, 0 by forfeit) | 0 pod(s) running
+saving the logs of 3 finished Job(s) ...
+
+run 'swiss-final-top8' finished. Standings: python scheduler.py standings swiss-final-top8

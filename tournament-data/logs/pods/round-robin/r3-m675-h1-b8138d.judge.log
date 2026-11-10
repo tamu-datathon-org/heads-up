@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49953 ...
+waiting for agent2 at http://127.0.0.1:24851 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:49953)  (seat 0)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:24851)  (seat 1)
+
+Half 1: 1000 deals, seed 8ca44158ed28c75fc22e43dee7b55e6c
+Chips: agent1 -1245 (-0.623 bb/deal), agent2 +1245
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.92s of 8s (wall 5.15s), calls 3587, errors 0
+  agent2: thinking 3.64s of 8s (wall 6.80s), calls 3164, errors 0
+Speed: 1000 hands in 12.44s (80 hands/s)
+RESULT: HALF_DONE
+
+agent1 = YAK / YAK-Winner (http://127.0.0.1:49953)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:24851)
+
+Duplicate match: 1000 deals (2000 hands), seed 8ca44158ed28c75fc22e43dee7b55e6c
+agent1: -1.414 bb/deal  (std 10.51, stderr 0.332)
+Confidence interval (z=1.96): [-2.065, -0.763] bb/deal
+Reason: interval [-2.065, -0.763] is entirely below 0
+half1: agent1 -1245 chips, agent2 +1245 chips
+half2: agent1 -1583 chips, agent2 +1583 chips
+Faults:
+  agent1 half1: thinking 1.92s of 8s (wall 5.15s), calls 3587, errors 0
+  agent1 half2: thinking 1.80s of 8s (wall 4.93s), calls 3575, errors 0
+  agent2 half1: thinking 3.64s of 8s (wall 6.80s), calls 3164, errors 0
+  agent2 half2: thinking 3.35s of 8s (wall 6.55s), calls 3200, errors 0
+Speed: 2000 hands in 24.39s (82 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Donut Embezzler / Holey Donut (http://127.0.0.1:24851))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

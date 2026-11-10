@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26679 ...
+waiting for agent2 at http://127.0.0.1:55651 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:26679)  (seat 1)
+agent2 = datajohn / EquityNet (http://127.0.0.1:55651)  (seat 0)
+
+Half 2: 1000 deals, seed 4c189a3b8b0b7e17027d6674228e3314
+Chips: agent1 -4118 (-2.059 bb/deal), agent2 +4118
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.32s of 8s (wall 8.09s), calls 4263, errors 0
+  agent2: thinking 4.04s of 8s (wall 7.65s), calls 3915, errors 0
+Speed: 1000 hands in 16.34s (61 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Goop / PokerStink (http://127.0.0.1:33679)
+agent2 = datajohn / EquityNet (http://127.0.0.1:43712)
+
+Duplicate match: 1000 deals (2000 hands), seed 4c189a3b8b0b7e17027d6674228e3314
+agent1: -4.553 bb/deal  (std 10.72, stderr 0.339)
+Confidence interval (z=1.96): [-5.218, -3.888] bb/deal
+Reason: interval [-5.218, -3.888] is entirely below 0
+half1: agent1 -4988 chips, agent2 +4988 chips
+half2: agent1 -4118 chips, agent2 +4118 chips
+Faults:
+  agent1 half1: thinking 4.22s of 8s (wall 8.02s), calls 4228, errors 0
+  agent1 half2: thinking 4.32s of 8s (wall 8.09s), calls 4263, errors 0
+  agent2 half1: thinking 4.08s of 8s (wall 7.68s), calls 3909, errors 0
+  agent2 half2: thinking 4.04s of 8s (wall 7.65s), calls 3915, errors 0
+Speed: 2000 hands in 32.66s (61 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (datajohn / EquityNet (http://127.0.0.1:43712))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

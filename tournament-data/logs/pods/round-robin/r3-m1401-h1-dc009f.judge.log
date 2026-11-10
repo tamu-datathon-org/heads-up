@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:20582 ...
+waiting for agent2 at http://127.0.0.1:52833 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:20582)  (seat 0)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:52833)  (seat 1)
+
+Half 1: 1000 deals, seed 17877f79257a8c05b9d369eb25055eae
+Chips: agent1 -1298 (-0.649 bb/deal), agent2 +1298
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.46s of 8s (wall 5.09s), calls 2836, errors 0
+  agent2: thinking 5.61s of 8s (wall 8.13s), calls 2527, errors 0
+Speed: 1000 hands in 13.62s (73 hands/s)
+RESULT: HALF_DONE
+saved match 1401 half 1; waiting for the other half
+RESULT: HALF_DONE

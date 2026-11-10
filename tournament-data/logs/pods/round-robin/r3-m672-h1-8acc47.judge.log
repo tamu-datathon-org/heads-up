@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:22757 ...
+waiting for agent2 at http://127.0.0.1:22914 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:22757)  (seat 0)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:22914)  (seat 1)
+
+Half 1: 1000 deals, seed dd2ceba6bdef7e5697f4e4bfdcf61f84
+Chips: agent1 -1790 (-0.895 bb/deal), agent2 +1790
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.06s of 8s (wall 7.95s), calls 3013, errors 0
+  agent2: thinking 3.84s of 8s (wall 6.55s), calls 2710, errors 0
+Speed: 1000 hands in 14.94s (67 hands/s)
+RESULT: HALF_DONE
+saved match 672 half 1; waiting for the other half
+RESULT: HALF_DONE

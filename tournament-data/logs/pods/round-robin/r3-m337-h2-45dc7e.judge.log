@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:51275 ...
+waiting for agent2 at http://127.0.0.1:44394 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:51275)  (seat 1)
+agent2 = big-cheese / PocketPilot (http://127.0.0.1:44394)  (seat 0)
+
+Half 2: 1000 deals, seed 89e588ef486b843e7da39441925599d4
+Chips: agent1 -5391 (-2.696 bb/deal), agent2 +5391
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.37s of 8s (wall 8.30s), calls 4508, errors 0
+  agent2: thinking 1.32s of 8s (wall 5.18s), calls 3931, errors 0
+Speed: 1000 hands in 14.18s (71 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Goop / PokerStink (http://127.0.0.1:23678)
+agent2 = big-cheese / PocketPilot (http://127.0.0.1:37952)
+
+Duplicate match: 1000 deals (2000 hands), seed 89e588ef486b843e7da39441925599d4
+agent1: -5.479 bb/deal  (std 13.77, stderr 0.436)
+Confidence interval (z=1.96): [-6.332, -4.625] bb/deal
+Reason: interval [-6.332, -4.625] is entirely below 0
+half1: agent1 -5566 chips, agent2 +5566 chips
+half2: agent1 -5391 chips, agent2 +5391 chips
+Faults:
+  agent1 half1: thinking 4.35s of 8s (wall 8.26s), calls 4529, errors 0
+  agent1 half2: thinking 4.37s of 8s (wall 8.30s), calls 4508, errors 0
+  agent2 half1: thinking 1.12s of 8s (wall 4.95s), calls 3912, errors 0
+  agent2 half2: thinking 1.32s of 8s (wall 5.18s), calls 3931, errors 0
+Speed: 2000 hands in 28.04s (71 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (big-cheese / PocketPilot (http://127.0.0.1:37952))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:37645 ...
+waiting for agent2 at http://127.0.0.1:41673 ...
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:37645)  (seat 0)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:41673)  (seat 1)
+
+Half 1: 1000 deals, seed 731d9b9eab2d685b3e50b38f59fdcd14
+Chips: agent1 +1050 (+0.525 bb/deal), agent2 -1050
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.24s of 8s (wall 6.07s), calls 3046, errors 0
+  agent2: thinking 1.16s of 8s (wall 4.02s), calls 3238, errors 0
+Speed: 1000 hands in 10.55s (95 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:37645)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:41673)
+
+Duplicate match: 1000 deals (2000 hands), seed 731d9b9eab2d685b3e50b38f59fdcd14
+agent1: +0.582 bb/deal  (std 9.20, stderr 0.291)
+Confidence interval (z=1.96): [+0.011, +1.152] bb/deal
+Reason: interval [+0.011, +1.152] is entirely above 0
+half1: agent1 +1050 chips, agent2 -1050 chips
+half2: agent1 +113 chips, agent2 -113 chips
+Faults:
+  agent1 half1: thinking 3.24s of 8s (wall 6.07s), calls 3046, errors 0
+  agent1 half2: thinking 3.16s of 8s (wall 5.93s), calls 2966, errors 0
+  agent2 half1: thinking 1.16s of 8s (wall 4.02s), calls 3238, errors 0
+  agent2 half2: thinking 1.02s of 8s (wall 3.88s), calls 3255, errors 0
+Speed: 2000 hands in 20.83s (96 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Timecasters / Adaptive Equity BB Late (http://127.0.0.1:37645))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

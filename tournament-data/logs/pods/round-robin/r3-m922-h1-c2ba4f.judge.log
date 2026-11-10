@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27397 ...
+waiting for agent2 at http://127.0.0.1:22855 ...
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:27397)  (seat 0)
+agent2 = datajohn / EquityNet (http://127.0.0.1:22855)  (seat 1)
+
+Half 1: 1000 deals, seed a85673c6cb348adb200baa13536ba749
+Chips: agent1 +2138 (+1.069 bb/deal), agent2 -2138
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.87s of 8s (wall 4.19s), calls 3481, errors 0
+  agent2: thinking 2.95s of 8s (wall 6.24s), calls 3723, errors 0
+Speed: 1000 hands in 10.93s (91 hands/s)
+RESULT: HALF_DONE
+saved match 922 half 1; waiting for the other half
+RESULT: HALF_DONE

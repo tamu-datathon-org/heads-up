@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:25872 ...
+waiting for agent2 at http://127.0.0.1:30928 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:25872)  (seat 0)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:30928)  (seat 1)
+
+Half 1: 1000 deals, seed 5b0ab6f8acfdc929371f196428a52dda
+Chips: agent1 +588 (+0.294 bb/deal), agent2 -588
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.44s of 8s (wall 6.84s), calls 2685, errors 0
+  agent2: thinking 1.44s of 8s (wall 3.65s), calls 2641, errors 0
+Speed: 1000 hands in 10.86s (92 hands/s)
+RESULT: HALF_DONE
+saved match 1776 half 1; waiting for the other half
+RESULT: HALF_DONE

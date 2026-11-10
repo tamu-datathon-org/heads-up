@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:35965 ...
+waiting for agent2 at http://127.0.0.1:32843 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:35965)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:32843)  (seat 0)
+
+Half 2: 1000 deals, seed 0d746fad2ae895e4b55f6f9d4bdd9981
+Chips: agent1 -483 (-0.241 bb/deal), agent2 +483
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.38s of 8s (wall 3.36s), calls 3361, errors 0
+  agent2: thinking 2.92s of 8s (wall 6.19s), calls 3559, errors 0
+Speed: 1000 hands in 10.05s (100 hands/s)
+RESULT: HALF_DONE
+saved match 2280 half 2; waiting for the other half
+RESULT: HALF_DONE

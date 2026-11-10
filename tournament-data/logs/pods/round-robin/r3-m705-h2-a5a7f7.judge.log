@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:47193 ...
+waiting for agent2 at http://127.0.0.1:59027 ...
+agent1 = Donut Embezzler / Holey Donut (http://127.0.0.1:47193)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:59027)  (seat 0)
+
+Half 2: 1000 deals, seed ef4c80779df4f830d29aba5f80777ce8
+Chips: agent1 +201 (+0.101 bb/deal), agent2 -201
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.73s of 8s (wall 6.63s), calls 2906, errors 0
+  agent2: thinking 2.79s of 8s (wall 5.67s), calls 3073, errors 0
+Speed: 1000 hands in 12.77s (78 hands/s)
+RESULT: HALF_DONE
+saved match 705 half 2; waiting for the other half
+RESULT: HALF_DONE

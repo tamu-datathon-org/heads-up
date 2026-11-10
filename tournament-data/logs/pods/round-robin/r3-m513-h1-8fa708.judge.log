@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:37471 ...
+waiting for agent2 at http://127.0.0.1:33742 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:37471)  (seat 0)
+agent2 = hanuman / jai_poker (http://127.0.0.1:33742)  (seat 1)
+
+Half 1: 1000 deals, seed 80290618b12726ea016b6d9ff4a6310e
+Chips: agent1 -1949 (-0.975 bb/deal), agent2 +1949
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.57s of 8s (wall 8.60s), calls 3423, errors 0
+  agent2: thinking 1.81s of 8s (wall 4.93s), calls 3217, errors 0
+Speed: 1000 hands in 13.98s (72 hands/s)
+RESULT: HALF_DONE
+saved match 513 half 1; waiting for the other half
+RESULT: HALF_DONE

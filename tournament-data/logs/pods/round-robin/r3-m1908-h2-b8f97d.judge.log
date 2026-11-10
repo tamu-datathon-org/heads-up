@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:45525 ...
+waiting for agent2 at http://127.0.0.1:55742 ...
+agent1 = hanuman / jai_poker (http://127.0.0.1:45525)  (seat 1)
+agent2 = Team Ace / RangeHunter (http://127.0.0.1:55742)  (seat 0)
+
+Half 2: 1000 deals, seed dd4c967b16e5ecffb9045ac43c6e6b14
+Chips: agent1 +1326 (+0.663 bb/deal), agent2 -1326
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.87s of 8s (wall 4.76s), calls 3006, errors 0
+  agent2: thinking 1.86s of 8s (wall 4.51s), calls 2863, errors 0
+Speed: 1000 hands in 9.63s (104 hands/s)
+RESULT: HALF_DONE
+
+agent1 = hanuman / jai_poker (http://127.0.0.1:46843)
+agent2 = Team Ace / RangeHunter (http://127.0.0.1:56907)
+
+Duplicate match: 1000 deals (2000 hands), seed dd4c967b16e5ecffb9045ac43c6e6b14
+agent1: +1.087 bb/deal  (std 14.02, stderr 0.443)
+Confidence interval (z=1.96): [+0.218, +1.956] bb/deal
+Reason: interval [+0.218, +1.956] is entirely above 0
+half1: agent1 +848 chips, agent2 -848 chips
+half2: agent1 +1326 chips, agent2 -1326 chips
+Faults:
+  agent1 half1: thinking 1.89s of 8s (wall 4.80s), calls 3023, errors 0
+  agent1 half2: thinking 1.87s of 8s (wall 4.76s), calls 3006, errors 0
+  agent2 half1: thinking 1.79s of 8s (wall 4.46s), calls 2901, errors 0
+  agent2 half2: thinking 1.86s of 8s (wall 4.51s), calls 2863, errors 0
+Speed: 2000 hands in 19.27s (104 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (hanuman / jai_poker (http://127.0.0.1:46843))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:35878 ...
+waiting for agent2 at http://127.0.0.1:25618 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:35878)  (seat 0)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:25618)  (seat 1)
+
+Half 1: 1000 deals, seed e3352e4d6fa7f785022c9e97dbe5c850
+Chips: agent1 +1113 (+0.556 bb/deal), agent2 -1113
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.43s of 8s (wall 5.72s), calls 3423, errors 0
+  agent2: thinking 0.65s of 8s (wall 3.82s), calls 3420, errors 0
+Speed: 1000 hands in 10.07s (99 hands/s)
+RESULT: HALF_DONE
+saved match 398 half 1; waiting for the other half
+RESULT: HALF_DONE

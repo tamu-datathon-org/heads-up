@@ -1,0 +1,1616 @@
+froze the field of 'swiss-final': 65 agents
+pulling 60 image(s) into k3s ...
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/3lsahur@sha256:9841d76ea3b4bb17ce3df594befe7894e0ea988dea2b1eac123a1d5ec9e676c6
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/3xko@sha256:09aeb03e37271a1917db10177094acdff2cd061d169a09ef56835cbcb622285b
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/5-points@sha256:2fa7a5f92502bd2f6e0e94fa1c59bff320e109b5a14073f64d4187433b772e77
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/afk@sha256:c98e299e1a7822a0d42475b540a0bf943d50fda79986b6c1a5b7b65b83142ca8
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/big-cheese@sha256:c7b9145b7fe5f230514d213f212f0f4f2690e1c1adb7e1526f1b3afeb672341d
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/blackjack@sha256:219f4d43af0ecf4fa02312692a6f8915715a07d20e60eb19e767f3777f434750
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bongo@sha256:263300c641f81e4ec6bdb85461d3ba0f34cc86ac491f87230f99dc6f6cd60ed6
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/brootal@sha256:4f7f5a63917c85deee21f54b731ed99b939a53f87763f2d2461a11a06cd2999c
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/brown-ballers@sha256:d7da33412a2fc24687377175ccd574296ec1fa6816c3a62aec8dc5da6132067f
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bruhx4@sha256:4dfca2299a29de12a4d4180ef47716ad2e8cdf597bf54ab250da8d273485da9c
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/byte-me@sha256:0a2926074a664c5a816eb56e61921872d29998c898d6833d9e27b34b7ff41860
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/calypso@sha256:7a03798d3a828bc0fbbe4146393a5653fcd07b9baa02c1cdd4c858232b680c49
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/card-sharks@sha256:22fb852bf0c917c970aaa5c730ff05274d50c09192d67a0d4aa3f3653c08886a
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/ctrl-alt-defeat@sha256:939bb0590235b2245a7e4b6a907fe6ab29c9fc19fcfc4c97929d7c83f6a20adc
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/datajohn@sha256:3c703ffaa8d9c567ef3fe4ac0a7f52a2cbd952cbbbfe24e12f0e220739f076e5
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/datalarp@sha256:fb876f07fd883c03b83d91b12129cd0c655a9f05ec4a2268ac4c11784cf6d32e
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/disco@sha256:2a8e0f0fc3a435a769c42b18928b3eb8bfebee9ef2c2de5ad8b714a1c61d454c
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/donut-embezzlers@sha256:c2d782ed3333ace3e794a8bdc740efe97e66d50f0f742fae6267887c9141ae1e
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/fishdragon@sha256:277f033a2efe7da943480c98aeecdcf984d377767f299254f1c05c49c688f95c
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/gcc@sha256:59857fc08b49a32502226b2e206097967efb12e85d43c1cbfa225d75fdd4afd0
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/goop@sha256:1a517f9c711002287701b6be4fd6e6e58446635897dd6f83f2cc6b3a51dcbfce
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/green-fn@sha256:5fdf63945b1c3b4a2fcf6d861302e1b08a0803c7b4a0c878df78b78f2c2ef459
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/hack-the-hackers@sha256:8b4ccfc64c35c855d274693acfb9d7e99ff59692cfe2a3a210388981dd9ec1ee
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/internship-seekers@sha256:c27645c7ad0652e267f3d698804bf2b3a14571b94b329f1ad603b0212738449e
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/john-burger@sha256:20fafccf84707ddb39229b6e6b49bd57aad8e0edf59f9fcde3b624165d1693fb
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/makk@sha256:ae0230f3e4201aa8831cb49605e7cfaa0f7c17af834d9ac236a945e101894959
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/mattalina-ballerina@sha256:6a49b459ed7e49fee0ccfe0a6dc665a94505b8ac607515cc0b12ec737a5a2aad
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/nailong@sha256:46542cab8ebaa9c33f3ae25fd4ac3480db0c010db9716813100e380280c18ef2
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/outliers@sha256:3d0ace072db41168da636e8b24182badc834547170310df34d7e2c2b8cec30df
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/penberthy-pushers@sha256:e290c9ee607ba160dee769aba91148aba57d6dce51b575a25809ddaae566b3fd
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/pokerking@sha256:557b86c6ece70b8a4136ac074bbf00b4fc4a704749610b873542c838694b20d1
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/polaris@sha256:e2f7e15ebc713033e0d6fbc62dbc1ae53e6db837da8cdb181d318b35f20c1df3
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/razor@sha256:867e3c6af8dde9a7fc74609fbd1eabf45f88cbef8be38ce2a002f767c1832a33
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/royal-flush@sha256:bdca5db03db7f80f559b574c9c4c154fd569c8e393e0f836c11b7516a902fde1
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/salz@sha256:fa65c38af117e0102c32898f87fe0f024c7555e0eea03571bd83c8d486c8de3d
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/solosquad-kr@sha256:20642b1481dafd935260df51ba703868de1f33644d66590137b73a6b4c7b4973
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sonion-airlines@sha256:f69a14f16c9869c2a3387a0b7b15185b177d724cf808243e25557a62b3fc653a
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/sooz@sha256:eb3ff92969dcd487184ed3c3bb9068797bc8ec87e592ba1c88b3ee34888bc145
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/squidwardjoebiden@sha256:79e48205ba17ee8960681a21a7abc95ce4c34dea44942c16a32a716b39017b3a
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/ssd@sha256:3fa1c3ca931b5febf1a1d5e9588a16ccd8be813dca0fa5278893c439931f1706
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/stacklords@sha256:f94a19dddf149c17c50334cc362be4d29f000e24cf4816c5b83a7f1b416ed179
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/starfish@sha256:ca4ace79e87dbf8aed50c388be2a16b114279a31c734d506a85b457b16f449c4
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/straight-flush@sha256:f6b4e1fabecc73b5fbf81bc47df50ed947726edce1bc5120209e4569cd250f90
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-alpha@sha256:e8fd5819914158e2843cf8047e22944022c3a2ca86e31e92167bfc2ccbfdd10a
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-aura@sha256:139bd06af379ed9fa43d0aaa1156485b7cefd89344575a768570ebe301ffb84e
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-aurora@sha256:fd8549ec59b15af7fe9372d678b207f2d0d73d8c35922100c2011ae4177ffc86
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-gorillas@sha256:aa64d2e469b1a94406e9ef3f05ada6f1ab55552a42fd69059124e6c5652c9d55
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-max@sha256:d4f32ef0d5f436137bdd3b944a260ff1fbf9203d62d53d9ed8758cca1b84556a
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-montecarlo@sha256:a947d487bbd4667101ec91d953b9a6ad7733bc9311865014af02df905c6bac26
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-mustangs@sha256:e786fea6ab63c0656c9fd4d63aa1f979d51699015ba82bd3c86be35dcd40d2e3
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-quad-j@sha256:a17cba322103c704adfce630152a1ebe7b32bfed59929cfa7accf61471797eec
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-specter@sha256:826a2e6f112006008a225e2a761645364597c4d65fd410b4470645b72b0ced5c
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/the-conductors@sha256:328d765e2a266b6fc3c0a82e0aa83f54621e3b396712f54c94263e64a253fb83
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/the-piggy@sha256:bad98b311f086fd7c030d29deea483a89f973ed1dc303851c383c0deb2548d18
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/three-fourths@sha256:c15ecfe2fd84f8ddca4db733f79fb82bf8bf1869c79e77565fd6619d19545235
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/timecasters@sha256:402c13623004750bce0023c6dac5a2aea39c689065e496f18e586d77ec1982ea
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/twostack@sha256:60f61803561245556e977688b89280d6a8e291ce3c236d735b33b55412b26aa2
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/we-can-be-stupid@sha256:2748ec6c0d8c6eafd84c49b38dbe974bff2e4e412a759d202465d7db3139d7e9
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/xplore@sha256:0b66b60dee02fb2cf82b86a7ac0089bc2755b5ae5e4a52e6cd4afa80f1e5015c
+  ok     us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/yak@sha256:c231278bdb08538bbfd6fadcd22f176c9447058a9fce37c77003127a9c583f6c
+
+round 1 of 8: 32 match(es), bye: #65 brootal (0 pts, -)
+    1. #2 starfish (0 pts, -)  vs  #1 bongo (0 pts, -)
+    2. #3 squidwardjoebiden (0 pts, -)  vs  #4 the-piggy (0 pts, -)
+    3. #6 straight-flush (0 pts, -)  vs  #5 ctrl-alt-defeat (0 pts, -)
+    4. #7 xplore (0 pts, -)  vs  #8 bruhx4 (0 pts, -)
+    5. #10 3xko (0 pts, -)  vs  #9 stacklords (0 pts, -)
+    6. #12 ssd (0 pts, -)  vs  #11 team-quad-j (0 pts, -)
+    7. #13 sonion-airlines (0 pts, -)  vs  #14 solosquad-kr (0 pts, -)
+    8. #16 3lsahur (0 pts, -)  vs  #15 gcc (0 pts, -)
+    9. #18 sooz (0 pts, -)  vs  #17 calypso (0 pts, -)
+   10. #20 makk (0 pts, -)  vs  #19 twostack (0 pts, -)
+   11. #21 disco (0 pts, -)  vs  #22 john-burger (0 pts, -)
+   12. #23 brown-ballers (0 pts, -)  vs  #24 yak (0 pts, -)
+   13. #25 team-aurora (0 pts, -)  vs  #26 polaris (0 pts, -)
+   14. #27 razor (0 pts, -)  vs  #28 team-aura (0 pts, -)
+   15. #30 datalarp (0 pts, -)  vs  #29 penberthy-pushers (0 pts, -)
+   16. #32 jram (0 pts, -)  vs  #31 5-points (0 pts, -)
+   17. #33 minsky (0 pts, -)  vs  #34 salz (0 pts, -)
+   18. #36 byte-me (0 pts, -)  vs  #35 mattalina-ballerina (0 pts, -)
+   19. #37 team-montecarlo (0 pts, -)  vs  #38 datajohn (0 pts, -)
+   20. #39 the-conductors (0 pts, -)  vs  #40 blackjack (0 pts, -)
+   21. #41 pokerking (0 pts, -)  vs  #42 we-can-be-stupid (0 pts, -)
+   22. #43 team-ace (0 pts, -)  vs  #44 afk (0 pts, -)
+   23. #46 internship-seekers (0 pts, -)  vs  #45 card-sharks (0 pts, -)
+   24. #48 big-cheese (0 pts, -)  vs  #47 team-specter (0 pts, -)
+   25. #49 donut-embezzlers (0 pts, -)  vs  #50 timecasters (0 pts, -)
+   26. #51 team-max (0 pts, -)  vs  #52 goop (0 pts, -)
+   27. #54 outliers (0 pts, -)  vs  #53 team-gorillas (0 pts, -)
+   28. #56 team-alpha (0 pts, -)  vs  #55 nailong (0 pts, -)
+   29. #57 royal-flush (0 pts, -)  vs  #58 team-mustangs (0 pts, -)
+   30. #59 three-fourths (0 pts, -)  vs  #60 bums (0 pts, -)
+   31. #62 green-fn (0 pts, -)  vs  #61 goofy-gamblers (0 pts, -)
+   32. #63 hack-the-hackers (0 pts, -)  vs  #64 fishdragon (0 pts, -)
+
+=== round 1 of 8: playing ===
+run 'swiss-final': up to 30 pods at once, 3 attempts per half; logs in /home/rishabjadhav/heads-up/eval-infra/match-logs/swiss-final/
+  m1 h1 (starfish vs bongo): started r1-m1-h1-e0d911
+  m1 h2 (starfish vs bongo): started r1-m1-h2-d42927
+  m2 h1 (squidwardjoebiden vs the-piggy): started r1-m2-h1-46be7d
+  m2 h2 (squidwardjoebiden vs the-piggy): started r1-m2-h2-82ce11
+  m3 h1 (straight-flush vs ctrl-alt-defeat): started r1-m3-h1-3c4fdb
+  m3 h2 (straight-flush vs ctrl-alt-defeat): started r1-m3-h2-72b283
+  m4 h1 (xplore vs bruhx4): started r1-m4-h1-042673
+  m4 h2 (xplore vs bruhx4): started r1-m4-h2-dbca15
+  m5 h1 (3xko vs stacklords): started r1-m5-h1-edf128
+  m5 h2 (3xko vs stacklords): started r1-m5-h2-9a4057
+  m6 h1 (ssd vs team-quad-j): started r1-m6-h1-fab3c6
+  m6 h2 (ssd vs team-quad-j): started r1-m6-h2-d01dce
+  m7 h1 (sonion-airlines vs solosquad-kr): started r1-m7-h1-f03fdb
+  m7 h2 (sonion-airlines vs solosquad-kr): started r1-m7-h2-f7ea5c
+  m8 h1 (3lsahur vs gcc): started r1-m8-h1-2c0390
+  m8 h2 (3lsahur vs gcc): started r1-m8-h2-0b6e3e
+  m9 h1 (sooz vs calypso): started r1-m9-h1-104f55
+  m9 h2 (sooz vs calypso): started r1-m9-h2-bf7ee3
+  m10 h1 (makk vs twostack): started r1-m10-h1-f9d11f
+  m10 h2 (makk vs twostack): started r1-m10-h2-0a4025
+  m11 h1 (disco vs john-burger): started r1-m11-h1-63a960
+  m11 h2 (disco vs john-burger): started r1-m11-h2-3a5a8e
+  m12 h1 (brown-ballers vs yak): started r1-m12-h1-1ad1f2
+  m12 h2 (brown-ballers vs yak): started r1-m12-h2-a5a781
+  m13 h1 (team-aurora vs polaris): started r1-m13-h1-fef185
+  m13 h2 (team-aurora vs polaris): started r1-m13-h2-00e5e7
+  m14 h1 (razor vs team-aura): started r1-m14-h1-610bd4
+  m14 h2 (razor vs team-aura): started r1-m14-h2-529c23
+  m15 h1 (datalarp vs penberthy-pushers): started r1-m15-h1-2106e4
+  m15 h2 (datalarp vs penberthy-pushers): started r1-m15-h2-f5e793
+[19:11:35] matches 0/32 finished (0 played, 0 by forfeit) | 30 pod(s) running
+[19:11:44] matches 1/32 finished (1 played, 0 by forfeit) | 30 pod(s) running
+[19:11:46] matches 4/32 finished (4 played, 0 by forfeit) | 30 pod(s) running
+  m9: deciding the match: RESULT: AGENT1_WIN
+  m12: deciding the match: RESULT: AGENT1_WIN
+[19:11:50] matches 11/32 finished (11 played, 0 by forfeit) | 30 pod(s) running
+[19:11:52] matches 13/32 finished (13 played, 0 by forfeit) | 30 pod(s) running
+[19:11:54] matches 14/32 finished (14 played, 0 by forfeit) | 30 pod(s) running
+[19:11:59] matches 15/32 finished (15 played, 0 by forfeit) | 30 pod(s) running
+  m11 h1 r1-m11-h1-63a960: done, agent1 -1617 chips  -> match AGENT2_WIN
+  m14 h2 r1-m14-h2-529c23: done, agent1 +560 chips  -> match CHOP
+  m2 h1 r1-m2-h1-46be7d: done, agent1 -2234 chips  -> match AGENT2_WIN
+  m8 h2 r1-m8-h2-0b6e3e: done, agent1 -482 chips  -> match CHOP
+  m16 h1 (jram vs 5-points): started r1-m16-h1-fc98e0
+  m16 h2 (jram vs 5-points): started r1-m16-h2-887888
+  m17 h1 (minsky vs salz): started r1-m17-h1-71b9fd
+  m17 h2 (minsky vs salz): started r1-m17-h2-9c5381
+  m1 h1 r1-m1-h1-e0d911: done, agent1 +11876 chips  -> match AGENT1_WIN
+  m1 h2 r1-m1-h2-d42927: done, agent1 +11262 chips  -> match AGENT1_WIN
+  m10 h1 r1-m10-h1-f9d11f: done, agent1 -2211 chips  -> match AGENT2_WIN
+  m10 h2 r1-m10-h2-0a4025: done, agent1 -463 chips  -> match AGENT2_WIN
+  m12 h2 r1-m12-h2-a5a781: done, agent1 +1539 chips  -> match AGENT1_WIN
+  m13 h2 r1-m13-h2-00e5e7: done, agent1 +643 chips  -> match CHOP
+  m14 h1 r1-m14-h1-610bd4: done, agent1 +592 chips  -> match CHOP
+  m15 h2 r1-m15-h2-f5e793: done, agent1 -1775 chips  -> match AGENT2_WIN
+  m2 h2 r1-m2-h2-82ce11: done, agent1 -6030 chips  -> match AGENT2_WIN
+  m3 h2 r1-m3-h2-72b283: done, agent1 -1351 chips  -> match AGENT2_WIN
+  m4 h1 r1-m4-h1-042673: done, agent1 -3713 chips  -> match AGENT2_WIN
+  m4 h2 r1-m4-h2-dbca15: done, agent1 -1302 chips  -> match AGENT2_WIN
+  m5 h2 r1-m5-h2-9a4057: done, agent1 +999 chips  -> match AGENT1_WIN
+  m6 h2 r1-m6-h2-d01dce: done, agent1 -1695 chips  -> match AGENT2_WIN
+  m7 h1 r1-m7-h1-f03fdb: done, agent1 -1289 chips  -> match AGENT2_WIN
+  m7 h2 r1-m7-h2-f7ea5c: done, agent1 -920 chips  -> match AGENT2_WIN
+  m9 h1 r1-m9-h1-104f55: done, agent1 +1837 chips  -> match AGENT1_WIN
+  m9 h2 r1-m9-h2-bf7ee3: done, agent1 +2638 chips  -> match AGENT1_WIN
+  m18 h1 (byte-me vs mattalina-ballerina): started r1-m18-h1-1ed893
+  m18 h2 (byte-me vs mattalina-ballerina): started r1-m18-h2-71830f
+  m19 h1 (team-montecarlo vs datajohn): started r1-m19-h1-e6b960
+  m19 h2 (team-montecarlo vs datajohn): started r1-m19-h2-5042a6
+  m20 h1 (the-conductors vs blackjack): started r1-m20-h1-571f36
+  m20 h2 (the-conductors vs blackjack): started r1-m20-h2-002925
+  m21 h1 (pokerking vs we-can-be-stupid): started r1-m21-h1-0a0b94
+  m21 h2 (pokerking vs we-can-be-stupid): started r1-m21-h2-5f2811
+  m22 h1 (team-ace vs afk): started r1-m22-h1-ed4cf3
+  m22 h2 (team-ace vs afk): started r1-m22-h2-247c6a
+  m23 h1 (internship-seekers vs card-sharks): started r1-m23-h1-765090
+  m23 h2 (internship-seekers vs card-sharks): started r1-m23-h2-842503
+  m24 h1 (big-cheese vs team-specter): started r1-m24-h1-08f841
+  m24 h2 (big-cheese vs team-specter): started r1-m24-h2-a2eb67
+  m25 h1 (donut-embezzlers vs timecasters): started r1-m25-h1-db8b15
+  m25 h2 (donut-embezzlers vs timecasters): started r1-m25-h2-0b5f68
+  m26 h1 (team-max vs goop): started r1-m26-h1-d7c396
+  m26 h2 (team-max vs goop): started r1-m26-h2-6fae3c
+  m11 h2 r1-m11-h2-3a5a8e: done, agent1 -1080 chips  -> match AGENT2_WIN
+  m12 h1 r1-m12-h1-1ad1f2: done, agent1 +974 chips  -> match AGENT1_WIN
+  m13 h1 r1-m13-h1-fef185: done, agent1 -515 chips  -> match CHOP
+  m15 h1 r1-m15-h1-2106e4: done, agent1 -2984 chips  -> match AGENT2_WIN
+  m3 h1 r1-m3-h1-3c4fdb: done, agent1 -2241 chips  -> match AGENT2_WIN
+  m5 h1 r1-m5-h1-edf128: done, agent1 +893 chips  -> match AGENT1_WIN
+  m6 h1 r1-m6-h1-fab3c6: done, agent1 -338 chips  -> match AGENT2_WIN
+  m8 h1 r1-m8-h1-2c0390: done, agent1 +911 chips  -> match CHOP
+  m27 h1 (outliers vs team-gorillas): started r1-m27-h1-fff517
+  m27 h2 (outliers vs team-gorillas): started r1-m27-h2-d7f662
+  m28 h1 (team-alpha vs nailong): started r1-m28-h1-c18d4e
+  m28 h2 (team-alpha vs nailong): started r1-m28-h2-569efb
+  m29 h1 (royal-flush vs team-mustangs): started r1-m29-h1-498678
+  m29 h2 (royal-flush vs team-mustangs): started r1-m29-h2-2c1018
+  m30 h1 (three-fourths vs bums): started r1-m30-h1-da8954
+  m30 h2 (three-fourths vs bums): started r1-m30-h2-f4ae20
+[19:12:12] matches 16/32 finished (16 played, 0 by forfeit) | 30 pod(s) running
+  m16 h1 r1-m16-h1-fc98e0: done, agent1 -24 chips  -> match AGENT2_WIN
+  m20 h1 r1-m20-h1-571f36: done, agent1 +1209 chips  -> match AGENT1_WIN
+  m20 h2 r1-m20-h2-002925: done, agent1 +1197 chips  -> match AGENT1_WIN
+  m31 h1 (green-fn vs goofy-gamblers): started r1-m31-h1-49b147
+  m31 h2 (green-fn vs goofy-gamblers): started r1-m31-h2-ad514f
+  m32 h1 (hack-the-hackers vs fishdragon): started r1-m32-h1-158b7c
+[19:12:17] matches 18/32 finished (18 played, 0 by forfeit) | 30 pod(s) running
+  m16 h2 r1-m16-h2-887888: done, agent1 -2217 chips  -> match AGENT2_WIN
+  m17 h1 r1-m17-h1-71b9fd: done, agent1 +1841 chips  -> match AGENT1_WIN
+  m17 h2 r1-m17-h2-9c5381: done, agent1 +2106 chips  -> match AGENT1_WIN
+  m32 h2 (hack-the-hackers vs fishdragon): started r1-m32-h2-c35bfc
+[19:12:19] matches 19/32 finished (19 played, 0 by forfeit) | 28 pod(s) running
+  m18 h1 r1-m18-h1-1ed893: done, agent1 +375 chips  -> match CHOP
+  m18 h2 r1-m18-h2-71830f: done, agent1 -88 chips  -> match CHOP
+[19:12:21] matches 20/32 finished (20 played, 0 by forfeit) | 26 pod(s) running
+[19:12:24] matches 24/32 finished (24 played, 0 by forfeit) | 26 pod(s) running
+  m21 h1 r1-m21-h1-0a0b94: done, agent1 -500 chips  -> match CHOP
+  m21 h2 r1-m21-h2-5f2811: done, agent1 -1960 chips  -> match CHOP
+  m22 h1 r1-m22-h1-ed4cf3: done, agent1 +1681 chips  -> match AGENT1_WIN
+  m22 h2 r1-m22-h2-247c6a: done, agent1 +604 chips  -> match AGENT1_WIN
+  m23 h1 r1-m23-h1-765090: done, agent1 -2395 chips  -> match AGENT2_WIN
+  m25 h2 r1-m25-h2-0b5f68: done, agent1 +1473 chips  -> match CHOP
+  m28 h1 r1-m28-h1-c18d4e: done, agent1 +82 chips  -> match CHOP
+  m28 h2 r1-m28-h2-569efb: done, agent1 +1659 chips  -> match CHOP
+[19:12:26] matches 30/32 finished (30 played, 0 by forfeit) | 18 pod(s) running
+  m23 h2 r1-m23-h2-842503: done, agent1 -1093 chips  -> match AGENT2_WIN
+  m24 h1 r1-m24-h1-08f841: done, agent1 +1911 chips  -> match AGENT1_WIN
+  m24 h2 r1-m24-h2-a2eb67: done, agent1 +2079 chips  -> match AGENT1_WIN
+  m25 h1 r1-m25-h1-db8b15: done, agent1 +273 chips  -> match CHOP
+  m26 h1 r1-m26-h1-d7c396: done, agent1 +3912 chips  -> match AGENT1_WIN
+  m26 h2 r1-m26-h2-6fae3c: done, agent1 +5758 chips  -> match AGENT1_WIN
+  m27 h1 r1-m27-h1-fff517: done, agent1 +2227 chips  -> match AGENT1_WIN
+  m27 h2 r1-m27-h2-d7f662: done, agent1 +1248 chips  -> match AGENT1_WIN
+[19:12:28] matches 30/32 finished (30 played, 0 by forfeit) | 10 pod(s) running
+  m19 h1 r1-m19-h1-e6b960: done, agent1 -2941 chips  -> match AGENT2_WIN
+  m19 h2 r1-m19-h2-5042a6: done, agent1 +202 chips  -> match AGENT2_WIN
+  m29 h1 r1-m29-h1-498678: done, agent1 +1735 chips  -> match CHOP
+  m29 h2 r1-m29-h2-2c1018: done, agent1 -567 chips  -> match CHOP
+  m30 h1 r1-m30-h1-da8954: done, agent1 -1743 chips  -> match AGENT2_WIN
+  m30 h2 r1-m30-h2-f4ae20: done, agent1 -5189 chips  -> match AGENT2_WIN
+[19:12:30] matches 31/32 finished (31 played, 0 by forfeit) | 4 pod(s) running
+  m32 h1 r1-m32-h1-158b7c: done, agent1 +319 chips  -> match CHOP
+[19:12:33] matches 32/32 finished (32 played, 0 by forfeit) | 3 pod(s) running
+  m31 h1 r1-m31-h1-49b147: done, agent1 -1722 chips  -> match AGENT2_WIN
+  m31 h2 r1-m31-h2-ad514f: done, agent1 -140 chips  -> match AGENT2_WIN
+  m32 h2 r1-m32-h2-c35bfc: done, agent1 -1043 chips  -> match CHOP
+[19:12:35] matches 32/32 finished (32 played, 0 by forfeit) | 0 pod(s) running
+saving the logs of 3 finished Job(s) ...
+round 1 of 8 complete: 32 played, 0 decided by forfeit
+
+round 2 of 8: 32 match(es), bye: #65 bongo (0 pts, -11.569)
+    1. #2 team-max (1 pts, +4.835)  vs  #1 starfish (1 pts, +11.569)
+    2. #4 bums (1 pts, +3.466)  vs  #3 the-piggy (1 pts, +4.132)
+    3. #6 penberthy-pushers (1 pts, +2.380)  vs  #5 bruhx4 (1 pts, +2.507)
+    4. #7 sooz (1 pts, +2.237)  vs  #8 big-cheese (1 pts, +1.995)
+    5. #9 minsky (1 pts, +1.974)  vs  #10 ctrl-alt-defeat (1 pts, +1.796)
+    6. #12 outliers (1 pts, +1.738)  vs  #11 card-sharks (1 pts, +1.744)
+    7. #14 john-burger (1 pts, +1.349)  vs  #13 datajohn (1 pts, +1.369)
+    8. #16 brown-ballers (1 pts, +1.256)  vs  #15 twostack (1 pts, +1.337)
+    9. #18 team-ace (1 pts, +1.143)  vs  #17 the-conductors (1 pts, +1.203)
+   10. #20 solosquad-kr (1 pts, +1.105)  vs  #19 5-points (1 pts, +1.121)
+   11. #22 3xko (1 pts, +0.946)  vs  #21 team-quad-j (1 pts, +1.016)
+   12. #23 goofy-gamblers (1 pts, +0.931)  vs  #24 brootal (1 pts, -)
+   13. #26 donut-embezzlers (0.5 pts, +0.873)  vs  #25 we-can-be-stupid (0.5 pts, +1.230)
+   14. #28 royal-flush (0.5 pts, +0.584)  vs  #27 team-alpha (0.5 pts, +0.871)
+   15. #30 fishdragon (0.5 pts, +0.362)  vs  #29 razor (0.5 pts, +0.576)
+   16. #32 byte-me (0.5 pts, +0.143)  vs  #31 3lsahur (0.5 pts, +0.214)
+   17. #33 team-aurora (0.5 pts, +0.064)  vs  #35 mattalina-ballerina (0.5 pts, -0.143)
+   18. #36 gcc (0.5 pts, -0.214)  vs  #34 polaris (0.5 pts, -0.064)
+   19. #38 team-aura (0.5 pts, -0.576)  vs  #37 hack-the-hackers (0.5 pts, -0.362)
+   20. #39 team-mustangs (0.5 pts, -0.584)  vs  #40 nailong (0.5 pts, -0.871)
+   21. #41 timecasters (0.5 pts, -0.873)  vs  #42 pokerking (0.5 pts, -1.230)
+   22. #43 green-fn (0 pts, -0.931)  vs  #44 stacklords (0 pts, -0.946)
+   23. #45 ssd (0 pts, -1.016)  vs  #46 sonion-airlines (0 pts, -1.105)
+   24. #48 afk (0 pts, -1.143)  vs  #47 jram (0 pts, -1.121)
+   25. #50 yak (0 pts, -1.256)  vs  #49 blackjack (0 pts, -1.203)
+   26. #51 makk (0 pts, -1.337)  vs  #52 disco (0 pts, -1.349)
+   27. #54 team-gorillas (0 pts, -1.738)  vs  #53 team-montecarlo (0 pts, -1.369)
+   28. #55 internship-seekers (0 pts, -1.744)  vs  #56 straight-flush (0 pts, -1.796)
+   29. #57 salz (0 pts, -1.974)  vs  #58 team-specter (0 pts, -1.995)
+   30. #59 calypso (0 pts, -2.237)  vs  #60 datalarp (0 pts, -2.380)
+   31. #61 xplore (0 pts, -2.507)  vs  #62 three-fourths (0 pts, -3.466)
+   32. #63 squidwardjoebiden (0 pts, -4.132)  vs  #64 goop (0 pts, -4.835)
+
+=== round 2 of 8: playing ===
+run 'swiss-final': up to 30 pods at once, 3 attempts per half; logs in /home/rishabjadhav/heads-up/eval-infra/match-logs/swiss-final/
+  m33 h1 (team-max vs starfish): started r1-m33-h1-29ad14
+  m33 h2 (team-max vs starfish): started r1-m33-h2-2d3b9e
+  m34 h1 (bums vs the-piggy): started r1-m34-h1-841a3d
+  m34 h2 (bums vs the-piggy): started r1-m34-h2-57027e
+  m35 h1 (penberthy-pushers vs bruhx4): started r1-m35-h1-d415a7
+  m35 h2 (penberthy-pushers vs bruhx4): started r1-m35-h2-2d033f
+  m36 h1 (sooz vs big-cheese): started r1-m36-h1-857605
+  m36 h2 (sooz vs big-cheese): started r1-m36-h2-d7976e
+  m37 h1 (minsky vs ctrl-alt-defeat): started r1-m37-h1-e9b0d0
+  m37 h2 (minsky vs ctrl-alt-defeat): started r1-m37-h2-bd3387
+  m38 h1 (outliers vs card-sharks): started r1-m38-h1-e25c72
+  m38 h2 (outliers vs card-sharks): started r1-m38-h2-2ba859
+  m39 h1 (john-burger vs datajohn): started r1-m39-h1-393b0d
+  m39 h2 (john-burger vs datajohn): started r1-m39-h2-86a091
+  m40 h1 (brown-ballers vs twostack): started r1-m40-h1-fad5d4
+  m40 h2 (brown-ballers vs twostack): started r1-m40-h2-7d61db
+  m41 h1 (team-ace vs the-conductors): started r1-m41-h1-53d594
+  m41 h2 (team-ace vs the-conductors): started r1-m41-h2-6eae02
+  m42 h1 (solosquad-kr vs 5-points): started r1-m42-h1-d68653
+  m42 h2 (solosquad-kr vs 5-points): started r1-m42-h2-0a2428
+  m43 h1 (3xko vs team-quad-j): started r1-m43-h1-05cc44
+  m43 h2 (3xko vs team-quad-j): started r1-m43-h2-366c6a
+  m44 h1 (goofy-gamblers vs brootal): started r1-m44-h1-3f2b8b
+  m44 h2 (goofy-gamblers vs brootal): started r1-m44-h2-d6846b
+  m45 h1 (donut-embezzlers vs we-can-be-stupid): started r1-m45-h1-47a7ca
+  m45 h2 (donut-embezzlers vs we-can-be-stupid): started r1-m45-h2-c87de5
+  m46 h1 (royal-flush vs team-alpha): started r1-m46-h1-69fce6
+  m46 h2 (royal-flush vs team-alpha): started r1-m46-h2-f4d39f
+  m47 h1 (fishdragon vs razor): started r1-m47-h1-0c08ef
+  m47 h2 (fishdragon vs razor): started r1-m47-h2-836bde
+[19:12:39] matches 32/64 finished (32 played, 0 by forfeit) | 30 pod(s) running
+[19:12:48] matches 33/64 finished (33 played, 0 by forfeit) | 30 pod(s) running
+[19:12:51] matches 38/64 finished (38 played, 0 by forfeit) | 30 pod(s) running
+  m36 h1 r1-m36-h1-857605: done, agent1 -2306 chips  -> match AGENT2_WIN
+  m36 h2 r1-m36-h2-d7976e: done, agent1 +75 chips  -> match AGENT2_WIN
+  m42 h1 r1-m42-h1-d68653: done, agent1 -132 chips  -> match CHOP
+  m42 h2 r1-m42-h2-0a2428: done, agent1 +1016 chips  -> match CHOP
+  m48 h1 (byte-me vs 3lsahur): started r1-m48-h1-97a5bd
+  m48 h2 (byte-me vs 3lsahur): started r1-m48-h2-7280a9
+  m49 h1 (team-aurora vs mattalina-ballerina): started r1-m49-h1-18e25f
+  m49 h2 (team-aurora vs mattalina-ballerina): started r1-m49-h2-17e689
+[19:12:53] matches 45/64 finished (45 played, 0 by forfeit) | 30 pod(s) running
+  m33 h1 r1-m33-h1-29ad14: done, agent1 +382 chips  -> match CHOP
+  m37 h1 r1-m37-h1-e9b0d0: done, agent1 +423 chips  -> match AGENT2_WIN
+  m37 h2 r1-m37-h2-bd3387: done, agent1 -1898 chips  -> match AGENT2_WIN
+  m38 h1 r1-m38-h1-e25c72: done, agent1 +641 chips  -> match CHOP
+  m38 h2 r1-m38-h2-2ba859: done, agent1 -675 chips  -> match CHOP
+  m40 h1 r1-m40-h1-fad5d4: done, agent1 -211 chips  -> match CHOP
+  m40 h2 r1-m40-h2-7d61db: done, agent1 +277 chips  -> match CHOP
+  m43 h1 r1-m43-h1-05cc44: done, agent1 +1467 chips  -> match AGENT1_WIN
+  m43 h2 r1-m43-h2-366c6a: done, agent1 +560 chips  -> match AGENT1_WIN
+  m44 h1 r1-m44-h1-3f2b8b: done, agent1 +1161 chips  -> match AGENT1_WIN
+  m44 h2 r1-m44-h2-d6846b: done, agent1 +4159 chips  -> match AGENT1_WIN
+  m47 h2 r1-m47-h2-836bde: done, agent1 -1300 chips  -> match AGENT2_WIN
+  m50 h1 (gcc vs polaris): started r1-m50-h1-56ff2f
+  m50 h2 (gcc vs polaris): started r1-m50-h2-0087ab
+  m51 h1 (team-aura vs hack-the-hackers): started r1-m51-h1-4c58fc
+  m51 h2 (team-aura vs hack-the-hackers): started r1-m51-h2-f9c80c
+  m52 h1 (team-mustangs vs nailong): started r1-m52-h1-1f7145
+  m52 h2 (team-mustangs vs nailong): started r1-m52-h2-fccabd
+  m53 h1 (timecasters vs pokerking): started r1-m53-h1-b82495
+  m53 h2 (timecasters vs pokerking): started r1-m53-h2-edab6f
+  m54 h1 (green-fn vs stacklords): started r1-m54-h1-dd2e14
+  m54 h2 (green-fn vs stacklords): started r1-m54-h2-6620cd
+  m55 h1 (ssd vs sonion-airlines): started r1-m55-h1-076611
+  m55 h2 (ssd vs sonion-airlines): started r1-m55-h2-adfcd6
+[19:12:57] matches 46/64 finished (46 played, 0 by forfeit) | 30 pod(s) running
+  m33 h2 r1-m33-h2-2d3b9e: done, agent1 +818 chips  -> match CHOP
+  m34 h1 r1-m34-h1-841a3d: done, agent1 -521 chips  -> match CHOP
+  m34 h2 r1-m34-h2-57027e: done, agent1 +1971 chips  -> match CHOP
+  m39 h1 r1-m39-h1-393b0d: done, agent1 +424 chips  -> match AGENT1_WIN
+  m39 h2 r1-m39-h2-86a091: done, agent1 +1480 chips  -> match AGENT1_WIN
+  m41 h1 r1-m41-h1-53d594: done, agent1 +1825 chips  -> match AGENT1_WIN
+  m41 h2 r1-m41-h2-6eae02: done, agent1 +771 chips  -> match AGENT1_WIN
+  m45 h1 r1-m45-h1-47a7ca: done, agent1 +1244 chips  -> match CHOP
+  m45 h2 r1-m45-h2-c87de5: done, agent1 +183 chips  -> match CHOP
+  m46 h1 r1-m46-h1-69fce6: done, agent1 -440 chips  -> match CHOP
+  m47 h1 r1-m47-h1-0c08ef: done, agent1 -1440 chips  -> match AGENT2_WIN
+  m56 h1 (afk vs jram): started r1-m56-h1-5d93de
+  m56 h2 (afk vs jram): started r1-m56-h2-9575f6
+  m57 h1 (yak vs blackjack): started r1-m57-h1-eaad92
+  m57 h2 (yak vs blackjack): started r1-m57-h2-d2b7bd
+  m58 h1 (makk vs disco): started r1-m58-h1-45aa58
+  m58 h2 (makk vs disco): started r1-m58-h2-24d05e
+  m59 h1 (team-gorillas vs team-montecarlo): started r1-m59-h1-c6e7ac
+  m59 h2 (team-gorillas vs team-montecarlo): started r1-m59-h2-971348
+  m60 h1 (internship-seekers vs straight-flush): started r1-m60-h1-e5292e
+  m60 h2 (internship-seekers vs straight-flush): started r1-m60-h2-fe7f23
+  m61 h1 (salz vs team-specter): started r1-m61-h1-8b6516
+[19:13:01] matches 47/64 finished (47 played, 0 by forfeit) | 30 pod(s) running
+  m35 h1 r1-m35-h1-d415a7: done, agent1 +86 chips  -> match CHOP
+  m35 h2 r1-m35-h2-2d033f: done, agent1 -1602 chips  -> match CHOP
+  m46 h2 r1-m46-h2-f4d39f: done, agent1 -382 chips  -> match CHOP
+  m61 h2 (salz vs team-specter): started r1-m61-h2-47cc35
+  m62 h1 (calypso vs datalarp): started r1-m62-h1-0f0332
+  m62 h2 (calypso vs datalarp): started r1-m62-h2-11ca08
+[19:13:06] matches 49/64 finished (49 played, 0 by forfeit) | 30 pod(s) running
+[19:13:08] matches 50/64 finished (50 played, 0 by forfeit) | 30 pod(s) running
+  m48 h1 r1-m48-h1-97a5bd: done, agent1 +363 chips  -> match CHOP
+  m48 h2 r1-m48-h2-7280a9: done, agent1 +815 chips  -> match CHOP
+  m49 h1 r1-m49-h1-18e25f: done, agent1 +1329 chips  -> match AGENT1_WIN
+  m49 h2 r1-m49-h2-17e689: done, agent1 +489 chips  -> match AGENT1_WIN
+  m63 h1 (xplore vs three-fourths): started r1-m63-h1-e5b36b
+  m63 h2 (xplore vs three-fourths): started r1-m63-h2-81f24e
+  m64 h1 (squidwardjoebiden vs goop): started r1-m64-h1-576200
+  m64 h2 (squidwardjoebiden vs goop): started r1-m64-h2-33bafc
+[19:13:11] matches 53/64 finished (53 played, 0 by forfeit) | 30 pod(s) running
+  m50 h1 r1-m50-h1-56ff2f: done, agent1 +616 chips  -> match CHOP
+  m50 h2 r1-m50-h2-0087ab: done, agent1 +349 chips  -> match CHOP
+  m51 h1 r1-m51-h1-4c58fc: done, agent1 +499 chips  -> match CHOP
+  m51 h2 r1-m51-h2-f9c80c: done, agent1 -437 chips  -> match CHOP
+  m54 h1 r1-m54-h1-dd2e14: done, agent1 -1180 chips  -> match AGENT2_WIN
+  m54 h2 r1-m54-h2-6620cd: done, agent1 -718 chips  -> match AGENT2_WIN
+  m57 h1 r1-m57-h1-eaad92: done, agent1 +1034 chips  -> match AGENT1_WIN
+  m57 h2 r1-m57-h2-d2b7bd: done, agent1 +1067 chips  -> match AGENT1_WIN
+[19:13:13] matches 56/64 finished (56 played, 0 by forfeit) | 22 pod(s) running
+[19:13:16] matches 57/64 finished (57 played, 0 by forfeit) | 22 pod(s) running
+  m52 h1 r1-m52-h1-1f7145: done, agent1 -1871 chips  -> match AGENT2_WIN
+  m52 h2 r1-m52-h2-fccabd: done, agent1 -2598 chips  -> match AGENT2_WIN
+  m53 h1 r1-m53-h1-b82495: done, agent1 +365 chips  -> match AGENT2_WIN
+  m53 h2 r1-m53-h2-edab6f: done, agent1 -2728 chips  -> match AGENT2_WIN
+  m58 h1 r1-m58-h1-45aa58: done, agent1 +804 chips  -> match CHOP
+  m58 h2 r1-m58-h2-24d05e: done, agent1 -390 chips  -> match CHOP
+[19:13:18] matches 59/64 finished (59 played, 0 by forfeit) | 16 pod(s) running
+  m55 h1 r1-m55-h1-076611: done, agent1 -1264 chips  -> match CHOP
+  m55 h2 r1-m55-h2-adfcd6: done, agent1 +73 chips  -> match CHOP
+  m56 h1 r1-m56-h1-5d93de: done, agent1 -406 chips  -> match CHOP
+  m56 h2 r1-m56-h2-9575f6: done, agent1 +186 chips  -> match CHOP
+  m60 h2 r1-m60-h2-fe7f23: done, agent1 -3345 chips  -> match AGENT2_WIN
+[19:13:20] matches 60/64 finished (60 played, 0 by forfeit) | 11 pod(s) running
+  m60 h1 r1-m60-h1-e5292e: done, agent1 -2458 chips  -> match AGENT2_WIN
+  m61 h1 r1-m61-h1-8b6516: done, agent1 +2390 chips  -> match AGENT1_WIN
+  m61 h2 r1-m61-h2-47cc35: done, agent1 +1790 chips  -> match AGENT1_WIN
+[19:13:22] matches 62/64 finished (62 played, 0 by forfeit) | 8 pod(s) running
+  m59 h1 r1-m59-h1-c6e7ac: done, agent1 +149 chips  -> match CHOP
+  m59 h2 r1-m59-h2-971348: done, agent1 -808 chips  -> match CHOP
+  m62 h1 r1-m62-h1-0f0332: done, agent1 +3432 chips  -> match AGENT1_WIN
+  m62 h2 r1-m62-h2-11ca08: done, agent1 +4638 chips  -> match AGENT1_WIN
+[19:13:25] matches 62/64 finished (62 played, 0 by forfeit) | 4 pod(s) running
+[19:13:27] matches 63/64 finished (63 played, 0 by forfeit) | 4 pod(s) running
+[19:13:29] matches 64/64 finished (64 played, 0 by forfeit) | 4 pod(s) running
+  m63 h1 r1-m63-h1-e5b36b: done, agent1 +3836 chips  -> match AGENT1_WIN
+  m63 h2 r1-m63-h2-81f24e: done, agent1 +647 chips  -> match AGENT1_WIN
+[19:13:31] matches 64/64 finished (64 played, 0 by forfeit) | 2 pod(s) running
+  m64 h1 r1-m64-h1-576200: done, agent1 +545 chips  -> match CHOP
+  m64 h2 r1-m64-h2-33bafc: done, agent1 +290 chips  -> match CHOP
+[19:13:33] matches 64/64 finished (64 played, 0 by forfeit) | 0 pod(s) running
+saving the logs of 2 finished Job(s) ...
+round 2 of 8 complete: 32 played, 0 decided by forfeit
+
+round 3 of 8: 32 match(es), bye: #65 datalarp (0 pts, -3.207)
+    1. #2 big-cheese (2 pts, +1.555)  vs  #1 goofy-gamblers (2 pts, +1.796)
+    2. #3 ctrl-alt-defeat (2 pts, +1.267)  vs  #4 team-ace (2 pts, +1.220)
+    3. #6 3xko (2 pts, +0.980)  vs  #5 john-burger (2 pts, +1.150)
+    4. #7 starfish (1.5 pts, +5.485)  vs  #9 bums (1.5 pts, +2.095)
+    5. #8 team-max (1.5 pts, +2.717)  vs  #10 the-piggy (1.5 pts, +1.703)
+    6. #11 bruhx4 (1.5 pts, +1.633)  vs  #12 razor (1.5 pts, +0.973)
+    7. #15 penberthy-pushers (1.5 pts, +0.811)  vs  #13 card-sharks (1.5 pts, +0.880)
+    8. #16 solosquad-kr (1.5 pts, +0.773)  vs  #14 outliers (1.5 pts, +0.860)
+    9. #18 twostack (1.5 pts, +0.652)  vs  #17 nailong (1.5 pts, +0.682)
+   10. #20 team-aurora (1.5 pts, +0.487)  vs  #19 brown-ballers (1.5 pts, +0.645)
+   11. #21 5-points (1.5 pts, +0.339)  vs  #22 pokerking (1.5 pts, -0.024)
+   12. #24 donut-embezzlers (1 pts, +0.793)  vs  #23 calypso (1 pts, +0.899)
+   13. #25 team-alpha (1 pts, +0.641)  vs  #26 minsky (1 pts, +0.618)
+   14. #28 straight-flush (1 pts, +0.553)  vs  #27 sooz (1 pts, +0.561)
+   15. #29 byte-me (1 pts, +0.366)  vs  #30 we-can-be-stupid (1 pts, +0.258)
+   16. #31 datajohn (1 pts, +0.209)  vs  #32 gcc (1 pts, +0.134)
+   17. #34 salz (1 pts, +0.058)  vs  #33 royal-flush (1 pts, +0.086)
+   18. #36 team-quad-j (1 pts, +0.001)  vs  #35 stacklords (1 pts, +0.002)
+   19. #37 the-conductors (1 pts, -0.047)  vs  #38 yak (1 pts, -0.103)
+   20. #39 xplore (1 pts, -0.133)  vs  #40 3lsahur (1 pts, -0.187)
+   21. #41 hack-the-hackers (1 pts, -0.197)  vs  #43 polaris (1 pts, -0.273)
+   22. #42 team-aura (1 pts, -0.272)  vs  #44 brootal (1 pts, -2.660)
+   23. #45 bongo (1 pts, -11.569)  vs  #46 sonion-airlines (0.5 pts, -0.255)
+   24. #47 fishdragon (0.5 pts, -0.504)  vs  #48 jram (0.5 pts, -0.505)
+   25. #49 team-montecarlo (0.5 pts, -0.520)  vs  #50 mattalina-ballerina (0.5 pts, -0.526)
+   26. #52 afk (0.5 pts, -0.626)  vs  #51 makk (0.5 pts, -0.565)
+   27. #54 ssd (0.5 pts, -0.806)  vs  #53 disco (0.5 pts, -0.778)
+   28. #55 timecasters (0.5 pts, -1.027)  vs  #56 team-gorillas (0.5 pts, -1.034)
+   29. #57 team-mustangs (0.5 pts, -1.409)  vs  #58 squidwardjoebiden (0.5 pts, -1.857)
+   30. #60 green-fn (0 pts, -0.940)  vs  #59 goop (0.5 pts, -2.626)
+   31. #61 blackjack (0 pts, -1.127)  vs  #62 team-specter (0 pts, -2.042)
+   32. #64 three-fourths (0 pts, -2.854)  vs  #63 internship-seekers (0 pts, -2.323)
+
+=== round 3 of 8: playing ===
+run 'swiss-final': up to 30 pods at once, 3 attempts per half; logs in /home/rishabjadhav/heads-up/eval-infra/match-logs/swiss-final/
+  m65 h1 (big-cheese vs goofy-gamblers): started r1-m65-h1-673734
+  m65 h2 (big-cheese vs goofy-gamblers): started r1-m65-h2-365cd7
+  m66 h1 (ctrl-alt-defeat vs team-ace): started r1-m66-h1-40a0dd
+  m66 h2 (ctrl-alt-defeat vs team-ace): started r1-m66-h2-0a8dec
+  m67 h1 (3xko vs john-burger): started r1-m67-h1-81a59c
+  m67 h2 (3xko vs john-burger): started r1-m67-h2-8bb476
+  m68 h1 (starfish vs bums): started r1-m68-h1-c4dff6
+  m68 h2 (starfish vs bums): started r1-m68-h2-88f8ec
+  m69 h1 (team-max vs the-piggy): started r1-m69-h1-da7f8f
+  m69 h2 (team-max vs the-piggy): started r1-m69-h2-d44231
+  m70 h1 (bruhx4 vs razor): started r1-m70-h1-c4a2c5
+  m70 h2 (bruhx4 vs razor): started r1-m70-h2-ba787f
+  m71 h1 (penberthy-pushers vs card-sharks): started r1-m71-h1-cf8e7f
+  m71 h2 (penberthy-pushers vs card-sharks): started r1-m71-h2-254a19
+  m72 h1 (solosquad-kr vs outliers): started r1-m72-h1-916a88
+  m72 h2 (solosquad-kr vs outliers): started r1-m72-h2-58d98e
+  m73 h1 (twostack vs nailong): started r1-m73-h1-6beed5
+  m73 h2 (twostack vs nailong): started r1-m73-h2-bc44cb
+  m74 h1 (team-aurora vs brown-ballers): started r1-m74-h1-ab70d4
+  m74 h2 (team-aurora vs brown-ballers): started r1-m74-h2-63c808
+  m75 h1 (5-points vs pokerking): started r1-m75-h1-345e2c
+  m75 h2 (5-points vs pokerking): started r1-m75-h2-327582
+  m76 h1 (donut-embezzlers vs calypso): started r1-m76-h1-f0e06a
+  m76 h2 (donut-embezzlers vs calypso): started r1-m76-h2-740490
+  m77 h1 (team-alpha vs minsky): started r1-m77-h1-f5726a
+  m77 h2 (team-alpha vs minsky): started r1-m77-h2-aabf7d
+  m78 h1 (straight-flush vs sooz): started r1-m78-h1-a7f800
+  m78 h2 (straight-flush vs sooz): started r1-m78-h2-6406b1
+  m79 h1 (byte-me vs we-can-be-stupid): started r1-m79-h1-cdb9e8
+  m79 h2 (byte-me vs we-can-be-stupid): started r1-m79-h2-237557
+[19:13:38] matches 64/96 finished (64 played, 0 by forfeit) | 30 pod(s) running
+[19:13:47] matches 65/96 finished (65 played, 0 by forfeit) | 30 pod(s) running
+[19:13:49] matches 71/96 finished (71 played, 0 by forfeit) | 30 pod(s) running
+  m66 h1 r1-m66-h1-40a0dd: done, agent1 +2705 chips  -> match AGENT1_WIN
+  m66 h2 r1-m66-h2-0a8dec: done, agent1 +1008 chips  -> match AGENT1_WIN
+  m80 h1 (datajohn vs gcc): started r1-m80-h1-a6a456
+  m80 h2 (datajohn vs gcc): started r1-m80-h2-b1f168
+[19:13:52] matches 77/96 finished (77 played, 0 by forfeit) | 30 pod(s) running
+  m65 h1 r1-m65-h1-673734: done, agent1 +185 chips  -> match AGENT1_WIN
+  m65 h2 r1-m65-h2-365cd7: done, agent1 +1329 chips  -> match AGENT1_WIN
+  m67 h1 r1-m67-h1-81a59c: done, agent1 +1199 chips  -> match AGENT1_WIN
+  m67 h2 r1-m67-h2-8bb476: done, agent1 +1654 chips  -> match AGENT1_WIN
+  m71 h1 r1-m71-h1-cf8e7f: done, agent1 -956 chips  -> match AGENT2_WIN
+  m73 h2 r1-m73-h2-bc44cb: done, agent1 -908 chips  -> match AGENT2_WIN
+  m74 h1 r1-m74-h1-ab70d4: done, agent1 +476 chips  -> match CHOP
+  m74 h2 r1-m74-h2-63c808: done, agent1 +286 chips  -> match CHOP
+  m75 h1 r1-m75-h1-345e2c: done, agent1 +133 chips  -> match CHOP
+  m75 h2 r1-m75-h2-327582: done, agent1 +534 chips  -> match CHOP
+  m77 h1 r1-m77-h1-f5726a: done, agent1 +1950 chips  -> match AGENT1_WIN
+  m77 h2 r1-m77-h2-aabf7d: done, agent1 +230 chips  -> match AGENT1_WIN
+  m78 h1 r1-m78-h1-a7f800: done, agent1 -733 chips  -> match AGENT2_WIN
+  m79 h1 r1-m79-h1-cdb9e8: done, agent1 +1146 chips  -> match CHOP
+  m79 h2 r1-m79-h2-237557: done, agent1 -35 chips  -> match CHOP
+  m81 h1 (salz vs royal-flush): started r1-m81-h1-324d4a
+  m81 h2 (salz vs royal-flush): started r1-m81-h2-f144b8
+  m82 h1 (team-quad-j vs stacklords): started r1-m82-h1-b544a4
+  m82 h2 (team-quad-j vs stacklords): started r1-m82-h2-08c9d7
+  m83 h1 (the-conductors vs yak): started r1-m83-h1-832070
+  m83 h2 (the-conductors vs yak): started r1-m83-h2-c2db21
+  m84 h1 (xplore vs 3lsahur): started r1-m84-h1-d61c80
+  m84 h2 (xplore vs 3lsahur): started r1-m84-h2-062832
+  m85 h1 (hack-the-hackers vs polaris): started r1-m85-h1-3af318
+  m85 h2 (hack-the-hackers vs polaris): started r1-m85-h2-8d4f43
+  m86 h1 (team-aura vs brootal): started r1-m86-h1-00c437
+  m86 h2 (team-aura vs brootal): started r1-m86-h2-cda3ec
+  m87 h1 (bongo vs sonion-airlines): started r1-m87-h1-75b028
+  m87 h2 (bongo vs sonion-airlines): started r1-m87-h2-a0e0af
+  m88 h1 (fishdragon vs jram): started r1-m88-h1-dd4d6f
+[19:13:56] matches 79/96 finished (79 played, 0 by forfeit) | 30 pod(s) running
+  m68 h1 r1-m68-h1-c4dff6: done, agent1 -1883 chips  -> match CHOP
+  m69 h1 r1-m69-h1-da7f8f: done, agent1 +1368 chips  -> match AGENT1_WIN
+  m69 h2 r1-m69-h2-d44231: done, agent1 +2647 chips  -> match AGENT1_WIN
+  m70 h1 r1-m70-h1-c4a2c5: done, agent1 +789 chips  -> match CHOP
+  m70 h2 r1-m70-h2-ba787f: done, agent1 -705 chips  -> match CHOP
+  m71 h2 r1-m71-h2-254a19: done, agent1 -874 chips  -> match AGENT2_WIN
+  m72 h1 r1-m72-h1-916a88: done, agent1 +1230 chips  -> match AGENT1_WIN
+  m72 h2 r1-m72-h2-58d98e: done, agent1 +3896 chips  -> match AGENT1_WIN
+  m73 h1 r1-m73-h1-6beed5: done, agent1 -4115 chips  -> match AGENT2_WIN
+  m78 h2 r1-m78-h2-6406b1: done, agent1 -867 chips  -> match AGENT2_WIN
+  m88 h2 (fishdragon vs jram): started r1-m88-h2-4cb786
+  m89 h1 (team-montecarlo vs mattalina-ballerina): started r1-m89-h1-20ea93
+  m89 h2 (team-montecarlo vs mattalina-ballerina): started r1-m89-h2-1d0841
+  m90 h1 (afk vs makk): started r1-m90-h1-b42555
+  m90 h2 (afk vs makk): started r1-m90-h2-6ca61e
+  m91 h1 (ssd vs disco): started r1-m91-h1-2ac014
+  m91 h2 (ssd vs disco): started r1-m91-h2-ba5655
+  m92 h1 (timecasters vs team-gorillas): started r1-m92-h1-9b2b20
+  m92 h2 (timecasters vs team-gorillas): started r1-m92-h2-c6615a
+  m93 h1 (team-mustangs vs squidwardjoebiden): started r1-m93-h1-8cfadf
+  m68 h2 r1-m68-h2-88f8ec: done, agent1 +383 chips  -> match CHOP
+  m76 h1 r1-m76-h1-f0e06a: done, agent1 +512 chips  -> match CHOP
+  m76 h2 r1-m76-h2-740490: done, agent1 -497 chips  -> match CHOP
+  m93 h2 (team-mustangs vs squidwardjoebiden): started r1-m93-h2-dce7b0
+  m94 h1 (green-fn vs goop): started r1-m94-h1-da53c0
+  m94 h2 (green-fn vs goop): started r1-m94-h2-110ccd
+[19:14:07] matches 80/96 finished (80 played, 0 by forfeit) | 30 pod(s) running
+[19:14:09] matches 82/96 finished (82 played, 0 by forfeit) | 30 pod(s) running
+  m80 h1 r1-m80-h1-a6a456: done, agent1 -1269 chips  -> match AGENT2_WIN
+  m80 h2 r1-m80-h2-b1f168: done, agent1 -3928 chips  -> match AGENT2_WIN
+  m85 h1 r1-m85-h1-3af318: done, agent1 -2235 chips  -> match CHOP
+  m85 h2 r1-m85-h2-8d4f43: done, agent1 +285 chips  -> match CHOP
+  m95 h1 (blackjack vs team-specter): started r1-m95-h1-2abc92
+  m95 h2 (blackjack vs team-specter): started r1-m95-h2-cd500a
+  m96 h1 (three-fourths vs internship-seekers): started r1-m96-h1-03dc40
+  m96 h2 (three-fourths vs internship-seekers): started r1-m96-h2-20dfce
+[19:14:12] matches 84/96 finished (84 played, 0 by forfeit) | 30 pod(s) running
+  m81 h1 r1-m81-h1-324d4a: done, agent1 +575 chips  -> match CHOP
+  m81 h2 r1-m81-h2-f144b8: done, agent1 -929 chips  -> match CHOP
+  m82 h1 r1-m82-h1-b544a4: done, agent1 -50 chips  -> match CHOP
+  m82 h2 r1-m82-h2-08c9d7: done, agent1 -425 chips  -> match CHOP
+  m86 h1 r1-m86-h1-00c437: done, agent1 +1842 chips  -> match AGENT1_WIN
+  m86 h2 r1-m86-h2-cda3ec: done, agent1 +2414 chips  -> match AGENT1_WIN
+[19:14:14] matches 87/96 finished (87 played, 0 by forfeit) | 24 pod(s) running
+[19:14:16] matches 90/96 finished (90 played, 0 by forfeit) | 24 pod(s) running
+  m83 h1 r1-m83-h1-832070: done, agent1 +1270 chips  -> match AGENT1_WIN
+  m83 h2 r1-m83-h2-c2db21: done, agent1 +1654 chips  -> match AGENT1_WIN
+  m84 h1 r1-m84-h1-d61c80: done, agent1 -2134 chips  -> match AGENT2_WIN
+  m84 h2 r1-m84-h2-062832: done, agent1 -1642 chips  -> match AGENT2_WIN
+  m88 h1 r1-m88-h1-dd4d6f: done, agent1 -1043 chips  -> match AGENT2_WIN
+  m88 h2 r1-m88-h2-4cb786: done, agent1 -1290 chips  -> match AGENT2_WIN
+  m90 h1 r1-m90-h1-b42555: done, agent1 -1842 chips  -> match AGENT2_WIN
+  m91 h1 r1-m91-h1-2ac014: done, agent1 +1 chips  -> match AGENT1_WIN
+  m91 h2 r1-m91-h2-ba5655: done, agent1 +2008 chips  -> match AGENT1_WIN
+  m92 h1 r1-m92-h1-9b2b20: done, agent1 +854 chips  -> match AGENT1_WIN
+[19:14:19] matches 91/96 finished (91 played, 0 by forfeit) | 14 pod(s) running
+  m90 h2 r1-m90-h2-6ca61e: done, agent1 -285 chips  -> match AGENT2_WIN
+  m92 h2 r1-m92-h2-c6615a: done, agent1 +2307 chips  -> match AGENT1_WIN
+[19:14:21] matches 94/96 finished (94 played, 0 by forfeit) | 12 pod(s) running
+  m87 h1 r1-m87-h1-75b028: done, agent1 -7852 chips  -> match AGENT2_WIN
+  m87 h2 r1-m87-h2-a0e0af: done, agent1 -5857 chips  -> match AGENT2_WIN
+  m89 h1 r1-m89-h1-20ea93: done, agent1 +1145 chips  -> match AGENT1_WIN
+  m89 h2 r1-m89-h2-1d0841: done, agent1 +261 chips  -> match AGENT1_WIN
+  m93 h1 r1-m93-h1-8cfadf: done, agent1 +4596 chips  -> match AGENT1_WIN
+  m93 h2 r1-m93-h2-dce7b0: done, agent1 +4884 chips  -> match AGENT1_WIN
+  m94 h1 r1-m94-h1-da53c0: done, agent1 +4114 chips  -> match AGENT1_WIN
+  m94 h2 r1-m94-h2-110ccd: done, agent1 +7500 chips  -> match AGENT1_WIN
+[19:14:23] matches 95/96 finished (95 played, 0 by forfeit) | 4 pod(s) running
+  m95 h1 r1-m95-h1-2abc92: done, agent1 -646 chips  -> match AGENT2_WIN
+  m95 h2 r1-m95-h2-cd500a: done, agent1 -633 chips  -> match AGENT2_WIN
+[19:14:28] matches 96/96 finished (96 played, 0 by forfeit) | 2 pod(s) running
+  m96 h1 r1-m96-h1-03dc40: done, agent1 -2884 chips  -> match AGENT2_WIN
+  m96 h2 r1-m96-h2-20dfce: done, agent1 -1852 chips  -> match AGENT2_WIN
+[19:14:32] matches 96/96 finished (96 played, 0 by forfeit) | 0 pod(s) running
+saving the logs of 2 finished Job(s) ...
+round 3 of 8 complete: 32 played, 0 decided by forfeit
+
+round 4 of 8: 32 match(es), bye: #65 three-fourths (0 pts, -2.692)
+    1. #2 big-cheese (3 pts, +1.289)  vs  #1 ctrl-alt-defeat (3 pts, +1.463)
+    2. #3 3xko (3 pts, +1.129)  vs  #4 team-max (2.5 pts, +2.481)
+    3. #6 nailong (2.5 pts, +1.292)  vs  #5 solosquad-kr (2.5 pts, +1.370)
+    4. #7 card-sharks (2.5 pts, +0.892)  vs  #8 starfish (2 pts, +3.406)
+    5. #9 bums (2 pts, +1.647)  vs  #10 bruhx4 (2 pts, +1.102)
+    6. #12 goofy-gamblers (2 pts, +0.945)  vs  #11 gcc (2 pts, +0.955)
+    7. #13 team-alpha (2 pts, +0.791)  vs  #14 sooz (2 pts, +0.641)
+    8. #15 razor (2 pts, +0.635)  vs  #17 3lsahur (2 pts, +0.504)
+    9. #18 the-conductors (2 pts, +0.456)  vs  #16 team-aura (2 pts, +0.528)
+   10. #19 team-aurora (2 pts, +0.451)  vs  #20 5-points (2 pts, +0.337)
+   11. #22 john-burger (2 pts, +0.291)  vs  #21 brown-ballers (2 pts, +0.303)
+   12. #24 pokerking (2 pts, -0.127)  vs  #23 team-ace (2 pts, +0.195)
+   13. #25 sonion-airlines (1.5 pts, +2.115)  vs  #26 team-mustangs (1.5 pts, +0.640)
+   14. #29 the-piggy (1.5 pts, +0.466)  vs  #27 calypso (1.5 pts, +0.597)
+   15. #30 byte-me (1.5 pts, +0.429)  vs  #28 donut-embezzlers (1.5 pts, +0.531)
+   16. #31 penberthy-pushers (1.5 pts, +0.236)  vs  #32 polaris (1.5 pts, +0.143)
+   17. #34 stacklords (1.5 pts, +0.080)  vs  #33 royal-flush (1.5 pts, +0.117)
+   18. #35 jram (1.5 pts, +0.052)  vs  #36 we-can-be-stupid (1.5 pts, -0.013)
+   19. #37 salz (1.5 pts, -0.020)  vs  #38 makk (1.5 pts, -0.022)
+   20. #39 team-quad-j (1.5 pts, -0.078)  vs  #40 team-montecarlo (1.5 pts, -0.112)
+   21. #41 timecasters (1.5 pts, -0.158)  vs  #42 ssd (1.5 pts, -0.203)
+   22. #43 outliers (1.5 pts, -0.281)  vs  #44 twostack (1.5 pts, -0.402)
+   23. #45 hack-the-hackers (1.5 pts, -0.456)  vs  #46 green-fn (1 pts, +1.309)
+   24. #47 straight-flush (1 pts, +0.102)  vs  #48 minsky (1 pts, +0.049)
+   25. #49 yak (1 pts, -0.556)  vs  #50 xplore (1 pts, -0.718)
+   26. #51 datajohn (1 pts, -0.727)  vs  #52 internship-seekers (1 pts, -0.759)
+   27. #54 brootal (1 pts, -2.394)  vs  #53 team-specter (1 pts, -1.149)
+   28. #55 datalarp (1 pts, -3.207)  vs  #56 bongo (1 pts, -9.212)
+   29. #58 fishdragon (0.5 pts, -0.725)  vs  #57 mattalina-ballerina (0.5 pts, -0.585)
+   30. #60 disco (0.5 pts, -0.853)  vs  #59 afk (0.5 pts, -0.772)
+   31. #61 team-gorillas (0.5 pts, -1.216)  vs  #62 squidwardjoebiden (0.5 pts, -2.818)
+   32. #63 goop (0.5 pts, -3.687)  vs  #64 blackjack (0 pts, -0.964)
+
+=== round 4 of 8: playing ===
+run 'swiss-final': up to 30 pods at once, 3 attempts per half; logs in /home/rishabjadhav/heads-up/eval-infra/match-logs/swiss-final/
+  m97 h1 (big-cheese vs ctrl-alt-defeat): started r1-m97-h1-373d88
+  m97 h2 (big-cheese vs ctrl-alt-defeat): started r1-m97-h2-88be72
+  m98 h1 (3xko vs team-max): started r1-m98-h1-5fe91f
+  m98 h2 (3xko vs team-max): started r1-m98-h2-3c90ed
+  m99 h1 (nailong vs solosquad-kr): started r1-m99-h1-e887ca
+  m99 h2 (nailong vs solosquad-kr): started r1-m99-h2-462ffb
+  m100 h1 (card-sharks vs starfish): started r1-m100-h1-21b29f
+  m100 h2 (card-sharks vs starfish): started r1-m100-h2-29d548
+  m101 h1 (bums vs bruhx4): started r1-m101-h1-06b178
+  m101 h2 (bums vs bruhx4): started r1-m101-h2-aa9636
+  m102 h1 (goofy-gamblers vs gcc): started r1-m102-h1-1da750
+  m102 h2 (goofy-gamblers vs gcc): started r1-m102-h2-bb41db
+  m103 h1 (team-alpha vs sooz): started r1-m103-h1-433154
+  m103 h2 (team-alpha vs sooz): started r1-m103-h2-282ecf
+  m104 h1 (razor vs 3lsahur): started r1-m104-h1-ca002f
+  m104 h2 (razor vs 3lsahur): started r1-m104-h2-35c643
+  m105 h1 (the-conductors vs team-aura): started r1-m105-h1-420a7d
+  m105 h2 (the-conductors vs team-aura): started r1-m105-h2-0dcb37
+  m106 h1 (team-aurora vs 5-points): started r1-m106-h1-dee348
+  m106 h2 (team-aurora vs 5-points): started r1-m106-h2-6963a9
+  m107 h1 (john-burger vs brown-ballers): started r1-m107-h1-5e6712
+  m107 h2 (john-burger vs brown-ballers): started r1-m107-h2-a902a9
+  m108 h1 (pokerking vs team-ace): started r1-m108-h1-8816dd
+  m108 h2 (pokerking vs team-ace): started r1-m108-h2-d9e478
+  m109 h1 (sonion-airlines vs team-mustangs): started r1-m109-h1-8a5305
+  m109 h2 (sonion-airlines vs team-mustangs): started r1-m109-h2-4b9684
+  m110 h1 (the-piggy vs calypso): started r1-m110-h1-e50cea
+  m110 h2 (the-piggy vs calypso): started r1-m110-h2-40a87a
+  m111 h1 (byte-me vs donut-embezzlers): started r1-m111-h1-873f74
+  m111 h2 (byte-me vs donut-embezzlers): started r1-m111-h2-ffccf8
+[19:14:36] matches 96/128 finished (96 played, 0 by forfeit) | 30 pod(s) running
+[19:14:43] matches 97/128 finished (97 played, 0 by forfeit) | 30 pod(s) running
+  m106 h1 r1-m106-h1-dee348: done, agent1 +96 chips  -> match CHOP
+  m106 h2 r1-m106-h2-6963a9: done, agent1 +483 chips  -> match CHOP
+  m112 h1 (penberthy-pushers vs polaris): started r1-m112-h1-6431a9
+  m112 h2 (penberthy-pushers vs polaris): started r1-m112-h2-5df864
+[19:14:46] matches 99/128 finished (99 played, 0 by forfeit) | 30 pod(s) running
+[19:14:48] matches 100/128 finished (100 played, 0 by forfeit) | 30 pod(s) running
+  m97 h1 r1-m97-h1-373d88: done, agent1 -2557 chips  -> match AGENT2_WIN
+  m97 h2 r1-m97-h2-88be72: done, agent1 -449 chips  -> match AGENT2_WIN
+  m98 h1 r1-m98-h1-5fe91f: done, agent1 +352 chips  -> match CHOP
+  m98 h2 r1-m98-h2-3c90ed: done, agent1 -756 chips  -> match CHOP
+  m113 h1 (stacklords vs royal-flush): started r1-m113-h1-50f700
+  m113 h2 (stacklords vs royal-flush): started r1-m113-h2-62131d
+  m114 h1 (jram vs we-can-be-stupid): started r1-m114-h1-4c2120
+  m114 h2 (jram vs we-can-be-stupid): started r1-m114-h2-08418e
+[19:14:51] matches 107/128 finished (107 played, 0 by forfeit) | 30 pod(s) running
+  m100 h1 r1-m100-h1-21b29f: done, agent1 +1029 chips  -> match CHOP
+  m100 h2 r1-m100-h2-29d548: done, agent1 +164 chips  -> match CHOP
+  m102 h1 r1-m102-h1-1da750: done, agent1 -4702 chips  -> match AGENT2_WIN
+  m102 h2 r1-m102-h2-bb41db: done, agent1 -2449 chips  -> match AGENT2_WIN
+  m103 h1 r1-m103-h1-433154: done, agent1 +661 chips  -> match CHOP
+  m103 h2 r1-m103-h2-282ecf: done, agent1 +843 chips  -> match CHOP
+  m104 h1 r1-m104-h1-ca002f: done, agent1 -812 chips  -> match CHOP
+  m104 h2 r1-m104-h2-35c643: done, agent1 +1228 chips  -> match CHOP
+  m111 h1 r1-m111-h1-873f74: done, agent1 +552 chips  -> match AGENT1_WIN
+  m111 h2 r1-m111-h2-ffccf8: done, agent1 +1876 chips  -> match AGENT1_WIN
+  m99 h1 r1-m99-h1-e887ca: done, agent1 -334 chips  -> match CHOP
+  m99 h2 r1-m99-h2-462ffb: done, agent1 -1280 chips  -> match CHOP
+  m115 h1 (salz vs makk): started r1-m115-h1-a2b112
+  m115 h2 (salz vs makk): started r1-m115-h2-9eb776
+  m116 h1 (team-quad-j vs team-montecarlo): started r1-m116-h1-3feb93
+  m116 h2 (team-quad-j vs team-montecarlo): started r1-m116-h2-e24f47
+  m117 h1 (timecasters vs ssd): started r1-m117-h1-bb4439
+  m117 h2 (timecasters vs ssd): started r1-m117-h2-ee0eb6
+  m118 h1 (outliers vs twostack): started r1-m118-h1-1eccb9
+  m118 h2 (outliers vs twostack): started r1-m118-h2-07973f
+  m119 h1 (hack-the-hackers vs green-fn): started r1-m119-h1-36da8f
+  m119 h2 (hack-the-hackers vs green-fn): started r1-m119-h2-8ae57e
+  m120 h1 (straight-flush vs minsky): started r1-m120-h1-85df6a
+  m120 h2 (straight-flush vs minsky): started r1-m120-h2-cfd600
+[19:14:55] matches 109/128 finished (109 played, 0 by forfeit) | 30 pod(s) running
+  m105 h1 r1-m105-h1-420a7d: done, agent1 -349 chips  -> match CHOP
+  m105 h2 r1-m105-h2-0dcb37: done, agent1 -8 chips  -> match CHOP
+  m107 h1 r1-m107-h1-5e6712: done, agent1 +825 chips  -> match AGENT1_WIN
+  m107 h2 r1-m107-h2-a902a9: done, agent1 +1177 chips  -> match AGENT1_WIN
+  m108 h1 r1-m108-h1-8816dd: done, agent1 -3203 chips  -> match CHOP
+  m108 h2 r1-m108-h2-d9e478: done, agent1 +1457 chips  -> match CHOP
+  m109 h1 r1-m109-h1-8a5305: done, agent1 +1116 chips  -> match CHOP
+  m109 h2 r1-m109-h2-4b9684: done, agent1 -489 chips  -> match CHOP
+  m121 h1 (yak vs xplore): started r1-m121-h1-5f89d7
+  m121 h2 (yak vs xplore): started r1-m121-h2-d7db36
+  m122 h1 (datajohn vs internship-seekers): started r1-m122-h1-7465f4
+  m122 h2 (datajohn vs internship-seekers): started r1-m122-h2-2c4970
+  m123 h1 (brootal vs team-specter): started r1-m123-h1-fc09ad
+  m123 h2 (brootal vs team-specter): started r1-m123-h2-fba16c
+  m124 h1 (datalarp vs bongo): started r1-m124-h1-a0bbf5
+  m124 h2 (datalarp vs bongo): started r1-m124-h2-c538a8
+[19:14:58] matches 111/128 finished (111 played, 0 by forfeit) | 30 pod(s) running
+  m101 h1 r1-m101-h1-06b178: done, agent1 -1223 chips  -> match CHOP
+  m101 h2 r1-m101-h2-aa9636: done, agent1 -614 chips  -> match CHOP
+  m110 h2 r1-m110-h2-40a87a: done, agent1 -3543 chips  -> match AGENT2_WIN
+  m125 h1 (fishdragon vs mattalina-ballerina): started r1-m125-h1-94552b
+  m125 h2 (fishdragon vs mattalina-ballerina): started r1-m125-h2-51506e
+  m126 h1 (disco vs afk): started r1-m126-h1-37266e
+  m110 h1 r1-m110-h1-e50cea: done, agent1 -504 chips  -> match AGENT2_WIN
+  m126 h2 (disco vs afk): started r1-m126-h2-73561f
+[19:15:03] matches 112/128 finished (112 played, 0 by forfeit) | 30 pod(s) running
+  m112 h1 r1-m112-h1-6431a9: done, agent1 -283 chips  -> match CHOP
+  m112 h2 r1-m112-h2-5df864: done, agent1 -661 chips  -> match CHOP
+  m127 h1 (team-gorillas vs squidwardjoebiden): started r1-m127-h1-5032b0
+  m127 h2 (team-gorillas vs squidwardjoebiden): started r1-m127-h2-250c89
+[19:15:06] matches 113/128 finished (113 played, 0 by forfeit) | 30 pod(s) running
+[19:15:08] matches 116/128 finished (116 played, 0 by forfeit) | 30 pod(s) running
+  m113 h1 r1-m113-h1-50f700: done, agent1 +1734 chips  -> match AGENT1_WIN
+  m113 h2 r1-m113-h2-62131d: done, agent1 +199 chips  -> match AGENT1_WIN
+  m114 h1 r1-m114-h1-4c2120: done, agent1 +466 chips  -> match AGENT2_WIN
+  m114 h2 r1-m114-h2-08418e: done, agent1 -2228 chips  -> match AGENT2_WIN
+  m115 h2 r1-m115-h2-9eb776: done, agent1 +540 chips  -> match CHOP
+  m128 h1 (goop vs blackjack): started r1-m128-h1-643b80
+  m128 h2 (goop vs blackjack): started r1-m128-h2-634512
+[19:15:11] matches 119/128 finished (119 played, 0 by forfeit) | 27 pod(s) running
+  m115 h1 r1-m115-h1-a2b112: done, agent1 -920 chips  -> match CHOP
+  m117 h1 r1-m117-h1-bb4439: done, agent1 +782 chips  -> match CHOP
+  m117 h2 r1-m117-h2-ee0eb6: done, agent1 -310 chips  -> match CHOP
+  m118 h1 r1-m118-h1-1eccb9: done, agent1 +1538 chips  -> match AGENT1_WIN
+  m118 h2 r1-m118-h2-07973f: done, agent1 +488 chips  -> match AGENT1_WIN
+  m119 h1 r1-m119-h1-36da8f: done, agent1 +1118 chips  -> match AGENT1_WIN
+  m119 h2 r1-m119-h2-8ae57e: done, agent1 +1218 chips  -> match AGENT1_WIN
+  m120 h1 r1-m120-h1-85df6a: done, agent1 -2341 chips  -> match AGENT2_WIN
+  m120 h2 r1-m120-h2-cfd600: done, agent1 -3330 chips  -> match AGENT2_WIN
+[19:15:13] matches 120/128 finished (120 played, 0 by forfeit) | 18 pod(s) running
+[19:15:15] matches 123/128 finished (123 played, 0 by forfeit) | 18 pod(s) running
+  m116 h1 r1-m116-h1-3feb93: done, agent1 +2496 chips  -> match AGENT1_WIN
+  m116 h2 r1-m116-h2-e24f47: done, agent1 +2327 chips  -> match AGENT1_WIN
+  m121 h2 r1-m121-h2-d7db36: done, agent1 +1605 chips  -> match AGENT1_WIN
+  m122 h1 r1-m122-h1-7465f4: done, agent1 +120 chips  -> match AGENT1_WIN
+  m123 h1 r1-m123-h1-fc09ad: done, agent1 -442 chips  -> match CHOP
+  m123 h2 r1-m123-h2-fba16c: done, agent1 +475 chips  -> match CHOP
+[19:15:18] matches 126/128 finished (126 played, 0 by forfeit) | 12 pod(s) running
+  m121 h1 r1-m121-h1-5f89d7: done, agent1 +604 chips  -> match AGENT1_WIN
+  m122 h2 r1-m122-h2-2c4970: done, agent1 +1840 chips  -> match AGENT1_WIN
+  m125 h1 r1-m125-h1-94552b: done, agent1 +237 chips  -> match CHOP
+  m125 h2 r1-m125-h2-51506e: done, agent1 -617 chips  -> match CHOP
+  m126 h1 r1-m126-h1-37266e: done, agent1 -1040 chips  -> match AGENT2_WIN
+[19:15:20] matches 126/128 finished (126 played, 0 by forfeit) | 7 pod(s) running
+  m126 h2 r1-m126-h2-73561f: done, agent1 -48 chips  -> match AGENT2_WIN
+  m128 h1 r1-m128-h1-643b80: done, agent1 +660 chips  -> match AGENT1_WIN
+  m128 h2 r1-m128-h2-634512: done, agent1 +676 chips  -> match AGENT1_WIN
+[19:15:22] matches 127/128 finished (127 played, 0 by forfeit) | 4 pod(s) running
+  m124 h1 r1-m124-h1-a0bbf5: done, agent1 +5837 chips  -> match AGENT1_WIN
+[19:15:24] matches 128/128 finished (128 played, 0 by forfeit) | 3 pod(s) running
+  m124 h2 r1-m124-h2-c538a8: done, agent1 +6900 chips  -> match AGENT1_WIN
+  m127 h1 r1-m127-h1-5032b0: done, agent1 +5236 chips  -> match AGENT1_WIN
+  m127 h2 r1-m127-h2-250c89: done, agent1 +4846 chips  -> match AGENT1_WIN
+[19:15:26] matches 128/128 finished (128 played, 0 by forfeit) | 0 pod(s) running
+saving the logs of 3 finished Job(s) ...
+round 4 of 8 complete: 32 played, 0 decided by forfeit
+
+round 5 of 8: 32 match(es), bye: #65 blackjack (0 pts, -0.890)
+    1. #2 3xko (3.5 pts, +0.796)  vs  #1 ctrl-alt-defeat (4 pts, +1.473)
+    2. #3 team-max (3 pts, +1.911)  vs  #4 gcc (3 pts, +1.610)
+    3. #6 card-sharks (3 pts, +0.818)  vs  #5 solosquad-kr (3 pts, +1.229)
+    4. #7 nailong (3 pts, +0.767)  vs  #8 big-cheese (3 pts, +0.591)
+    5. #9 john-burger (3 pts, +0.469)  vs  #10 starfish (2.5 pts, +2.406)
+    6. #11 bruhx4 (2.5 pts, +1.056)  vs  #13 calypso (2.5 pts, +0.953)
+    7. #14 team-alpha (2.5 pts, +0.781)  vs  #12 bums (2.5 pts, +1.006)
+    8. #15 byte-me (2.5 pts, +0.625)  vs  #16 team-quad-j (2.5 pts, +0.544)
+    9. #19 team-aurora (2.5 pts, +0.411)  vs  #17 razor (2.5 pts, +0.528)
+   10. #20 team-ace (2.5 pts, +0.364)  vs  #18 team-aura (2.5 pts, +0.440)
+   11. #22 stacklords (2.5 pts, +0.302)  vs  #21 3lsahur (2.5 pts, +0.326)
+   12. #23 the-conductors (2.5 pts, +0.297)  vs  #24 sooz (2.5 pts, +0.292)
+   13. #25 we-can-be-stupid (2.5 pts, +0.210)  vs  #26 5-points (2.5 pts, +0.181)
+   14. #28 hack-the-hackers (2.5 pts, -0.050)  vs  #27 outliers (2.5 pts, +0.043)
+   15. #29 pokerking (2.5 pts, -0.314)  vs  #30 sonion-airlines (2 pts, +1.665)
+   16. #31 minsky (2 pts, +0.745)  vs  #32 team-mustangs (2 pts, +0.402)
+   17. #33 polaris (2 pts, +0.225)  vs  #35 makk (2 pts, +0.031)
+   18. #37 brown-ballers (2 pts, -0.023)  vs  #34 penberthy-pushers (2 pts, +0.059)
+   19. #36 datalarp (2 pts, -0.015)  vs  #38 timecasters (2 pts, -0.059)
+   20. #40 yak (2 pts, -0.141)  vs  #39 salz (2 pts, -0.063)
+   21. #41 goofy-gamblers (2 pts, -0.185)  vs  #42 ssd (2 pts, -0.211)
+   22. #44 team-gorillas (1.5 pts, +0.348)  vs  #43 datajohn (2 pts, -0.300)
+   23. #45 donut-embezzlers (1.5 pts, +0.095)  vs  #46 royal-flush (1.5 pts, -0.154)
+   24. #48 jram (1.5 pts, -0.181)  vs  #47 the-piggy (1.5 pts, -0.156)
+   25. #50 twostack (1.5 pts, -0.555)  vs  #49 afk (1.5 pts, -0.443)
+   26. #52 team-specter (1.5 pts, -0.865)  vs  #51 team-montecarlo (1.5 pts, -0.687)
+   27. #54 goop (1.5 pts, -2.598)  vs  #53 brootal (1.5 pts, -1.590)
+   28. #55 green-fn (1 pts, +0.690)  vs  #56 mattalina-ballerina (1 pts, -0.391)
+   29. #58 straight-flush (1 pts, -0.633)  vs  #57 fishdragon (1 pts, -0.591)
+   30. #59 internship-seekers (1 pts, -0.814)  vs  #60 xplore (1 pts, -0.815)
+   31. #61 three-fourths (1 pts, -2.692)  vs  #62 bongo (1 pts, -8.264)
+   32. #63 disco (0.5 pts, -0.776)  vs  #64 squidwardjoebiden (0.5 pts, -3.374)
+
+=== round 5 of 8: playing ===
+run 'swiss-final': up to 30 pods at once, 3 attempts per half; logs in /home/rishabjadhav/heads-up/eval-infra/match-logs/swiss-final/
+  m129 h1 (3xko vs ctrl-alt-defeat): started r1-m129-h1-d5be21
+  m129 h2 (3xko vs ctrl-alt-defeat): started r1-m129-h2-8f870f
+  m130 h1 (team-max vs gcc): started r1-m130-h1-84dbf7
+  m130 h2 (team-max vs gcc): started r1-m130-h2-a4275a
+  m131 h1 (card-sharks vs solosquad-kr): started r1-m131-h1-31919f
+  m131 h2 (card-sharks vs solosquad-kr): started r1-m131-h2-c148bf
+  m132 h1 (nailong vs big-cheese): started r1-m132-h1-2b2545
+  m132 h2 (nailong vs big-cheese): started r1-m132-h2-51a438
+  m133 h1 (john-burger vs starfish): started r1-m133-h1-d2ffeb
+  m133 h2 (john-burger vs starfish): started r1-m133-h2-d97f80
+  m134 h1 (bruhx4 vs calypso): started r1-m134-h1-0c7a0b
+  m134 h2 (bruhx4 vs calypso): started r1-m134-h2-f3fc0e
+  m135 h1 (team-alpha vs bums): started r1-m135-h1-590fd8
+  m135 h2 (team-alpha vs bums): started r1-m135-h2-622b7e
+  m136 h1 (byte-me vs team-quad-j): started r1-m136-h1-d4c419
+  m136 h2 (byte-me vs team-quad-j): started r1-m136-h2-d53e30
+  m137 h1 (team-aurora vs razor): started r1-m137-h1-8227d1
+  m137 h2 (team-aurora vs razor): started r1-m137-h2-d5086e
+  m138 h1 (team-ace vs team-aura): started r1-m138-h1-257dbd
+  m138 h2 (team-ace vs team-aura): started r1-m138-h2-aa1f97
+  m139 h1 (stacklords vs 3lsahur): started r1-m139-h1-988977
+  m139 h2 (stacklords vs 3lsahur): started r1-m139-h2-1c1604
+  m140 h1 (the-conductors vs sooz): started r1-m140-h1-1330df
+  m140 h2 (the-conductors vs sooz): started r1-m140-h2-473830
+  m141 h1 (we-can-be-stupid vs 5-points): started r1-m141-h1-74a7e0
+  m141 h2 (we-can-be-stupid vs 5-points): started r1-m141-h2-60dd40
+  m142 h1 (hack-the-hackers vs outliers): started r1-m142-h1-75cdd5
+  m142 h2 (hack-the-hackers vs outliers): started r1-m142-h2-16dbca
+  m143 h1 (pokerking vs sonion-airlines): started r1-m143-h1-a3deb2
+  m143 h2 (pokerking vs sonion-airlines): started r1-m143-h2-3cca56
+[19:15:31] matches 128/160 finished (128 played, 0 by forfeit) | 30 pod(s) running
+[19:15:40] matches 131/160 finished (131 played, 0 by forfeit) | 30 pod(s) running
+  m137 h2 r1-m137-h2-d5086e: done, agent1 -235 chips  -> match CHOP
+  m144 h1 (minsky vs team-mustangs): started r1-m144-h1-7f3f7e
+[19:15:42] matches 136/160 finished (136 played, 0 by forfeit) | 30 pod(s) running
+  m129 h1 r1-m129-h1-d5be21: done, agent1 +1332 chips  -> match CHOP
+  m129 h2 r1-m129-h2-8f870f: done, agent1 -1329 chips  -> match CHOP
+  m130 h1 r1-m130-h1-84dbf7: done, agent1 +356 chips  -> match CHOP
+  m136 h1 r1-m136-h1-d4c419: done, agent1 +178 chips  -> match CHOP
+  m136 h2 r1-m136-h2-d53e30: done, agent1 +477 chips  -> match CHOP
+  m137 h1 r1-m137-h1-8227d1: done, agent1 +529 chips  -> match CHOP
+  m141 h1 r1-m141-h1-74a7e0: done, agent1 -1110 chips  -> match CHOP
+  m141 h2 r1-m141-h2-60dd40: done, agent1 +747 chips  -> match CHOP
+  m144 h2 (minsky vs team-mustangs): started r1-m144-h2-a89ae7
+  m145 h1 (polaris vs makk): started r1-m145-h1-101001
+  m145 h2 (polaris vs makk): started r1-m145-h2-3d9346
+  m146 h1 (brown-ballers vs penberthy-pushers): started r1-m146-h1-623e1b
+  m146 h2 (brown-ballers vs penberthy-pushers): started r1-m146-h2-deddea
+  m147 h1 (datalarp vs timecasters): started r1-m147-h1-6c03eb
+  m147 h2 (datalarp vs timecasters): started r1-m147-h2-495465
+  m148 h1 (yak vs salz): started r1-m148-h1-10f3d4
+[19:15:46] matches 140/160 finished (140 played, 0 by forfeit) | 30 pod(s) running
+  m130 h2 r1-m130-h2-a4275a: done, agent1 +358 chips  -> match CHOP
+  m131 h1 r1-m131-h1-31919f: done, agent1 +152 chips  -> match CHOP
+  m131 h2 r1-m131-h2-c148bf: done, agent1 -73 chips  -> match CHOP
+  m132 h1 r1-m132-h1-2b2545: done, agent1 +530 chips  -> match AGENT1_WIN
+  m132 h2 r1-m132-h2-51a438: done, agent1 +2504 chips  -> match AGENT1_WIN
+  m135 h1 r1-m135-h1-590fd8: done, agent1 -803 chips  -> match CHOP
+  m138 h1 r1-m138-h1-257dbd: done, agent1 +2844 chips  -> match CHOP
+  m138 h2 r1-m138-h2-aa1f97: done, agent1 -997 chips  -> match CHOP
+  m139 h1 r1-m139-h1-988977: done, agent1 -452 chips  -> match AGENT2_WIN
+  m139 h2 r1-m139-h2-1c1604: done, agent1 -1569 chips  -> match AGENT2_WIN
+  m148 h2 (yak vs salz): started r1-m148-h2-8c7965
+  m149 h1 (goofy-gamblers vs ssd): started r1-m149-h1-6e58d0
+  m149 h2 (goofy-gamblers vs ssd): started r1-m149-h2-2788bd
+  m150 h1 (team-gorillas vs datajohn): started r1-m150-h1-2ab732
+  m150 h2 (team-gorillas vs datajohn): started r1-m150-h2-e224a8
+  m151 h1 (donut-embezzlers vs royal-flush): started r1-m151-h1-fa385a
+  m151 h2 (donut-embezzlers vs royal-flush): started r1-m151-h2-686cee
+  m152 h1 (jram vs the-piggy): started r1-m152-h1-406bcf
+  m152 h2 (jram vs the-piggy): started r1-m152-h2-b94ac2
+  m153 h1 (twostack vs afk): started r1-m153-h1-b8a2a5
+[19:15:49] matches 142/160 finished (142 played, 0 by forfeit) | 30 pod(s) running
+  m133 h1 r1-m133-h1-d2ffeb: done, agent1 +273 chips  -> match CHOP
+  m133 h2 r1-m133-h2-d97f80: done, agent1 +968 chips  -> match CHOP
+  m135 h2 r1-m135-h2-622b7e: done, agent1 +688 chips  -> match CHOP
+  m140 h1 r1-m140-h1-1330df: done, agent1 +2152 chips  -> match AGENT1_WIN
+  m140 h2 r1-m140-h2-473830: done, agent1 -291 chips  -> match AGENT1_WIN
+  m142 h1 r1-m142-h1-75cdd5: done, agent1 -1262 chips  -> match AGENT2_WIN
+  m142 h2 r1-m142-h2-16dbca: done, agent1 -1269 chips  -> match AGENT2_WIN
+  m143 h1 r1-m143-h1-a3deb2: done, agent1 +84 chips  -> match CHOP
+  m153 h2 (twostack vs afk): started r1-m153-h2-abb1de
+  m154 h1 (team-specter vs team-montecarlo): started r1-m154-h1-aecfaa
+  m154 h2 (team-specter vs team-montecarlo): started r1-m154-h2-b27057
+  m155 h1 (goop vs brootal): started r1-m155-h1-ca34a6
+  m155 h2 (goop vs brootal): started r1-m155-h2-7eb7ca
+  m156 h1 (green-fn vs mattalina-ballerina): started r1-m156-h1-3da38b
+  m156 h2 (green-fn vs mattalina-ballerina): started r1-m156-h2-eb2dba
+  m157 h1 (straight-flush vs fishdragon): started r1-m157-h1-f0a938
+[19:15:52] matches 143/160 finished (143 played, 0 by forfeit) | 30 pod(s) running
+  m134 h1 r1-m134-h1-0c7a0b: done, agent1 +74 chips  -> match AGENT1_WIN
+  m134 h2 r1-m134-h2-f3fc0e: done, agent1 +2220 chips  -> match AGENT1_WIN
+  m143 h2 r1-m143-h2-3cca56: done, agent1 +979 chips  -> match CHOP
+  m157 h2 (straight-flush vs fishdragon): started r1-m157-h2-5ccf05
+  m158 h1 (internship-seekers vs xplore): started r1-m158-h1-27684a
+  m158 h2 (internship-seekers vs xplore): started r1-m158-h2-205926
+[19:16:00] matches 144/160 finished (144 played, 0 by forfeit) | 30 pod(s) running
+  m144 h1 r1-m144-h1-7f3f7e: done, agent1 +809 chips  -> match AGENT1_WIN
+  m146 h1 r1-m146-h1-623e1b: done, agent1 -835 chips  -> match CHOP
+  m159 h1 (three-fourths vs bongo): started r1-m159-h1-7a3370
+  m159 h2 (three-fourths vs bongo): started r1-m159-h2-0901e2
+[19:16:02] matches 147/160 finished (147 played, 0 by forfeit) | 30 pod(s) running
+  m144 h2 r1-m144-h2-a89ae7: done, agent1 +2400 chips  -> match AGENT1_WIN
+  m145 h1 r1-m145-h1-101001: done, agent1 +486 chips  -> match AGENT1_WIN
+  m145 h2 r1-m145-h2-3d9346: done, agent1 +1644 chips  -> match AGENT1_WIN
+  m146 h2 r1-m146-h2-deddea: done, agent1 -303 chips  -> match CHOP
+  m148 h1 r1-m148-h1-10f3d4: done, agent1 -319 chips  -> match CHOP
+  m148 h2 r1-m148-h2-8c7965: done, agent1 -300 chips  -> match CHOP
+  m160 h1 (disco vs squidwardjoebiden): started r1-m160-h1-78762b
+  m160 h2 (disco vs squidwardjoebiden): started r1-m160-h2-0632d8
+[19:16:05] matches 150/160 finished (150 played, 0 by forfeit) | 26 pod(s) running
+  m147 h1 r1-m147-h1-6c03eb: done, agent1 -1145 chips  -> match AGENT2_WIN
+  m147 h2 r1-m147-h2-495465: done, agent1 -1641 chips  -> match AGENT2_WIN
+[19:16:07] matches 153/160 finished (153 played, 0 by forfeit) | 24 pod(s) running
+  m149 h1 r1-m149-h1-6e58d0: done, agent1 -172 chips  -> match CHOP
+  m149 h2 r1-m149-h2-2788bd: done, agent1 +479 chips  -> match CHOP
+  m150 h1 r1-m150-h1-2ab732: done, agent1 -41 chips  -> match AGENT2_WIN
+  m150 h2 r1-m150-h2-e224a8: done, agent1 -1547 chips  -> match AGENT2_WIN
+  m153 h1 r1-m153-h1-b8a2a5: done, agent1 +2291 chips  -> match AGENT1_WIN
+[19:16:10] matches 156/160 finished (156 played, 0 by forfeit) | 19 pod(s) running
+  m151 h1 r1-m151-h1-fa385a: done, agent1 +808 chips  -> match CHOP
+  m151 h2 r1-m151-h2-686cee: done, agent1 -836 chips  -> match CHOP
+  m152 h1 r1-m152-h1-406bcf: done, agent1 +1846 chips  -> match AGENT1_WIN
+  m152 h2 r1-m152-h2-b94ac2: done, agent1 -213 chips  -> match AGENT1_WIN
+  m153 h2 r1-m153-h2-abb1de: done, agent1 +744 chips  -> match AGENT1_WIN
+  m155 h1 r1-m155-h1-ca34a6: done, agent1 -2065 chips  -> match CHOP
+  m155 h2 r1-m155-h2-7eb7ca: done, agent1 +418 chips  -> match CHOP
+  m156 h1 r1-m156-h1-3da38b: done, agent1 -243 chips  -> match CHOP
+  m156 h2 r1-m156-h2-eb2dba: done, agent1 +675 chips  -> match CHOP
+  m157 h1 r1-m157-h1-f0a938: done, agent1 +2703 chips  -> match AGENT1_WIN
+[19:16:12] matches 157/160 finished (157 played, 0 by forfeit) | 9 pod(s) running
+  m157 h2 r1-m157-h2-5ccf05: done, agent1 +1187 chips  -> match AGENT1_WIN
+[19:16:14] matches 158/160 finished (158 played, 0 by forfeit) | 8 pod(s) running
+  m154 h1 r1-m154-h1-aecfaa: done, agent1 -2482 chips  -> match AGENT2_WIN
+  m154 h2 r1-m154-h2-b27057: done, agent1 -1394 chips  -> match AGENT2_WIN
+  m158 h1 r1-m158-h1-27684a: done, agent1 -1824 chips  -> match AGENT2_WIN
+  m158 h2 r1-m158-h2-205926: done, agent1 +479 chips  -> match AGENT2_WIN
+[19:16:16] matches 158/160 finished (158 played, 0 by forfeit) | 4 pod(s) running
+[19:16:21] matches 159/160 finished (159 played, 0 by forfeit) | 4 pod(s) running
+  m160 h1 r1-m160-h1-78762b: done, agent1 +3402 chips  -> match AGENT1_WIN
+  m160 h2 r1-m160-h2-0632d8: done, agent1 +3540 chips  -> match AGENT1_WIN
+[19:16:23] matches 160/160 finished (160 played, 0 by forfeit) | 2 pod(s) running
+  m159 h1 r1-m159-h1-7a3370: done, agent1 +5350 chips  -> match AGENT1_WIN
+  m159 h2 r1-m159-h2-0901e2: done, agent1 +3920 chips  -> match AGENT1_WIN
+[19:16:27] matches 160/160 finished (160 played, 0 by forfeit) | 0 pod(s) running
+saving the logs of 2 finished Job(s) ...
+round 5 of 8 complete: 32 played, 0 decided by forfeit
+
+round 6 of 8: 32 match(es), bye: #65 squidwardjoebiden (0.5 pts, -3.393)
+    1. #2 nailong (4 pts, +0.917)  vs  #1 ctrl-alt-defeat (4.5 pts, +1.178)
+    2. #3 3xko (4 pts, +0.637)  vs  #5 gcc (3.5 pts, +1.217)
+    3. #6 bruhx4 (3.5 pts, +1.075)  vs  #4 team-max (3.5 pts, +1.600)
+    4. #7 solosquad-kr (3.5 pts, +0.975)  vs  #9 john-burger (3.5 pts, +0.499)
+    5. #8 card-sharks (3.5 pts, +0.662)  vs  #10 3lsahur (3.5 pts, +0.463)
+    6. #12 outliers (3.5 pts, +0.287)  vs  #11 the-conductors (3.5 pts, +0.424)
+    7. #13 starfish (3 pts, +1.800)  vs  #14 minsky (3 pts, +0.917)
+    8. #17 byte-me (3 pts, +0.566)  vs  #15 bums (3 pts, +0.816)
+    9. #16 team-alpha (3 pts, +0.613)  vs  #18 team-ace (3 pts, +0.476)
+   10. #20 razor (3 pts, +0.393)  vs  #19 polaris (3 pts, +0.393)
+   11. #21 team-quad-j (3 pts, +0.370)  vs  #22 team-aurora (3 pts, +0.358)
+   12. #23 timecasters (3 pts, +0.231)  vs  #24 5-points (3 pts, +0.181)
+   13. #25 big-cheese (3 pts, +0.170)  vs  #26 team-aura (3 pts, +0.168)
+   14. #28 datajohn (3 pts, -0.081)  vs  #27 we-can-be-stupid (3 pts, +0.132)
+   15. #29 pokerking (3 pts, -0.145)  vs  #31 calypso (2.5 pts, +0.533)
+   16. #30 sonion-airlines (2.5 pts, +1.225)  vs  #32 penberthy-pushers (2.5 pts, +0.161)
+   17. #33 sooz (2.5 pts, +0.048)  vs  #34 stacklords (2.5 pts, +0.039)
+   18. #35 jram (2.5 pts, +0.018)  vs  #36 salz (2.5 pts, +0.012)
+   19. #38 brown-ballers (2.5 pts, -0.132)  vs  #37 goofy-gamblers (2.5 pts, -0.118)
+   20. #39 twostack (2.5 pts, -0.141)  vs  #40 team-montecarlo (2.5 pts, -0.162)
+   21. #42 ssd (2.5 pts, -0.199)  vs  #41 yak (2.5 pts, -0.175)
+   22. #43 hack-the-hackers (2.5 pts, -0.293)  vs  #44 donut-embezzlers (2 pts, +0.073)
+   23. #45 team-mustangs (2 pts, +0.001)  vs  #46 straight-flush (2 pts, -0.117)
+   24. #48 makk (2 pts, -0.188)  vs  #47 royal-flush (2 pts, -0.121)
+   25. #49 datalarp (2 pts, -0.360)  vs  #50 xplore (2 pts, -0.517)
+   26. #51 three-fourths (2 pts, -0.860)  vs  #52 brootal (2 pts, -0.987)
+   27. #55 team-gorillas (1.5 pts, +0.120)  vs  #53 goop (2 pts, -2.243)
+   28. #56 disco (1.5 pts, +0.073)  vs  #54 green-fn (1.5 pts, +0.595)
+   29. #57 the-piggy (1.5 pts, -0.288)  vs  #58 mattalina-ballerina (1.5 pts, -0.356)
+   30. #59 afk (1.5 pts, -0.658)  vs  #60 team-specter (1.5 pts, -1.080)
+   31. #62 fishdragon (1 pts, -0.862)  vs  #61 internship-seekers (1 pts, -0.786)
+   32. #63 blackjack (1 pts, -0.890)  vs  #64 bongo (1 pts, -7.357)
+
+=== round 6 of 8: playing ===
+run 'swiss-final': up to 30 pods at once, 3 attempts per half; logs in /home/rishabjadhav/heads-up/eval-infra/match-logs/swiss-final/
+  m161 h1 (nailong vs ctrl-alt-defeat): started r1-m161-h1-e9679a
+  m161 h2 (nailong vs ctrl-alt-defeat): started r1-m161-h2-474dd8
+  m162 h1 (3xko vs gcc): started r1-m162-h1-d04e27
+  m162 h2 (3xko vs gcc): started r1-m162-h2-4b26b5
+  m163 h1 (bruhx4 vs team-max): started r1-m163-h1-4df039
+  m163 h2 (bruhx4 vs team-max): started r1-m163-h2-94e67a
+  m164 h1 (solosquad-kr vs john-burger): started r1-m164-h1-66dffb
+  m164 h2 (solosquad-kr vs john-burger): started r1-m164-h2-063b50
+  m165 h1 (card-sharks vs 3lsahur): started r1-m165-h1-592aae
+  m165 h2 (card-sharks vs 3lsahur): started r1-m165-h2-aed460
+  m166 h1 (outliers vs the-conductors): started r1-m166-h1-f4bd74
+  m166 h2 (outliers vs the-conductors): started r1-m166-h2-1f0a72
+  m167 h1 (starfish vs minsky): started r1-m167-h1-01eadc
+  m167 h2 (starfish vs minsky): started r1-m167-h2-9f14c1
+  m168 h1 (byte-me vs bums): started r1-m168-h1-39ff8e
+  m168 h2 (byte-me vs bums): started r1-m168-h2-2c0b37
+  m169 h1 (team-alpha vs team-ace): started r1-m169-h1-9698a7
+  m169 h2 (team-alpha vs team-ace): started r1-m169-h2-04a186
+  m170 h1 (razor vs polaris): started r1-m170-h1-dbe1b8
+  m170 h2 (razor vs polaris): started r1-m170-h2-343396
+  m171 h1 (team-quad-j vs team-aurora): started r1-m171-h1-05f33d
+  m171 h2 (team-quad-j vs team-aurora): started r1-m171-h2-7842b7
+  m172 h1 (timecasters vs 5-points): started r1-m172-h1-abb224
+  m172 h2 (timecasters vs 5-points): started r1-m172-h2-c216ef
+  m173 h1 (big-cheese vs team-aura): started r1-m173-h1-ee6fac
+  m173 h2 (big-cheese vs team-aura): started r1-m173-h2-f6627e
+  m174 h1 (datajohn vs we-can-be-stupid): started r1-m174-h1-ec6711
+  m174 h2 (datajohn vs we-can-be-stupid): started r1-m174-h2-194917
+  m175 h1 (pokerking vs calypso): started r1-m175-h1-1e6af6
+  m175 h2 (pokerking vs calypso): started r1-m175-h2-cdc575
+[19:16:31] matches 160/192 finished (160 played, 0 by forfeit) | 30 pod(s) running
+[19:16:41] matches 162/192 finished (162 played, 0 by forfeit) | 30 pod(s) running
+  m162 h1 r1-m162-h1-d04e27: done, agent1 +152 chips  -> match CHOP
+  m162 h2 r1-m162-h2-4b26b5: done, agent1 +323 chips  -> match CHOP
+  m176 h1 (sonion-airlines vs penberthy-pushers): started r1-m176-h1-93752d
+  m176 h2 (sonion-airlines vs penberthy-pushers): started r1-m176-h2-8ed011
+[19:16:43] matches 168/192 finished (168 played, 0 by forfeit) | 30 pod(s) running
+  m161 h1 r1-m161-h1-e9679a: done, agent1 -1917 chips  -> match CHOP
+  m161 h2 r1-m161-h2-474dd8: done, agent1 +1404 chips  -> match CHOP
+  m168 h1 r1-m168-h1-39ff8e: done, agent1 -255 chips  -> match AGENT1_WIN
+  m168 h2 r1-m168-h2-2c0b37: done, agent1 +2352 chips  -> match AGENT1_WIN
+  m169 h1 r1-m169-h1-9698a7: done, agent1 +531 chips  -> match CHOP
+  m169 h2 r1-m169-h2-04a186: done, agent1 +289 chips  -> match CHOP
+  m170 h1 r1-m170-h1-dbe1b8: done, agent1 +179 chips  -> match CHOP
+  m170 h2 r1-m170-h2-343396: done, agent1 +500 chips  -> match CHOP
+  m171 h1 r1-m171-h1-05f33d: done, agent1 -907 chips  -> match CHOP
+  m172 h1 r1-m172-h1-abb224: done, agent1 -968 chips  -> match CHOP
+  m172 h2 r1-m172-h2-c216ef: done, agent1 -160 chips  -> match CHOP
+  m166: deciding the match: RESULT: CHOP
+  m177 h1 (sooz vs stacklords): started r1-m177-h1-a0f1f3
+  m177 h2 (sooz vs stacklords): started r1-m177-h2-501763
+  m178 h1 (jram vs salz): started r1-m178-h1-62156c
+  m178 h2 (jram vs salz): started r1-m178-h2-35f195
+  m179 h1 (brown-ballers vs goofy-gamblers): started r1-m179-h1-876e2f
+  m179 h2 (brown-ballers vs goofy-gamblers): started r1-m179-h2-e78d21
+  m180 h1 (twostack vs team-montecarlo): started r1-m180-h1-71e031
+  m180 h2 (twostack vs team-montecarlo): started r1-m180-h2-7207a4
+  m181 h1 (ssd vs yak): started r1-m181-h1-1eeb17
+  m181 h2 (ssd vs yak): started r1-m181-h2-12c656
+  m182 h1 (hack-the-hackers vs donut-embezzlers): started r1-m182-h1-330d58
+[19:16:47] matches 174/192 finished (174 played, 0 by forfeit) | 30 pod(s) running
+  m165 h1 r1-m165-h1-592aae: done, agent1 -417 chips  -> match CHOP
+  m165 h2 r1-m165-h2-aed460: done, agent1 +160 chips  -> match CHOP
+  m171 h2 r1-m171-h2-7842b7: done, agent1 +698 chips  -> match CHOP
+  m173 h1 r1-m173-h1-ee6fac: done, agent1 +1713 chips  -> match AGENT1_WIN
+  m173 h2 r1-m173-h2-f6627e: done, agent1 +1140 chips  -> match AGENT1_WIN
+  m182 h2 (hack-the-hackers vs donut-embezzlers): started r1-m182-h2-8c87ed
+  m183 h1 (team-mustangs vs straight-flush): started r1-m183-h1-c4b29b
+  m183 h2 (team-mustangs vs straight-flush): started r1-m183-h2-efe182
+  m184 h1 (makk vs royal-flush): started r1-m184-h1-c7c13b
+  m184 h2 (makk vs royal-flush): started r1-m184-h2-327c86
+  m163 h1 r1-m163-h1-4df039: done, agent1 -749 chips  -> match CHOP
+  m163 h2 r1-m163-h2-94e67a: done, agent1 +224 chips  -> match CHOP
+  m164 h1 r1-m164-h1-66dffb: done, agent1 +533 chips  -> match CHOP
+  m164 h2 r1-m164-h2-063b50: done, agent1 +1188 chips  -> match CHOP
+  m166 h1 r1-m166-h1-f4bd74: done, agent1 +1030 chips  -> match CHOP
+  m166 h2 r1-m166-h2-1f0a72: done, agent1 -342 chips  -> match CHOP
+  m167 h1 r1-m167-h1-01eadc: done, agent1 -1409 chips  -> match AGENT2_WIN
+  m167 h2 r1-m167-h2-9f14c1: done, agent1 -3071 chips  -> match AGENT2_WIN
+  m174 h1 r1-m174-h1-ec6711: done, agent1 +770 chips  -> match CHOP
+  m174 h2 r1-m174-h2-194917: done, agent1 +421 chips  -> match CHOP
+  m185 h1 (datalarp vs xplore): started r1-m185-h1-55effa
+  m185 h2 (datalarp vs xplore): started r1-m185-h2-077534
+  m186 h1 (three-fourths vs brootal): started r1-m186-h1-c66239
+  m186 h2 (three-fourths vs brootal): started r1-m186-h2-203315
+  m187 h1 (team-gorillas vs goop): started r1-m187-h1-8e568b
+  m187 h2 (team-gorillas vs goop): started r1-m187-h2-203ea6
+  m188 h1 (disco vs green-fn): started r1-m188-h1-56c370
+  m188 h2 (disco vs green-fn): started r1-m188-h2-7cf176
+  m189 h1 (the-piggy vs mattalina-ballerina): started r1-m189-h1-747326
+  m189 h2 (the-piggy vs mattalina-ballerina): started r1-m189-h2-18eac8
+[19:16:54] matches 175/192 finished (175 played, 0 by forfeit) | 30 pod(s) running
+  m175 h2 r1-m175-h2-cdc575: done, agent1 -1523 chips  -> match CHOP
+  m190 h1 (afk vs team-specter): started r1-m190-h1-ea4275
+  m175 h1 r1-m175-h1-1e6af6: done, agent1 +755 chips  -> match CHOP
+  m190 h2 (afk vs team-specter): started r1-m190-h2-7f86ae
+[19:16:59] matches 176/192 finished (176 played, 0 by forfeit) | 30 pod(s) running
+  m177 h1 r1-m177-h1-a0f1f3: done, agent1 -359 chips  -> match CHOP
+  m177 h2 r1-m177-h2-501763: done, agent1 +251 chips  -> match CHOP
+  m191 h1 (fishdragon vs internship-seekers): started r1-m191-h1-46d6db
+  m191 h2 (fishdragon vs internship-seekers): started r1-m191-h2-cdcd7d
+[19:17:01] matches 178/192 finished (178 played, 0 by forfeit) | 30 pod(s) running
+  m178 h1 r1-m178-h1-62156c: done, agent1 +1733 chips  -> match AGENT1_WIN
+  m178 h2 r1-m178-h2-35f195: done, agent1 +990 chips  -> match AGENT1_WIN
+  m192 h1 (blackjack vs bongo): started r1-m192-h1-ef1fe1
+  m192 h2 (blackjack vs bongo): started r1-m192-h2-df3dfe
+[19:17:04] matches 180/192 finished (180 played, 0 by forfeit) | 30 pod(s) running
+  m176 h1 r1-m176-h1-93752d: done, agent1 +812 chips  -> match CHOP
+  m176 h2 r1-m176-h2-8ed011: done, agent1 -66 chips  -> match CHOP
+  m179 h1 r1-m179-h1-876e2f: done, agent1 -27 chips  -> match CHOP
+  m179 h2 r1-m179-h2-e78d21: done, agent1 +1378 chips  -> match CHOP
+  m181 h2 r1-m181-h2-12c656: done, agent1 -6 chips  -> match CHOP
+  m182 h1 r1-m182-h1-330d58: done, agent1 -951 chips  -> match CHOP
+[19:17:06] matches 184/192 finished (184 played, 0 by forfeit) | 24 pod(s) running
+  m181 h1 r1-m181-h1-1eeb17: done, agent1 +1102 chips  -> match CHOP
+[19:17:09] matches 186/192 finished (186 played, 0 by forfeit) | 23 pod(s) running
+  m180 h1 r1-m180-h1-71e031: done, agent1 +660 chips  -> match AGENT1_WIN
+  m180 h2 r1-m180-h2-7207a4: done, agent1 +1969 chips  -> match AGENT1_WIN
+  m182 h2 r1-m182-h2-8c87ed: done, agent1 +43 chips  -> match CHOP
+  m183 h1 r1-m183-h1-c4b29b: done, agent1 -172 chips  -> match AGENT2_WIN
+  m183 h2 r1-m183-h2-efe182: done, agent1 -2135 chips  -> match AGENT2_WIN
+  m184 h1 r1-m184-h1-c7c13b: done, agent1 -607 chips  -> match CHOP
+  m186 h1 r1-m186-h1-c66239: done, agent1 +1130 chips  -> match CHOP
+  m186 h2 r1-m186-h2-203315: done, agent1 +271 chips  -> match CHOP
+  m188 h1 r1-m188-h1-56c370: done, agent1 -652 chips  -> match AGENT2_WIN
+  m188 h2 r1-m188-h2-7cf176: done, agent1 -1136 chips  -> match AGENT2_WIN
+[19:17:11] matches 187/192 finished (187 played, 0 by forfeit) | 13 pod(s) running
+  m184 h2 r1-m184-h2-327c86: done, agent1 -315 chips  -> match CHOP
+[19:17:13] matches 189/192 finished (189 played, 0 by forfeit) | 12 pod(s) running
+  m185 h1 r1-m185-h1-55effa: done, agent1 +634 chips  -> match CHOP
+  m185 h2 r1-m185-h2-077534: done, agent1 -522 chips  -> match CHOP
+  m189 h1 r1-m189-h1-747326: done, agent1 +1138 chips  -> match CHOP
+  m189 h2 r1-m189-h2-18eac8: done, agent1 +437 chips  -> match CHOP
+[19:17:15] matches 190/192 finished (190 played, 0 by forfeit) | 8 pod(s) running
+  m187 h1 r1-m187-h1-8e568b: done, agent1 +5754 chips  -> match AGENT1_WIN
+  m187 h2 r1-m187-h2-203ea6: done, agent1 +5928 chips  -> match AGENT1_WIN
+  m192 h1 r1-m192-h1-ef1fe1: done, agent1 -600 chips  -> match AGENT2_WIN
+  m192 h2 r1-m192-h2-df3dfe: done, agent1 -550 chips  -> match AGENT2_WIN
+[19:17:18] matches 191/192 finished (191 played, 0 by forfeit) | 4 pod(s) running
+  m191 h2 r1-m191-h2-cdcd7d: done, agent1 +1333 chips  -> match AGENT1_WIN
+[19:17:20] matches 192/192 finished (192 played, 0 by forfeit) | 3 pod(s) running
+  m190 h1 r1-m190-h1-ea4275: done, agent1 +2031 chips  -> match AGENT1_WIN
+  m191 h1 r1-m191-h1-46d6db: done, agent1 +71 chips  -> match AGENT1_WIN
+[19:17:22] matches 192/192 finished (192 played, 0 by forfeit) | 1 pod(s) running
+  m190 h2 r1-m190-h2-7f86ae: done, agent1 +2216 chips  -> match AGENT1_WIN
+[19:17:24] matches 192/192 finished (192 played, 0 by forfeit) | 0 pod(s) running
+saving the logs of 1 finished Job(s) ...
+round 6 of 8 complete: 32 played, 0 decided by forfeit
+
+round 7 of 8: 32 match(es), bye: #64 internship-seekers (1 pts, -0.772)
+    1. #1 ctrl-alt-defeat (5 pts, +1.025)  vs  #4 team-max (4 pts, +1.377)
+    2. #3 3xko (4.5 pts, +0.571)  vs  #2 nailong (4.5 pts, +0.721)
+    3. #6 gcc (4 pts, +0.975)  vs  #5 minsky (4 pts, +1.138)
+    4. #8 bruhx4 (4 pts, +0.852)  vs  #7 solosquad-kr (4 pts, +0.956)
+    5. #9 byte-me (4 pts, +0.646)  vs  #10 card-sharks (4 pts, +0.531)
+    6. #11 3lsahur (4 pts, +0.407)  vs  #12 big-cheese (4 pts, +0.379)
+    7. #13 outliers (4 pts, +0.297)  vs  #15 john-burger (4 pts, +0.272)
+    8. #16 team-alpha (3.5 pts, +0.579)  vs  #14 the-conductors (4 pts, +0.296)
+    9. #18 team-ace (3.5 pts, +0.328)  vs  #17 razor (3.5 pts, +0.384)
+   10. #23 jram (3.5 pts, +0.242)  vs  #19 team-aurora (3.5 pts, +0.316)
+   11. #21 polaris (3.5 pts, +0.271)  vs  #20 team-quad-j (3.5 pts, +0.291)
+   12. #24 twostack (3.5 pts, +0.102)  vs  #22 5-points (3.5 pts, +0.245)
+   13. #26 datajohn (3.5 pts, +0.031)  vs  #25 timecasters (3.5 pts, +0.098)
+   14. #27 we-can-be-stupid (3.5 pts, +0.011)  vs  #29 starfish (3 pts, +1.127)
+   15. #32 bums (3 pts, +0.505)  vs  #28 pokerking (3.5 pts, -0.185)
+   16. #31 calypso (3 pts, +0.508)  vs  #30 sonion-airlines (3 pts, +1.083)
+   17. #34 penberthy-pushers (3 pts, +0.072)  vs  #33 straight-flush (3 pts, +0.095)
+   18. #35 stacklords (3 pts, +0.042)  vs  #37 brown-ballers (3 pts, +0.002)
+   19. #38 ssd (3 pts, -0.075)  vs  #36 sooz (3 pts, +0.031)
+   20. #40 goofy-gamblers (3 pts, -0.211)  vs  #39 team-aura (3 pts, -0.098)
+   21. #41 yak (3 pts, -0.237)  vs  #42 hack-the-hackers (3 pts, -0.320)
+   22. #44 green-fn (2.5 pts, +0.645)  vs  #43 team-gorillas (2.5 pts, +1.073)
+   23. #45 donut-embezzlers (2.5 pts, +0.137)  vs  #47 afk (2.5 pts, -0.194)
+   24. #50 datalarp (2.5 pts, -0.277)  vs  #46 royal-flush (2.5 pts, -0.024)
+   25. #51 team-montecarlo (2.5 pts, -0.354)  vs  #48 salz (2.5 pts, -0.217)
+   26. #49 makk (2.5 pts, -0.234)  vs  #52 xplore (2.5 pts, -0.440)
+   27. #53 three-fourths (2.5 pts, -0.548)  vs  #55 the-piggy (2 pts, -0.109)
+   28. #54 brootal (2.5 pts, -0.930)  vs  #56 team-mustangs (2 pts, -0.192)
+   29. #59 goop (2 pts, -2.843)  vs  #57 mattalina-ballerina (2 pts, -0.428)
+   30. #60 bongo (2 pts, -5.770)  vs  #58 fishdragon (2 pts, -0.601)
+   31. #61 disco (1.5 pts, -0.088)  vs  #62 team-specter (1.5 pts, -1.254)
+   32. #63 squidwardjoebiden (1.5 pts, -3.393)  vs  #65 blackjack (1 pts, -0.827)
+
+=== round 7 of 8: playing ===
+run 'swiss-final': up to 30 pods at once, 3 attempts per half; logs in /home/rishabjadhav/heads-up/eval-infra/match-logs/swiss-final/
+  m193 h1 (ctrl-alt-defeat vs team-max): started r1-m193-h1-7268d4
+  m193 h2 (ctrl-alt-defeat vs team-max): started r1-m193-h2-e87a28
+  m194 h1 (3xko vs nailong): started r1-m194-h1-d081c4
+  m194 h2 (3xko vs nailong): started r1-m194-h2-b81198
+  m195 h1 (gcc vs minsky): started r1-m195-h1-8967c3
+  m195 h2 (gcc vs minsky): started r1-m195-h2-9a8731
+  m196 h1 (bruhx4 vs solosquad-kr): started r1-m196-h1-b93d4b
+  m196 h2 (bruhx4 vs solosquad-kr): started r1-m196-h2-78c7a1
+  m197 h1 (byte-me vs card-sharks): started r1-m197-h1-8dcb94
+  m197 h2 (byte-me vs card-sharks): started r1-m197-h2-1d544b
+  m198 h1 (3lsahur vs big-cheese): started r1-m198-h1-08cfba
+  m198 h2 (3lsahur vs big-cheese): started r1-m198-h2-4dd172
+  m199 h1 (outliers vs john-burger): started r1-m199-h1-dbac25
+  m199 h2 (outliers vs john-burger): started r1-m199-h2-f695dd
+  m200 h1 (team-alpha vs the-conductors): started r1-m200-h1-f9356f
+  m200 h2 (team-alpha vs the-conductors): started r1-m200-h2-b41a0d
+  m201 h1 (team-ace vs razor): started r1-m201-h1-bbeee1
+  m201 h2 (team-ace vs razor): started r1-m201-h2-5e8b97
+  m202 h1 (jram vs team-aurora): started r1-m202-h1-c494c2
+  m202 h2 (jram vs team-aurora): started r1-m202-h2-e43614
+  m203 h1 (polaris vs team-quad-j): started r1-m203-h1-d8c4bb
+  m203 h2 (polaris vs team-quad-j): started r1-m203-h2-cead57
+  m204 h1 (twostack vs 5-points): started r1-m204-h1-2be116
+  m204 h2 (twostack vs 5-points): started r1-m204-h2-01fbb4
+  m205 h1 (datajohn vs timecasters): started r1-m205-h1-75e917
+  m205 h2 (datajohn vs timecasters): started r1-m205-h2-3b536e
+  m206 h1 (we-can-be-stupid vs starfish): started r1-m206-h1-8526da
+  m206 h2 (we-can-be-stupid vs starfish): started r1-m206-h2-5ed39d
+  m207 h1 (bums vs pokerking): started r1-m207-h1-e97dc2
+  m207 h2 (bums vs pokerking): started r1-m207-h2-5d3acd
+[19:17:28] matches 192/224 finished (192 played, 0 by forfeit) | 30 pod(s) running
+[19:17:36] matches 193/224 finished (193 played, 0 by forfeit) | 30 pod(s) running
+[19:17:38] matches 196/224 finished (196 played, 0 by forfeit) | 30 pod(s) running
+  m197 h1 r1-m197-h1-8dcb94: done, agent1 +193 chips  -> match CHOP
+  m197 h2 r1-m197-h2-1d544b: done, agent1 -81 chips  -> match CHOP
+  m208 h1 (calypso vs sonion-airlines): started r1-m208-h1-fe3116
+  m208 h2 (calypso vs sonion-airlines): started r1-m208-h2-cb018a
+[19:17:40] matches 199/224 finished (199 played, 0 by forfeit) | 30 pod(s) running
+  m193 h1 r1-m193-h1-7268d4: done, agent1 +635 chips  -> match CHOP
+  m193 h2 r1-m193-h2-e87a28: done, agent1 +95 chips  -> match CHOP
+  m194 h1 r1-m194-h1-d081c4: done, agent1 -122 chips  -> match CHOP
+  m194 h2 r1-m194-h2-b81198: done, agent1 +1962 chips  -> match CHOP
+  m195 h1 r1-m195-h1-8967c3: done, agent1 +547 chips  -> match CHOP
+  m195 h2 r1-m195-h2-9a8731: done, agent1 +349 chips  -> match CHOP
+  m201 h1 r1-m201-h1-bbeee1: done, agent1 -1672 chips  -> match CHOP
+  m201 h2 r1-m201-h2-5e8b97: done, agent1 +402 chips  -> match CHOP
+  m202 h1 r1-m202-h1-c494c2: done, agent1 -1021 chips  -> match AGENT2_WIN
+  m202 h2 r1-m202-h2-e43614: done, agent1 -604 chips  -> match AGENT2_WIN
+  m204 h1 r1-m204-h1-2be116: done, agent1 -1628 chips  -> match AGENT2_WIN
+  m204 h2 r1-m204-h2-01fbb4: done, agent1 +110 chips  -> match AGENT2_WIN
+  m209 h1 (penberthy-pushers vs straight-flush): started r1-m209-h1-499d9e
+  m209 h2 (penberthy-pushers vs straight-flush): started r1-m209-h2-2e9d90
+  m210 h1 (stacklords vs brown-ballers): started r1-m210-h1-9916c5
+  m210 h2 (stacklords vs brown-ballers): started r1-m210-h2-218362
+  m211 h1 (ssd vs sooz): started r1-m211-h1-50c7a0
+  m211 h2 (ssd vs sooz): started r1-m211-h2-d0822a
+  m212 h1 (goofy-gamblers vs team-aura): started r1-m212-h1-08d7c3
+  m212 h2 (goofy-gamblers vs team-aura): started r1-m212-h2-4d405a
+  m213 h1 (yak vs hack-the-hackers): started r1-m213-h1-fd43f3
+  m213 h2 (yak vs hack-the-hackers): started r1-m213-h2-b9aaec
+  m214 h1 (green-fn vs team-gorillas): started r1-m214-h1-a7216b
+  m214 h2 (green-fn vs team-gorillas): started r1-m214-h2-4ca162
+[19:17:44] matches 206/224 finished (206 played, 0 by forfeit) | 30 pod(s) running
+  m198 h1 r1-m198-h1-08cfba: done, agent1 +2102 chips  -> match AGENT1_WIN
+  m198 h2 r1-m198-h2-4dd172: done, agent1 -269 chips  -> match AGENT1_WIN
+  m199 h1 r1-m199-h1-dbac25: done, agent1 -1375 chips  -> match CHOP
+  m199 h2 r1-m199-h2-f695dd: done, agent1 -68 chips  -> match CHOP
+  m200 h1 r1-m200-h1-f9356f: done, agent1 +1322 chips  -> match CHOP
+  m203 h1 r1-m203-h1-d8c4bb: done, agent1 +584 chips  -> match CHOP
+  m203 h2 r1-m203-h2-cead57: done, agent1 +763 chips  -> match CHOP
+  m215 h1 (donut-embezzlers vs afk): started r1-m215-h1-858b3e
+  m215 h2 (donut-embezzlers vs afk): started r1-m215-h2-825f86
+  m216 h1 (datalarp vs royal-flush): started r1-m216-h1-0a6fb0
+  m216 h2 (datalarp vs royal-flush): started r1-m216-h2-3ec449
+  m217 h1 (team-montecarlo vs salz): started r1-m217-h1-c2c060
+  m217 h2 (team-montecarlo vs salz): started r1-m217-h2-d8ac24
+  m218 h1 (makk vs xplore): started r1-m218-h1-f7111b
+[19:17:47] matches 207/224 finished (207 played, 0 by forfeit) | 30 pod(s) running
+  m196 h1 r1-m196-h1-b93d4b: done, agent1 +1297 chips  -> match CHOP
+  m196 h2 r1-m196-h2-78c7a1: done, agent1 +23 chips  -> match CHOP
+  m200 h2 r1-m200-h2-b41a0d: done, agent1 -457 chips  -> match CHOP
+  m205 h1 r1-m205-h1-75e917: done, agent1 -1054 chips  -> match AGENT2_WIN
+  m205 h2 r1-m205-h2-3b536e: done, agent1 -350 chips  -> match AGENT2_WIN
+  m206 h1 r1-m206-h1-8526da: done, agent1 +87 chips  -> match CHOP
+  m206 h2 r1-m206-h2-5ed39d: done, agent1 -1627 chips  -> match CHOP
+  m207 h1 r1-m207-h1-e97dc2: done, agent1 +437 chips  -> match CHOP
+  m207 h2 r1-m207-h2-5d3acd: done, agent1 +816 chips  -> match CHOP
+  m218 h2 (makk vs xplore): started r1-m218-h2-4863c7
+  m219 h1 (three-fourths vs the-piggy): started r1-m219-h1-541014
+  m219 h2 (three-fourths vs the-piggy): started r1-m219-h2-7790b6
+  m220 h1 (brootal vs team-mustangs): started r1-m220-h1-ed2a23
+  m220 h2 (brootal vs team-mustangs): started r1-m220-h2-7ec3d7
+  m221 h1 (goop vs mattalina-ballerina): started r1-m221-h1-ecea20
+  m221 h2 (goop vs mattalina-ballerina): started r1-m221-h2-816803
+  m222 h1 (bongo vs fishdragon): started r1-m222-h1-d07ba7
+  m222 h2 (bongo vs fishdragon): started r1-m222-h2-ba129c
+[19:17:56] matches 208/224 finished (208 played, 0 by forfeit) | 30 pod(s) running
+[19:17:58] matches 210/224 finished (210 played, 0 by forfeit) | 30 pod(s) running
+  m210 h1 r1-m210-h1-9916c5: done, agent1 -108 chips  -> match CHOP
+  m210 h2 r1-m210-h2-218362: done, agent1 -1284 chips  -> match CHOP
+  m223 h1 (disco vs team-specter): started r1-m223-h1-e05873
+  m223 h2 (disco vs team-specter): started r1-m223-h2-d894bc
+[19:18:00] matches 214/224 finished (214 played, 0 by forfeit) | 30 pod(s) running
+  m208 h1 r1-m208-h1-fe3116: done, agent1 +488 chips  -> match AGENT1_WIN
+  m208 h2 r1-m208-h2-cb018a: done, agent1 +4068 chips  -> match AGENT1_WIN
+  m209 h1 r1-m209-h1-499d9e: done, agent1 -1526 chips  -> match AGENT2_WIN
+  m209 h2 r1-m209-h2-2e9d90: done, agent1 -3082 chips  -> match AGENT2_WIN
+  m211 h1 r1-m211-h1-50c7a0: done, agent1 -776 chips  -> match CHOP
+  m211 h2 r1-m211-h2-d0822a: done, agent1 +719 chips  -> match CHOP
+  m212 h1 r1-m212-h1-08d7c3: done, agent1 -718 chips  -> match CHOP
+  m212 h2 r1-m212-h2-4d405a: done, agent1 +641 chips  -> match CHOP
+  m213 h1 r1-m213-h1-fd43f3: done, agent1 -1518 chips  -> match CHOP
+  m213 h2 r1-m213-h2-b9aaec: done, agent1 +369 chips  -> match CHOP
+  m214 h1 r1-m214-h1-a7216b: done, agent1 -60 chips  -> match CHOP
+  m214 h2 r1-m214-h2-4ca162: done, agent1 -1070 chips  -> match CHOP
+  m224 h1 (squidwardjoebiden vs blackjack): started r1-m224-h1-eb48e6
+  m224 h2 (squidwardjoebiden vs blackjack): started r1-m224-h2-d016aa
+[19:18:03] matches 215/224 finished (215 played, 0 by forfeit) | 20 pod(s) running
+[19:18:05] matches 217/224 finished (217 played, 0 by forfeit) | 20 pod(s) running
+  m215 h1 r1-m215-h1-858b3e: done, agent1 +1468 chips  -> match AGENT1_WIN
+  m217 h1 r1-m217-h1-c2c060: done, agent1 +1810 chips  -> match AGENT1_WIN
+  m217 h2 r1-m217-h2-d8ac24: done, agent1 +1293 chips  -> match AGENT1_WIN
+  m218 h1 r1-m218-h1-f7111b: done, agent1 +30 chips  -> match CHOP
+[19:18:08] matches 220/224 finished (220 played, 0 by forfeit) | 16 pod(s) running
+  m215 h2 r1-m215-h2-825f86: done, agent1 +229 chips  -> match AGENT1_WIN
+  m216 h1 r1-m216-h1-0a6fb0: done, agent1 -1140 chips  -> match AGENT2_WIN
+  m216 h2 r1-m216-h2-3ec449: done, agent1 -1376 chips  -> match AGENT2_WIN
+  m218 h2 r1-m218-h2-4863c7: done, agent1 +828 chips  -> match CHOP
+  m220 h1 r1-m220-h1-ed2a23: done, agent1 -615 chips  -> match CHOP
+  m220 h2 r1-m220-h2-7ec3d7: done, agent1 -174 chips  -> match CHOP
+[19:18:10] matches 222/224 finished (222 played, 0 by forfeit) | 10 pod(s) running
+  m219 h1 r1-m219-h1-541014: done, agent1 -2564 chips  -> match AGENT2_WIN
+  m219 h2 r1-m219-h2-7790b6: done, agent1 -1314 chips  -> match AGENT2_WIN
+  m221 h2 r1-m221-h2-816803: done, agent1 -3010 chips  -> match AGENT2_WIN
+[19:18:12] matches 222/224 finished (222 played, 0 by forfeit) | 7 pod(s) running
+  m221 h1 r1-m221-h1-ecea20: done, agent1 -2414 chips  -> match AGENT2_WIN
+  m224 h1 r1-m224-h1-eb48e6: done, agent1 +1389 chips  -> match AGENT1_WIN
+  m224 h2 r1-m224-h2-d016aa: done, agent1 +1417 chips  -> match AGENT1_WIN
+[19:18:14] matches 223/224 finished (223 played, 0 by forfeit) | 4 pod(s) running
+  m222 h1 r1-m222-h1-d07ba7: done, agent1 -9310 chips  -> match AGENT2_WIN
+  m222 h2 r1-m222-h2-ba129c: done, agent1 -9549 chips  -> match AGENT2_WIN
+[19:18:16] matches 223/224 finished (223 played, 0 by forfeit) | 2 pod(s) running
+[19:18:19] matches 224/224 finished (224 played, 0 by forfeit) | 2 pod(s) running
+  m223 h1 r1-m223-h1-e05873: done, agent1 +1788 chips  -> match AGENT1_WIN
+  m223 h2 r1-m223-h2-d894bc: done, agent1 +1441 chips  -> match AGENT1_WIN
+[19:18:21] matches 224/224 finished (224 played, 0 by forfeit) | 0 pod(s) running
+saving the logs of 2 finished Job(s) ...
+round 7 of 8 complete: 32 played, 0 decided by forfeit
+
+round 8 of 8: 32 match(es), bye: #64 team-specter (1.5 pts, -1.305)
+    1. #4 3lsahur (5 pts, +0.480)  vs  #1 ctrl-alt-defeat (5.5 pts, +0.930)
+    2. #6 minsky (4.5 pts, +0.911)  vs  #2 3xko (5 pts, +0.620)
+    3. #5 team-max (4.5 pts, +1.128)  vs  #3 nailong (5 pts, +0.487)
+    4. #7 gcc (4.5 pts, +0.899)  vs  #8 bruhx4 (4.5 pts, +0.824)
+    5. #9 solosquad-kr (4.5 pts, +0.725)  vs  #10 byte-me (4.5 pts, +0.562)
+    6. #12 team-aurora (4.5 pts, +0.387)  vs  #11 card-sharks (4.5 pts, +0.447)
+    7. #13 john-burger (4.5 pts, +0.337)  vs  #14 5-points (4.5 pts, +0.318)
+    8. #15 the-conductors (4.5 pts, +0.192)  vs  #16 timecasters (4.5 pts, +0.185)
+    9. #18 calypso (4 pts, +0.761)  vs  #17 outliers (4.5 pts, +0.151)
+   10. #20 razor (4 pts, +0.420)  vs  #19 team-alpha (4 pts, +0.558)
+   11. #22 polaris (4 pts, +0.329)  vs  #21 straight-flush (4 pts, +0.410)
+   12. #23 big-cheese (4 pts, +0.194)  vs  #24 team-ace (4 pts, +0.191)
+   13. #25 team-quad-j (4 pts, +0.153)  vs  #26 we-can-be-stupid (4 pts, -0.101)
+   14. #28 starfish (3.5 pts, +1.076)  vs  #27 pokerking (4 pts, -0.248)
+   15. #30 donut-embezzlers (3.5 pts, +0.238)  vs  #29 bums (3.5 pts, +0.523)
+   16. #31 royal-flush (3.5 pts, +0.160)  vs  #32 brown-ballers (3.5 pts, +0.101)
+   17. #33 jram (3.5 pts, +0.092)  vs  #34 sooz (3.5 pts, +0.031)
+   18. #35 twostack (3.5 pts, -0.021)  vs  #36 stacklords (3.5 pts, -0.064)
+   19. #38 datajohn (3.5 pts, -0.073)  vs  #37 ssd (3.5 pts, -0.068)
+   20. #40 team-montecarlo (3.5 pts, -0.082)  vs  #39 team-aura (3.5 pts, -0.079)
+   21. #41 goofy-gamblers (3.5 pts, -0.186)  vs  #42 hack-the-hackers (3.5 pts, -0.192)
+   22. #43 yak (3.5 pts, -0.285)  vs  #44 team-gorillas (3 pts, +1.001)
+   23. #46 sonion-airlines (3 pts, +0.603)  vs  #45 fishdragon (3 pts, +0.832)
+   24. #48 the-piggy (3 pts, +0.184)  vs  #47 green-fn (3 pts, +0.472)
+   25. #49 mattalina-ballerina (3 pts, +0.020)  vs  #50 makk (3 pts, -0.139)
+   26. #52 xplore (3 pts, -0.439)  vs  #51 penberthy-pushers (3 pts, -0.268)
+   27. #53 brootal (3 pts, -0.841)  vs  #54 disco (2.5 pts, +0.155)
+   28. #56 afk (2.5 pts, -0.288)  vs  #55 team-mustangs (2.5 pts, -0.108)
+   29. #57 salz (2.5 pts, -0.408)  vs  #58 datalarp (2.5 pts, -0.440)
+   30. #59 three-fourths (2.5 pts, -0.780)  vs  #60 squidwardjoebiden (2.5 pts, -2.594)
+   31. #65 blackjack (1 pts, -0.923)  vs  #61 internship-seekers (2 pts, -0.772)
+   32. #63 bongo (2 pts, -6.380)  vs  #62 goop (2 pts, -2.824)
+
+=== round 8 of 8: playing ===
+run 'swiss-final': up to 30 pods at once, 3 attempts per half; logs in /home/rishabjadhav/heads-up/eval-infra/match-logs/swiss-final/
+  m225 h1 (3lsahur vs ctrl-alt-defeat): started r1-m225-h1-f76b88
+  m225 h2 (3lsahur vs ctrl-alt-defeat): started r1-m225-h2-c2e42b
+  m226 h1 (minsky vs 3xko): started r1-m226-h1-3d9ce1
+  m226 h2 (minsky vs 3xko): started r1-m226-h2-472ffa
+  m227 h1 (team-max vs nailong): started r1-m227-h1-81e39c
+  m227 h2 (team-max vs nailong): started r1-m227-h2-05e3c1
+  m228 h1 (gcc vs bruhx4): started r1-m228-h1-b775a7
+  m228 h2 (gcc vs bruhx4): started r1-m228-h2-0178a6
+  m229 h1 (solosquad-kr vs byte-me): started r1-m229-h1-fccfa6
+  m229 h2 (solosquad-kr vs byte-me): started r1-m229-h2-7c2b74
+  m230 h1 (team-aurora vs card-sharks): started r1-m230-h1-ef0a9b
+  m230 h2 (team-aurora vs card-sharks): started r1-m230-h2-2f9828
+  m231 h1 (john-burger vs 5-points): started r1-m231-h1-e2653f
+  m231 h2 (john-burger vs 5-points): started r1-m231-h2-cb0abe
+  m232 h1 (the-conductors vs timecasters): started r1-m232-h1-496882
+  m232 h2 (the-conductors vs timecasters): started r1-m232-h2-7794ab
+  m233 h1 (calypso vs outliers): started r1-m233-h1-6adbd2
+  m233 h2 (calypso vs outliers): started r1-m233-h2-bdf7ec
+  m234 h1 (razor vs team-alpha): started r1-m234-h1-223f6c
+  m234 h2 (razor vs team-alpha): started r1-m234-h2-1a8cfb
+  m235 h1 (polaris vs straight-flush): started r1-m235-h1-d52eaf
+  m235 h2 (polaris vs straight-flush): started r1-m235-h2-932a9c
+  m236 h1 (big-cheese vs team-ace): started r1-m236-h1-ed0457
+  m236 h2 (big-cheese vs team-ace): started r1-m236-h2-9e454e
+  m237 h1 (team-quad-j vs we-can-be-stupid): started r1-m237-h1-3fc8d0
+  m237 h2 (team-quad-j vs we-can-be-stupid): started r1-m237-h2-673c08
+  m238 h1 (starfish vs pokerking): started r1-m238-h1-b663d7
+  m238 h2 (starfish vs pokerking): started r1-m238-h2-6e7a47
+  m239 h1 (donut-embezzlers vs bums): started r1-m239-h1-04184e
+  m239 h2 (donut-embezzlers vs bums): started r1-m239-h2-9da5ca
+[19:18:25] matches 224/256 finished (224 played, 0 by forfeit) | 30 pod(s) running
+[19:18:34] matches 226/256 finished (226 played, 0 by forfeit) | 30 pod(s) running
+  m229 h2 r1-m229-h2-7c2b74: done, agent1 -546 chips  -> match CHOP
+  m230 h1 r1-m230-h1-ef0a9b: done, agent1 -338 chips  -> match CHOP
+  m230 h2 r1-m230-h2-2f9828: done, agent1 +575 chips  -> match CHOP
+  m240 h1 (royal-flush vs brown-ballers): started r1-m240-h1-c98b32
+  m240 h2 (royal-flush vs brown-ballers): started r1-m240-h2-631be1
+  m241 h1 (jram vs sooz): started r1-m241-h1-034be4
+[19:18:37] matches 232/256 finished (232 played, 0 by forfeit) | 30 pod(s) running
+  m226 h1 r1-m226-h1-3d9ce1: done, agent1 -326 chips  -> match CHOP
+  m226 h2 r1-m226-h2-472ffa: done, agent1 -394 chips  -> match CHOP
+  m227 h1 r1-m227-h1-81e39c: done, agent1 +1344 chips  -> match CHOP
+  m229 h1 r1-m229-h1-fccfa6: done, agent1 +825 chips  -> match CHOP
+  m231 h1 r1-m231-h1-e2653f: done, agent1 -850 chips  -> match CHOP
+  m231 h2 r1-m231-h2-cb0abe: done, agent1 -130 chips  -> match CHOP
+  m234 h1 r1-m234-h1-223f6c: done, agent1 +342 chips  -> match CHOP
+  m235 h1 r1-m235-h1-d52eaf: done, agent1 +1562 chips  -> match AGENT1_WIN
+  m235 h2 r1-m235-h2-932a9c: done, agent1 +1003 chips  -> match AGENT1_WIN
+  m241 h2 (jram vs sooz): started r1-m241-h2-da946b
+  m242 h1 (twostack vs stacklords): started r1-m242-h1-24746e
+  m242 h2 (twostack vs stacklords): started r1-m242-h2-4cd74a
+  m243 h1 (datajohn vs ssd): started r1-m243-h1-79df9e
+  m243 h2 (datajohn vs ssd): started r1-m243-h2-700a79
+  m244 h1 (team-montecarlo vs team-aura): started r1-m244-h1-798a2d
+  m244 h2 (team-montecarlo vs team-aura): started r1-m244-h2-e69ba8
+  m245 h1 (goofy-gamblers vs hack-the-hackers): started r1-m245-h1-02a979
+  m245 h2 (goofy-gamblers vs hack-the-hackers): started r1-m245-h2-65fda3
+[19:18:40] matches 235/256 finished (235 played, 0 by forfeit) | 30 pod(s) running
+  m225 h1 r1-m225-h1-f76b88: done, agent1 -1048 chips  -> match AGENT2_WIN
+  m225 h2 r1-m225-h2-c2e42b: done, agent1 -834 chips  -> match AGENT2_WIN
+  m227 h2 r1-m227-h2-05e3c1: done, agent1 +293 chips  -> match CHOP
+  m228 h1 r1-m228-h1-b775a7: done, agent1 +14 chips  -> match CHOP
+  m228 h2 r1-m228-h2-0178a6: done, agent1 -493 chips  -> match CHOP
+  m234 h2 r1-m234-h2-1a8cfb: done, agent1 -165 chips  -> match CHOP
+  m236 h1 r1-m236-h1-ed0457: done, agent1 -686 chips  -> match CHOP
+  m236 h2 r1-m236-h2-9e454e: done, agent1 +1001 chips  -> match CHOP
+  m237 h1 r1-m237-h1-3fc8d0: done, agent1 -1092 chips  -> match CHOP
+  m237 h2 r1-m237-h2-673c08: done, agent1 +511 chips  -> match CHOP
+  m246 h1 (yak vs team-gorillas): started r1-m246-h1-1fef6f
+  m246 h2 (yak vs team-gorillas): started r1-m246-h2-2091fe
+  m247 h1 (sonion-airlines vs fishdragon): started r1-m247-h1-b405a2
+  m247 h2 (sonion-airlines vs fishdragon): started r1-m247-h2-6f4fe9
+  m248 h1 (the-piggy vs green-fn): started r1-m248-h1-6dbc89
+  m248 h2 (the-piggy vs green-fn): started r1-m248-h2-548bb7
+  m249 h1 (mattalina-ballerina vs makk): started r1-m249-h1-c5e0da
+  m249 h2 (mattalina-ballerina vs makk): started r1-m249-h2-def5dd
+  m250 h1 (xplore vs penberthy-pushers): started r1-m250-h1-1ae5c4
+  m250 h2 (xplore vs penberthy-pushers): started r1-m250-h2-023217
+[19:18:44] matches 239/256 finished (239 played, 0 by forfeit) | 30 pod(s) running
+  m232 h1 r1-m232-h1-496882: done, agent1 -643 chips  -> match CHOP
+  m232 h2 r1-m232-h2-7794ab: done, agent1 -301 chips  -> match CHOP
+  m233 h1 r1-m233-h1-6adbd2: done, agent1 +3762 chips  -> match CHOP
+  m233 h2 r1-m233-h2-bdf7ec: done, agent1 -3474 chips  -> match CHOP
+  m239 h2 r1-m239-h2-9da5ca: done, agent1 -1226 chips  -> match CHOP
+  m251 h1 (brootal vs disco): started r1-m251-h1-b4739f
+  m251 h2 (brootal vs disco): started r1-m251-h2-6fb8c9
+  m252 h1 (afk vs team-mustangs): started r1-m252-h1-8785db
+  m252 h2 (afk vs team-mustangs): started r1-m252-h2-1962dd
+  m253 h1 (salz vs datalarp): started r1-m253-h1-43252a
+  m238 h1 r1-m238-h1-b663d7: done, agent1 -1632 chips  -> match AGENT2_WIN
+  m238 h2 r1-m238-h2-6e7a47: done, agent1 -1206 chips  -> match AGENT2_WIN
+  m239 h1 r1-m239-h1-04184e: done, agent1 +29 chips  -> match CHOP
+  m253 h2 (salz vs datalarp): started r1-m253-h2-c86bdf
+  m254 h1 (three-fourths vs squidwardjoebiden): started r1-m254-h1-a6753b
+  m254 h2 (three-fourths vs squidwardjoebiden): started r1-m254-h2-e17f93
+[19:18:52] matches 240/256 finished (240 played, 0 by forfeit) | 30 pod(s) running
+  m241 h1 r1-m241-h1-034be4: done, agent1 -1768 chips  -> match CHOP
+  m242 h1 r1-m242-h1-24746e: done, agent1 +185 chips  -> match CHOP
+  m255 h1 (blackjack vs internship-seekers): started r1-m255-h1-a29359
+  m255 h2 (blackjack vs internship-seekers): started r1-m255-h2-f14f9c
+[19:18:55] matches 243/256 finished (243 played, 0 by forfeit) | 30 pod(s) running
+  m242 h2 r1-m242-h2-4cd74a: done, agent1 +779 chips  -> match CHOP
+  m245 h1 r1-m245-h1-02a979: done, agent1 +840 chips  -> match CHOP
+  m256 h1 (bongo vs goop): started r1-m256-h1-5b218e
+  m256 h2 (bongo vs goop): started r1-m256-h2-b84f60
+[19:18:57] matches 244/256 finished (244 played, 0 by forfeit) | 30 pod(s) running
+  m240 h1 r1-m240-h1-c98b32: done, agent1 -635 chips  -> match CHOP
+  m240 h2 r1-m240-h2-631be1: done, agent1 +415 chips  -> match CHOP
+  m241 h2 r1-m241-h2-da946b: done, agent1 +2194 chips  -> match CHOP
+  m245 h2 r1-m245-h2-65fda3: done, agent1 +185 chips  -> match CHOP
+  m247: deciding the match: RESULT: CHOP
+[19:19:00] matches 248/256 finished (248 played, 0 by forfeit) | 26 pod(s) running
+  m243 h1 r1-m243-h1-79df9e: done, agent1 +540 chips  -> match CHOP
+  m243 h2 r1-m243-h2-700a79: done, agent1 -1079 chips  -> match CHOP
+  m251 h1 r1-m251-h1-b4739f: done, agent1 -3034 chips  -> match AGENT2_WIN
+[19:19:02] matches 253/256 finished (253 played, 0 by forfeit) | 23 pod(s) running
+  m244 h1 r1-m244-h1-798a2d: done, agent1 -4411 chips  -> match AGENT2_WIN
+  m244 h2 r1-m244-h2-e69ba8: done, agent1 -1750 chips  -> match AGENT2_WIN
+  m246 h1 r1-m246-h1-1fef6f: done, agent1 +763 chips  -> match CHOP
+  m246 h2 r1-m246-h2-2091fe: done, agent1 +174 chips  -> match CHOP
+  m247 h1 r1-m247-h1-b405a2: done, agent1 +331 chips  -> match CHOP
+  m247 h2 r1-m247-h2-6f4fe9: done, agent1 +835 chips  -> match CHOP
+  m248 h1 r1-m248-h1-6dbc89: done, agent1 +984 chips  -> match CHOP
+  m248 h2 r1-m248-h2-548bb7: done, agent1 -492 chips  -> match CHOP
+  m249 h1 r1-m249-h1-c5e0da: done, agent1 -430 chips  -> match CHOP
+  m249 h2 r1-m249-h2-def5dd: done, agent1 +214 chips  -> match CHOP
+  m251 h2 r1-m251-h2-6fb8c9: done, agent1 -1958 chips  -> match AGENT2_WIN
+  m253 h1 r1-m253-h1-43252a: done, agent1 +893 chips  -> match AGENT1_WIN
+  m255 h1 r1-m255-h1-a29359: done, agent1 -1117 chips  -> match AGENT2_WIN
+  m255 h2 r1-m255-h2-f14f9c: done, agent1 -1066 chips  -> match AGENT2_WIN
+[19:19:04] matches 254/256 finished (254 played, 0 by forfeit) | 9 pod(s) running
+  m250 h1 r1-m250-h1-1ae5c4: done, agent1 -1941 chips  -> match AGENT2_WIN
+  m250 h2 r1-m250-h2-023217: done, agent1 -2240 chips  -> match AGENT2_WIN
+  m252 h2 r1-m252-h2-1962dd: done, agent1 +64 chips  -> match CHOP
+  m253 h2 r1-m253-h2-c86bdf: done, agent1 +906 chips  -> match AGENT1_WIN
+[19:19:06] matches 255/256 finished (255 played, 0 by forfeit) | 5 pod(s) running
+  m252 h1 r1-m252-h1-8785db: done, agent1 -1203 chips  -> match CHOP
+[19:19:09] matches 255/256 finished (255 played, 0 by forfeit) | 4 pod(s) running
+  m254 h1 r1-m254-h1-a6753b: done, agent1 +202 chips  -> match CHOP
+  m254 h2 r1-m254-h2-e17f93: done, agent1 +318 chips  -> match CHOP
+[19:19:11] matches 255/256 finished (255 played, 0 by forfeit) | 2 pod(s) running
+[19:19:20] matches 256/256 finished (256 played, 0 by forfeit) | 2 pod(s) running
+  m256 h1 r1-m256-h1-5b218e: done, agent1 -3044 chips  -> match AGENT2_WIN
+  m256 h2 r1-m256-h2-b84f60: done, agent1 -1032 chips  -> match AGENT2_WIN
+[19:19:24] matches 256/256 finished (256 played, 0 by forfeit) | 0 pod(s) running
+saving the logs of 2 finished Job(s) ...
+round 8 of 8 complete: 32 played, 0 decided by forfeit
+
+Swiss standings: swiss-final (round 8 of 8, complete)
+ RANK  TEAM                           POINTS  BB/DEAL   W   C   L FORF BYES PLAYED
+    1  CTRL_ALT_DEFEAT                   6.5   +0.932   5   3   0    0    0      8
+    2  3XKO                              5.5   +0.588   3   5   0    0    0      8
+    3  nailong                           5.5   +0.324   3   5   0    0    0      8
+    4  team_max                            5   +1.090   2   6   0    0    0      8
+    5  gcc                                 5   +0.757   2   6   0    0    0      8
+    6  Minsky                              5   +0.752   4   2   2    0    0      8
+    7  bruhx4                              5   +0.751   2   6   0    0    0      8
+    8  SoloSquad_KR                        5   +0.652   2   6   0    0    0      8
+    9  byte-me                             5   +0.474   2   6   0    0    0      8
+   10  Polaris                             5   +0.448   2   6   0    0    0      8
+   11  Card Sharks                         5   +0.376   2   6   0    0    0      8
+   12  team-aurora                         5   +0.353   2   6   0    0    0      8
+   13  5-Points                            5   +0.340   2   6   0    0    0      8
+   14  3LSahur                             5   +0.302   3   4   1    0    0      8
+   15  John Burger                         5   +0.233   3   4   1    0    0      8
+   16  Timecasters                         5   +0.221   3   4   1    0    0      8
+   17  Outliers                            5   +0.114   3   4   1    0    0      8
+   18  The Conductors                      5   +0.109   3   4   1    0    0      8
+   19  PokerKing                           5   -0.039   2   6   0    0    0      8
+   20  Calypso                           4.5   +0.684   3   3   2    0    0      8
+   21  team-alpha                        4.5   +0.478   1   7   0    0    0      8
+   22  Razor                             4.5   +0.379   1   7   0    0    0      8
+   23  team-AURA                         4.5   +0.316   2   5   1    0    0      8
+   24  big-cheese                        4.5   +0.189   4   1   3    0    0      8
+   25  Team Ace                          4.5   +0.147   2   5   1    0    0      8
+   26  Team-quad-j                       4.5   +0.098   2   5   1    0    0      8
+   27  We Can Be Stupid                  4.5   -0.052   1   7   0    0    0      8
+   28  Bums                                4   +0.532   1   6   1    0    0      8
+   29  Straight Flush                      4   +0.199   4   0   4    0    0      8
+   30  Donut Embezzlers                    4   +0.134   1   6   1    0    0      8
+   31  Royal Flush                         4   +0.126   1   6   1    0    0      8
+   32  jram                                4   +0.107   3   2   3    0    0      8
+   33  Brown Ballers                       4   +0.103   1   6   1    0    0      8
+   34  TwoStack                            4   +0.042   3   2   3    0    0      8
+   35  penberthy-pushers                   4   +0.027   2   4   2    0    0      8
+   36  sooz                                4   +0.000   2   4   2    0    0      8
+   37  SSD                                 4   -0.026   1   6   1    0    0      8
+   38  datajohn                            4   -0.098   3   2   3    0    0      8
+   39  Goofy Gamblers                      4   -0.099   2   4   2    0    0      8
+   40  Stacklords                          4   -0.116   2   4   2    0    0      8
+   41  YAK                                 4   -0.191   2   4   2    0    0      8
+   42  hack the hackers                    4   -0.232   1   6   1    0    0      8
+   43  team-gorillas                     3.5   +0.817   2   3   3    0    0      8
+   44  Starfish                          3.5   +0.764   1   5   2    0    0      8
+   45  FishDragon                        3.5   +0.655   2   3   3    0    0      8
+   46  sonion airlines                   3.5   +0.601   1   5   2    0    0      8
+   47  disco                             3.5   +0.448   3   1   4    0    0      8
+   48  green-fn                          3.5   +0.382   2   3   3    0    0      8
+   49  the piggy                         3.5   +0.192   2   3   3    0    0      8
+   50  Mattalina Ballerina               3.5   +0.004   1   5   2    0    0      8
+   51  MAKK                              3.5   -0.108   1   5   2    0    0      8
+   52  SALZ                              3.5   -0.244   2   3   3    0    0      8
+   53  team_montecarlo                   3.5   -0.457   3   1   4    0    0      8
+   54  team-mustangs                       3   -0.023   1   4   3    0    0      8
+   55  AFK                                 3   -0.323   2   2   4    0    0      8
+   56  Internship Seekers                  3   -0.506   2   0   5    0    1      7
+   57  three-fourths                       3   -0.631   1   2   4    0    1      7
+   58  Xplore                              3   -0.645   2   2   4    0    0      8
+   59  brootal                             3   -1.077   0   4   3    0    1      7
+   60  Goop                                3   -2.216   2   2   4    0    0      8
+   61  SquidwardJoeBiden                   3   -2.260   1   2   4    0    1      7
+   62  DataLarp                          2.5   -0.506   1   1   5    0    1      7
+   63  Team Specter                      2.5   -1.305   1   1   5    0    1      7
+   64  bongo                               2   -5.760   1   0   6    0    1      7
+   65  Blackjack                           1   -0.947   0   0   7    0    1      7
+(forfeits are also counted as losses; a bye is worth 1 point)
+
+The top 8 play a round robin final in a separate run (swiss-final-top8).
+Places 1-8 come from that run's standings; places 9 and below are the Swiss ranks above.
+Commands:
+  python scheduler.py create swiss-final-top8 --num-deals 1000 --teams ctrl-alt-defeat 3xko nailong team-max gcc minsky bruhx4 solosquad-kr
+  python scheduler.py run swiss-final-top8
+  python scheduler.py standings swiss-final-top8
+EXIT=0

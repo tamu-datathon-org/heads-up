@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:27389 ...
+waiting for agent2 at http://127.0.0.1:50904 ...
+agent1 = Donut Embezzler / Holey Donut (http://127.0.0.1:27389)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:50904)  (seat 0)
+
+Half 2: 1000 deals, seed ef876e114c16ed94a315b68e63f7dc6c
+Chips: agent1 +3464 (+1.732 bb/deal), agent2 -3464
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.52s of 8s (wall 4.41s), calls 1893, errors 0
+  agent2: thinking 8.00s of 8s (wall 9.88s), calls 1875, errors 0  TIME BANK EMPTY (489 calls skipped)
+Speed: 1000 hands in 14.61s (68 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Donut Embezzler / Holey Donut (http://127.0.0.1:50880)
+agent2 = vsm / vsmBOT (http://127.0.0.1:59784)
+
+Duplicate match: 1000 deals (2000 hands), seed ef876e114c16ed94a315b68e63f7dc6c
+agent1: +3.306 bb/deal  (std 9.07, stderr 0.287)
+Confidence interval (z=1.96): [+2.744, +3.868] bb/deal
+Reason: interval [+2.744, +3.868] is entirely above 0
+half1: agent1 +3148 chips, agent2 -3148 chips
+half2: agent1 +3464 chips, agent2 -3464 chips
+Faults:
+  agent1 half1: thinking 2.52s of 8s (wall 4.38s), calls 1860, errors 0
+  agent1 half2: thinking 2.52s of 8s (wall 4.41s), calls 1893, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 9.87s), calls 1874, errors 0  TIME BANK EMPTY (495 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 9.88s), calls 1875, errors 0  TIME BANK EMPTY (489 calls skipped)
+Speed: 2000 hands in 29.23s (68 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Donut Embezzler / Holey Donut (http://127.0.0.1:50880))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

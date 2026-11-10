@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:57239 ...
+waiting for agent2 at http://127.0.0.1:50856 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:57239)  (seat 0)
+agent2 = sooz / sooz-hunter (http://127.0.0.1:50856)  (seat 1)
+
+Half 1: 1000 deals, seed fc5197c8339d3135d622984045f0299b
+Chips: agent1 -274 (-0.137 bb/deal), agent2 +274
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.72s of 8s (wall 5.19s), calls 2890, errors 0
+  agent2: thinking 0.83s of 8s (wall 3.39s), calls 2688, errors 0
+Speed: 1000 hands in 8.96s (112 hands/s)
+RESULT: HALF_DONE
+saved match 1983 half 1; waiting for the other half
+RESULT: HALF_DONE

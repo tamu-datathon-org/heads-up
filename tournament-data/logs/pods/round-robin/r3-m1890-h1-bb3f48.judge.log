@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:37983 ...
+waiting for agent2 at http://127.0.0.1:25579 ...
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:37983)  (seat 0)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:25579)  (seat 1)
+
+Half 1: 1000 deals, seed c29959588a0e28d8df2e49e8d4247701
+Chips: agent1 -2038 (-1.019 bb/deal), agent2 +2038
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.33s of 8s (wall 5.44s), calls 3408, errors 0
+  agent2: thinking 2.38s of 8s (wall 5.58s), calls 3354, errors 0
+Speed: 1000 hands in 11.51s (87 hands/s)
+RESULT: HALF_DONE
+saved match 1890 half 1; waiting for the other half
+RESULT: HALF_DONE

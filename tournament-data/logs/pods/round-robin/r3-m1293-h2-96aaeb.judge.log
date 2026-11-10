@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:27360 ...
+waiting for agent2 at http://127.0.0.1:29047 ...
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:27360)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:29047)  (seat 0)
+
+Half 2: 1000 deals, seed 21b4b45d4eda6796141dab00b62ba5ed
+Chips: agent1 +1686 (+0.843 bb/deal), agent2 -1686
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.65s of 8s (wall 6.59s), calls 3161, errors 0
+  agent2: thinking 1.93s of 8s (wall 5.01s), calls 3511, errors 0
+Speed: 1000 hands in 12.11s (83 hands/s)
+RESULT: HALF_DONE
+
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:52850)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:21182)
+
+Duplicate match: 1000 deals (2000 hands), seed 21b4b45d4eda6796141dab00b62ba5ed
+agent1: +1.680 bb/deal  (std 11.52, stderr 0.364)
+Confidence interval (z=1.96): [+0.966, +2.394] bb/deal
+Reason: interval [+0.966, +2.394] is entirely above 0
+half1: agent1 +1674 chips, agent2 -1674 chips
+half2: agent1 +1686 chips, agent2 -1686 chips
+Faults:
+  agent1 half1: thinking 3.57s of 8s (wall 6.46s), calls 3108, errors 0
+  agent1 half2: thinking 3.65s of 8s (wall 6.59s), calls 3161, errors 0
+  agent2 half1: thinking 1.97s of 8s (wall 5.07s), calls 3492, errors 0
+  agent2 half2: thinking 1.93s of 8s (wall 5.01s), calls 3511, errors 0
+Speed: 2000 hands in 24.10s (83 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (penberthy-pushers / ShortStackShark (http://127.0.0.1:52850))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

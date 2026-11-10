@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32414 ...
+waiting for agent2 at http://127.0.0.1:43826 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:32414)  (seat 0)
+agent2 = datajohn / EquityNet (http://127.0.0.1:43826)  (seat 1)
+
+Half 1: 1000 deals, seed 1ded008373825602c0ffca157220f8fa
+Chips: agent1 -1881 (-0.941 bb/deal), agent2 +1881
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.05s of 8s (wall 4.79s), calls 3111, errors 0
+  agent2: thinking 2.86s of 8s (wall 5.61s), calls 2955, errors 0
+Speed: 1000 hands in 10.80s (93 hands/s)
+RESULT: HALF_DONE
+saved match 931 half 1; waiting for the other half
+RESULT: HALF_DONE

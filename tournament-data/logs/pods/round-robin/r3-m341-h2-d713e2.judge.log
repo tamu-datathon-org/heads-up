@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:41615 ...
+waiting for agent2 at http://127.0.0.1:47888 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:41615)  (seat 1)
+agent2 = Goop / PokerStink (http://127.0.0.1:47888)  (seat 0)
+
+Half 2: 1000 deals, seed 9571fa219e3e3078fb55238fa1f76fd8
+Chips: agent1 +5744 (+2.872 bb/deal), agent2 -5744
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.07s of 8s (wall 4.57s), calls 3884, errors 0
+  agent2: thinking 4.18s of 8s (wall 7.86s), calls 4217, errors 0
+Speed: 1000 hands in 13.02s (77 hands/s)
+RESULT: HALF_DONE
+saved match 341 half 2; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:29193 ...
+waiting for agent2 at http://127.0.0.1:24427 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:29193)  (seat 0)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:24427)  (seat 1)
+
+Half 1: 1000 deals, seed 1fc544822bee238dd7a40b4f1b1203e7
+Chips: agent1 -1544 (-0.772 bb/deal), agent2 +1544
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.66s of 8s (wall 7.42s), calls 3042, errors 0
+  agent2: thinking 4.19s of 8s (wall 6.79s), calls 2597, errors 0
+Speed: 1000 hands in 14.63s (68 hands/s)
+RESULT: HALF_DONE
+saved match 1771 half 1; waiting for the other half
+RESULT: HALF_DONE

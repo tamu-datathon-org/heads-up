@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:52238 ...
+waiting for agent2 at http://127.0.0.1:48701 ...
+agent1 = SSD / ShortStackSage (http://127.0.0.1:52238)  (seat 0)
+agent2 = The Conductors / ShortDeckShark (http://127.0.0.1:48701)  (seat 1)
+
+Half 1: 1000 deals, seed 25b1b916e54ba56059b32d393672f49d
+Chips: agent1 +32 (+0.016 bb/deal), agent2 -32
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.09s of 8s (wall 6.80s), calls 2783, errors 0
+  agent2: thinking 6.48s of 8s (wall 9.17s), calls 2865, errors 0
+Speed: 1000 hands in 16.41s (61 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SSD / ShortStackSage (http://127.0.0.1:52238)
+agent2 = The Conductors / ShortDeckShark (http://127.0.0.1:48701)
+
+Duplicate match: 1000 deals (2000 hands), seed 25b1b916e54ba56059b32d393672f49d
+agent1: -0.081 bb/deal  (std 13.86, stderr 0.438)
+Confidence interval (z=1.96): [-0.939, +0.778] bb/deal
+Reason: interval [-0.939, +0.778] includes 0
+half1: agent1 +32 chips, agent2 -32 chips
+half2: agent1 -193 chips, agent2 +193 chips
+Faults:
+  agent1 half1: thinking 4.09s of 8s (wall 6.80s), calls 2783, errors 0
+  agent1 half2: thinking 3.90s of 8s (wall 6.56s), calls 2719, errors 0
+  agent2 half1: thinking 6.48s of 8s (wall 9.17s), calls 2865, errors 0
+  agent2 half2: thinking 6.53s of 8s (wall 9.19s), calls 2822, errors 0
+Speed: 2000 hands in 32.58s (61 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

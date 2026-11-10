@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:52723 ...
+waiting for agent2 at http://127.0.0.1:59001 ...
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:52723)  (seat 0)
+agent2 = TwoStack / DoubleStack (http://127.0.0.1:59001)  (seat 1)
+
+Half 1: 1000 deals, seed db021d718d1ee5b891be097c2d0f8964
+Chips: agent1 +3238 (+1.619 bb/deal), agent2 -3238
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.37s of 8s (wall 5.29s), calls 3003, errors 0
+  agent2: thinking 2.69s of 8s (wall 5.79s), calls 3275, errors 0
+Speed: 1000 hands in 11.57s (86 hands/s)
+RESULT: HALF_DONE
+saved match 380 half 1; waiting for the other half
+RESULT: HALF_DONE

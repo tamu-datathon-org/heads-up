@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:25006 ...
+waiting for agent2 at http://127.0.0.1:56006 ...
+agent1 = Starfish / Starfish (http://127.0.0.1:25006)  (seat 0)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:56006)  (seat 1)
+
+Half 1: 1000 deals, seed 0427f2fbf9f2ce8b7e5581bcfdbbfd67
+Chips: agent1 +2478 (+1.239 bb/deal), agent2 -2478
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.13s of 8s (wall 5.66s), calls 2815, errors 0
+  agent2: thinking 0.91s of 8s (wall 3.59s), calls 3102, errors 0
+Speed: 1000 hands in 9.66s (103 hands/s)
+RESULT: HALF_DONE
+saved match 2343 half 1; waiting for the other half
+RESULT: HALF_DONE

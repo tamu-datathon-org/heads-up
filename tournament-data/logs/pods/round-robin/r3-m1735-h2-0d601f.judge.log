@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:32902 ...
+waiting for agent2 at http://127.0.0.1:57120 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:32902)  (seat 1)
+agent2 = Minsky / SDBot (http://127.0.0.1:57120)  (seat 0)
+
+Half 2: 1000 deals, seed 9c76a25526b18d09607b04521bc81f5b
+Chips: agent1 -1096 (-0.548 bb/deal), agent2 +1096
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.59s of 8s (wall 6.99s), calls 2669, errors 0
+  agent2: thinking 2.95s of 8s (wall 5.38s), calls 2445, errors 0
+Speed: 1000 hands in 12.78s (78 hands/s)
+RESULT: HALF_DONE
+
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:55360)
+agent2 = Minsky / SDBot (http://127.0.0.1:21879)
+
+Duplicate match: 1000 deals (2000 hands), seed 9c76a25526b18d09607b04521bc81f5b
+agent1: -1.494 bb/deal  (std 12.24, stderr 0.387)
+Confidence interval (z=1.96): [-2.253, -0.735] bb/deal
+Reason: interval [-2.253, -0.735] is entirely below 0
+half1: agent1 -1892 chips, agent2 +1892 chips
+half2: agent1 -1096 chips, agent2 +1096 chips
+Faults:
+  agent1 half1: thinking 4.65s of 8s (wall 6.92s), calls 2535, errors 0
+  agent1 half2: thinking 4.59s of 8s (wall 6.99s), calls 2669, errors 0
+  agent2 half1: thinking 2.63s of 8s (wall 4.94s), calls 2328, errors 0
+  agent2 half2: thinking 2.95s of 8s (wall 5.38s), calls 2445, errors 0
+Speed: 2000 hands in 25.04s (80 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Minsky / SDBot (http://127.0.0.1:21879))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

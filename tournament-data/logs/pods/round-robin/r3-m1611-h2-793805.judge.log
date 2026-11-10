@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:58621 ...
+waiting for agent2 at http://127.0.0.1:35723 ...
+agent1 = team-alpha / alphabot (http://127.0.0.1:58621)  (seat 1)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:35723)  (seat 0)
+
+Half 2: 1000 deals, seed 70f2c65b940b83910ff47d1abb623cc7
+Chips: agent1 -280 (-0.140 bb/deal), agent2 +280
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.06s of 8s (wall 5.43s), calls 2556, errors 0
+  agent2: thinking 5.15s of 8s (wall 7.77s), calls 2726, errors 0
+Speed: 1000 hands in 13.61s (73 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team-alpha / alphabot (http://127.0.0.1:59198)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:46825)
+
+Duplicate match: 1000 deals (2000 hands), seed 70f2c65b940b83910ff47d1abb623cc7
+agent1: +0.492 bb/deal  (std 12.96, stderr 0.410)
+Confidence interval (z=1.96): [-0.311, +1.295] bb/deal
+Reason: interval [-0.311, +1.295] includes 0
+half1: agent1 +1264 chips, agent2 -1264 chips
+half2: agent1 -280 chips, agent2 +280 chips
+Faults:
+  agent1 half1: thinking 3.14s of 8s (wall 5.51s), calls 2562, errors 0
+  agent1 half2: thinking 3.06s of 8s (wall 5.43s), calls 2556, errors 0
+  agent2 half1: thinking 5.09s of 8s (wall 7.73s), calls 2753, errors 0
+  agent2 half2: thinking 5.15s of 8s (wall 7.77s), calls 2726, errors 0
+Speed: 2000 hands in 27.25s (73 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:52624 ...
+waiting for agent2 at http://127.0.0.1:25557 ...
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:52624)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:25557)  (seat 0)
+
+Half 2: 1000 deals, seed 70d07061d47e62f03716420607e9d349
+Chips: agent1 -2818 (-1.409 bb/deal), agent2 +2818
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.13s of 8s (wall 4.18s), calls 3221, errors 0
+  agent2: thinking 1.71s of 8s (wall 4.77s), calls 3522, errors 0
+Speed: 1000 hands in 9.43s (106 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:46533)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:36703)
+
+Duplicate match: 1000 deals (2000 hands), seed 70d07061d47e62f03716420607e9d349
+agent1: -2.449 bb/deal  (std 13.67, stderr 0.432)
+Confidence interval (z=1.96): [-3.296, -1.601] bb/deal
+Reason: interval [-3.296, -1.601] is entirely below 0
+half1: agent1 -2079 chips, agent2 +2079 chips
+half2: agent1 -2818 chips, agent2 +2818 chips
+Faults:
+  agent1 half1: thinking 0.74s of 8s (wall 3.73s), calls 3186, errors 0
+  agent1 half2: thinking 1.13s of 8s (wall 4.18s), calls 3221, errors 0
+  agent2 half1: thinking 1.67s of 8s (wall 4.60s), calls 3359, errors 0
+  agent2 half2: thinking 1.71s of 8s (wall 4.77s), calls 3522, errors 0
+Speed: 2000 hands in 18.21s (110 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (YAK / YAK-Winner (http://127.0.0.1:36703))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:28073 ...
+waiting for agent2 at http://127.0.0.1:41543 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:28073)  (seat 1)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:41543)  (seat 0)
+
+Half 2: 1000 deals, seed 645b67a33567724f523a73b573829610
+Chips: agent1 -886 (-0.443 bb/deal), agent2 +886
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 7.07s of 8s (wall 9.92s), calls 2849, errors 0
+  agent2: thinking 4.54s of 8s (wall 7.24s), calls 2906, errors 0
+Speed: 1000 hands in 17.58s (57 hands/s)
+RESULT: HALF_DONE
+saved match 619 half 2; waiting for the other half
+RESULT: HALF_DONE

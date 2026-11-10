@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:34118 ...
+waiting for agent2 at http://127.0.0.1:47092 ...
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:34118)  (seat 0)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:47092)  (seat 1)
+
+Half 1: 1000 deals, seed 3c8ae8bcb0990ad09c5378a3830c8e32
+Chips: agent1 -359 (-0.179 bb/deal), agent2 +359
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.40s of 8s (wall 6.18s), calls 2787, errors 0
+  agent2: thinking 2.57s of 8s (wall 4.98s), calls 2562, errors 0
+Speed: 1000 hands in 11.54s (87 hands/s)
+RESULT: HALF_DONE
+saved match 1368 half 1; waiting for the other half
+RESULT: HALF_DONE

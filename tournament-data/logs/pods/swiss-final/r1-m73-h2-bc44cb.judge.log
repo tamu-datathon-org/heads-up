@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:31534 ...
+waiting for agent2 at http://127.0.0.1:24754 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:31534)  (seat 1)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:24754)  (seat 0)
+
+Half 2: 1000 deals, seed b78219727d7dec142669dbf0f24927a3
+Chips: agent1 -908 (-0.454 bb/deal), agent2 +908
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.92s of 8s (wall 4.90s), calls 3185, errors 0
+  agent2: thinking 1.63s of 8s (wall 4.45s), calls 2828, errors 0
+Speed: 1000 hands in 9.76s (102 hands/s)
+RESULT: HALF_DONE
+saved match 73 half 2; waiting for the other half
+RESULT: HALF_DONE

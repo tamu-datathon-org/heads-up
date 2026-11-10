@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:34192 ...
+waiting for agent2 at http://127.0.0.1:38962 ...
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:34192)  (seat 1)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:38962)  (seat 0)
+
+Half 2: 1000 deals, seed 1aa8014507e9160b9849d60698b4c5e8
+Chips: agent1 -160 (-0.080 bb/deal), agent2 +160
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.68s of 8s (wall 5.45s), calls 3019, errors 0
+  agent2: thinking 0.01s of 8s (wall 1.56s), calls 3044, errors 0
+Speed: 1000 hands in 7.43s (135 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:24281)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:30213)
+
+Duplicate match: 1000 deals (2000 hands), seed 1aa8014507e9160b9849d60698b4c5e8
+agent1: -0.564 bb/deal  (std 10.95, stderr 0.346)
+Confidence interval (z=1.96): [-1.243, +0.115] bb/deal
+Reason: interval [-1.243, +0.115] includes 0
+half1: agent1 -968 chips, agent2 +968 chips
+half2: agent1 -160 chips, agent2 +160 chips
+Faults:
+  agent1 half1: thinking 2.46s of 8s (wall 5.14s), calls 2955, errors 0
+  agent1 half2: thinking 2.68s of 8s (wall 5.45s), calls 3019, errors 0
+  agent2 half1: thinking 0.03s of 8s (wall 1.61s), calls 2938, errors 0
+  agent2 half2: thinking 0.01s of 8s (wall 1.56s), calls 3044, errors 0
+Speed: 2000 hands in 14.59s (137 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

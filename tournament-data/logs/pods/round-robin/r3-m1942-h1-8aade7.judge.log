@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26231 ...
+waiting for agent2 at http://127.0.0.1:35932 ...
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:26231)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:35932)  (seat 1)
+
+Half 1: 1000 deals, seed 49fb5acffbd727cb9063a40f174f9888
+Chips: agent1 +249 (+0.124 bb/deal), agent2 -249
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.16s of 8s (wall 3.79s), calls 2844, errors 0
+  agent2: thinking 0.57s of 8s (wall 2.98s), calls 2811, errors 0
+Speed: 1000 hands in 7.14s (140 hands/s)
+RESULT: HALF_DONE
+
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:26231)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:35932)
+
+Duplicate match: 1000 deals (2000 hands), seed 49fb5acffbd727cb9063a40f174f9888
+agent1: +0.264 bb/deal  (std 8.67, stderr 0.274)
+Confidence interval (z=1.96): [-0.274, +0.802] bb/deal
+Reason: interval [-0.274, +0.802] includes 0
+half1: agent1 +249 chips, agent2 -249 chips
+half2: agent1 +279 chips, agent2 -279 chips
+Faults:
+  agent1 half1: thinking 1.16s of 8s (wall 3.79s), calls 2844, errors 0
+  agent1 half2: thinking 1.05s of 8s (wall 3.68s), calls 2846, errors 0
+  agent2 half1: thinking 0.57s of 8s (wall 2.98s), calls 2811, errors 0
+  agent2 half2: thinking 0.52s of 8s (wall 2.92s), calls 2837, errors 0
+Speed: 2000 hands in 14.12s (142 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

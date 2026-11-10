@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:20292 ...
+waiting for agent2 at http://127.0.0.1:35845 ...
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:20292)  (seat 0)
+agent2 = 3XKO / ShortDeckHybrid (http://127.0.0.1:35845)  (seat 1)
+
+Half 1: 1000 deals, seed 14c439b4e8c770af3d2fdca1f4006890
+Chips: agent1 -892 (-0.446 bb/deal), agent2 +892
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.75s of 8s (wall 4.09s), calls 2440, errors 0
+  agent2: thinking 1.08s of 8s (wall 3.73s), calls 2941, errors 0
+Speed: 1000 hands in 8.22s (122 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:20292)
+agent2 = 3XKO / ShortDeckHybrid (http://127.0.0.1:35845)
+
+Duplicate match: 1000 deals (2000 hands), seed 14c439b4e8c770af3d2fdca1f4006890
+agent1: -1.915 bb/deal  (std 17.07, stderr 0.540)
+Confidence interval (z=1.96): [-2.973, -0.857] bb/deal
+Reason: interval [-2.973, -0.857] is entirely below 0
+half1: agent1 -892 chips, agent2 +892 chips
+half2: agent1 -2938 chips, agent2 +2938 chips
+Faults:
+  agent1 half1: thinking 1.75s of 8s (wall 4.09s), calls 2440, errors 0
+  agent1 half2: thinking 1.51s of 8s (wall 3.82s), calls 2445, errors 0
+  agent2 half1: thinking 1.08s of 8s (wall 3.73s), calls 2941, errors 0
+  agent2 half2: thinking 0.87s of 8s (wall 3.42s), calls 2941, errors 0
+Speed: 2000 hands in 15.82s (126 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (3XKO / ShortDeckHybrid (http://127.0.0.1:35845))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

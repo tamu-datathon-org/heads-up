@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:57671 ...
+waiting for agent2 at http://127.0.0.1:48348 ...
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:57671)  (seat 0)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:48348)  (seat 1)
+
+Half 1: 1000 deals, seed 334ce466523edd12a322b476213ed264
+Chips: agent1 -172 (-0.086 bb/deal), agent2 +172
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.30s of 8s (wall 5.61s), calls 3582, errors 0
+  agent2: thinking 3.80s of 8s (wall 7.06s), calls 3796, errors 0
+Speed: 1000 hands in 13.19s (76 hands/s)
+RESULT: HALF_DONE
+saved match 149 half 1; waiting for the other half
+RESULT: HALF_DONE

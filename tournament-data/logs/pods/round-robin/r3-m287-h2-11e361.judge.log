@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49108 ...
+waiting for agent2 at http://127.0.0.1:37999 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:49108)  (seat 1)
+agent2 = Xplore / XploreBot (http://127.0.0.1:37999)  (seat 0)
+
+Half 2: 1000 deals, seed 24fdee28713a4588ad728b60efe0896c
+Chips: agent1 -5529 (-2.764 bb/deal), agent2 +5529
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.40s of 8s (wall 8.37s), calls 4532, errors 0
+  agent2: thinking 5.42s of 8s (wall 9.01s), calls 3891, errors 0
+Speed: 1000 hands in 18.03s (55 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Goop / PokerStink (http://127.0.0.1:52860)
+agent2 = Xplore / XploreBot (http://127.0.0.1:21282)
+
+Duplicate match: 1000 deals (2000 hands), seed 24fdee28713a4588ad728b60efe0896c
+agent1: -5.091 bb/deal  (std 13.88, stderr 0.439)
+Confidence interval (z=1.96): [-5.952, -4.230] bb/deal
+Reason: interval [-5.952, -4.230] is entirely below 0
+half1: agent1 -4653 chips, agent2 +4653 chips
+half2: agent1 -5529 chips, agent2 +5529 chips
+Faults:
+  agent1 half1: thinking 4.35s of 8s (wall 8.25s), calls 4496, errors 0
+  agent1 half2: thinking 4.40s of 8s (wall 8.37s), calls 4532, errors 0
+  agent2 half1: thinking 5.40s of 8s (wall 8.99s), calls 3884, errors 0
+  agent2 half2: thinking 5.42s of 8s (wall 9.01s), calls 3891, errors 0
+Speed: 2000 hands in 35.93s (56 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Xplore / XploreBot (http://127.0.0.1:21282))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

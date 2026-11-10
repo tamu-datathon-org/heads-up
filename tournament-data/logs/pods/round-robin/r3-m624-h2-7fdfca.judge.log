@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:55862 ...
+waiting for agent2 at http://127.0.0.1:38992 ...
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:55862)  (seat 1)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:38992)  (seat 0)
+
+Half 2: 1000 deals, seed 589c804b2527dfb29804891865bdf6f2
+Chips: agent1 +760 (+0.380 bb/deal), agent2 -760
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.67s of 8s (wall 4.48s), calls 2904, errors 0
+  agent2: thinking 7.87s of 8s (wall 10.93s), calls 3058, errors 0
+Speed: 1000 hands in 15.87s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:20783)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:47499)
+
+Duplicate match: 1000 deals (2000 hands), seed 589c804b2527dfb29804891865bdf6f2
+agent1: +0.853 bb/deal  (std 10.88, stderr 0.344)
+Confidence interval (z=1.96): [+0.178, +1.527] bb/deal
+Reason: interval [+0.178, +1.527] is entirely above 0
+half1: agent1 +945 chips, agent2 -945 chips
+half2: agent1 +760 chips, agent2 -760 chips
+Faults:
+  agent1 half1: thinking 1.47s of 8s (wall 4.26s), calls 2911, errors 0
+  agent1 half2: thinking 1.67s of 8s (wall 4.48s), calls 2904, errors 0
+  agent2 half1: thinking 7.50s of 8s (wall 10.60s), calls 3097, errors 0
+  agent2 half2: thinking 7.87s of 8s (wall 10.93s), calls 3058, errors 0
+Speed: 2000 hands in 31.16s (64 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (HeadsUpBot / hybridX-v8 (http://127.0.0.1:20783))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

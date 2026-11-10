@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:52441 ...
+waiting for agent2 at http://127.0.0.1:35283 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:52441)  (seat 1)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:35283)  (seat 0)
+
+Half 2: 1000 deals, seed 898e021cbd208b8e674737c8e6e0406c
+Chips: agent1 -3792 (-1.896 bb/deal), agent2 +3792
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.13s), calls 2133, errors 0  TIME BANK EMPTY (722 calls skipped)
+  agent2: thinking 1.87s of 8s (wall 3.97s), calls 2142, errors 0
+Speed: 1000 hands in 14.47s (69 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:30973)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:33208)
+
+Duplicate match: 1000 deals (2000 hands), seed 898e021cbd208b8e674737c8e6e0406c
+agent1: -2.995 bb/deal  (std 9.26, stderr 0.293)
+Confidence interval (z=1.96): [-3.570, -2.421] bb/deal
+Reason: interval [-3.570, -2.421] is entirely below 0
+half1: agent1 -2199 chips, agent2 +2199 chips
+half2: agent1 -3792 chips, agent2 +3792 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.17s), calls 2168, errors 0  TIME BANK EMPTY (661 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.13s), calls 2133, errors 0  TIME BANK EMPTY (722 calls skipped)
+  agent2 half1: thinking 1.82s of 8s (wall 3.89s), calls 2126, errors 0
+  agent2 half2: thinking 1.87s of 8s (wall 3.97s), calls 2142, errors 0
+Speed: 2000 hands in 28.92s (69 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Straight Flush / Patrick Jane (http://127.0.0.1:33208))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

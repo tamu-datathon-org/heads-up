@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47608 ...
+waiting for agent2 at http://127.0.0.1:39842 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:47608)  (seat 1)
+agent2 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:39842)  (seat 0)
+
+Half 2: 1000 deals, seed bff25526b875e6210b6ea6e8d846088b
+Chips: agent1 -1230 (-0.615 bb/deal), agent2 +1230
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.53s of 8s (wall 7.60s), calls 3450, errors 0
+  agent2: thinking 3.72s of 8s (wall 6.64s), calls 3136, errors 0
+Speed: 1000 hands in 14.71s (68 hands/s)
+RESULT: HALF_DONE
+
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:40765)
+agent2 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:51670)
+
+Duplicate match: 1000 deals (2000 hands), seed bff25526b875e6210b6ea6e8d846088b
+agent1: -0.172 bb/deal  (std 10.85, stderr 0.343)
+Confidence interval (z=1.96): [-0.844, +0.501] bb/deal
+Reason: interval [-0.844, +0.501] includes 0
+half1: agent1 +887 chips, agent2 -887 chips
+half2: agent1 -1230 chips, agent2 +1230 chips
+Faults:
+  agent1 half1: thinking 4.45s of 8s (wall 7.46s), calls 3386, errors 0
+  agent1 half2: thinking 4.53s of 8s (wall 7.60s), calls 3450, errors 0
+  agent2 half1: thinking 3.66s of 8s (wall 6.67s), calls 3254, errors 0
+  agent2 half2: thinking 3.72s of 8s (wall 6.64s), calls 3136, errors 0
+Speed: 2000 hands in 29.32s (68 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

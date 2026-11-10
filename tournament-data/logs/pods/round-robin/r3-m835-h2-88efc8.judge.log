@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:42227 ...
+waiting for agent2 at http://127.0.0.1:24257 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:42227)  (seat 1)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:24257)  (seat 0)
+
+Half 2: 1000 deals, seed 80b32a1eceb1b3eed8bee26befba77d3
+Chips: agent1 +1111 (+0.555 bb/deal), agent2 -1111
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.34s of 8s (wall 5.08s), calls 2951, errors 0
+  agent2: thinking 2.58s of 8s (wall 5.51s), calls 3070, errors 0
+Speed: 1000 hands in 11.04s (91 hands/s)
+RESULT: HALF_DONE
+
+agent1 = outliers / outliers-bot (http://127.0.0.1:55364)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:49824)
+
+Duplicate match: 1000 deals (2000 hands), seed 80b32a1eceb1b3eed8bee26befba77d3
+agent1: +1.704 bb/deal  (std 9.35, stderr 0.296)
+Confidence interval (z=1.96): [+1.125, +2.284] bb/deal
+Reason: interval [+1.125, +2.284] is entirely above 0
+half1: agent1 +2298 chips, agent2 -2298 chips
+half2: agent1 +1111 chips, agent2 -1111 chips
+Faults:
+  agent1 half1: thinking 2.47s of 8s (wall 5.18s), calls 2892, errors 0
+  agent1 half2: thinking 2.34s of 8s (wall 5.08s), calls 2951, errors 0
+  agent2 half1: thinking 2.75s of 8s (wall 5.69s), calls 3078, errors 0
+  agent2 half2: thinking 2.58s of 8s (wall 5.51s), calls 3070, errors 0
+Speed: 2000 hands in 22.37s (89 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (outliers / outliers-bot (http://127.0.0.1:55364))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

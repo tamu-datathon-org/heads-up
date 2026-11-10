@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:59583 ...
+waiting for agent2 at http://127.0.0.1:59582 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:59583)  (seat 0)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:59582)  (seat 1)
+
+Half 1: 1000 deals, seed 891c3daf2b182d0eda319468550d366b
+Chips: agent1 -1386 (-0.693 bb/deal), agent2 +1386
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.08s of 8s (wall 7.59s), calls 2685, errors 0
+  agent2: thinking 2.48s of 8s (wall 5.13s), calls 2892, errors 0
+Speed: 1000 hands in 13.16s (76 hands/s)
+RESULT: HALF_DONE
+saved match 1621 half 1; waiting for the other half
+RESULT: HALF_DONE

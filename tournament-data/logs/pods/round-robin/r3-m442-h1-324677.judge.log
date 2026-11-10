@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:30973 ...
+waiting for agent2 at http://127.0.0.1:33208 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:30973)  (seat 0)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:33208)  (seat 1)
+
+Half 1: 1000 deals, seed 898e021cbd208b8e674737c8e6e0406c
+Chips: agent1 -2199 (-1.099 bb/deal), agent2 +2199
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.17s), calls 2168, errors 0  TIME BANK EMPTY (661 calls skipped)
+  agent2: thinking 1.82s of 8s (wall 3.89s), calls 2126, errors 0
+Speed: 1000 hands in 14.44s (69 hands/s)
+RESULT: HALF_DONE
+saved match 442 half 1; waiting for the other half
+RESULT: HALF_DONE

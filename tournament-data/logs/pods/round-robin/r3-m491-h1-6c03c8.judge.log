@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33714 ...
+waiting for agent2 at http://127.0.0.1:27107 ...
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:33714)  (seat 0)
+agent2 = Xplore / XploreBot (http://127.0.0.1:27107)  (seat 1)
+
+Half 1: 1000 deals, seed a11db930bae38c1b87b943b87eae42fd
+Chips: agent1 -3263 (-1.631 bb/deal), agent2 +3263
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.35s of 8s (wall 7.81s), calls 3915, errors 0
+  agent2: thinking 5.56s of 8s (wall 8.83s), calls 3573, errors 0
+Speed: 1000 hands in 17.20s (58 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:33714)
+agent2 = Xplore / XploreBot (http://127.0.0.1:27107)
+
+Duplicate match: 1000 deals (2000 hands), seed a11db930bae38c1b87b943b87eae42fd
+agent1: -3.096 bb/deal  (std 13.13, stderr 0.415)
+Confidence interval (z=1.96): [-3.911, -2.282] bb/deal
+Reason: interval [-3.911, -2.282] is entirely below 0
+half1: agent1 -3263 chips, agent2 +3263 chips
+half2: agent1 -2930 chips, agent2 +2930 chips
+Faults:
+  agent1 half1: thinking 4.35s of 8s (wall 7.81s), calls 3915, errors 0
+  agent1 half2: thinking 4.39s of 8s (wall 7.89s), calls 3953, errors 0
+  agent2 half1: thinking 5.56s of 8s (wall 8.83s), calls 3573, errors 0
+  agent2 half2: thinking 5.55s of 8s (wall 8.84s), calls 3593, errors 0
+Speed: 2000 hands in 34.57s (58 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Xplore / XploreBot (http://127.0.0.1:27107))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

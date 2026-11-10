@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33430 ...
+waiting for agent2 at http://127.0.0.1:45307 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:33430)  (seat 1)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:45307)  (seat 0)
+
+Half 2: 1000 deals, seed 7ba5ed773b78b8c0fe3731cba87f0599
+Chips: agent1 -578 (-0.289 bb/deal), agent2 +578
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.70s of 8s (wall 4.94s), calls 3671, errors 0
+  agent2: thinking 1.78s of 8s (wall 5.03s), calls 3392, errors 0
+Speed: 1000 hands in 10.48s (95 hands/s)
+RESULT: HALF_DONE
+
+agent1 = YAK / YAK-Winner (http://127.0.0.1:21797)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:31008)
+
+Duplicate match: 1000 deals (2000 hands), seed 7ba5ed773b78b8c0fe3731cba87f0599
+agent1: -1.139 bb/deal  (std 9.97, stderr 0.315)
+Confidence interval (z=1.96): [-1.757, -0.522] bb/deal
+Reason: interval [-1.757, -0.522] is entirely below 0
+half1: agent1 -1701 chips, agent2 +1701 chips
+half2: agent1 -578 chips, agent2 +578 chips
+Faults:
+  agent1 half1: thinking 1.65s of 8s (wall 4.84s), calls 3676, errors 0
+  agent1 half2: thinking 1.70s of 8s (wall 4.94s), calls 3671, errors 0
+  agent2 half1: thinking 1.62s of 8s (wall 4.85s), calls 3386, errors 0
+  agent2 half2: thinking 1.78s of 8s (wall 5.03s), calls 3392, errors 0
+Speed: 2000 hands in 20.66s (97 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (HeadsUpBot / hybridX-v8 (http://127.0.0.1:31008))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

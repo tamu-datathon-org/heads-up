@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:45553 ...
+waiting for agent2 at http://127.0.0.1:25430 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:45553)  (seat 0)
+agent2 = vsm / vsmBOT (http://127.0.0.1:25430)  (seat 1)
+
+Half 1: 1000 deals, seed 92322b31493efc111fdd5c16aefeba51
+Chips: agent1 +2779 (+1.389 bb/deal), agent2 -2779
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.04s of 8s (wall 4.06s), calls 2138, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.13s), calls 2130, errors 0  TIME BANK EMPTY (923 calls skipped)
+Speed: 1000 hands in 14.55s (69 hands/s)
+RESULT: HALF_DONE
+saved match 436 half 1; waiting for the other half
+RESULT: HALF_DONE

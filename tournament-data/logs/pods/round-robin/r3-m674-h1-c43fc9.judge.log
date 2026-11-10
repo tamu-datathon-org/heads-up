@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43416 ...
+waiting for agent2 at http://127.0.0.1:48373 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:43416)  (seat 0)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:48373)  (seat 1)
+
+Half 1: 1000 deals, seed 568c1f7c2c1951886f24d10a16abbce3
+Chips: agent1 -202 (-0.101 bb/deal), agent2 +202
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.67s of 8s (wall 5.57s), calls 3111, errors 0
+  agent2: thinking 3.80s of 8s (wall 6.79s), calls 2986, errors 0
+Speed: 1000 hands in 12.79s (78 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:43416)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:48373)
+
+Duplicate match: 1000 deals (2000 hands), seed 568c1f7c2c1951886f24d10a16abbce3
+agent1: -0.155 bb/deal  (std 13.57, stderr 0.429)
+Confidence interval (z=1.96): [-0.996, +0.686] bb/deal
+Reason: interval [-0.996, +0.686] includes 0
+half1: agent1 -202 chips, agent2 +202 chips
+half2: agent1 -108 chips, agent2 +108 chips
+Faults:
+  agent1 half1: thinking 2.67s of 8s (wall 5.57s), calls 3111, errors 0
+  agent1 half2: thinking 2.47s of 8s (wall 5.34s), calls 3107, errors 0
+  agent2 half1: thinking 3.80s of 8s (wall 6.79s), calls 2986, errors 0
+  agent2 half2: thinking 3.84s of 8s (wall 6.75s), calls 2908, errors 0
+Speed: 2000 hands in 25.38s (79 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

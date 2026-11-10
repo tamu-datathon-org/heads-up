@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:56289 ...
+waiting for agent2 at http://127.0.0.1:53951 ...
+agent1 = The Conductors / ShortDeckShark (http://127.0.0.1:56289)  (seat 1)
+agent2 = byte_me / Blueprint (http://127.0.0.1:53951)  (seat 0)
+
+Half 2: 1000 deals, seed 59375b370a45cb9d2732dccac4c582a3
+Chips: agent1 +421 (+0.210 bb/deal), agent2 -421
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.90s of 8s (wall 8.00s), calls 2318, errors 0
+  agent2: thinking 0.18s of 8s (wall 2.16s), calls 2293, errors 0
+Speed: 1000 hands in 10.52s (95 hands/s)
+RESULT: HALF_DONE
+saved match 1811 half 2; waiting for the other half
+RESULT: HALF_DONE

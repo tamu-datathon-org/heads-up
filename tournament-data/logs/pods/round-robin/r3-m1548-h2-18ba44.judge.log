@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:45680 ...
+waiting for agent2 at http://127.0.0.1:53250 ...
+agent1 = Calypso / Coderot Verity (http://127.0.0.1:45680)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:53250)  (seat 0)
+
+Half 2: 1000 deals, seed 445867021ec82f39bb78554e879beda5
+Chips: agent1 +5586 (+2.793 bb/deal), agent2 -5586
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.74s of 8s (wall 8.03s), calls 3296, errors 0
+  agent2: thinking 1.41s of 8s (wall 4.84s), calls 3955, errors 0
+Speed: 1000 hands in 13.39s (75 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Calypso / Coderot Verity (http://127.0.0.1:30608)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:44853)
+
+Duplicate match: 1000 deals (2000 hands), seed 445867021ec82f39bb78554e879beda5
+agent1: +5.660 bb/deal  (std 18.00, stderr 0.569)
+Confidence interval (z=1.96): [+4.544, +6.775] bb/deal
+Reason: interval [+4.544, +6.775] is entirely above 0
+half1: agent1 +5733 chips, agent2 -5733 chips
+half2: agent1 +5586 chips, agent2 -5586 chips
+Faults:
+  agent1 half1: thinking 4.78s of 8s (wall 8.02s), calls 3235, errors 0
+  agent1 half2: thinking 4.74s of 8s (wall 8.03s), calls 3296, errors 0
+  agent2 half1: thinking 1.45s of 8s (wall 4.90s), calls 3957, errors 0
+  agent2 half2: thinking 1.41s of 8s (wall 4.84s), calls 3955, errors 0
+Speed: 2000 hands in 26.84s (75 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Calypso / Coderot Verity (http://127.0.0.1:30608))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

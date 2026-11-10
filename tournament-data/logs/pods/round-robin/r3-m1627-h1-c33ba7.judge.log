@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:20656 ...
+waiting for agent2 at http://127.0.0.1:49765 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:20656)  (seat 0)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:49765)  (seat 1)
+
+Half 1: 1000 deals, seed 2409b9fae011519ec10d5bb1ef018540
+Chips: agent1 -674 (-0.337 bb/deal), agent2 +674
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.65s of 8s (wall 6.69s), calls 2288, errors 0
+  agent2: thinking 1.28s of 8s (wall 3.34s), calls 2227, errors 0
+Speed: 1000 hands in 10.37s (96 hands/s)
+RESULT: HALF_DONE
+saved match 1627 half 1; waiting for the other half
+RESULT: HALF_DONE

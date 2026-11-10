@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32746 ...
+waiting for agent2 at http://127.0.0.1:56326 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:32746)  (seat 1)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:56326)  (seat 0)
+
+Half 2: 1000 deals, seed d5bb6f894d6e40c84eb1936d457ae16a
+Chips: agent1 +421 (+0.210 bb/deal), agent2 -421
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.16s of 8s (wall 6.40s), calls 3712, errors 0
+  agent2: thinking 0.38s of 8s (wall 3.53s), calls 3596, errors 0
+Speed: 1000 hands in 10.43s (96 hands/s)
+RESULT: HALF_DONE
+saved match 174 half 2; waiting for the other half
+RESULT: HALF_DONE

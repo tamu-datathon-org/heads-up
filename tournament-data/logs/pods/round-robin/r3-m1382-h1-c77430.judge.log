@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:26735 ...
+waiting for agent2 at http://127.0.0.1:45387 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:26735)  (seat 0)
+agent2 = outliers / outliers-bot (http://127.0.0.1:45387)  (seat 1)
+
+Half 1: 1000 deals, seed 3b02a805c0e23c4087641f6e98b04e40
+Chips: agent1 -1477 (-0.739 bb/deal), agent2 +1477
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.89s of 8s (wall 4.60s), calls 3052, errors 0
+  agent2: thinking 2.35s of 8s (wall 5.15s), calls 3009, errors 0
+Speed: 1000 hands in 10.22s (98 hands/s)
+RESULT: HALF_DONE
+saved match 1382 half 1; waiting for the other half
+RESULT: HALF_DONE

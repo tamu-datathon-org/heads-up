@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:56255 ...
+waiting for agent2 at http://127.0.0.1:51812 ...
+agent1 = TeamPolaris / PolarisAgent (http://127.0.0.1:56255)  (seat 0)
+agent2 = outliers / outliers-bot (http://127.0.0.1:51812)  (seat 1)
+
+Half 1: 1000 deals, seed 88d710acb502ef775894a0983dc0ef75
+Chips: agent1 +236 (+0.118 bb/deal), agent2 -236
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.56s of 8s (wall 3.80s), calls 2399, errors 0
+  agent2: thinking 1.84s of 8s (wall 4.05s), calls 2475, errors 0
+Speed: 1000 hands in 8.19s (122 hands/s)
+RESULT: HALF_DONE
+saved match 1377 half 1; waiting for the other half
+RESULT: HALF_DONE

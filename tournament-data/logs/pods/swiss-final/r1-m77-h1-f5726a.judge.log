@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27848 ...
+waiting for agent2 at http://127.0.0.1:53761 ...
+agent1 = team-alpha / alphabot (http://127.0.0.1:27848)  (seat 0)
+agent2 = Minsky / SDBot (http://127.0.0.1:53761)  (seat 1)
+
+Half 1: 1000 deals, seed 188834cd67a032a707d8aa4c31f444fd
+Chips: agent1 +1950 (+0.975 bb/deal), agent2 -1950
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.08s of 8s (wall 4.07s), calls 2212, errors 0
+  agent2: thinking 2.52s of 8s (wall 4.74s), calls 2275, errors 0
+Speed: 1000 hands in 9.14s (109 hands/s)
+RESULT: HALF_DONE
+saved match 77 half 1; waiting for the other half
+RESULT: HALF_DONE

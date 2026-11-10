@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:26674 ...
+waiting for agent2 at http://127.0.0.1:25946 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:26674)  (seat 1)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:25946)  (seat 0)
+
+Half 2: 1000 deals, seed 494c881eae54581750988a7d40ad87ee
+Chips: agent1 -1391 (-0.696 bb/deal), agent2 +1391
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.54s of 8s (wall 5.30s), calls 2980, errors 0
+  agent2: thinking 1.63s of 8s (wall 4.97s), calls 3573, errors 0
+Speed: 1000 hands in 10.73s (93 hands/s)
+RESULT: HALF_DONE
+saved match 1624 half 2; waiting for the other half
+RESULT: HALF_DONE

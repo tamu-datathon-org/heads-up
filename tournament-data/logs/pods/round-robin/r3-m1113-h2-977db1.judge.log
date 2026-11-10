@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:58019 ...
+waiting for agent2 at http://127.0.0.1:27475 ...
+agent1 = SSD / ShortStackSage (http://127.0.0.1:58019)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:27475)  (seat 0)
+
+Half 2: 1000 deals, seed 5127a1237dd863a75c4e0236e1a0f08e
+Chips: agent1 +3993 (+1.996 bb/deal), agent2 -3993
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.47s of 8s (wall 7.57s), calls 3519, errors 0
+  agent2: thinking 8.00s of 8s (wall 11.22s), calls 3278, errors 0  TIME BANK EMPTY (700 calls skipped)
+Speed: 1000 hands in 19.46s (51 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SSD / ShortStackSage (http://127.0.0.1:36714)
+agent2 = bongo / reallybadagent (http://127.0.0.1:32338)
+
+Duplicate match: 1000 deals (2000 hands), seed 5127a1237dd863a75c4e0236e1a0f08e
+agent1: +4.665 bb/deal  (std 12.15, stderr 0.384)
+Confidence interval (z=1.96): [+3.912, +5.418] bb/deal
+Reason: interval [+3.912, +5.418] is entirely above 0
+half1: agent1 +5337 chips, agent2 -5337 chips
+half2: agent1 +3993 chips, agent2 -3993 chips
+Faults:
+  agent1 half1: thinking 4.21s of 8s (wall 7.29s), calls 3470, errors 0
+  agent1 half2: thinking 4.47s of 8s (wall 7.57s), calls 3519, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 11.15s), calls 3209, errors 0  TIME BANK EMPTY (728 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 11.22s), calls 3278, errors 0  TIME BANK EMPTY (700 calls skipped)
+Speed: 2000 hands in 38.47s (52 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (SSD / ShortStackSage (http://127.0.0.1:36714))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

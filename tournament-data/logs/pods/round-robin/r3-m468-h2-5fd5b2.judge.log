@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:28610 ...
+waiting for agent2 at http://127.0.0.1:48903 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:28610)  (seat 1)
+agent2 = three fourths / 3/7 (http://127.0.0.1:48903)  (seat 0)
+
+Half 2: 1000 deals, seed d912d5b30be43c10686d0d517d9ff292
+Chips: agent1 +357 (+0.178 bb/deal), agent2 -357
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.21s), calls 2214, errors 0  TIME BANK EMPTY (904 calls skipped)
+  agent2: thinking 2.14s of 8s (wall 4.90s), calls 2797, errors 0
+Speed: 1000 hands in 15.54s (64 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:21005)
+agent2 = three fourths / 3/7 (http://127.0.0.1:24228)
+
+Duplicate match: 1000 deals (2000 hands), seed d912d5b30be43c10686d0d517d9ff292
+agent1: +0.150 bb/deal  (std 7.77, stderr 0.246)
+Confidence interval (z=1.96): [-0.331, +0.632] bb/deal
+Reason: interval [-0.331, +0.632] includes 0
+half1: agent1 -56 chips, agent2 +56 chips
+half2: agent1 +357 chips, agent2 -357 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.12s), calls 2120, errors 0  TIME BANK EMPTY (949 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.21s), calls 2214, errors 0  TIME BANK EMPTY (904 calls skipped)
+  agent2 half1: thinking 2.15s of 8s (wall 4.85s), calls 2731, errors 0
+  agent2 half2: thinking 2.14s of 8s (wall 4.90s), calls 2797, errors 0
+Speed: 2000 hands in 30.93s (65 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:51378 ...
+waiting for agent2 at http://127.0.0.1:36049 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:51378)  (seat 0)
+agent2 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:36049)  (seat 1)
+
+Half 1: 1000 deals, seed efc77522388ccbc356b9a20aa5508aa2
+Chips: agent1 -2563 (-1.282 bb/deal), agent2 +2563
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 9.99s), calls 1986, errors 0  TIME BANK EMPTY (611 calls skipped)
+  agent2: thinking 5.17s of 8s (wall 7.08s), calls 1908, errors 0
+Speed: 1000 hands in 17.45s (57 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:51378)
+agent2 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:36049)
+
+Duplicate match: 1000 deals (2000 hands), seed efc77522388ccbc356b9a20aa5508aa2
+agent1: -2.668 bb/deal  (std 10.59, stderr 0.335)
+Confidence interval (z=1.96): [-3.324, -2.012] bb/deal
+Reason: interval [-3.324, -2.012] is entirely below 0
+half1: agent1 -2563 chips, agent2 +2563 chips
+half2: agent1 -2773 chips, agent2 +2773 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 9.99s), calls 1986, errors 0  TIME BANK EMPTY (611 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 9.90s), calls 1896, errors 0  TIME BANK EMPTY (628 calls skipped)
+  agent2 half1: thinking 5.17s of 8s (wall 7.08s), calls 1908, errors 0
+  agent2 half2: thinking 5.25s of 8s (wall 7.14s), calls 1897, errors 0
+Speed: 2000 hands in 34.86s (57 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (the piggy 🐷 / FlushOverBoat (http://127.0.0.1:36049))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

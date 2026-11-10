@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:34545 ...
+waiting for agent2 at http://127.0.0.1:55261 ...
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:34545)  (seat 1)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:55261)  (seat 0)
+
+Half 2: 1000 deals, seed 1f52241ce8e9766b86ddb87d407e146f
+Chips: agent1 -2761 (-1.381 bb/deal), agent2 +2761
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.42s of 8s (wall 7.86s), calls 3751, errors 0
+  agent2: thinking 2.95s of 8s (wall 5.91s), calls 3168, errors 0
+Speed: 1000 hands in 14.25s (70 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:39893)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:29524)
+
+Duplicate match: 1000 deals (2000 hands), seed 1f52241ce8e9766b86ddb87d407e146f
+agent1: -1.595 bb/deal  (std 12.98, stderr 0.410)
+Confidence interval (z=1.96): [-2.399, -0.790] bb/deal
+Reason: interval [-2.399, -0.790] is entirely below 0
+half1: agent1 -428 chips, agent2 +428 chips
+half2: agent1 -2761 chips, agent2 +2761 chips
+Faults:
+  agent1 half1: thinking 4.08s of 8s (wall 7.49s), calls 3775, errors 0
+  agent1 half2: thinking 4.42s of 8s (wall 7.86s), calls 3751, errors 0
+  agent2 half1: thinking 2.88s of 8s (wall 5.80s), calls 3151, errors 0
+  agent2 half2: thinking 2.95s of 8s (wall 5.91s), calls 3168, errors 0
+Speed: 2000 hands in 28.05s (71 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Team-quad-j / AdaptiveProfit (http://127.0.0.1:29524))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

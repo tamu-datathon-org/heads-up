@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:57730 ...
+waiting for agent2 at http://127.0.0.1:31935 ...
+agent1 = gcc / Po (http://127.0.0.1:57730)  (seat 1)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:31935)  (seat 0)
+
+Half 2: 1000 deals, seed 1332790fa38564d9572f2092ffb0e9a6
+Chips: agent1 +585 (+0.292 bb/deal), agent2 -585
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.87s of 8s (wall 4.13s), calls 2463, errors 0
+  agent2: thinking 3.09s of 8s (wall 5.65s), calls 2641, errors 0
+Speed: 1000 hands in 10.15s (99 hands/s)
+RESULT: HALF_DONE
+
+agent1 = gcc / Po (http://127.0.0.1:52928)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:33277)
+
+Duplicate match: 1000 deals (2000 hands), seed 1332790fa38564d9572f2092ffb0e9a6
+agent1: +1.052 bb/deal  (std 12.59, stderr 0.398)
+Confidence interval (z=1.96): [+0.271, +1.832] bb/deal
+Reason: interval [+0.271, +1.832] is entirely above 0
+half1: agent1 +1518 chips, agent2 -1518 chips
+half2: agent1 +585 chips, agent2 -585 chips
+Faults:
+  agent1 half1: thinking 1.79s of 8s (wall 4.01s), calls 2421, errors 0
+  agent1 half2: thinking 1.87s of 8s (wall 4.13s), calls 2463, errors 0
+  agent2 half1: thinking 3.09s of 8s (wall 5.62s), calls 2620, errors 0
+  agent2 half2: thinking 3.09s of 8s (wall 5.65s), calls 2641, errors 0
+Speed: 2000 hands in 20.11s (99 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (gcc / Po (http://127.0.0.1:52928))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

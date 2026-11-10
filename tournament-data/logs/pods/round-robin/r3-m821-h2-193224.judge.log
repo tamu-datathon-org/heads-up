@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26910 ...
+waiting for agent2 at http://127.0.0.1:53880 ...
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:26910)  (seat 1)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:53880)  (seat 0)
+
+Half 2: 1000 deals, seed 8fe7945bcc484fe7d5c87f62dd0761e6
+Chips: agent1 -662 (-0.331 bb/deal), agent2 +662
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 6.03s of 8s (wall 8.97s), calls 2968, errors 0
+  agent2: thinking 3.24s of 8s (wall 6.10s), calls 3235, errors 0
+Speed: 1000 hands in 15.56s (64 hands/s)
+RESULT: HALF_DONE
+
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:24798)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:24380)
+
+Duplicate match: 1000 deals (2000 hands), seed 8fe7945bcc484fe7d5c87f62dd0761e6
+agent1: +0.085 bb/deal  (std 18.05, stderr 0.571)
+Confidence interval (z=1.96): [-1.034, +1.204] bb/deal
+Reason: interval [-1.034, +1.204] includes 0
+half1: agent1 +832 chips, agent2 -832 chips
+half2: agent1 -662 chips, agent2 +662 chips
+Faults:
+  agent1 half1: thinking 6.13s of 8s (wall 9.02s), calls 2913, errors 0
+  agent1 half2: thinking 6.03s of 8s (wall 8.97s), calls 2968, errors 0
+  agent2 half1: thinking 3.19s of 8s (wall 5.97s), calls 3148, errors 0
+  agent2 half2: thinking 3.24s of 8s (wall 6.10s), calls 3235, errors 0
+Speed: 2000 hands in 31.03s (64 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

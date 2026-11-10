@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:32835 ...
+waiting for agent2 at http://127.0.0.1:30170 ...
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:32835)  (seat 1)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:30170)  (seat 0)
+
+Half 2: 1000 deals, seed 72867b78419424e3616743796410f197
+Chips: agent1 -272 (-0.136 bb/deal), agent2 +272
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.60s of 8s (wall 5.57s), calls 3230, errors 0
+  agent2: thinking 2.55s of 8s (wall 5.21s), calls 2908, errors 0
+Speed: 1000 hands in 11.24s (89 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:36941)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:39812)
+
+Duplicate match: 1000 deals (2000 hands), seed 72867b78419424e3616743796410f197
+agent1: -0.447 bb/deal  (std 11.38, stderr 0.360)
+Confidence interval (z=1.96): [-1.152, +0.258] bb/deal
+Reason: interval [-1.152, +0.258] includes 0
+half1: agent1 -622 chips, agent2 +622 chips
+half2: agent1 -272 chips, agent2 +272 chips
+Faults:
+  agent1 half1: thinking 2.56s of 8s (wall 5.55s), calls 3257, errors 0
+  agent1 half2: thinking 2.60s of 8s (wall 5.57s), calls 3230, errors 0
+  agent2 half1: thinking 2.47s of 8s (wall 5.11s), calls 2905, errors 0
+  agent2 half2: thinking 2.55s of 8s (wall 5.21s), calls 2908, errors 0
+Speed: 2000 hands in 22.35s (90 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

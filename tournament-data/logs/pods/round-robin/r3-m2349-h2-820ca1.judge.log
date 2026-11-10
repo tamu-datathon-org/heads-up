@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:53711 ...
+waiting for agent2 at http://127.0.0.1:42980 ...
+agent1 = Starfish / Starfish (http://127.0.0.1:53711)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:42980)  (seat 0)
+
+Half 2: 1000 deals, seed 663ecc756115afd117752dcbf1352a79
+Chips: agent1 +672 (+0.336 bb/deal), agent2 -672
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.31s of 8s (wall 5.99s), calls 2910, errors 0
+  agent2: thinking 2.65s of 8s (wall 5.45s), calls 3006, errors 0
+Speed: 1000 hands in 11.88s (84 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Starfish / Starfish (http://127.0.0.1:44390)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:49868)
+
+Duplicate match: 1000 deals (2000 hands), seed 663ecc756115afd117752dcbf1352a79
+agent1: +0.038 bb/deal  (std 12.97, stderr 0.410)
+Confidence interval (z=1.96): [-0.765, +0.842] bb/deal
+Reason: interval [-0.765, +0.842] includes 0
+half1: agent1 -595 chips, agent2 +595 chips
+half2: agent1 +672 chips, agent2 -672 chips
+Faults:
+  agent1 half1: thinking 3.22s of 8s (wall 5.88s), calls 2901, errors 0
+  agent1 half2: thinking 3.31s of 8s (wall 5.99s), calls 2910, errors 0
+  agent2 half1: thinking 2.46s of 8s (wall 5.23s), calls 2969, errors 0
+  agent2 half2: thinking 2.65s of 8s (wall 5.45s), calls 3006, errors 0
+Speed: 2000 hands in 23.39s (85 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

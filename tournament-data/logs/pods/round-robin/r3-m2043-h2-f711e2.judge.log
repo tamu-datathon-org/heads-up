@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:54112 ...
+waiting for agent2 at http://127.0.0.1:40710 ...
+agent1 = hanuman / jai_poker (http://127.0.0.1:54112)  (seat 1)
+agent2 = byte_me / Blueprint (http://127.0.0.1:40710)  (seat 0)
+
+Half 2: 1000 deals, seed cb714eb2136a61c491b521aa00fac523
+Chips: agent1 +674 (+0.337 bb/deal), agent2 -674
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.83s of 8s (wall 4.58s), calls 2880, errors 0
+  agent2: thinking 0.16s of 8s (wall 2.57s), calls 2911, errors 0
+Speed: 1000 hands in 7.51s (133 hands/s)
+RESULT: HALF_DONE
+
+agent1 = hanuman / jai_poker (http://127.0.0.1:54773)
+agent2 = byte_me / Blueprint (http://127.0.0.1:24758)
+
+Duplicate match: 1000 deals (2000 hands), seed cb714eb2136a61c491b521aa00fac523
+agent1: +0.371 bb/deal  (std 10.27, stderr 0.325)
+Confidence interval (z=1.96): [-0.265, +1.007] bb/deal
+Reason: interval [-0.265, +1.007] includes 0
+half1: agent1 +68 chips, agent2 -68 chips
+half2: agent1 +674 chips, agent2 -674 chips
+Faults:
+  agent1 half1: thinking 1.83s of 8s (wall 4.60s), calls 2867, errors 0
+  agent1 half2: thinking 1.83s of 8s (wall 4.58s), calls 2880, errors 0
+  agent2 half1: thinking 0.13s of 8s (wall 2.48s), calls 2930, errors 0
+  agent2 half2: thinking 0.16s of 8s (wall 2.57s), calls 2911, errors 0
+Speed: 2000 hands in 14.98s (134 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

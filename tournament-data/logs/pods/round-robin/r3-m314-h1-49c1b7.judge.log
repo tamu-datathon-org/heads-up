@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:21402 ...
+waiting for agent2 at http://127.0.0.1:25770 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:21402)  (seat 0)
+agent2 = Goop / PokerStink (http://127.0.0.1:25770)  (seat 1)
+
+Half 1: 1000 deals, seed b815b0fffbcc122903b29f412fedccc6
+Chips: agent1 +4444 (+2.222 bb/deal), agent2 -4444
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.37s of 8s (wall 7.56s), calls 3701, errors 0
+  agent2: thinking 4.43s of 8s (wall 7.90s), calls 3892, errors 0
+Speed: 1000 hands in 16.02s (62 hands/s)
+RESULT: HALF_DONE
+saved match 314 half 1; waiting for the other half
+RESULT: HALF_DONE

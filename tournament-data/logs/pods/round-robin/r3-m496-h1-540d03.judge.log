@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:51713 ...
+waiting for agent2 at http://127.0.0.1:45927 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:51713)  (seat 0)
+agent2 = Xplore / XploreBot (http://127.0.0.1:45927)  (seat 1)
+
+Half 1: 1000 deals, seed 849858bd58b2533fe22688dd26022db7
+Chips: agent1 +403 (+0.202 bb/deal), agent2 -403
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.45s of 8s (wall 4.01s), calls 2744, errors 0
+  agent2: thinking 4.89s of 8s (wall 7.12s), calls 2510, errors 0
+Speed: 1000 hands in 11.52s (87 hands/s)
+RESULT: HALF_DONE
+saved match 496 half 1; waiting for the other half
+RESULT: HALF_DONE

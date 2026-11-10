@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:48797 ...
+waiting for agent2 at http://127.0.0.1:28897 ...
+agent1 = team-gorillas / g0072c16 (http://127.0.0.1:48797)  (seat 1)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:28897)  (seat 0)
+
+Half 2: 1000 deals, seed eb4727018c169f9c9fe076c6533442c0
+Chips: agent1 +228 (+0.114 bb/deal), agent2 -228
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.70s of 8s (wall 6.64s), calls 3037, errors 0
+  agent2: thinking 0.93s of 8s (wall 3.79s), calls 3308, errors 0
+Speed: 1000 hands in 10.89s (92 hands/s)
+RESULT: HALF_DONE
+saved match 1276 half 2; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:52231 ...
+waiting for agent2 at http://127.0.0.1:53987 ...
+agent1 = three fourths / 3/7 (http://127.0.0.1:52231)  (seat 1)
+agent2 = green-fn / fn-bot (http://127.0.0.1:53987)  (seat 0)
+
+Half 2: 1000 deals, seed 41c3ad16abbed0d11cf0cf21561fb503
+Chips: agent1 -3457 (-1.728 bb/deal), agent2 +3457
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.26s of 8s (wall 5.62s), calls 3451, errors 0
+  agent2: thinking 3.02s of 8s (wall 6.11s), calls 3391, errors 0
+Speed: 1000 hands in 12.24s (82 hands/s)
+RESULT: HALF_DONE
+
+agent1 = three fourths / 3/7 (http://127.0.0.1:38681)
+agent2 = green-fn / fn-bot (http://127.0.0.1:23830)
+
+Duplicate match: 1000 deals (2000 hands), seed 41c3ad16abbed0d11cf0cf21561fb503
+agent1: -3.367 bb/deal  (std 13.33, stderr 0.421)
+Confidence interval (z=1.96): [-4.193, -2.541] bb/deal
+Reason: interval [-4.193, -2.541] is entirely below 0
+half1: agent1 -3277 chips, agent2 +3277 chips
+half2: agent1 -3457 chips, agent2 +3457 chips
+Faults:
+  agent1 half1: thinking 2.27s of 8s (wall 5.72s), calls 3538, errors 0
+  agent1 half2: thinking 2.26s of 8s (wall 5.62s), calls 3451, errors 0
+  agent2 half1: thinking 3.01s of 8s (wall 6.17s), calls 3450, errors 0
+  agent2 half2: thinking 3.02s of 8s (wall 6.11s), calls 3391, errors 0
+Speed: 2000 hands in 24.63s (81 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (green-fn / fn-bot (http://127.0.0.1:23830))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

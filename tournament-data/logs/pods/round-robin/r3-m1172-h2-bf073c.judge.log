@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:35643 ...
+waiting for agent2 at http://127.0.0.1:42765 ...
+agent1 = Razor / ShortStackSolver (http://127.0.0.1:35643)  (seat 1)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:42765)  (seat 0)
+
+Half 2: 1000 deals, seed 8078926c19555943a79be6f7564e1c42
+Chips: agent1 -508 (-0.254 bb/deal), agent2 +508
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.75s of 8s (wall 3.13s), calls 2712, errors 0
+  agent2: thinking 0.09s of 8s (wall 2.33s), calls 2700, errors 0
+Speed: 1000 hands in 5.86s (171 hands/s)
+RESULT: HALF_DONE
+saved match 1172 half 2; waiting for the other half
+RESULT: HALF_DONE

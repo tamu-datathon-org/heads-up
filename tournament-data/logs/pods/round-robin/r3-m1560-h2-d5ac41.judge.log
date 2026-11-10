@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:51865 ...
+waiting for agent2 at http://127.0.0.1:32449 ...
+agent1 = Calypso / Coderot Verity (http://127.0.0.1:51865)  (seat 1)
+agent2 = jram / joker (http://127.0.0.1:32449)  (seat 0)
+
+Half 2: 1000 deals, seed 30327b0b157bc5f159ffbce4481d1e5e
+Chips: agent1 +1085 (+0.542 bb/deal), agent2 -1085
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.33s of 8s (wall 9.17s), calls 3836, errors 0
+  agent2: thinking 3.16s of 8s (wall 6.29s), calls 3204, errors 0
+Speed: 1000 hands in 15.98s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Calypso / Coderot Verity (http://127.0.0.1:29318)
+agent2 = jram / joker (http://127.0.0.1:42280)
+
+Duplicate match: 1000 deals (2000 hands), seed 30327b0b157bc5f159ffbce4481d1e5e
+agent1: +1.444 bb/deal  (std 7.77, stderr 0.246)
+Confidence interval (z=1.96): [+0.963, +1.925] bb/deal
+Reason: interval [+0.963, +1.925] is entirely above 0
+half1: agent1 +1803 chips, agent2 -1803 chips
+half2: agent1 +1085 chips, agent2 -1085 chips
+Faults:
+  agent1 half1: thinking 5.15s of 8s (wall 8.68s), calls 3530, errors 0
+  agent1 half2: thinking 5.33s of 8s (wall 9.17s), calls 3836, errors 0
+  agent2 half1: thinking 3.11s of 8s (wall 6.05s), calls 3036, errors 0
+  agent2 half2: thinking 3.16s of 8s (wall 6.29s), calls 3204, errors 0
+Speed: 2000 hands in 31.19s (64 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Calypso / Coderot Verity (http://127.0.0.1:29318))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

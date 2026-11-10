@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26108 ...
+waiting for agent2 at http://127.0.0.1:54681 ...
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:26108)  (seat 0)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:54681)  (seat 1)
+
+Half 1: 1000 deals, seed 492722777acecc345fe48e891917033e
+Chips: agent1 -3939 (-1.970 bb/deal), agent2 +3939
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.08s of 8s (wall 5.06s), calls 3166, errors 0
+  agent2: thinking 3.60s of 8s (wall 6.80s), calls 3200, errors 0
+Speed: 1000 hands in 12.37s (81 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:26108)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:54681)
+
+Duplicate match: 1000 deals (2000 hands), seed 492722777acecc345fe48e891917033e
+agent1: -2.537 bb/deal  (std 21.07, stderr 0.666)
+Confidence interval (z=1.96): [-3.842, -1.231] bb/deal
+Reason: interval [-3.842, -1.231] is entirely below 0
+half1: agent1 -3939 chips, agent2 +3939 chips
+half2: agent1 -1134 chips, agent2 +1134 chips
+Faults:
+  agent1 half1: thinking 2.08s of 8s (wall 5.06s), calls 3166, errors 0
+  agent1 half2: thinking 1.63s of 8s (wall 4.58s), calls 3172, errors 0
+  agent2 half1: thinking 3.60s of 8s (wall 6.80s), calls 3200, errors 0
+  agent2 half2: thinking 3.40s of 8s (wall 6.43s), calls 3033, errors 0
+Speed: 2000 hands in 23.83s (84 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Donut Embezzler / Holey Donut (http://127.0.0.1:54681))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

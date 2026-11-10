@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:59023 ...
+waiting for agent2 at http://127.0.0.1:50597 ...
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:59023)  (seat 1)
+agent2 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:50597)  (seat 0)
+
+Half 2: 1000 deals, seed bd150b15c5f6beeb6c8d307c78aa508d
+Chips: agent1 +647 (+0.324 bb/deal), agent2 -647
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.30s of 8s (wall 7.35s), calls 3463, errors 0
+  agent2: thinking 0.89s of 8s (wall 3.97s), calls 3254, errors 0
+Speed: 1000 hands in 11.83s (85 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:37760)
+agent2 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:29290)
+
+Duplicate match: 1000 deals (2000 hands), seed bd150b15c5f6beeb6c8d307c78aa508d
+agent1: -0.594 bb/deal  (std 16.02, stderr 0.507)
+Confidence interval (z=1.96): [-1.587, +0.400] bb/deal
+Reason: interval [-1.587, +0.400] includes 0
+half1: agent1 -1834 chips, agent2 +1834 chips
+half2: agent1 +647 chips, agent2 -647 chips
+Faults:
+  agent1 half1: thinking 4.26s of 8s (wall 7.40s), calls 3580, errors 0
+  agent1 half2: thinking 4.30s of 8s (wall 7.35s), calls 3463, errors 0
+  agent2 half1: thinking 0.61s of 8s (wall 3.65s), calls 3271, errors 0
+  agent2 half2: thinking 0.89s of 8s (wall 3.97s), calls 3254, errors 0
+Speed: 2000 hands in 23.42s (85 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:26100 ...
+waiting for agent2 at http://127.0.0.1:53941 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:26100)  (seat 0)
+agent2 = byte_me / Blueprint (http://127.0.0.1:53941)  (seat 1)
+
+Half 1: 1000 deals, seed f4000a856ac61ef37ef86129e4e39476
+Chips: agent1 -125 (-0.062 bb/deal), agent2 +125
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.74s of 8s (wall 5.11s), calls 2722, errors 0
+  agent2: thinking 0.14s of 8s (wall 2.43s), calls 2902, errors 0
+Speed: 1000 hands in 7.90s (127 hands/s)
+RESULT: HALF_DONE
+saved match 1064 half 1; waiting for the other half
+RESULT: HALF_DONE

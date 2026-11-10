@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:22797 ...
+waiting for agent2 at http://127.0.0.1:52408 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:22797)  (seat 1)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:52408)  (seat 0)
+
+Half 2: 1000 deals, seed 1d07f6b9b23cc654933d4ac8cfa5f7a8
+Chips: agent1 +1417 (+0.709 bb/deal), agent2 -1417
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.33s), calls 3332, errors 0  TIME BANK EMPTY (49 calls skipped)
+  agent2: thinking 3.99s of 8s (wall 7.54s), calls 3623, errors 0
+Speed: 1000 hands in 19.49s (51 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:24061)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:32888)
+
+Duplicate match: 1000 deals (2000 hands), seed 1d07f6b9b23cc654933d4ac8cfa5f7a8
+agent1: +1.740 bb/deal  (std 9.57, stderr 0.303)
+Confidence interval (z=1.96): [+1.147, +2.333] bb/deal
+Reason: interval [+1.147, +2.333] is entirely above 0
+half1: agent1 +2063 chips, agent2 -2063 chips
+half2: agent1 +1417 chips, agent2 -1417 chips
+Faults:
+  agent1 half1: thinking 7.91s of 8s (wall 11.29s), calls 3382, errors 0
+  agent1 half2: thinking 8.00s of 8s (wall 11.33s), calls 3332, errors 0  TIME BANK EMPTY (49 calls skipped)
+  agent2 half1: thinking 3.80s of 8s (wall 7.37s), calls 3654, errors 0
+  agent2 half2: thinking 3.99s of 8s (wall 7.54s), calls 3623, errors 0
+Speed: 2000 hands in 38.74s (52 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (team_montecarlo / MonteCarloAgent (http://127.0.0.1:24061))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

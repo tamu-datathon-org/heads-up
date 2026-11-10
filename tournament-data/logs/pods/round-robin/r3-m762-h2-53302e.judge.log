@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27080 ...
+waiting for agent2 at http://127.0.0.1:51459 ...
+agent1 = JohnBurger / MiniBurger (http://127.0.0.1:27080)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:51459)  (seat 0)
+
+Half 2: 1000 deals, seed a814df5d3b953612c273e17d11a37361
+Chips: agent1 +448 (+0.224 bb/deal), agent2 -448
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.20s of 8s (wall 6.06s), calls 2865, errors 0
+  agent2: thinking 2.60s of 8s (wall 5.35s), calls 2915, errors 0
+Speed: 1000 hands in 11.84s (84 hands/s)
+RESULT: HALF_DONE
+saved match 762 half 2; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:50499 ...
+waiting for agent2 at http://127.0.0.1:32734 ...
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:50499)  (seat 1)
+agent2 = Goop / PokerStink (http://127.0.0.1:32734)  (seat 0)
+
+Half 2: 1000 deals, seed e7aa245a0e2084f1776396c1a25369e5
+Chips: agent1 +5440 (+2.720 bb/deal), agent2 -5440
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.26s of 8s (wall 6.98s), calls 3812, errors 0
+  agent2: thinking 4.41s of 8s (wall 8.62s), calls 4860, errors 0
+Speed: 1000 hands in 16.26s (61 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:26558)
+agent2 = Goop / PokerStink (http://127.0.0.1:54444)
+
+Duplicate match: 1000 deals (2000 hands), seed e7aa245a0e2084f1776396c1a25369e5
+agent1: +6.491 bb/deal  (std 15.63, stderr 0.494)
+Confidence interval (z=1.96): [+5.522, +7.460] bb/deal
+Reason: interval [+5.522, +7.460] is entirely above 0
+half1: agent1 +7542 chips, agent2 -7542 chips
+half2: agent1 +5440 chips, agent2 -5440 chips
+Faults:
+  agent1 half1: thinking 3.14s of 8s (wall 6.86s), calls 3801, errors 0
+  agent1 half2: thinking 3.26s of 8s (wall 6.98s), calls 3812, errors 0
+  agent2 half1: thinking 4.30s of 8s (wall 8.50s), calls 4839, errors 0
+  agent2 half2: thinking 4.41s of 8s (wall 8.62s), calls 4860, errors 0
+Speed: 2000 hands in 32.31s (62 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Straight Flush / Patrick Jane (http://127.0.0.1:26558))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

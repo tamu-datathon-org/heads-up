@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:21869 ...
+waiting for agent2 at http://127.0.0.1:46018 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:21869)  (seat 0)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:46018)  (seat 1)
+
+Half 1: 1000 deals, seed bff6ce31b17c4d82d528966fe583e80b
+Chips: agent1 -27 (-0.013 bb/deal), agent2 +27
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.51s of 8s (wall 6.99s), calls 2730, errors 0
+  agent2: thinking 3.09s of 8s (wall 5.67s), calls 2695, errors 0
+Speed: 1000 hands in 13.03s (77 hands/s)
+RESULT: HALF_DONE
+
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:21869)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:46018)
+
+Duplicate match: 1000 deals (2000 hands), seed bff6ce31b17c4d82d528966fe583e80b
+agent1: -0.079 bb/deal  (std 9.57, stderr 0.303)
+Confidence interval (z=1.96): [-0.672, +0.514] bb/deal
+Reason: interval [-0.672, +0.514] includes 0
+half1: agent1 -27 chips, agent2 +27 chips
+half2: agent1 -131 chips, agent2 +131 chips
+Faults:
+  agent1 half1: thinking 4.51s of 8s (wall 6.99s), calls 2730, errors 0
+  agent1 half2: thinking 4.51s of 8s (wall 6.90s), calls 2660, errors 0
+  agent2 half1: thinking 3.09s of 8s (wall 5.67s), calls 2695, errors 0
+  agent2 half2: thinking 2.98s of 8s (wall 5.48s), calls 2634, errors 0
+Speed: 2000 hands in 25.79s (78 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

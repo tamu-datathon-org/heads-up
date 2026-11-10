@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:29578 ...
+waiting for agent2 at http://127.0.0.1:20790 ...
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:29578)  (seat 0)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:20790)  (seat 1)
+
+Half 1: 1000 deals, seed a9ff1a5e3ab99c26a8ad73dd7696c93d
+Chips: agent1 +1813 (+0.906 bb/deal), agent2 -1813
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.94s of 8s (wall 8.73s), calls 2789, errors 0
+  agent2: thinking 2.33s of 8s (wall 5.30s), calls 3278, errors 0
+Speed: 1000 hands in 14.46s (69 hands/s)
+RESULT: HALF_DONE
+saved match 2226 half 1; waiting for the other half
+RESULT: HALF_DONE

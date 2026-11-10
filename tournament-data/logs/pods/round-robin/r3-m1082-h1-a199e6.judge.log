@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:46157 ...
+waiting for agent2 at http://127.0.0.1:56477 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:46157)  (seat 0)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:56477)  (seat 1)
+
+Half 1: 1000 deals, seed f68f785f46321d6cc6e0815dac3f5924
+Chips: agent1 -2622 (-1.311 bb/deal), agent2 +2622
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.03s of 8s (wall 3.95s), calls 3356, errors 0
+  agent2: thinking 3.48s of 8s (wall 6.12s), calls 2920, errors 0
+Speed: 1000 hands in 10.49s (95 hands/s)
+RESULT: HALF_DONE
+saved match 1082 half 1; waiting for the other half
+RESULT: HALF_DONE

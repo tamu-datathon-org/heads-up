@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:53846 ...
+waiting for agent2 at http://127.0.0.1:37864 ...
+agent1 = 3XKO / ShortDeckHybrid (http://127.0.0.1:53846)  (seat 0)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:37864)  (seat 1)
+
+Half 1: 1000 deals, seed 387a96272363c0cdcd983a35c17159f1
+Chips: agent1 -500 (-0.250 bb/deal), agent2 +500
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.00s of 8s (wall 3.83s), calls 3053, errors 0
+  agent2: thinking 0.83s of 8s (wall 3.66s), calls 3288, errors 0
+Speed: 1000 hands in 7.93s (126 hands/s)
+RESULT: HALF_DONE
+saved match 2167 half 1; waiting for the other half
+RESULT: HALF_DONE

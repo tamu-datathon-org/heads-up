@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:57611 ...
+waiting for agent2 at http://127.0.0.1:58170 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:57611)  (seat 1)
+agent2 = Starfish / Starfish (http://127.0.0.1:58170)  (seat 0)
+
+Half 2: 1000 deals, seed 7a4f1070aa3d468d5629067624e24cd4
+Chips: agent1 -2505 (-1.252 bb/deal), agent2 +2505
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.32s of 8s (wall 6.94s), calls 3773, errors 0
+  agent2: thinking 4.02s of 8s (wall 7.12s), calls 3276, errors 0
+Speed: 1000 hands in 14.56s (69 hands/s)
+RESULT: HALF_DONE
+saved match 879 half 2; waiting for the other half
+RESULT: HALF_DONE

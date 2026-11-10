@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:39399 ...
+waiting for agent2 at http://127.0.0.1:20331 ...
+agent1 = three fourths / 3/7 (http://127.0.0.1:39399)  (seat 0)
+agent2 = jram / joker (http://127.0.0.1:20331)  (seat 1)
+
+Half 1: 1000 deals, seed 721cf760babf56ac2dd2044325699ffe
+Chips: agent1 -3873 (-1.937 bb/deal), agent2 +3873
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.36s of 8s (wall 5.98s), calls 3766, errors 0
+  agent2: thinking 2.88s of 8s (wall 6.11s), calls 3356, errors 0
+Speed: 1000 hands in 12.63s (79 hands/s)
+RESULT: HALF_DONE
+
+agent1 = three fourths / 3/7 (http://127.0.0.1:39399)
+agent2 = jram / joker (http://127.0.0.1:20331)
+
+Duplicate match: 1000 deals (2000 hands), seed 721cf760babf56ac2dd2044325699ffe
+agent1: -3.192 bb/deal  (std 12.16, stderr 0.385)
+Confidence interval (z=1.96): [-3.945, -2.438] bb/deal
+Reason: interval [-3.945, -2.438] is entirely below 0
+half1: agent1 -3873 chips, agent2 +3873 chips
+half2: agent1 -2510 chips, agent2 +2510 chips
+Faults:
+  agent1 half1: thinking 2.36s of 8s (wall 5.98s), calls 3766, errors 0
+  agent1 half2: thinking 2.41s of 8s (wall 5.96s), calls 3694, errors 0
+  agent2 half1: thinking 2.88s of 8s (wall 6.11s), calls 3356, errors 0
+  agent2 half2: thinking 2.91s of 8s (wall 6.01s), calls 3243, errors 0
+Speed: 2000 hands in 25.14s (80 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (jram / joker (http://127.0.0.1:20331))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

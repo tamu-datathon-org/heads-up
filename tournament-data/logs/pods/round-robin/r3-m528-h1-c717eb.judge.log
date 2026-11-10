@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:35897 ...
+waiting for agent2 at http://127.0.0.1:54767 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:35897)  (seat 0)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:54767)  (seat 1)
+
+Half 1: 1000 deals, seed d8e3cebbabcd15d3643c490bca4dd465
+Chips: agent1 -1062 (-0.531 bb/deal), agent2 +1062
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.66s of 8s (wall 8.42s), calls 3115, errors 0
+  agent2: thinking 2.99s of 8s (wall 5.75s), calls 2969, errors 0
+Speed: 1000 hands in 14.61s (68 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Xplore / XploreBot (http://127.0.0.1:35897)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:54767)
+
+Duplicate match: 1000 deals (2000 hands), seed d8e3cebbabcd15d3643c490bca4dd465
+agent1: -0.951 bb/deal  (std 10.29, stderr 0.325)
+Confidence interval (z=1.96): [-1.588, -0.313] bb/deal
+Reason: interval [-1.588, -0.313] is entirely below 0
+half1: agent1 -1062 chips, agent2 +1062 chips
+half2: agent1 -839 chips, agent2 +839 chips
+Faults:
+  agent1 half1: thinking 5.66s of 8s (wall 8.42s), calls 3115, errors 0
+  agent1 half2: thinking 5.62s of 8s (wall 8.38s), calls 3120, errors 0
+  agent2 half1: thinking 2.99s of 8s (wall 5.75s), calls 2969, errors 0
+  agent2 half2: thinking 2.98s of 8s (wall 5.75s), calls 2993, errors 0
+Speed: 2000 hands in 29.19s (69 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Timecasters / Adaptive Equity BB Late (http://127.0.0.1:54767))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

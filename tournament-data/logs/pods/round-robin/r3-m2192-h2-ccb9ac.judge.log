@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:25295 ...
+waiting for agent2 at http://127.0.0.1:54199 ...
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:25295)  (seat 1)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:54199)  (seat 0)
+
+Half 2: 1000 deals, seed 27cbed65abcdea2ab6d006dd447ad0cd
+Chips: agent1 -117 (-0.059 bb/deal), agent2 +117
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.92s of 8s (wall 5.53s), calls 2626, errors 0
+  agent2: thinking 1.37s of 8s (wall 3.97s), calls 2606, errors 0
+Speed: 1000 hands in 9.90s (101 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:45272)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:58555)
+
+Duplicate match: 1000 deals (2000 hands), seed 27cbed65abcdea2ab6d006dd447ad0cd
+agent1: +0.649 bb/deal  (std 16.81, stderr 0.532)
+Confidence interval (z=1.96): [-0.392, +1.691] bb/deal
+Reason: interval [-0.392, +1.691] includes 0
+half1: agent1 +1416 chips, agent2 -1416 chips
+half2: agent1 -117 chips, agent2 +117 chips
+Faults:
+  agent1 half1: thinking 3.30s of 8s (wall 6.04s), calls 2754, errors 0
+  agent1 half2: thinking 2.92s of 8s (wall 5.53s), calls 2626, errors 0
+  agent2 half1: thinking 1.35s of 8s (wall 4.04s), calls 2697, errors 0
+  agent2 half2: thinking 1.37s of 8s (wall 3.97s), calls 2606, errors 0
+Speed: 2000 hands in 20.38s (98 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

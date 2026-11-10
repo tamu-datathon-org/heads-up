@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:37516 ...
+waiting for agent2 at http://127.0.0.1:24234 ...
+agent1 = The Conductors / ShortDeckShark (http://127.0.0.1:37516)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:24234)  (seat 0)
+
+Half 2: 1000 deals, seed 36c4486feb334f5cecc2aa512e093a5b
+Chips: agent1 +1654 (+0.827 bb/deal), agent2 -1654
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 6.50s of 8s (wall 9.39s), calls 3070, errors 0
+  agent2: thinking 1.85s of 8s (wall 4.75s), calls 3256, errors 0
+Speed: 1000 hands in 14.62s (68 hands/s)
+RESULT: HALF_DONE
+saved match 83 half 2; waiting for the other half
+RESULT: HALF_DONE

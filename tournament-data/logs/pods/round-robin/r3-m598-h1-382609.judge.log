@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:24061 ...
+waiting for agent2 at http://127.0.0.1:32888 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:24061)  (seat 0)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:32888)  (seat 1)
+
+Half 1: 1000 deals, seed 1d07f6b9b23cc654933d4ac8cfa5f7a8
+Chips: agent1 +2063 (+1.032 bb/deal), agent2 -2063
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 7.91s of 8s (wall 11.29s), calls 3382, errors 0
+  agent2: thinking 3.80s of 8s (wall 7.37s), calls 3654, errors 0
+Speed: 1000 hands in 19.25s (52 hands/s)
+RESULT: HALF_DONE
+saved match 598 half 1; waiting for the other half
+RESULT: HALF_DONE

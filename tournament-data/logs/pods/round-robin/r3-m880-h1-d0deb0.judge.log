@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:50947 ...
+waiting for agent2 at http://127.0.0.1:59980 ...
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:50947)  (seat 0)
+agent2 = datajohn / EquityNet (http://127.0.0.1:59980)  (seat 1)
+
+Half 1: 1000 deals, seed 67d8d83843760b0ea91f5eaa6d908165
+Chips: agent1 -27 (-0.013 bb/deal), agent2 +27
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.02s of 8s (wall 1.62s), calls 3141, errors 0
+  agent2: thinking 2.88s of 8s (wall 5.73s), calls 3189, errors 0
+Speed: 1000 hands in 7.79s (128 hands/s)
+RESULT: HALF_DONE
+saved match 880 half 1; waiting for the other half
+RESULT: HALF_DONE

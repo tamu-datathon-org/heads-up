@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43571 ...
+waiting for agent2 at http://127.0.0.1:20112 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:43571)  (seat 1)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:20112)  (seat 0)
+
+Half 2: 1000 deals, seed ee7efa4c643ad2fb79d92fcc3eef92cf
+Chips: agent1 -1376 (-0.688 bb/deal), agent2 +1376
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.50s of 8s (wall 6.80s), calls 3397, errors 0
+  agent2: thinking 4.84s of 8s (wall 7.87s), calls 3221, errors 0
+Speed: 1000 hands in 15.17s (66 hands/s)
+RESULT: HALF_DONE
+
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:43866)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:28828)
+
+Duplicate match: 1000 deals (2000 hands), seed ee7efa4c643ad2fb79d92fcc3eef92cf
+agent1: -1.258 bb/deal  (std 10.71, stderr 0.339)
+Confidence interval (z=1.96): [-1.922, -0.594] bb/deal
+Reason: interval [-1.922, -0.594] is entirely below 0
+half1: agent1 -1140 chips, agent2 +1140 chips
+half2: agent1 -1376 chips, agent2 +1376 chips
+Faults:
+  agent1 half1: thinking 3.27s of 8s (wall 6.64s), calls 3492, errors 0
+  agent1 half2: thinking 3.50s of 8s (wall 6.80s), calls 3397, errors 0
+  agent2 half1: thinking 4.78s of 8s (wall 7.80s), calls 3254, errors 0
+  agent2 half2: thinking 4.84s of 8s (wall 7.87s), calls 3221, errors 0
+Speed: 2000 hands in 30.08s (66 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:28828))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

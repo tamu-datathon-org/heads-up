@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:55492 ...
+waiting for agent2 at http://127.0.0.1:54312 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:55492)  (seat 1)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:54312)  (seat 0)
+
+Half 2: 1000 deals, seed 48228fd643e97da5819213d0f0a8a718
+Chips: agent1 -921 (-0.461 bb/deal), agent2 +921
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.87s of 8s (wall 5.98s), calls 3425, errors 0
+  agent2: thinking 2.72s of 8s (wall 5.49s), calls 3001, errors 0
+Speed: 1000 hands in 11.92s (84 hands/s)
+RESULT: HALF_DONE
+saved match 896 half 2; waiting for the other half
+RESULT: HALF_DONE

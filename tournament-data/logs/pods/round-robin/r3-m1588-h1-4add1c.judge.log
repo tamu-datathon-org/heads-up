@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:40942 ...
+waiting for agent2 at http://127.0.0.1:53490 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:40942)  (seat 0)
+agent2 = Minsky / SDBot (http://127.0.0.1:53490)  (seat 1)
+
+Half 1: 1000 deals, seed 128b6143754663b57d7c625af966bebb
+Chips: agent1 -3111 (-1.556 bb/deal), agent2 +3111
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.20s of 8s (wall 7.90s), calls 2789, errors 0
+  agent2: thinking 3.44s of 8s (wall 5.79s), calls 2354, errors 0
+Speed: 1000 hands in 14.07s (71 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:40942)
+agent2 = Minsky / SDBot (http://127.0.0.1:53490)
+
+Duplicate match: 1000 deals (2000 hands), seed 128b6143754663b57d7c625af966bebb
+agent1: -2.172 bb/deal  (std 14.86, stderr 0.470)
+Confidence interval (z=1.96): [-3.093, -1.251] bb/deal
+Reason: interval [-3.093, -1.251] is entirely below 0
+half1: agent1 -3111 chips, agent2 +3111 chips
+half2: agent1 -1233 chips, agent2 +1233 chips
+Faults:
+  agent1 half1: thinking 5.20s of 8s (wall 7.90s), calls 2789, errors 0
+  agent1 half2: thinking 5.18s of 8s (wall 7.54s), calls 2454, errors 0
+  agent2 half1: thinking 3.44s of 8s (wall 5.79s), calls 2354, errors 0
+  agent2 half2: thinking 3.14s of 8s (wall 5.23s), calls 2084, errors 0
+Speed: 2000 hands in 27.17s (74 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Minsky / SDBot (http://127.0.0.1:53490))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

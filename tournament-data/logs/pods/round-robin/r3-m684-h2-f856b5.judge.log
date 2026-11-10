@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:28524 ...
+waiting for agent2 at http://127.0.0.1:48308 ...
+agent1 = Donut Embezzler / Holey Donut (http://127.0.0.1:28524)  (seat 1)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:48308)  (seat 0)
+
+Half 2: 1000 deals, seed bd19309adccd35e06ff8fcbf085c58f4
+Chips: agent1 +1074 (+0.537 bb/deal), agent2 -1074
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.99s of 8s (wall 5.13s), calls 2137, errors 0
+  agent2: thinking 1.15s of 8s (wall 3.30s), calls 2750, errors 0
+Speed: 1000 hands in 8.71s (115 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Donut Embezzler / Holey Donut (http://127.0.0.1:25518)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:37182)
+
+Duplicate match: 1000 deals (2000 hands), seed bd19309adccd35e06ff8fcbf085c58f4
+agent1: +1.419 bb/deal  (std 13.77, stderr 0.436)
+Confidence interval (z=1.96): [+0.565, +2.272] bb/deal
+Reason: interval [+0.565, +2.272] is entirely above 0
+half1: agent1 +1763 chips, agent2 -1763 chips
+half2: agent1 +1074 chips, agent2 -1074 chips
+Faults:
+  agent1 half1: thinking 3.02s of 8s (wall 5.11s), calls 2083, errors 0
+  agent1 half2: thinking 2.99s of 8s (wall 5.13s), calls 2137, errors 0
+  agent2 half1: thinking 1.15s of 8s (wall 3.33s), calls 2666, errors 0
+  agent2 half2: thinking 1.15s of 8s (wall 3.30s), calls 2750, errors 0
+Speed: 2000 hands in 17.45s (115 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Donut Embezzler / Holey Donut (http://127.0.0.1:25518))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

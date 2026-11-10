@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:47412 ...
+waiting for agent2 at http://127.0.0.1:59838 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:47412)  (seat 1)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:59838)  (seat 0)
+
+Half 2: 1000 deals, seed 3188cdca0dfdd6e8ddc4abcad5e71852
+Chips: agent1 -2888 (-1.444 bb/deal), agent2 +2888
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.31s of 8s (wall 7.17s), calls 4112, errors 0
+  agent2: thinking 1.04s of 8s (wall 4.20s), calls 3404, errors 0
+Speed: 1000 hands in 11.95s (84 hands/s)
+RESULT: HALF_DONE
+saved match 863 half 2; waiting for the other half
+RESULT: HALF_DONE

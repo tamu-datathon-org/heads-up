@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:42818 ...
+waiting for agent2 at http://127.0.0.1:23150 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:42818)  (seat 1)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:23150)  (seat 0)
+
+Half 2: 1000 deals, seed 95f93ffbe2ebdc8db17a87971e9da817
+Chips: agent1 -1302 (-0.651 bb/deal), agent2 +1302
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.52s of 8s (wall 8.52s), calls 3435, errors 0
+  agent2: thinking 5.44s of 8s (wall 8.32s), calls 2886, errors 0
+Speed: 1000 hands in 17.32s (58 hands/s)
+RESULT: HALF_DONE
+saved match 4 half 2; waiting for the other half
+RESULT: HALF_DONE

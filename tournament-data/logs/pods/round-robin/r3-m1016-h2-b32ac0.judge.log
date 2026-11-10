@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:38861 ...
+waiting for agent2 at http://127.0.0.1:48841 ...
+agent1 = team_max / DeepRL_pop3 (http://127.0.0.1:38861)  (seat 1)
+agent2 = green-fn / fn-bot (http://127.0.0.1:48841)  (seat 0)
+
+Half 2: 1000 deals, seed f30ecfaedde8ceaa547e0136e1e435bf
+Chips: agent1 +879 (+0.440 bb/deal), agent2 -879
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.02s of 8s (wall 4.84s), calls 2870, errors 0
+  agent2: thinking 3.39s of 8s (wall 6.33s), calls 3230, errors 0
+Speed: 1000 hands in 11.60s (86 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team_max / DeepRL_pop3 (http://127.0.0.1:39556)
+agent2 = green-fn / fn-bot (http://127.0.0.1:49998)
+
+Duplicate match: 1000 deals (2000 hands), seed f30ecfaedde8ceaa547e0136e1e435bf
+agent1: +0.581 bb/deal  (std 9.77, stderr 0.309)
+Confidence interval (z=1.96): [-0.025, +1.186] bb/deal
+Reason: interval [-0.025, +1.186] includes 0
+half1: agent1 +282 chips, agent2 -282 chips
+half2: agent1 +879 chips, agent2 -879 chips
+Faults:
+  agent1 half1: thinking 2.07s of 8s (wall 4.80s), calls 2763, errors 0
+  agent1 half2: thinking 2.02s of 8s (wall 4.84s), calls 2870, errors 0
+  agent2 half1: thinking 3.22s of 8s (wall 6.05s), calls 3119, errors 0
+  agent2 half2: thinking 3.39s of 8s (wall 6.33s), calls 3230, errors 0
+Speed: 2000 hands in 22.88s (87 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

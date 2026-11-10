@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:29911 ...
+waiting for agent2 at http://127.0.0.1:52999 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:29911)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:52999)  (seat 1)
+
+Half 1: 1000 deals, seed d0ef3d8e562b76bc03dcba97e276b9df
+Chips: agent1 -1854 (-0.927 bb/deal), agent2 +1854
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.49s of 8s (wall 6.97s), calls 3578, errors 0
+  agent2: thinking 2.02s of 8s (wall 5.16s), calls 3443, errors 0
+Speed: 1000 hands in 12.63s (79 hands/s)
+RESULT: HALF_DONE
+saved match 843 half 1; waiting for the other half
+RESULT: HALF_DONE

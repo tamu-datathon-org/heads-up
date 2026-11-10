@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:40132 ...
+waiting for agent2 at http://127.0.0.1:30888 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:40132)  (seat 0)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:30888)  (seat 1)
+
+Half 1: 1000 deals, seed 381d01464580ef37f4c2cd5d02d27a08
+Chips: agent1 +2313 (+1.157 bb/deal), agent2 -2313
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.32s of 8s (wall 7.94s), calls 2708, errors 0
+  agent2: thinking 7.55s of 8s (wall 10.21s), calls 2664, errors 0
+Speed: 1000 hands in 18.54s (54 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:40132)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:30888)
+
+Duplicate match: 1000 deals (2000 hands), seed 381d01464580ef37f4c2cd5d02d27a08
+agent1: +1.814 bb/deal  (std 11.50, stderr 0.364)
+Confidence interval (z=1.96): [+1.101, +2.527] bb/deal
+Reason: interval [+1.101, +2.527] is entirely above 0
+half1: agent1 +2313 chips, agent2 -2313 chips
+half2: agent1 +1315 chips, agent2 -1315 chips
+Faults:
+  agent1 half1: thinking 5.32s of 8s (wall 7.94s), calls 2708, errors 0
+  agent1 half2: thinking 5.34s of 8s (wall 7.94s), calls 2678, errors 0
+  agent2 half1: thinking 7.55s of 8s (wall 10.21s), calls 2664, errors 0
+  agent2 half2: thinking 7.41s of 8s (wall 10.07s), calls 2657, errors 0
+Speed: 2000 hands in 36.94s (54 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:40132))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

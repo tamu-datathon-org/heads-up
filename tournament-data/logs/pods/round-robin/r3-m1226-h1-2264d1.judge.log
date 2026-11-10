@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:33970 ...
+waiting for agent2 at http://127.0.0.1:32773 ...
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:33970)  (seat 0)
+agent2 = Team AURA / Aura-Farmer (http://127.0.0.1:32773)  (seat 1)
+
+Half 1: 1000 deals, seed 50e8bddc722ab03bb7134a078b73f0c7
+Chips: agent1 -199 (-0.100 bb/deal), agent2 +199
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.23s of 8s (wall 7.48s), calls 3512, errors 0
+  agent2: thinking 2.61s of 8s (wall 5.72s), calls 3272, errors 0
+Speed: 1000 hands in 13.69s (73 hands/s)
+RESULT: HALF_DONE
+saved match 1226 half 1; waiting for the other half
+RESULT: HALF_DONE

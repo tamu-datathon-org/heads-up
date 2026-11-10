@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:27536 ...
+waiting for agent2 at http://127.0.0.1:54850 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:27536)  (seat 0)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:54850)  (seat 1)
+
+Half 1: 1000 deals, seed 91527064d65226a257f68c89b3c48ff0
+Chips: agent1 +2944 (+1.472 bb/deal), agent2 -2944
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.07s of 8s (wall 2.43s), calls 2961, errors 0
+  agent2: thinking 2.91s of 8s (wall 5.55s), calls 2638, errors 0
+Speed: 1000 hands in 8.37s (120 hands/s)
+RESULT: HALF_DONE
+
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:27536)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:54850)
+
+Duplicate match: 1000 deals (2000 hands), seed 91527064d65226a257f68c89b3c48ff0
+agent1: +1.139 bb/deal  (std 13.81, stderr 0.437)
+Confidence interval (z=1.96): [+0.283, +1.996] bb/deal
+Reason: interval [+0.283, +1.996] is entirely above 0
+half1: agent1 +2944 chips, agent2 -2944 chips
+half2: agent1 -665 chips, agent2 +665 chips
+Faults:
+  agent1 half1: thinking 0.07s of 8s (wall 2.43s), calls 2961, errors 0
+  agent1 half2: thinking 0.11s of 8s (wall 2.43s), calls 2877, errors 0
+  agent2 half1: thinking 2.91s of 8s (wall 5.55s), calls 2638, errors 0
+  agent2 half2: thinking 2.87s of 8s (wall 5.38s), calls 2507, errors 0
+Speed: 2000 hands in 16.54s (121 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:27536))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

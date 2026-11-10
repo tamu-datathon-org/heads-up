@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46239 ...
+waiting for agent2 at http://127.0.0.1:34753 ...
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:46239)  (seat 0)
+agent2 = bongo / reallybadagent (http://127.0.0.1:34753)  (seat 1)
+
+Half 1: 1000 deals, seed 863da9586408d733477e5c97402368c2
+Chips: agent1 +2240 (+1.120 bb/deal), agent2 -2240
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.83s of 8s (wall 3.77s), calls 3038, errors 0
+  agent2: thinking 8.00s of 8s (wall 11.31s), calls 3400, errors 0  TIME BANK EMPTY (245 calls skipped)
+Speed: 1000 hands in 15.62s (64 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:46239)
+agent2 = bongo / reallybadagent (http://127.0.0.1:34753)
+
+Duplicate match: 1000 deals (2000 hands), seed 863da9586408d733477e5c97402368c2
+agent1: +3.897 bb/deal  (std 15.11, stderr 0.478)
+Confidence interval (z=1.96): [+2.961, +4.834] bb/deal
+Reason: interval [+2.961, +4.834] is entirely above 0
+half1: agent1 +2240 chips, agent2 -2240 chips
+half2: agent1 +5555 chips, agent2 -5555 chips
+Faults:
+  agent1 half1: thinking 0.83s of 8s (wall 3.77s), calls 3038, errors 0
+  agent1 half2: thinking 0.95s of 8s (wall 3.88s), calls 3026, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 11.31s), calls 3400, errors 0  TIME BANK EMPTY (245 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 11.25s), calls 3319, errors 0  TIME BANK EMPTY (230 calls skipped)
+Speed: 2000 hands in 31.27s (64 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:46239))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:54183 ...
+waiting for agent2 at http://127.0.0.1:23445 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:54183)  (seat 1)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:23445)  (seat 0)
+
+Half 2: 1000 deals, seed 1e67a93e0bdd1d7911a1bceb4497e5c3
+Chips: agent1 -943 (-0.471 bb/deal), agent2 +943
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.60s of 8s (wall 8.36s), calls 3086, errors 0
+  agent2: thinking 3.84s of 8s (wall 6.80s), calls 3153, errors 0
+Speed: 1000 hands in 15.62s (64 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Xplore / XploreBot (http://127.0.0.1:31228)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:26263)
+
+Duplicate match: 1000 deals (2000 hands), seed 1e67a93e0bdd1d7911a1bceb4497e5c3
+agent1: -1.409 bb/deal  (std 11.39, stderr 0.360)
+Confidence interval (z=1.96): [-2.115, -0.703] bb/deal
+Reason: interval [-2.115, -0.703] is entirely below 0
+half1: agent1 -1875 chips, agent2 +1875 chips
+half2: agent1 -943 chips, agent2 +943 chips
+Faults:
+  agent1 half1: thinking 5.48s of 8s (wall 8.23s), calls 3112, errors 0
+  agent1 half2: thinking 5.60s of 8s (wall 8.36s), calls 3086, errors 0
+  agent2 half1: thinking 3.58s of 8s (wall 6.51s), calls 3116, errors 0
+  agent2 half2: thinking 3.84s of 8s (wall 6.80s), calls 3153, errors 0
+Speed: 2000 hands in 30.78s (65 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (SSD / ShortStackSage (http://127.0.0.1:26263))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

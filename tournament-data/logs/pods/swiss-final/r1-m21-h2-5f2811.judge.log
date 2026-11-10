@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38872 ...
+waiting for agent2 at http://127.0.0.1:58520 ...
+agent1 = PokerKing / PokerKing (http://127.0.0.1:38872)  (seat 1)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:58520)  (seat 0)
+
+Half 2: 1000 deals, seed e5e780e2f2d2ef6d03c57054dba95dd9
+Chips: agent1 -1960 (-0.980 bb/deal), agent2 +1960
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.68s of 8s (wall 6.21s), calls 3531, errors 0
+  agent2: thinking 0.44s of 8s (wall 3.61s), calls 3567, errors 0
+Speed: 1000 hands in 10.35s (97 hands/s)
+RESULT: HALF_DONE
+saved match 21 half 2; waiting for the other half
+RESULT: HALF_DONE

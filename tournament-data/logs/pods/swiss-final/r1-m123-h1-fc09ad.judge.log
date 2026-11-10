@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:44020 ...
+waiting for agent2 at http://127.0.0.1:32320 ...
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:44020)  (seat 0)
+agent2 = vsm / vsmBOT (http://127.0.0.1:32320)  (seat 1)
+
+Half 1: 1000 deals, seed 3d662900379ab96f7d8a6f9e27fd0a3c
+Chips: agent1 -442 (-0.221 bb/deal), agent2 +442
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.87s of 8s (wall 2.95s), calls 2194, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.19s), calls 2189, errors 0  TIME BANK EMPTY (370 calls skipped)
+Speed: 1000 hands in 13.57s (74 hands/s)
+RESULT: HALF_DONE
+saved match 123 half 1; waiting for the other half
+RESULT: HALF_DONE

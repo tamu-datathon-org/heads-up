@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:34601 ...
+waiting for agent2 at http://127.0.0.1:50065 ...
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:34601)  (seat 0)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:50065)  (seat 1)
+
+Half 1: 1000 deals, seed c9493989ecb75de6fc609bc419cb0ac4
+Chips: agent1 -1202 (-0.601 bb/deal), agent2 +1202
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.54s of 8s (wall 5.98s), calls 2449, errors 0
+  agent2: thinking 5.04s of 8s (wall 7.33s), calls 2401, errors 0
+Speed: 1000 hands in 13.68s (73 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:34601)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:50065)
+
+Duplicate match: 1000 deals (2000 hands), seed c9493989ecb75de6fc609bc419cb0ac4
+agent1: -0.779 bb/deal  (std 10.85, stderr 0.343)
+Confidence interval (z=1.96): [-1.452, -0.106] bb/deal
+Reason: interval [-1.452, -0.106] is entirely below 0
+half1: agent1 -1202 chips, agent2 +1202 chips
+half2: agent1 -356 chips, agent2 +356 chips
+Faults:
+  agent1 half1: thinking 3.54s of 8s (wall 5.98s), calls 2449, errors 0
+  agent1 half2: thinking 3.49s of 8s (wall 5.96s), calls 2470, errors 0
+  agent2 half1: thinking 5.04s of 8s (wall 7.33s), calls 2401, errors 0
+  agent2 half2: thinking 4.84s of 8s (wall 7.07s), calls 2399, errors 0
+Speed: 2000 hands in 27.04s (74 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:50065))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

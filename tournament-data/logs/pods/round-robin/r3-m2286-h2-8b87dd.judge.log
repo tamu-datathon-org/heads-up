@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:52147 ...
+waiting for agent2 at http://127.0.0.1:51905 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:52147)  (seat 1)
+agent2 = Starfish / Starfish (http://127.0.0.1:51905)  (seat 0)
+
+Half 2: 1000 deals, seed c6ace2d3e8e55e050b07ff64cd34434b
+Chips: agent1 +171 (+0.086 bb/deal), agent2 -171
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.51s of 8s (wall 3.35s), calls 3186, errors 0
+  agent2: thinking 3.30s of 8s (wall 6.05s), calls 2996, errors 0
+Speed: 1000 hands in 9.83s (102 hands/s)
+RESULT: HALF_DONE
+
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:53374)
+agent2 = Starfish / Starfish (http://127.0.0.1:50322)
+
+Duplicate match: 1000 deals (2000 hands), seed c6ace2d3e8e55e050b07ff64cd34434b
+agent1: -0.397 bb/deal  (std 16.97, stderr 0.537)
+Confidence interval (z=1.96): [-1.449, +0.655] bb/deal
+Reason: interval [-1.449, +0.655] includes 0
+half1: agent1 -965 chips, agent2 +965 chips
+half2: agent1 +171 chips, agent2 -171 chips
+Faults:
+  agent1 half1: thinking 0.32s of 8s (wall 3.11s), calls 3186, errors 0
+  agent1 half2: thinking 0.51s of 8s (wall 3.35s), calls 3186, errors 0
+  agent2 half1: thinking 3.30s of 8s (wall 6.05s), calls 3013, errors 0
+  agent2 half2: thinking 3.30s of 8s (wall 6.05s), calls 2996, errors 0
+Speed: 2000 hands in 19.41s (103 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

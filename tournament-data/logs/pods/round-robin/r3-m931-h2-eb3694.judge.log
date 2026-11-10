@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:40417 ...
+waiting for agent2 at http://127.0.0.1:32248 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:40417)  (seat 1)
+agent2 = datajohn / EquityNet (http://127.0.0.1:32248)  (seat 0)
+
+Half 2: 1000 deals, seed 1ded008373825602c0ffca157220f8fa
+Chips: agent1 -648 (-0.324 bb/deal), agent2 +648
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.10s of 8s (wall 4.82s), calls 3069, errors 0
+  agent2: thinking 2.91s of 8s (wall 5.64s), calls 2932, errors 0
+Speed: 1000 hands in 10.91s (92 hands/s)
+RESULT: HALF_DONE
+
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:32414)
+agent2 = datajohn / EquityNet (http://127.0.0.1:43826)
+
+Duplicate match: 1000 deals (2000 hands), seed 1ded008373825602c0ffca157220f8fa
+agent1: -1.264 bb/deal  (std 10.81, stderr 0.342)
+Confidence interval (z=1.96): [-1.934, -0.595] bb/deal
+Reason: interval [-1.934, -0.595] is entirely below 0
+half1: agent1 -1881 chips, agent2 +1881 chips
+half2: agent1 -648 chips, agent2 +648 chips
+Faults:
+  agent1 half1: thinking 2.05s of 8s (wall 4.79s), calls 3111, errors 0
+  agent1 half2: thinking 2.10s of 8s (wall 4.82s), calls 3069, errors 0
+  agent2 half1: thinking 2.86s of 8s (wall 5.61s), calls 2955, errors 0
+  agent2 half2: thinking 2.91s of 8s (wall 5.64s), calls 2932, errors 0
+Speed: 2000 hands in 21.71s (92 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (datajohn / EquityNet (http://127.0.0.1:43826))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

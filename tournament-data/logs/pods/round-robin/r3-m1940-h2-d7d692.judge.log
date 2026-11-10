@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47558 ...
+waiting for agent2 at http://127.0.0.1:49166 ...
+agent1 = PokerKing / PokerKing (http://127.0.0.1:47558)  (seat 1)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:49166)  (seat 0)
+
+Half 2: 1000 deals, seed b924cfc65704e9815441c72d65b43519
+Chips: agent1 +743 (+0.371 bb/deal), agent2 -743
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.58s of 8s (wall 5.71s), calls 3131, errors 0
+  agent2: thinking 1.89s of 8s (wall 5.02s), calls 3251, errors 0
+Speed: 1000 hands in 11.18s (89 hands/s)
+RESULT: HALF_DONE
+
+agent1 = PokerKing / PokerKing (http://127.0.0.1:28987)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:33066)
+
+Duplicate match: 1000 deals (2000 hands), seed b924cfc65704e9815441c72d65b43519
+agent1: +0.923 bb/deal  (std 12.79, stderr 0.405)
+Confidence interval (z=1.96): [+0.131, +1.716] bb/deal
+Reason: interval [+0.131, +1.716] is entirely above 0
+half1: agent1 +1104 chips, agent2 -1104 chips
+half2: agent1 +743 chips, agent2 -743 chips
+Faults:
+  agent1 half1: thinking 2.78s of 8s (wall 6.01s), calls 3236, errors 0
+  agent1 half2: thinking 2.58s of 8s (wall 5.71s), calls 3131, errors 0
+  agent2 half1: thinking 1.73s of 8s (wall 4.99s), calls 3407, errors 0
+  agent2 half2: thinking 1.89s of 8s (wall 5.02s), calls 3251, errors 0
+Speed: 2000 hands in 22.63s (88 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (PokerKing / PokerKing (http://127.0.0.1:28987))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

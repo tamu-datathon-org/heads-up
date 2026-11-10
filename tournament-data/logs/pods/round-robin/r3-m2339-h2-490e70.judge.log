@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46291 ...
+waiting for agent2 at http://127.0.0.1:52015 ...
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:46291)  (seat 1)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:52015)  (seat 0)
+
+Half 2: 1000 deals, seed 5c8a08d7d95c54bb92a894a0f74ee803
+Chips: agent1 -1122 (-0.561 bb/deal), agent2 +1122
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.01s of 8s (wall 1.08s), calls 1667, errors 0
+  agent2: thinking 0.29s of 8s (wall 1.21s), calls 1080, errors 0
+Speed: 1000 hands in 2.50s (399 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:55945)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:53193)
+
+Duplicate match: 1000 deals (2000 hands), seed 5c8a08d7d95c54bb92a894a0f74ee803
+agent1: -1.095 bb/deal  (std 0.79, stderr 0.025)
+Confidence interval (z=1.96): [-1.144, -1.046] bb/deal
+Reason: interval [-1.144, -1.046] is entirely below 0
+half1: agent1 -1068 chips, agent2 +1068 chips
+half2: agent1 -1122 chips, agent2 +1122 chips
+Faults:
+  agent1 half1: thinking 0.00s of 8s (wall 1.03s), calls 1697, errors 0
+  agent1 half2: thinking 0.01s of 8s (wall 1.08s), calls 1667, errors 0
+  agent2 half1: thinking 0.26s of 8s (wall 1.20s), calls 1108, errors 0
+  agent2 half2: thinking 0.29s of 8s (wall 1.21s), calls 1080, errors 0
+Speed: 2000 hands in 4.93s (406 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Heads Up Ledger / Range Ledger (http://127.0.0.1:53193))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:20069 ...
+waiting for agent2 at http://127.0.0.1:51087 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:20069)  (seat 1)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:51087)  (seat 0)
+
+Half 2: 1000 deals, seed b59f96731bd68fc58558ad05bfda84b4
+Chips: agent1 +1349 (+0.674 bb/deal), agent2 -1349
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.29s of 8s (wall 4.89s), calls 2816, errors 0
+  agent2: thinking 3.81s of 8s (wall 6.28s), calls 2478, errors 0
+Speed: 1000 hands in 11.61s (86 hands/s)
+RESULT: HALF_DONE
+
+agent1 = outliers / outliers-bot (http://127.0.0.1:32452)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:26446)
+
+Duplicate match: 1000 deals (2000 hands), seed b59f96731bd68fc58558ad05bfda84b4
+agent1: +0.054 bb/deal  (std 15.09, stderr 0.477)
+Confidence interval (z=1.96): [-0.881, +0.990] bb/deal
+Reason: interval [-0.881, +0.990] includes 0
+half1: agent1 -1240 chips, agent2 +1240 chips
+half2: agent1 +1349 chips, agent2 -1349 chips
+Faults:
+  agent1 half1: thinking 2.25s of 8s (wall 4.78s), calls 2756, errors 0
+  agent1 half2: thinking 2.29s of 8s (wall 4.89s), calls 2816, errors 0
+  agent2 half1: thinking 3.61s of 8s (wall 6.04s), calls 2431, errors 0
+  agent2 half2: thinking 3.81s of 8s (wall 6.28s), calls 2478, errors 0
+Speed: 2000 hands in 22.81s (88 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

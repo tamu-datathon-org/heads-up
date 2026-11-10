@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:50830 ...
+waiting for agent2 at http://127.0.0.1:27880 ...
+agent1 = JohnBurger / MiniBurger (http://127.0.0.1:50830)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:27880)  (seat 0)
+
+Half 2: 1000 deals, seed 47d54b8c1d9868ddcbc8019b17e475d9
+Chips: agent1 +7636 (+3.818 bb/deal), agent2 -7636
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.78s of 8s (wall 5.81s), calls 3035, errors 0
+  agent2: thinking 8.00s of 8s (wall 11.19s), calls 3231, errors 0  TIME BANK EMPTY (453 calls skipped)
+Speed: 1000 hands in 17.59s (57 hands/s)
+RESULT: HALF_DONE
+
+agent1 = JohnBurger / MiniBurger (http://127.0.0.1:35881)
+agent2 = bongo / reallybadagent (http://127.0.0.1:33821)
+
+Duplicate match: 1000 deals (2000 hands), seed 47d54b8c1d9868ddcbc8019b17e475d9
+agent1: +8.850 bb/deal  (std 15.02, stderr 0.475)
+Confidence interval (z=1.96): [+7.919, +9.781] bb/deal
+Reason: interval [+7.919, +9.781] is entirely above 0
+half1: agent1 +10064 chips, agent2 -10064 chips
+half2: agent1 +7636 chips, agent2 -7636 chips
+Faults:
+  agent1 half1: thinking 2.76s of 8s (wall 5.75s), calls 2987, errors 0
+  agent1 half2: thinking 2.78s of 8s (wall 5.81s), calls 3035, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 11.17s), calls 3202, errors 0  TIME BANK EMPTY (438 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 11.19s), calls 3231, errors 0  TIME BANK EMPTY (453 calls skipped)
+Speed: 2000 hands in 35.11s (57 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (JohnBurger / MiniBurger (http://127.0.0.1:35881))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

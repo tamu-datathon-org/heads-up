@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:43997 ...
+waiting for agent2 at http://127.0.0.1:26678 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:43997)  (seat 0)
+agent2 = team-alpha / alphabot (http://127.0.0.1:26678)  (seat 1)
+
+Half 1: 1000 deals, seed 6f31881872206d21ea3a082eea4879ea
+Chips: agent1 -1325 (-0.662 bb/deal), agent2 +1325
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.26s of 8s (wall 5.21s), calls 3131, errors 0
+  agent2: thinking 3.53s of 8s (wall 6.32s), calls 3067, errors 0
+Speed: 1000 hands in 11.97s (84 hands/s)
+RESULT: HALF_DONE
+saved match 399 half 1; waiting for the other half
+RESULT: HALF_DONE

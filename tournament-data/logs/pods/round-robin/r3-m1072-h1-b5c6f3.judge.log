@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:23365 ...
+waiting for agent2 at http://127.0.0.1:41852 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:23365)  (seat 0)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:41852)  (seat 1)
+
+Half 1: 1000 deals, seed 4c16b8aaf54e8cefe597181c44969039
+Chips: agent1 -3600 (-1.800 bb/deal), agent2 +3600
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.43s of 8s (wall 7.54s), calls 3336, errors 0
+  agent2: thinking 5.88s of 8s (wall 8.92s), calls 3074, errors 0
+Speed: 1000 hands in 16.95s (59 hands/s)
+RESULT: HALF_DONE
+saved match 1072 half 1; waiting for the other half
+RESULT: HALF_DONE

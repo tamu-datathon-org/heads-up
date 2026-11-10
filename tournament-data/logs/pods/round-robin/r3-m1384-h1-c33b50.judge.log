@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:24311 ...
+waiting for agent2 at http://127.0.0.1:38232 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:24311)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:38232)  (seat 1)
+
+Half 1: 1000 deals, seed d355091d7dc01d93d50c690e7e2d8838
+Chips: agent1 +705 (+0.352 bb/deal), agent2 -705
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.04s of 8s (wall 4.25s), calls 2429, errors 0
+  agent2: thinking 4.58s of 8s (wall 6.94s), calls 2602, errors 0
+Speed: 1000 hands in 11.54s (87 hands/s)
+RESULT: HALF_DONE
+
+agent1 = outliers / outliers-bot (http://127.0.0.1:24311)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:38232)
+
+Duplicate match: 1000 deals (2000 hands), seed d355091d7dc01d93d50c690e7e2d8838
+agent1: +0.669 bb/deal  (std 9.68, stderr 0.306)
+Confidence interval (z=1.96): [+0.069, +1.269] bb/deal
+Reason: interval [+0.069, +1.269] is entirely above 0
+half1: agent1 +705 chips, agent2 -705 chips
+half2: agent1 +633 chips, agent2 -633 chips
+Faults:
+  agent1 half1: thinking 2.04s of 8s (wall 4.25s), calls 2429, errors 0
+  agent1 half2: thinking 1.97s of 8s (wall 4.15s), calls 2389, errors 0
+  agent2 half1: thinking 4.58s of 8s (wall 6.94s), calls 2602, errors 0
+  agent2 half2: thinking 4.56s of 8s (wall 6.88s), calls 2592, errors 0
+Speed: 2000 hands in 22.95s (87 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (outliers / outliers-bot (http://127.0.0.1:24311))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

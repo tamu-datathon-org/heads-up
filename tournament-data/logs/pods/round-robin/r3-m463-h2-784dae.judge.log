@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33881 ...
+waiting for agent2 at http://127.0.0.1:55379 ...
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:33881)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:55379)  (seat 0)
+
+Half 2: 1000 deals, seed 485b3939994266d175681a8225b200a4
+Chips: agent1 +1876 (+0.938 bb/deal), agent2 -1876
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.72s of 8s (wall 5.06s), calls 2489, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.13s), calls 2132, errors 0  TIME BANK EMPTY (890 calls skipped)
+Speed: 1000 hands in 15.58s (64 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:41316)
+agent2 = vsm / vsmBOT (http://127.0.0.1:57434)
+
+Duplicate match: 1000 deals (2000 hands), seed 485b3939994266d175681a8225b200a4
+agent1: +1.917 bb/deal  (std 8.10, stderr 0.256)
+Confidence interval (z=1.96): [+1.416, +2.419] bb/deal
+Reason: interval [+1.416, +2.419] is entirely above 0
+half1: agent1 +1959 chips, agent2 -1959 chips
+half2: agent1 +1876 chips, agent2 -1876 chips
+Faults:
+  agent1 half1: thinking 2.56s of 8s (wall 4.93s), calls 2528, errors 0
+  agent1 half2: thinking 2.72s of 8s (wall 5.06s), calls 2489, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.18s), calls 2182, errors 0  TIME BANK EMPTY (898 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.13s), calls 2132, errors 0  TIME BANK EMPTY (890 calls skipped)
+Speed: 2000 hands in 31.10s (64 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:41316))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

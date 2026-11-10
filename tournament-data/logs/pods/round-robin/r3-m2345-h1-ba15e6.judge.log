@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:42672 ...
+waiting for agent2 at http://127.0.0.1:39025 ...
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:42672)  (seat 0)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:39025)  (seat 1)
+
+Half 1: 1000 deals, seed b6a1c405e58d0b99011cb88fb8712929
+Chips: agent1 +1380 (+0.690 bb/deal), agent2 -1380
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.52s of 8s (wall 1.30s), calls 888, errors 0
+  agent2: thinking 0.01s of 8s (wall 1.05s), calls 1658, errors 0
+Speed: 1000 hands in 2.53s (396 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:42672)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:39025)
+
+Duplicate match: 1000 deals (2000 hands), seed b6a1c405e58d0b99011cb88fb8712929
+agent1: +1.373 bb/deal  (std 0.48, stderr 0.015)
+Confidence interval (z=1.96): [+1.343, +1.403] bb/deal
+Reason: interval [+1.343, +1.403] is entirely above 0
+half1: agent1 +1380 chips, agent2 -1380 chips
+half2: agent1 +1366 chips, agent2 -1366 chips
+Faults:
+  agent1 half1: thinking 0.52s of 8s (wall 1.30s), calls 888, errors 0
+  agent1 half2: thinking 0.55s of 8s (wall 1.33s), calls 903, errors 0
+  agent2 half1: thinking 0.01s of 8s (wall 1.05s), calls 1658, errors 0
+  agent2 half2: thinking 0.00s of 8s (wall 0.96s), calls 1668, errors 0
+Speed: 2000 hands in 4.98s (401 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Timecasters / Adaptive Equity BB Late (http://127.0.0.1:42672))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

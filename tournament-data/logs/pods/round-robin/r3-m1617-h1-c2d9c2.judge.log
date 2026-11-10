@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33849 ...
+waiting for agent2 at http://127.0.0.1:32805 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:33849)  (seat 0)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:32805)  (seat 1)
+
+Half 1: 1000 deals, seed 1337e0c0ba4c108b2cc1cfa6241b25ee
+Chips: agent1 +24 (+0.012 bb/deal), agent2 -24
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.11s of 8s (wall 7.75s), calls 2781, errors 0
+  agent2: thinking 2.99s of 8s (wall 5.59s), calls 2722, errors 0
+Speed: 1000 hands in 13.76s (73 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:33849)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:32805)
+
+Duplicate match: 1000 deals (2000 hands), seed 1337e0c0ba4c108b2cc1cfa6241b25ee
+agent1: -0.076 bb/deal  (std 12.90, stderr 0.408)
+Confidence interval (z=1.96): [-0.876, +0.723] bb/deal
+Reason: interval [-0.876, +0.723] includes 0
+half1: agent1 +24 chips, agent2 -24 chips
+half2: agent1 -177 chips, agent2 +177 chips
+Faults:
+  agent1 half1: thinking 5.11s of 8s (wall 7.75s), calls 2781, errors 0
+  agent1 half2: thinking 4.97s of 8s (wall 7.51s), calls 2732, errors 0
+  agent2 half1: thinking 2.99s of 8s (wall 5.59s), calls 2722, errors 0
+  agent2 half2: thinking 2.44s of 8s (wall 4.88s), calls 2588, errors 0
+Speed: 2000 hands in 26.51s (75 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

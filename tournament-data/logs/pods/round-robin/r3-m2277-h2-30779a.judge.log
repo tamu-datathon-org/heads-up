@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:21724 ...
+waiting for agent2 at http://127.0.0.1:32712 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:21724)  (seat 1)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:32712)  (seat 0)
+
+Half 2: 1000 deals, seed e3c5caac46c0cb45ef52c32f44b748a2
+Chips: agent1 -86 (-0.043 bb/deal), agent2 +86
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.43s of 8s (wall 3.51s), calls 3485, errors 0
+  agent2: thinking 2.26s of 8s (wall 5.36s), calls 3431, errors 0
+Speed: 1000 hands in 9.32s (107 hands/s)
+RESULT: HALF_DONE
+
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:36245)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:24283)
+
+Duplicate match: 1000 deals (2000 hands), seed e3c5caac46c0cb45ef52c32f44b748a2
+agent1: +1.009 bb/deal  (std 13.12, stderr 0.415)
+Confidence interval (z=1.96): [+0.196, +1.822] bb/deal
+Reason: interval [+0.196, +1.822] is entirely above 0
+half1: agent1 +2104 chips, agent2 -2104 chips
+half2: agent1 -86 chips, agent2 +86 chips
+Faults:
+  agent1 half1: thinking 0.41s of 8s (wall 3.54s), calls 3492, errors 0
+  agent1 half2: thinking 0.43s of 8s (wall 3.51s), calls 3485, errors 0
+  agent2 half1: thinking 2.10s of 8s (wall 5.45s), calls 3689, errors 0
+  agent2 half2: thinking 2.26s of 8s (wall 5.36s), calls 3431, errors 0
+Speed: 2000 hands in 18.83s (106 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (ChrisC / GTOExploit-v2 (http://127.0.0.1:36245))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

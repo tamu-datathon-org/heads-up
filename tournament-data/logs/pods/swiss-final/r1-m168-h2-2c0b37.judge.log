@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:58535 ...
+waiting for agent2 at http://127.0.0.1:25495 ...
+agent1 = byte_me / Blueprint (http://127.0.0.1:58535)  (seat 1)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:25495)  (seat 0)
+
+Half 2: 1000 deals, seed f88c296011af29f270183156a8e6e10b
+Chips: agent1 +2352 (+1.176 bb/deal), agent2 -2352
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.24s of 8s (wall 2.74s), calls 2903, errors 0
+  agent2: thinking 3.39s of 8s (wall 5.88s), calls 2752, errors 0
+Speed: 1000 hands in 9.02s (111 hands/s)
+RESULT: HALF_DONE
+
+agent1 = byte_me / Blueprint (http://127.0.0.1:48368)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:25275)
+
+Duplicate match: 1000 deals (2000 hands), seed f88c296011af29f270183156a8e6e10b
+agent1: +1.048 bb/deal  (std 12.51, stderr 0.396)
+Confidence interval (z=1.96): [+0.273, +1.824] bb/deal
+Reason: interval [+0.273, +1.824] is entirely above 0
+half1: agent1 -255 chips, agent2 +255 chips
+half2: agent1 +2352 chips, agent2 -2352 chips
+Faults:
+  agent1 half1: thinking 0.23s of 8s (wall 2.66s), calls 2847, errors 0
+  agent1 half2: thinking 0.24s of 8s (wall 2.74s), calls 2903, errors 0
+  agent2 half1: thinking 3.29s of 8s (wall 5.72s), calls 2681, errors 0
+  agent2 half2: thinking 3.39s of 8s (wall 5.88s), calls 2752, errors 0
+Speed: 2000 hands in 17.79s (112 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (byte_me / Blueprint (http://127.0.0.1:48368))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

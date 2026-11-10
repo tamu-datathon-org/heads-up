@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:58324 ...
+waiting for agent2 at http://127.0.0.1:27246 ...
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:58324)  (seat 0)
+agent2 = bongo / reallybadagent (http://127.0.0.1:27246)  (seat 1)
+
+Half 1: 1000 deals, seed b1017d52c6c92637e64f1781acbe24c3
+Chips: agent1 +3992 (+1.996 bb/deal), agent2 -3992
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.47s of 8s (wall 7.62s), calls 3395, errors 0
+  agent2: thinking 8.00s of 8s (wall 11.30s), calls 3363, errors 0  TIME BANK EMPTY (416 calls skipped)
+Speed: 1000 hands in 19.56s (51 hands/s)
+RESULT: HALF_DONE
+saved match 1435 half 1; waiting for the other half
+RESULT: HALF_DONE

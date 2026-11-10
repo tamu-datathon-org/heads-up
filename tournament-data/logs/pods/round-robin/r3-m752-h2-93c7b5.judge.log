@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:39777 ...
+waiting for agent2 at http://127.0.0.1:41306 ...
+agent1 = JohnBurger / MiniBurger (http://127.0.0.1:39777)  (seat 1)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:41306)  (seat 0)
+
+Half 2: 1000 deals, seed ffa0d0b786311e378e22563079d9ac3d
+Chips: agent1 -488 (-0.244 bb/deal), agent2 +488
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.22s of 8s (wall 5.96s), calls 2740, errors 0
+  agent2: thinking 0.92s of 8s (wall 3.35s), calls 2671, errors 0
+Speed: 1000 hands in 9.73s (103 hands/s)
+RESULT: HALF_DONE
+
+agent1 = JohnBurger / MiniBurger (http://127.0.0.1:22570)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:47463)
+
+Duplicate match: 1000 deals (2000 hands), seed ffa0d0b786311e378e22563079d9ac3d
+agent1: -0.702 bb/deal  (std 12.99, stderr 0.411)
+Confidence interval (z=1.96): [-1.507, +0.104] bb/deal
+Reason: interval [-1.507, +0.104] includes 0
+half1: agent1 -915 chips, agent2 +915 chips
+half2: agent1 -488 chips, agent2 +488 chips
+Faults:
+  agent1 half1: thinking 3.17s of 8s (wall 5.81s), calls 2644, errors 0
+  agent1 half2: thinking 3.22s of 8s (wall 5.96s), calls 2740, errors 0
+  agent2 half1: thinking 0.76s of 8s (wall 3.13s), calls 2653, errors 0
+  agent2 half2: thinking 0.92s of 8s (wall 3.35s), calls 2671, errors 0
+Speed: 2000 hands in 19.05s (105 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

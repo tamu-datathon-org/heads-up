@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:50312 ...
+waiting for agent2 at http://127.0.0.1:22475 ...
+agent1 = Razor / ShortStackSolver (http://127.0.0.1:50312)  (seat 0)
+agent2 = outliers / outliers-bot (http://127.0.0.1:22475)  (seat 1)
+
+Half 1: 1000 deals, seed 5a195761f24e56076e039a5a368b1564
+Chips: agent1 -110 (-0.055 bb/deal), agent2 +110
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.56s of 8s (wall 2.74s), calls 2576, errors 0
+  agent2: thinking 1.81s of 8s (wall 4.03s), calls 2541, errors 0
+Speed: 1000 hands in 7.11s (141 hands/s)
+RESULT: HALF_DONE
+saved match 1402 half 1; waiting for the other half
+RESULT: HALF_DONE

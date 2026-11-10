@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:40692 ...
+waiting for agent2 at http://127.0.0.1:44102 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:40692)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:44102)  (seat 0)
+
+Half 2: 1000 deals, seed 0998cb00bf6351cfa3cef05def9d3b18
+Chips: agent1 +8835 (+4.418 bb/deal), agent2 -8835
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.97s of 8s (wall 3.37s), calls 2516, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.62s), calls 2659, errors 0  TIME BANK EMPTY (597 calls skipped)
+Speed: 1000 hands in 14.50s (69 hands/s)
+RESULT: HALF_DONE
+saved match 385 half 2; waiting for the other half
+RESULT: HALF_DONE

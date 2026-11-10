@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:45606 ...
+waiting for agent2 at http://127.0.0.1:34237 ...
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:45606)  (seat 1)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:34237)  (seat 0)
+
+Half 2: 1000 deals, seed a2e91596bc3241cebf15e4dcb0b7ee8e
+Chips: agent1 +1142 (+0.571 bb/deal), agent2 -1142
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.02s of 8s (wall 1.77s), calls 3516, errors 0
+  agent2: thinking 2.19s of 8s (wall 5.21s), calls 3265, errors 0
+Speed: 1000 hands in 7.43s (135 hands/s)
+RESULT: HALF_DONE
+saved match 977 half 2; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:53250 ...
+waiting for agent2 at http://127.0.0.1:29307 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:53250)  (seat 1)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:29307)  (seat 0)
+
+Half 2: 1000 deals, seed 38a0651944407a789a9af00d7a7618f6
+Chips: agent1 +608 (+0.304 bb/deal), agent2 -608
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.06s of 8s (wall 1.91s), calls 2337, errors 0
+  agent2: thinking 1.10s of 8s (wall 2.96s), calls 2365, errors 0
+Speed: 1000 hands in 5.12s (195 hands/s)
+RESULT: HALF_DONE
+
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:55666)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:24759)
+
+Duplicate match: 1000 deals (2000 hands), seed 38a0651944407a789a9af00d7a7618f6
+agent1: +0.606 bb/deal  (std 8.74, stderr 0.276)
+Confidence interval (z=1.96): [+0.064, +1.148] bb/deal
+Reason: interval [+0.064, +1.148] is entirely above 0
+half1: agent1 +604 chips, agent2 -604 chips
+half2: agent1 +608 chips, agent2 -608 chips
+Faults:
+  agent1 half1: thinking 0.05s of 8s (wall 1.96s), calls 2432, errors 0
+  agent1 half2: thinking 0.06s of 8s (wall 1.91s), calls 2337, errors 0
+  agent2 half1: thinking 1.06s of 8s (wall 2.99s), calls 2467, errors 0
+  agent2 half2: thinking 1.10s of 8s (wall 2.96s), calls 2365, errors 0
+Speed: 2000 hands in 10.34s (193 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:55666))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

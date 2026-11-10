@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32619 ...
+waiting for agent2 at http://127.0.0.1:56698 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:32619)  (seat 0)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:56698)  (seat 1)
+
+Half 1: 1000 deals, seed 70699a3e37a9733d0457fe0714745b4f
+Chips: agent1 -1655 (-0.828 bb/deal), agent2 +1655
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.30s of 8s (wall 4.07s), calls 3030, errors 0
+  agent2: thinking 0.20s of 8s (wall 2.80s), calls 3064, errors 0
+Speed: 1000 hands in 7.26s (138 hands/s)
+RESULT: HALF_DONE
+saved match 1648 half 1; waiting for the other half
+RESULT: HALF_DONE

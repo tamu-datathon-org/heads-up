@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:31453 ...
+waiting for agent2 at http://127.0.0.1:27231 ...
+agent1 = Minsky / SDBot (http://127.0.0.1:31453)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:27231)  (seat 1)
+
+Half 1: 1000 deals, seed 5e0c3a96b3d8025936dd6cee915d0790
+Chips: agent1 +1837 (+0.918 bb/deal), agent2 -1837
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.01s of 8s (wall 5.82s), calls 2899, errors 0
+  agent2: thinking 1.64s of 8s (wall 4.45s), calls 3201, errors 0
+Speed: 1000 hands in 10.76s (93 hands/s)
+RESULT: HALF_DONE
+saved match 1699 half 1; waiting for the other half
+RESULT: HALF_DONE

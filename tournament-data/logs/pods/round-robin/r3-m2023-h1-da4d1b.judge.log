@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:33109 ...
+waiting for agent2 at http://127.0.0.1:25871 ...
+agent1 = bongo / reallybadagent (http://127.0.0.1:33109)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:25871)  (seat 1)
+
+Half 1: 1000 deals, seed 10a172c6561324601bc009af9cdc9ad0
+Chips: agent1 -8146 (-4.073 bb/deal), agent2 +8146
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.14s), calls 3211, errors 0  TIME BANK EMPTY (403 calls skipped)
+  agent2: thinking 1.16s of 8s (wall 3.64s), calls 2571, errors 0
+Speed: 1000 hands in 15.28s (65 hands/s)
+RESULT: HALF_DONE
+saved match 2023 half 1; waiting for the other half
+RESULT: HALF_DONE

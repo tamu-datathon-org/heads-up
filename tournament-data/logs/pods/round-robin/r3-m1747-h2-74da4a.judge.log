@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:44253 ...
+waiting for agent2 at http://127.0.0.1:49861 ...
+agent1 = team_max / DeepRL_pop3 (http://127.0.0.1:44253)  (seat 1)
+agent2 = Minsky / SDBot (http://127.0.0.1:49861)  (seat 0)
+
+Half 2: 1000 deals, seed da881e1f8d333ca0fc9fb0c4c559a423
+Chips: agent1 +579 (+0.289 bb/deal), agent2 -579
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.15s of 8s (wall 4.51s), calls 2402, errors 0
+  agent2: thinking 3.61s of 8s (wall 6.01s), calls 2398, errors 0
+Speed: 1000 hands in 10.92s (92 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team_max / DeepRL_pop3 (http://127.0.0.1:31201)
+agent2 = Minsky / SDBot (http://127.0.0.1:38742)
+
+Duplicate match: 1000 deals (2000 hands), seed da881e1f8d333ca0fc9fb0c4c559a423
+agent1: +1.010 bb/deal  (std 12.49, stderr 0.395)
+Confidence interval (z=1.96): [+0.236, +1.784] bb/deal
+Reason: interval [+0.236, +1.784] is entirely above 0
+half1: agent1 +1441 chips, agent2 -1441 chips
+half2: agent1 +579 chips, agent2 -579 chips
+Faults:
+  agent1 half1: thinking 2.03s of 8s (wall 4.50s), calls 2526, errors 0
+  agent1 half2: thinking 2.15s of 8s (wall 4.51s), calls 2402, errors 0
+  agent2 half1: thinking 3.40s of 8s (wall 5.88s), calls 2493, errors 0
+  agent2 half2: thinking 3.61s of 8s (wall 6.01s), calls 2398, errors 0
+Speed: 2000 hands in 21.67s (92 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (team_max / DeepRL_pop3 (http://127.0.0.1:31201))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

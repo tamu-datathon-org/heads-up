@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:57205 ...
+waiting for agent2 at http://127.0.0.1:40416 ...
+agent1 = jram / joker (http://127.0.0.1:57205)  (seat 1)
+agent2 = gcc / Po (http://127.0.0.1:40416)  (seat 0)
+
+Half 2: 1000 deals, seed c7c6d87970efdd96ee2d4e8fb498917a
+Chips: agent1 -2770 (-1.385 bb/deal), agent2 +2770
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.87s of 8s (wall 5.63s), calls 2968, errors 0
+  agent2: thinking 2.32s of 8s (wall 4.96s), calls 2851, errors 0
+Speed: 1000 hands in 10.99s (91 hands/s)
+RESULT: HALF_DONE
+saved match 2065 half 2; waiting for the other half
+RESULT: HALF_DONE

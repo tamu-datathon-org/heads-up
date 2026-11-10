@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:25304 ...
+waiting for agent2 at http://127.0.0.1:38963 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:25304)  (seat 1)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:38963)  (seat 0)
+
+Half 2: 1000 deals, seed e44cc2eb58017d8222e7c2d4baf8387e
+Chips: agent1 +165 (+0.083 bb/deal), agent2 -165
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.55s of 8s (wall 5.32s), calls 3033, errors 0
+  agent2: thinking 4.02s of 8s (wall 6.94s), calls 3156, errors 0
+Speed: 1000 hands in 12.74s (78 hands/s)
+RESULT: HALF_DONE
+saved match 1052 half 2; waiting for the other half
+RESULT: HALF_DONE

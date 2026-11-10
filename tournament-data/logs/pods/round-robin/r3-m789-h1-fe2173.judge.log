@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:20493 ...
+waiting for agent2 at http://127.0.0.1:38546 ...
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:20493)  (seat 0)
+agent2 = Minsky / SDBot (http://127.0.0.1:38546)  (seat 1)
+
+Half 1: 1000 deals, seed c0f2867caadfb00361de62c341c68cd4
+Chips: agent1 -3653 (-1.827 bb/deal), agent2 +3653
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 6.24s of 8s (wall 9.15s), calls 2925, errors 0
+  agent2: thinking 3.44s of 8s (wall 6.19s), calls 2754, errors 0
+Speed: 1000 hands in 15.82s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:20493)
+agent2 = Minsky / SDBot (http://127.0.0.1:38546)
+
+Duplicate match: 1000 deals (2000 hands), seed c0f2867caadfb00361de62c341c68cd4
+agent1: -3.624 bb/deal  (std 22.53, stderr 0.712)
+Confidence interval (z=1.96): [-5.020, -2.228] bb/deal
+Reason: interval [-5.020, -2.228] is entirely below 0
+half1: agent1 -3653 chips, agent2 +3653 chips
+half2: agent1 -3595 chips, agent2 +3595 chips
+Faults:
+  agent1 half1: thinking 6.24s of 8s (wall 9.15s), calls 2925, errors 0
+  agent1 half2: thinking 5.81s of 8s (wall 8.48s), calls 2689, errors 0
+  agent2 half1: thinking 3.44s of 8s (wall 6.19s), calls 2754, errors 0
+  agent2 half2: thinking 3.30s of 8s (wall 5.92s), calls 2641, errors 0
+Speed: 2000 hands in 30.63s (65 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Minsky / SDBot (http://127.0.0.1:38546))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

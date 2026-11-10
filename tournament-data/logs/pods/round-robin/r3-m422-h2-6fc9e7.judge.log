@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46734 ...
+waiting for agent2 at http://127.0.0.1:43587 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:46734)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:43587)  (seat 0)
+
+Half 2: 1000 deals, seed c79a08d8f7c687e4702d60bf325ea5bf
+Chips: agent1 +1705 (+0.853 bb/deal), agent2 -1705
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.73s of 8s (wall 4.68s), calls 2107, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.14s), calls 2142, errors 0  TIME BANK EMPTY (630 calls skipped)
+Speed: 1000 hands in 15.21s (66 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:43577)
+agent2 = vsm / vsmBOT (http://127.0.0.1:25423)
+
+Duplicate match: 1000 deals (2000 hands), seed c79a08d8f7c687e4702d60bf325ea5bf
+agent1: +1.885 bb/deal  (std 8.50, stderr 0.269)
+Confidence interval (z=1.96): [+1.358, +2.412] bb/deal
+Reason: interval [+1.358, +2.412] is entirely above 0
+half1: agent1 +2065 chips, agent2 -2065 chips
+half2: agent1 +1705 chips, agent2 -1705 chips
+Faults:
+  agent1 half1: thinking 2.59s of 8s (wall 4.50s), calls 2060, errors 0
+  agent1 half2: thinking 2.73s of 8s (wall 4.68s), calls 2107, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.05s), calls 2046, errors 0  TIME BANK EMPTY (625 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.14s), calls 2142, errors 0  TIME BANK EMPTY (630 calls skipped)
+Speed: 2000 hands in 30.13s (66 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (TeamAntigravity / Counterplay_v3 (http://127.0.0.1:43577))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

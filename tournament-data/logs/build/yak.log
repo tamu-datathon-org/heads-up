@@ -1,0 +1,92 @@
+[build] team:   YAK  (slug: yak)
+[build] repo:   https://github.com/khoahonguyen0210/YAK-poker-bot
+[build] commit: d3bc2d05cc6b0eb32256208d46351984862a613d
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/yak:d3bc2d05cc6b0eb32256208d46351984862a613d
+[build] downloading repository history...
+[build] checking out d3bc2d05cc6b0eb32256208d46351984862a613d...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#4 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 176.86kB done
+#5 DONE 0.0s
+
+#6 [stage-0 2/7] WORKDIR /app
+#6 CACHED
+
+#7 [stage-0 5/7] COPY . /app
+#7 CACHED
+
+#8 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#8 CACHED
+
+#9 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#9 CACHED
+
+#10 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:921a9e5d1ac49c8538ece6dd25cf5867b4f5946709d64ee694c8e0d05a08917a done
+#12 exporting config sha256:3ed0ece46a0e9e256130229517ceb32aae32329493f7855d26a3438ad48a12e1 done
+#12 exporting attestation manifest sha256:635886c2b3859924e2878c4d7954e1f264dcf39f16cf302293250b984073f75c done
+#12 exporting manifest list sha256:c231278bdb08538bbfd6fadcd22f176c9447058a9fce37c77003127a9c583f6c done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/yak:d3bc2d05cc6b0eb32256208d46351984862a613d done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/yak:d3bc2d05cc6b0eb32256208d46351984862a613d 0.0s done
+#12 DONE 0.1s
+[build] size added on top of the base: 0 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.8 s: YAK / YAK-Winner
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: CHECK_CALL in 1 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 1 ms
+  ok  /act flop, first to act: CHECK_CALL in 2 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 2 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 2 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/yak]
+44136fa355b3: Already exists
+a1d8f4ffbb04: Waiting
+37fb86c2a767: Waiting
+68bced9e0afa: Layer already exists
+37fb86c2a767: Layer already exists
+2dc99d2d0a39: Layer already exists
+05e0eee5572e: Waiting
+a1d8f4ffbb04: Pushed
+0b79f4116d0b: Layer already exists
+c10f966ea67e: Layer already exists
+05e0eee5572e: Layer already exists
+dc0256ae6e41: Waiting
+0e35a4bbd339: Waiting
+67167d1e1025: Layer already exists
+e0cfe501a320: Layer already exists
+ffb2619450d2: Layer already exists
+76774c66bdc0: Layer already exists
+dc0256ae6e41: Layer already exists
+0e35a4bbd339: Layer already exists
+b1b5682bc339: Layer already exists
+4f4fb700ef54: Layer already exists
+d3bc2d05cc6b0eb32256208d46351984862a613d: digest: sha256:c231278bdb08538bbfd6fadcd22f176c9447058a9fce37c77003127a9c583f6c size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/yak@sha256:c231278bdb08538bbfd6fadcd22f176c9447058a9fce37c77003127a9c583f6c
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "yak", "commit_sha": "d3bc2d05cc6b0eb32256208d46351984862a613d", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/yak:d3bc2d05cc6b0eb32256208d46351984862a613d", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/yak@sha256:c231278bdb08538bbfd6fadcd22f176c9447058a9fce37c77003127a9c583f6c", "added_bytes": 607310}

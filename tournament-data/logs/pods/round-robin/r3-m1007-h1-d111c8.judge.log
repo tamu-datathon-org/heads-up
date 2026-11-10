@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49718 ...
+waiting for agent2 at http://127.0.0.1:23248 ...
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:49718)  (seat 0)
+agent2 = green-fn / fn-bot (http://127.0.0.1:23248)  (seat 1)
+
+Half 1: 1000 deals, seed 7648dd635c292802a63bfdcbec77b269
+Chips: agent1 +1676 (+0.838 bb/deal), agent2 -1676
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.08s of 8s (wall 4.58s), calls 2572, errors 0
+  agent2: thinking 2.83s of 8s (wall 5.59s), calls 3124, errors 0
+Speed: 1000 hands in 10.59s (94 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:49718)
+agent2 = green-fn / fn-bot (http://127.0.0.1:23248)
+
+Duplicate match: 1000 deals (2000 hands), seed 7648dd635c292802a63bfdcbec77b269
+agent1: +1.970 bb/deal  (std 14.25, stderr 0.451)
+Confidence interval (z=1.96): [+1.087, +2.853] bb/deal
+Reason: interval [+1.087, +2.853] is entirely above 0
+half1: agent1 +1676 chips, agent2 -1676 chips
+half2: agent1 +2264 chips, agent2 -2264 chips
+Faults:
+  agent1 half1: thinking 2.08s of 8s (wall 4.58s), calls 2572, errors 0
+  agent1 half2: thinking 1.55s of 8s (wall 3.75s), calls 2291, errors 0
+  agent2 half1: thinking 2.83s of 8s (wall 5.59s), calls 3124, errors 0
+  agent2 half2: thinking 2.29s of 8s (wall 4.82s), calls 2938, errors 0
+Speed: 2000 hands in 19.54s (102 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Straight Flush / Patrick Jane (http://127.0.0.1:49718))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

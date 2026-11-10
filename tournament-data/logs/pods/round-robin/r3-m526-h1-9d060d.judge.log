@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:36249 ...
+waiting for agent2 at http://127.0.0.1:58706 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:36249)  (seat 0)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:58706)  (seat 1)
+
+Half 1: 1000 deals, seed 70247bef6f23f2a9249f50acf161cc1a
+Chips: agent1 -2371 (-1.185 bb/deal), agent2 +2371
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.62s of 8s (wall 8.30s), calls 3033, errors 0
+  agent2: thinking 3.00s of 8s (wall 5.82s), calls 2965, errors 0
+Speed: 1000 hands in 14.54s (69 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Xplore / XploreBot (http://127.0.0.1:36249)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:58706)
+
+Duplicate match: 1000 deals (2000 hands), seed 70247bef6f23f2a9249f50acf161cc1a
+agent1: -1.311 bb/deal  (std 8.53, stderr 0.270)
+Confidence interval (z=1.96): [-1.840, -0.782] bb/deal
+Reason: interval [-1.840, -0.782] is entirely below 0
+half1: agent1 -2371 chips, agent2 +2371 chips
+half2: agent1 -251 chips, agent2 +251 chips
+Faults:
+  agent1 half1: thinking 5.62s of 8s (wall 8.30s), calls 3033, errors 0
+  agent1 half2: thinking 5.62s of 8s (wall 8.29s), calls 3009, errors 0
+  agent2 half1: thinking 3.00s of 8s (wall 5.82s), calls 2965, errors 0
+  agent2 half2: thinking 2.93s of 8s (wall 5.75s), calls 2959, errors 0
+Speed: 2000 hands in 29.00s (69 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:58706))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

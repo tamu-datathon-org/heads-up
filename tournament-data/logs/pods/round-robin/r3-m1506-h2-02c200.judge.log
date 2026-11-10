@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:45675 ...
+waiting for agent2 at http://127.0.0.1:39069 ...
+agent1 = TeamPolaris / PolarisAgent (http://127.0.0.1:45675)  (seat 1)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:39069)  (seat 0)
+
+Half 2: 1000 deals, seed 3374b9c17fe12ec6b8c4be46aeb7b12f
+Chips: agent1 +1051 (+0.525 bb/deal), agent2 -1051
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.00s of 8s (wall 4.64s), calls 2792, errors 0
+  agent2: thinking 1.43s of 8s (wall 3.94s), calls 2677, errors 0
+Speed: 1000 hands in 9.00s (111 hands/s)
+RESULT: HALF_DONE
+saved match 1506 half 2; waiting for the other half
+RESULT: HALF_DONE

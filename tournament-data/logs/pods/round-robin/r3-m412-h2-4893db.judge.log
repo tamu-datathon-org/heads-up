@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49235 ...
+waiting for agent2 at http://127.0.0.1:42112 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:49235)  (seat 1)
+agent2 = Xplore / XploreBot (http://127.0.0.1:42112)  (seat 0)
+
+Half 2: 1000 deals, seed 751e205cd8f25e2c833be8e966296a0e
+Chips: agent1 -66 (-0.033 bb/deal), agent2 +66
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.05s), calls 2046, errors 0  TIME BANK EMPTY (1094 calls skipped)
+  agent2: thinking 4.49s of 8s (wall 6.82s), calls 2512, errors 0
+Speed: 1000 hands in 17.36s (58 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:41082)
+agent2 = Xplore / XploreBot (http://127.0.0.1:42836)
+
+Duplicate match: 1000 deals (2000 hands), seed 751e205cd8f25e2c833be8e966296a0e
+agent1: -1.434 bb/deal  (std 8.36, stderr 0.264)
+Confidence interval (z=1.96): [-1.952, -0.916] bb/deal
+Reason: interval [-1.952, -0.916] is entirely below 0
+half1: agent1 -2802 chips, agent2 +2802 chips
+half2: agent1 -66 chips, agent2 +66 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.03s), calls 2029, errors 0  TIME BANK EMPTY (1109 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.05s), calls 2046, errors 0  TIME BANK EMPTY (1094 calls skipped)
+  agent2 half1: thinking 4.25s of 8s (wall 6.61s), calls 2545, errors 0
+  agent2 half2: thinking 4.49s of 8s (wall 6.82s), calls 2512, errors 0
+Speed: 2000 hands in 34.44s (58 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Xplore / XploreBot (http://127.0.0.1:42836))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

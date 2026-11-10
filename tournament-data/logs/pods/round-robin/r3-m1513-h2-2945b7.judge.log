@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:28097 ...
+waiting for agent2 at http://127.0.0.1:45845 ...
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:28097)  (seat 1)
+agent2 = TeamPolaris / PolarisAgent (http://127.0.0.1:45845)  (seat 0)
+
+Half 2: 1000 deals, seed 9143af939a6f41570c01e05dd4c6515d
+Chips: agent1 -1982 (-0.991 bb/deal), agent2 +1982
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.52s of 8s (wall 3.80s), calls 2406, errors 0
+  agent2: thinking 1.22s of 8s (wall 3.87s), calls 2940, errors 0
+Speed: 1000 hands in 8.05s (124 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:25251)
+agent2 = TeamPolaris / PolarisAgent (http://127.0.0.1:36773)
+
+Duplicate match: 1000 deals (2000 hands), seed 9143af939a6f41570c01e05dd4c6515d
+agent1: -2.115 bb/deal  (std 18.21, stderr 0.576)
+Confidence interval (z=1.96): [-3.244, -0.987] bb/deal
+Reason: interval [-3.244, -0.987] is entirely below 0
+half1: agent1 -2249 chips, agent2 +2249 chips
+half2: agent1 -1982 chips, agent2 +1982 chips
+Faults:
+  agent1 half1: thinking 1.32s of 8s (wall 3.49s), calls 2301, errors 0
+  agent1 half2: thinking 1.52s of 8s (wall 3.80s), calls 2406, errors 0
+  agent2 half1: thinking 1.06s of 8s (wall 3.64s), calls 2904, errors 0
+  agent2 half2: thinking 1.22s of 8s (wall 3.87s), calls 2940, errors 0
+Speed: 2000 hands in 15.51s (129 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (TeamPolaris / PolarisAgent (http://127.0.0.1:36773))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

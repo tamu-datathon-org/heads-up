@@ -1,0 +1,90 @@
+[build] team:   Team-quad-j  (slug: team-quad-j)
+[build] repo:   https://github.com/junehwang0930-lang/PokerBot-Team-quad-j
+[build] commit: 9925feaa9d6342997ceca515fc40d88435138caf
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-quad-j:9925feaa9d6342997ceca515fc40d88435138caf
+[build] downloading repository history...
+[build] checking out 9925feaa9d6342997ceca515fc40d88435138caf...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#1 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.agent
+#2 transferring dockerfile: 3.12kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 3.46MB 0.0s done
+#5 DONE 0.0s
+
+#6 [stage-0 2/7] WORKDIR /app
+#6 CACHED
+
+#7 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#7 CACHED
+
+#8 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#8 CACHED
+
+#9 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#9 CACHED
+
+#10 [stage-0 5/7] COPY . /app
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:e248f642b42d8b2f7f52f30f38504d671352f8b8a51534b568dd0b8a5c8dde12 done
+#12 exporting config sha256:134b538c22cbd0847d718700b098a602b0e3063d56b64cfa9621ad33f46ca10e done
+#12 exporting attestation manifest sha256:92333d753ddf1fcb6f26e98f374e231f8a5f797c5600818f522aabf3897f7a11 done
+#12 exporting manifest list sha256:a17cba322103c704adfce630152a1ebe7b32bfed59929cfa7accf61471797eec done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-quad-j:9925feaa9d6342997ceca515fc40d88435138caf done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-quad-j:9925feaa9d6342997ceca515fc40d88435138caf 0.1s done
+#12 DONE 0.1s
+[build] size added on top of the base: 10 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.3 s: Team-quad-j / AdaptiveProfit
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: CHECK_CALL in 1 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 1 ms
+  ok  /act flop, first to act: CHECK_CALL in 25 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 2 ms
+  ok  /act river, facing a half-pot bet: RAISE_POT in 2 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-quad-j]
+44136fa355b3: Already exists
+cd3127860a02: Waiting
+37fb86c2a767: Layer already exists
+68bced9e0afa: Layer already exists
+67167d1e1025: Layer already exists
+0b79f4116d0b: Layer already exists
+c10f966ea67e: Waiting
+dc0256ae6e41: Waiting
+2dc99d2d0a39: Layer already exists
+cd3127860a02: Pushed
+05e0eee5572e: Layer already exists
+90c3ebd6e09f: Layer already exists
+c10f966ea67e: Layer already exists
+dc0256ae6e41: Layer already exists
+64f87ef6dd8d: Layer already exists
+0e35a4bbd339: Layer already exists
+b1b5682bc339: Layer already exists
+4f4fb700ef54: Layer already exists
+2a185169891c: Layer already exists
+9925feaa9d6342997ceca515fc40d88435138caf: digest: sha256:a17cba322103c704adfce630152a1ebe7b32bfed59929cfa7accf61471797eec size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-quad-j@sha256:a17cba322103c704adfce630152a1ebe7b32bfed59929cfa7accf61471797eec
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "team-quad-j", "commit_sha": "9925feaa9d6342997ceca515fc40d88435138caf", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-quad-j:9925feaa9d6342997ceca515fc40d88435138caf", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-quad-j@sha256:a17cba322103c704adfce630152a1ebe7b32bfed59929cfa7accf61471797eec", "added_bytes": 11225379}

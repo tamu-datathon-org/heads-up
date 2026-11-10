@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:36600 ...
+waiting for agent2 at http://127.0.0.1:49624 ...
+agent1 = bongo / reallybadagent (http://127.0.0.1:36600)  (seat 1)
+agent2 = outliers / outliers-bot (http://127.0.0.1:49624)  (seat 0)
+
+Half 2: 1000 deals, seed 32f3a5b4c10e4dd28f336a07938cc6be
+Chips: agent1 -9653 (-4.827 bb/deal), agent2 +9653
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.04s), calls 3103, errors 0  TIME BANK EMPTY (167 calls skipped)
+  agent2: thinking 2.05s of 8s (wall 4.83s), calls 2866, errors 0
+Speed: 1000 hands in 16.37s (61 hands/s)
+RESULT: HALF_DONE
+
+agent1 = bongo / reallybadagent (http://127.0.0.1:29296)
+agent2 = outliers / outliers-bot (http://127.0.0.1:30961)
+
+Duplicate match: 1000 deals (2000 hands), seed 32f3a5b4c10e4dd28f336a07938cc6be
+agent1: -9.805 bb/deal  (std 17.12, stderr 0.541)
+Confidence interval (z=1.96): [-10.866, -8.744] bb/deal
+Reason: interval [-10.866, -8.744] is entirely below 0
+half1: agent1 -9957 chips, agent2 +9957 chips
+half2: agent1 -9653 chips, agent2 +9653 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.86s), calls 2917, errors 0  TIME BANK EMPTY (235 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 11.04s), calls 3103, errors 0  TIME BANK EMPTY (167 calls skipped)
+  agent2 half1: thinking 1.76s of 8s (wall 4.34s), calls 2659, errors 0
+  agent2 half2: thinking 2.05s of 8s (wall 4.83s), calls 2866, errors 0
+Speed: 2000 hands in 32.07s (62 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (outliers / outliers-bot (http://127.0.0.1:30961))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

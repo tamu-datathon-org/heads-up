@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:25662 ...
+waiting for agent2 at http://127.0.0.1:25714 ...
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:25662)  (seat 0)
+agent2 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:25714)  (seat 1)
+
+Half 1: 1000 deals, seed 40dc40998dad56503cd6afc8299e246e
+Chips: agent1 -1439 (-0.720 bb/deal), agent2 +1439
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.87s of 8s (wall 6.71s), calls 2840, errors 0
+  agent2: thinking 3.67s of 8s (wall 6.13s), calls 2483, errors 0
+Speed: 1000 hands in 13.26s (75 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:25662)
+agent2 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:25714)
+
+Duplicate match: 1000 deals (2000 hands), seed 40dc40998dad56503cd6afc8299e246e
+agent1: -1.395 bb/deal  (std 9.15, stderr 0.289)
+Confidence interval (z=1.96): [-1.962, -0.828] bb/deal
+Reason: interval [-1.962, -0.828] is entirely below 0
+half1: agent1 -1439 chips, agent2 +1439 chips
+half2: agent1 -1351 chips, agent2 +1351 chips
+Faults:
+  agent1 half1: thinking 3.87s of 8s (wall 6.71s), calls 2840, errors 0
+  agent1 half2: thinking 3.43s of 8s (wall 6.12s), calls 2693, errors 0
+  agent2 half1: thinking 3.67s of 8s (wall 6.13s), calls 2483, errors 0
+  agent2 half2: thinking 3.35s of 8s (wall 5.68s), calls 2337, errors 0
+Speed: 2000 hands in 25.46s (79 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:25714))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

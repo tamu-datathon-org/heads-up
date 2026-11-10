@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:44194 ...
+waiting for agent2 at http://127.0.0.1:54301 ...
+agent1 = Minsky / SDBot (http://127.0.0.1:44194)  (seat 1)
+agent2 = datajohn / EquityNet (http://127.0.0.1:54301)  (seat 0)
+
+Half 2: 1000 deals, seed f4599c87967106904be6a7205f7a3ce9
+Chips: agent1 +3113 (+1.556 bb/deal), agent2 -3113
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.70s of 8s (wall 5.45s), calls 2841, errors 0
+  agent2: thinking 2.82s of 8s (wall 5.53s), calls 2901, errors 0
+Speed: 1000 hands in 11.40s (88 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Minsky / SDBot (http://127.0.0.1:33886)
+agent2 = datajohn / EquityNet (http://127.0.0.1:32585)
+
+Duplicate match: 1000 deals (2000 hands), seed f4599c87967106904be6a7205f7a3ce9
+agent1: +2.855 bb/deal  (std 13.65, stderr 0.432)
+Confidence interval (z=1.96): [+2.009, +3.701] bb/deal
+Reason: interval [+2.009, +3.701] is entirely above 0
+half1: agent1 +2597 chips, agent2 -2597 chips
+half2: agent1 +3113 chips, agent2 -3113 chips
+Faults:
+  agent1 half1: thinking 2.42s of 8s (wall 5.14s), calls 2781, errors 0
+  agent1 half2: thinking 2.70s of 8s (wall 5.45s), calls 2841, errors 0
+  agent2 half1: thinking 2.74s of 8s (wall 5.38s), calls 2871, errors 0
+  agent2 half2: thinking 2.82s of 8s (wall 5.53s), calls 2901, errors 0
+Speed: 2000 hands in 22.33s (90 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Minsky / SDBot (http://127.0.0.1:33886))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

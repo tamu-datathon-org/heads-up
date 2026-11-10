@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:54070 ...
+waiting for agent2 at http://127.0.0.1:54440 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:54070)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:54440)  (seat 1)
+
+Half 1: 1000 deals, seed 79042d461d473e7291c4690f5b6d0b60
+Chips: agent1 -1440 (-0.720 bb/deal), agent2 +1440
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.49s of 8s (wall 6.15s), calls 3003, errors 0
+  agent2: thinking 0.99s of 8s (wall 3.61s), calls 2854, errors 0
+Speed: 1000 hands in 10.20s (98 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:54070)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:54440)
+
+Duplicate match: 1000 deals (2000 hands), seed 79042d461d473e7291c4690f5b6d0b60
+agent1: -1.370 bb/deal  (std 9.71, stderr 0.307)
+Confidence interval (z=1.96): [-1.972, -0.768] bb/deal
+Reason: interval [-1.972, -0.768] is entirely below 0
+half1: agent1 -1440 chips, agent2 +1440 chips
+half2: agent1 -1300 chips, agent2 +1300 chips
+Faults:
+  agent1 half1: thinking 3.49s of 8s (wall 6.15s), calls 3003, errors 0
+  agent1 half2: thinking 3.30s of 8s (wall 5.95s), calls 3065, errors 0
+  agent2 half1: thinking 0.99s of 8s (wall 3.61s), calls 2854, errors 0
+  agent2 half2: thinking 0.68s of 8s (wall 3.25s), calls 2912, errors 0
+Speed: 2000 hands in 19.80s (101 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Razor / ShortStackSolver (http://127.0.0.1:54440))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

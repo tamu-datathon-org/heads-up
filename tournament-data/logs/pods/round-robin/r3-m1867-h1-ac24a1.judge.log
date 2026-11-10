@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32191 ...
+waiting for agent2 at http://127.0.0.1:43643 ...
+agent1 = 3LSahur / The Larpinator (http://127.0.0.1:32191)  (seat 0)
+agent2 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:43643)  (seat 1)
+
+Half 1: 1000 deals, seed 544200252274b3a97f91e36a03ba4f64
+Chips: agent1 +1114 (+0.557 bb/deal), agent2 -1114
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.09s of 8s (wall 6.63s), calls 2539, errors 0
+  agent2: thinking 3.29s of 8s (wall 5.79s), calls 2510, errors 0
+Speed: 1000 hands in 12.75s (78 hands/s)
+RESULT: HALF_DONE
+saved match 1867 half 1; waiting for the other half
+RESULT: HALF_DONE

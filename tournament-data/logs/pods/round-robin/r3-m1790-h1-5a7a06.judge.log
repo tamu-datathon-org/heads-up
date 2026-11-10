@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:48952 ...
+waiting for agent2 at http://127.0.0.1:38814 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:48952)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:38814)  (seat 1)
+
+Half 1: 1000 deals, seed cd6d56f58012a3b94cdb58438cc86cda
+Chips: agent1 -182 (-0.091 bb/deal), agent2 +182
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.37s of 8s (wall 3.20s), calls 3162, errors 0
+  agent2: thinking 4.30s of 8s (wall 7.41s), calls 3638, errors 0
+Speed: 1000 hands in 11.07s (90 hands/s)
+RESULT: HALF_DONE
+
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:48952)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:38814)
+
+Duplicate match: 1000 deals (2000 hands), seed cd6d56f58012a3b94cdb58438cc86cda
+agent1: -0.462 bb/deal  (std 15.54, stderr 0.491)
+Confidence interval (z=1.96): [-1.425, +0.501] bb/deal
+Reason: interval [-1.425, +0.501] includes 0
+half1: agent1 -182 chips, agent2 +182 chips
+half2: agent1 -742 chips, agent2 +742 chips
+Faults:
+  agent1 half1: thinking 0.37s of 8s (wall 3.20s), calls 3162, errors 0
+  agent1 half2: thinking 0.33s of 8s (wall 3.08s), calls 3090, errors 0
+  agent2 half1: thinking 4.30s of 8s (wall 7.41s), calls 3638, errors 0
+  agent2 half2: thinking 4.23s of 8s (wall 7.16s), calls 3342, errors 0
+Speed: 2000 hands in 21.74s (92 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

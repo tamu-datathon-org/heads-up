@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:22676 ...
+waiting for agent2 at http://127.0.0.1:20672 ...
+agent1 = team-alpha / alphabot (http://127.0.0.1:22676)  (seat 1)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:20672)  (seat 0)
+
+Half 2: 1000 deals, seed 64e5d8d3a0b770160b498e70dbc136c8
+Chips: agent1 +753 (+0.377 bb/deal), agent2 -753
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.35s of 8s (wall 6.24s), calls 3241, errors 0
+  agent2: thinking 2.49s of 8s (wall 5.63s), calls 3144, errors 0
+Speed: 1000 hands in 12.33s (81 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team-alpha / alphabot (http://127.0.0.1:47355)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:35269)
+
+Duplicate match: 1000 deals (2000 hands), seed 64e5d8d3a0b770160b498e70dbc136c8
+agent1: -0.249 bb/deal  (std 11.79, stderr 0.373)
+Confidence interval (z=1.96): [-0.979, +0.481] bb/deal
+Reason: interval [-0.979, +0.481] includes 0
+half1: agent1 -1251 chips, agent2 +1251 chips
+half2: agent1 +753 chips, agent2 -753 chips
+Faults:
+  agent1 half1: thinking 3.38s of 8s (wall 6.30s), calls 3257, errors 0
+  agent1 half2: thinking 3.35s of 8s (wall 6.24s), calls 3241, errors 0
+  agent2 half1: thinking 2.83s of 8s (wall 5.97s), calls 3141, errors 0
+  agent2 half2: thinking 2.49s of 8s (wall 5.63s), calls 3144, errors 0
+Speed: 2000 hands in 25.07s (80 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

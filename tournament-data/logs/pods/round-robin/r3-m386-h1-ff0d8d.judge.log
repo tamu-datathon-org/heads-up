@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:47670 ...
+waiting for agent2 at http://127.0.0.1:39311 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:47670)  (seat 0)
+agent2 = byte_me / Blueprint (http://127.0.0.1:39311)  (seat 1)
+
+Half 1: 1000 deals, seed b1049b17c3152d68b61adee1e109f65f
+Chips: agent1 +163 (+0.082 bb/deal), agent2 -163
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.09s of 8s (wall 4.87s), calls 2938, errors 0
+  agent2: thinking 0.23s of 8s (wall 2.77s), calls 2941, errors 0
+Speed: 1000 hands in 8.05s (124 hands/s)
+RESULT: HALF_DONE
+saved match 386 half 1; waiting for the other half
+RESULT: HALF_DONE

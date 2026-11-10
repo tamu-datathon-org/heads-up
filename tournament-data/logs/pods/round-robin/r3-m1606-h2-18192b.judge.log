@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:58033 ...
+waiting for agent2 at http://127.0.0.1:55051 ...
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:58033)  (seat 1)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:55051)  (seat 0)
+
+Half 2: 1000 deals, seed 7a464ffc4c4381074510098eec4a3b8e
+Chips: agent1 +1094 (+0.547 bb/deal), agent2 -1094
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 6.31s of 8s (wall 9.08s), calls 2803, errors 0
+  agent2: thinking 5.33s of 8s (wall 8.31s), calls 3055, errors 0
+Speed: 1000 hands in 17.88s (56 hands/s)
+RESULT: HALF_DONE
+
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:53722)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:47973)
+
+Duplicate match: 1000 deals (2000 hands), seed 7a464ffc4c4381074510098eec4a3b8e
+agent1: +1.748 bb/deal  (std 14.37, stderr 0.454)
+Confidence interval (z=1.96): [+0.857, +2.638] bb/deal
+Reason: interval [+0.857, +2.638] is entirely above 0
+half1: agent1 +2401 chips, agent2 -2401 chips
+half2: agent1 +1094 chips, agent2 -1094 chips
+Faults:
+  agent1 half1: thinking 6.28s of 8s (wall 9.03s), calls 2756, errors 0
+  agent1 half2: thinking 6.31s of 8s (wall 9.08s), calls 2803, errors 0
+  agent2 half1: thinking 5.24s of 8s (wall 8.15s), calls 3005, errors 0
+  agent2 half2: thinking 5.33s of 8s (wall 8.31s), calls 3055, errors 0
+Speed: 2000 hands in 35.52s (56 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (bruhx4 / RangeRider (http://127.0.0.1:53722))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

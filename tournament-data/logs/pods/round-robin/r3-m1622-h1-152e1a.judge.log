@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:27246 ...
+waiting for agent2 at http://127.0.0.1:55766 ...
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:27246)  (seat 0)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:55766)  (seat 1)
+
+Half 1: 1000 deals, seed 99249bc33e24d2d76cb29901020964d0
+Chips: agent1 +2929 (+1.464 bb/deal), agent2 -2929
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.87s of 8s (wall 6.10s), calls 2236, errors 0
+  agent2: thinking 5.31s of 8s (wall 7.86s), calls 2652, errors 0
+Speed: 1000 hands in 14.33s (70 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:27246)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:55766)
+
+Duplicate match: 1000 deals (2000 hands), seed 99249bc33e24d2d76cb29901020964d0
+agent1: +3.054 bb/deal  (std 14.24, stderr 0.450)
+Confidence interval (z=1.96): [+2.171, +3.937] bb/deal
+Reason: interval [+2.171, +3.937] is entirely above 0
+half1: agent1 +2929 chips, agent2 -2929 chips
+half2: agent1 +3179 chips, agent2 -3179 chips
+Faults:
+  agent1 half1: thinking 3.87s of 8s (wall 6.10s), calls 2236, errors 0
+  agent1 half2: thinking 3.23s of 8s (wall 5.61s), calls 2384, errors 0
+  agent2 half1: thinking 5.31s of 8s (wall 7.86s), calls 2652, errors 0
+  agent2 half2: thinking 5.17s of 8s (wall 7.83s), calls 2756, errors 0
+Speed: 2000 hands in 28.14s (71 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:27246))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

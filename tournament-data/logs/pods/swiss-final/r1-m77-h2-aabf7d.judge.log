@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:40760 ...
+waiting for agent2 at http://127.0.0.1:42662 ...
+agent1 = team-alpha / alphabot (http://127.0.0.1:40760)  (seat 1)
+agent2 = Minsky / SDBot (http://127.0.0.1:42662)  (seat 0)
+
+Half 2: 1000 deals, seed 188834cd67a032a707d8aa4c31f444fd
+Chips: agent1 +230 (+0.115 bb/deal), agent2 -230
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.24s of 8s (wall 4.30s), calls 2321, errors 0
+  agent2: thinking 3.00s of 8s (wall 5.34s), calls 2358, errors 0
+Speed: 1000 hands in 9.99s (100 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team-alpha / alphabot (http://127.0.0.1:27848)
+agent2 = Minsky / SDBot (http://127.0.0.1:53761)
+
+Duplicate match: 1000 deals (2000 hands), seed 188834cd67a032a707d8aa4c31f444fd
+agent1: +1.090 bb/deal  (std 12.28, stderr 0.388)
+Confidence interval (z=1.96): [+0.329, +1.851] bb/deal
+Reason: interval [+0.329, +1.851] is entirely above 0
+half1: agent1 +1950 chips, agent2 -1950 chips
+half2: agent1 +230 chips, agent2 -230 chips
+Faults:
+  agent1 half1: thinking 2.08s of 8s (wall 4.07s), calls 2212, errors 0
+  agent1 half2: thinking 2.24s of 8s (wall 4.30s), calls 2321, errors 0
+  agent2 half1: thinking 2.52s of 8s (wall 4.74s), calls 2275, errors 0
+  agent2 half2: thinking 3.00s of 8s (wall 5.34s), calls 2358, errors 0
+Speed: 2000 hands in 19.13s (105 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (team-alpha / alphabot (http://127.0.0.1:27848))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

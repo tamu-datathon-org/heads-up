@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:20241 ...
+waiting for agent2 at http://127.0.0.1:36400 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:20241)  (seat 0)
+agent2 = big-cheese / PocketPilot (http://127.0.0.1:36400)  (seat 1)
+
+Half 1: 1000 deals, seed d0549eb130f7fec279f2c2b17ee9494e
+Chips: agent1 +963 (+0.481 bb/deal), agent2 -963
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.24s of 8s (wall 3.28s), calls 3547, errors 0
+  agent2: thinking 0.81s of 8s (wall 4.08s), calls 3440, errors 0
+Speed: 1000 hands in 7.83s (128 hands/s)
+RESULT: HALF_DONE
+saved match 2275 half 1; waiting for the other half
+RESULT: HALF_DONE

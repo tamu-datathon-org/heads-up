@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:45445 ...
+waiting for agent2 at http://127.0.0.1:42357 ...
+agent1 = PokerKing / PokerKing (http://127.0.0.1:45445)  (seat 0)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:42357)  (seat 1)
+
+Half 1: 1000 deals, seed 063cd7b7be83e570e7a6c61c22280954
+Chips: agent1 -295 (-0.147 bb/deal), agent2 +295
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.17s of 8s (wall 6.44s), calls 3275, errors 0
+  agent2: thinking 3.00s of 8s (wall 5.94s), calls 3136, errors 0
+Speed: 1000 hands in 12.90s (78 hands/s)
+RESULT: HALF_DONE
+saved match 1680 half 1; waiting for the other half
+RESULT: HALF_DONE

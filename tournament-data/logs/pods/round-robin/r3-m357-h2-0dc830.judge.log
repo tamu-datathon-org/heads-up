@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:25369 ...
+waiting for agent2 at http://127.0.0.1:51740 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:25369)  (seat 1)
+agent2 = datajohn / EquityNet (http://127.0.0.1:51740)  (seat 0)
+
+Half 2: 1000 deals, seed 0c4e06773a28841b39d4e7a47218a841
+Chips: agent1 +407 (+0.203 bb/deal), agent2 -407
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.34s of 8s (wall 5.30s), calls 3081, errors 0
+  agent2: thinking 3.05s of 8s (wall 5.96s), calls 3101, errors 0
+Speed: 1000 hands in 11.69s (86 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:43025)
+agent2 = datajohn / EquityNet (http://127.0.0.1:20716)
+
+Duplicate match: 1000 deals (2000 hands), seed 0c4e06773a28841b39d4e7a47218a841
+agent1: +0.165 bb/deal  (std 10.42, stderr 0.330)
+Confidence interval (z=1.96): [-0.482, +0.811] bb/deal
+Reason: interval [-0.482, +0.811] includes 0
+half1: agent1 -78 chips, agent2 +78 chips
+half2: agent1 +407 chips, agent2 -407 chips
+Faults:
+  agent1 half1: thinking 2.33s of 8s (wall 5.33s), calls 3142, errors 0
+  agent1 half2: thinking 2.34s of 8s (wall 5.30s), calls 3081, errors 0
+  agent2 half1: thinking 3.01s of 8s (wall 5.85s), calls 3109, errors 0
+  agent2 half2: thinking 3.05s of 8s (wall 5.96s), calls 3101, errors 0
+Speed: 2000 hands in 23.31s (86 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

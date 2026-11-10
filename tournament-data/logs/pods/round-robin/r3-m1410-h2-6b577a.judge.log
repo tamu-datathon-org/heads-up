@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:22758 ...
+waiting for agent2 at http://127.0.0.1:22233 ...
+agent1 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:22758)  (seat 1)
+agent2 = outliers / outliers-bot (http://127.0.0.1:22233)  (seat 0)
+
+Half 2: 1000 deals, seed 028580feec9e4f697fef0c7c21b870bf
+Chips: agent1 -1710 (-0.855 bb/deal), agent2 +1710
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.16s of 8s (wall 5.32s), calls 2247, errors 0
+  agent2: thinking 1.74s of 8s (wall 3.78s), calls 2247, errors 0
+Speed: 1000 hands in 9.41s (106 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:28950)
+agent2 = outliers / outliers-bot (http://127.0.0.1:32269)
+
+Duplicate match: 1000 deals (2000 hands), seed 028580feec9e4f697fef0c7c21b870bf
+agent1: -1.778 bb/deal  (std 9.57, stderr 0.303)
+Confidence interval (z=1.96): [-2.371, -1.184] bb/deal
+Reason: interval [-2.371, -1.184] is entirely below 0
+half1: agent1 -1845 chips, agent2 +1845 chips
+half2: agent1 -1710 chips, agent2 +1710 chips
+Faults:
+  agent1 half1: thinking 3.08s of 8s (wall 5.34s), calls 2352, errors 0
+  agent1 half2: thinking 3.16s of 8s (wall 5.32s), calls 2247, errors 0
+  agent2 half1: thinking 1.74s of 8s (wall 3.79s), calls 2295, errors 0
+  agent2 half2: thinking 1.74s of 8s (wall 3.78s), calls 2247, errors 0
+Speed: 2000 hands in 18.87s (106 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (outliers / outliers-bot (http://127.0.0.1:32269))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

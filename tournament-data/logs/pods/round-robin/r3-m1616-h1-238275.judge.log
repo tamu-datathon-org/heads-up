@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31108 ...
+waiting for agent2 at http://127.0.0.1:20719 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:31108)  (seat 0)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:20719)  (seat 1)
+
+Half 1: 1000 deals, seed d944ffe5c4f7b1f83f9e828a8fb9727a
+Chips: agent1 -2476 (-1.238 bb/deal), agent2 +2476
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.07s of 8s (wall 3.61s), calls 2842, errors 0
+  agent2: thinking 5.12s of 8s (wall 7.66s), calls 2705, errors 0
+Speed: 1000 hands in 11.65s (86 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:31108)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:20719)
+
+Duplicate match: 1000 deals (2000 hands), seed d944ffe5c4f7b1f83f9e828a8fb9727a
+agent1: -1.206 bb/deal  (std 12.32, stderr 0.389)
+Confidence interval (z=1.96): [-1.969, -0.443] bb/deal
+Reason: interval [-1.969, -0.443] is entirely below 0
+half1: agent1 -2476 chips, agent2 +2476 chips
+half2: agent1 +64 chips, agent2 -64 chips
+Faults:
+  agent1 half1: thinking 1.07s of 8s (wall 3.61s), calls 2842, errors 0
+  agent1 half2: thinking 1.12s of 8s (wall 3.67s), calls 2835, errors 0
+  agent2 half1: thinking 5.12s of 8s (wall 7.66s), calls 2705, errors 0
+  agent2 half2: thinking 5.08s of 8s (wall 7.62s), calls 2696, errors 0
+Speed: 2000 hands in 23.33s (86 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:20719))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

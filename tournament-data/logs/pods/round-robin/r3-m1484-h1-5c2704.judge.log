@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:22495 ...
+waiting for agent2 at http://127.0.0.1:35581 ...
+agent1 = sonion airlines / MainBot (http://127.0.0.1:22495)  (seat 0)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:35581)  (seat 1)
+
+Half 1: 1000 deals, seed 50c8f3c7ad6aeec4edcfbfd44840b0f4
+Chips: agent1 -1204 (-0.602 bb/deal), agent2 +1204
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.98s of 8s (wall 5.25s), calls 3356, errors 0
+  agent2: thinking 1.67s of 8s (wall 4.82s), calls 3142, errors 0
+Speed: 1000 hands in 10.50s (95 hands/s)
+RESULT: HALF_DONE
+
+agent1 = sonion airlines / MainBot (http://127.0.0.1:22495)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:35581)
+
+Duplicate match: 1000 deals (2000 hands), seed 50c8f3c7ad6aeec4edcfbfd44840b0f4
+agent1: -1.152 bb/deal  (std 14.97, stderr 0.474)
+Confidence interval (z=1.96): [-2.080, -0.224] bb/deal
+Reason: interval [-2.080, -0.224] is entirely below 0
+half1: agent1 -1204 chips, agent2 +1204 chips
+half2: agent1 -1100 chips, agent2 +1100 chips
+Faults:
+  agent1 half1: thinking 1.98s of 8s (wall 5.25s), calls 3356, errors 0
+  agent1 half2: thinking 2.02s of 8s (wall 5.24s), calls 3289, errors 0
+  agent2 half1: thinking 1.67s of 8s (wall 4.82s), calls 3142, errors 0
+  agent2 half2: thinking 1.48s of 8s (wall 4.51s), calls 3023, errors 0
+Speed: 2000 hands in 20.68s (97 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (nailong / ShortDeckOracle (http://127.0.0.1:35581))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

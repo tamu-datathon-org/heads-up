@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:50813 ...
+waiting for agent2 at http://127.0.0.1:50020 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:50813)  (seat 0)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:50020)  (seat 1)
+
+Half 1: 1000 deals, seed 983d883d4e84d53cee201e431f74d884
+Chips: agent1 +1182 (+0.591 bb/deal), agent2 -1182
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.44s of 8s (wall 5.28s), calls 3114, errors 0
+  agent2: thinking 1.10s of 8s (wall 4.10s), calls 3365, errors 0
+Speed: 1000 hands in 9.87s (101 hands/s)
+RESULT: HALF_DONE
+saved match 2341 half 1; waiting for the other half
+RESULT: HALF_DONE

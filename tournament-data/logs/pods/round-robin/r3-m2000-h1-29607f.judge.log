@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26097 ...
+waiting for agent2 at http://127.0.0.1:56544 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:26097)  (seat 0)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:56544)  (seat 1)
+
+Half 1: 1000 deals, seed 259847d842253823e4810630bc8dd627
+Chips: agent1 +370 (+0.185 bb/deal), agent2 -370
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.30s of 8s (wall 3.13s), calls 3155, errors 0
+  agent2: thinking 1.81s of 8s (wall 4.61s), calls 3647, errors 0
+Speed: 1000 hands in 8.18s (122 hands/s)
+RESULT: HALF_DONE
+
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:26097)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:56544)
+
+Duplicate match: 1000 deals (2000 hands), seed 259847d842253823e4810630bc8dd627
+agent1: +0.608 bb/deal  (std 12.41, stderr 0.392)
+Confidence interval (z=1.96): [-0.161, +1.377] bb/deal
+Reason: interval [-0.161, +1.377] includes 0
+half1: agent1 +370 chips, agent2 -370 chips
+half2: agent1 +846 chips, agent2 -846 chips
+Faults:
+  agent1 half1: thinking 0.30s of 8s (wall 3.13s), calls 3155, errors 0
+  agent1 half2: thinking 0.25s of 8s (wall 2.83s), calls 2971, errors 0
+  agent2 half1: thinking 1.81s of 8s (wall 4.61s), calls 3647, errors 0
+  agent2 half2: thinking 1.54s of 8s (wall 4.14s), calls 3284, errors 0
+Speed: 2000 hands in 15.51s (129 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

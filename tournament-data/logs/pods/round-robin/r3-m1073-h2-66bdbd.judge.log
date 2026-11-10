@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47203 ...
+waiting for agent2 at http://127.0.0.1:21449 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:47203)  (seat 1)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:21449)  (seat 0)
+
+Half 2: 1000 deals, seed d1327fa87803bcadd4cbd3dd600d6cf9
+Chips: agent1 +155 (+0.077 bb/deal), agent2 -155
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.87s of 8s (wall 5.15s), calls 2543, errors 0
+  agent2: thinking 0.71s of 8s (wall 3.11s), calls 2730, errors 0
+Speed: 1000 hands in 8.64s (116 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:47596)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:56758)
+
+Duplicate match: 1000 deals (2000 hands), seed d1327fa87803bcadd4cbd3dd600d6cf9
+agent1: -0.508 bb/deal  (std 12.87, stderr 0.407)
+Confidence interval (z=1.96): [-1.306, +0.290] bb/deal
+Reason: interval [-1.306, +0.290] includes 0
+half1: agent1 -1171 chips, agent2 +1171 chips
+half2: agent1 +155 chips, agent2 -155 chips
+Faults:
+  agent1 half1: thinking 3.12s of 8s (wall 5.57s), calls 2708, errors 0
+  agent1 half2: thinking 2.87s of 8s (wall 5.15s), calls 2543, errors 0
+  agent2 half1: thinking 0.88s of 8s (wall 3.38s), calls 2814, errors 0
+  agent2 half2: thinking 0.71s of 8s (wall 3.11s), calls 2730, errors 0
+Speed: 2000 hands in 18.03s (111 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

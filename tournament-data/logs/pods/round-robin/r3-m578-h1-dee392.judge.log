@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:41088 ...
+waiting for agent2 at http://127.0.0.1:43644 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:41088)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:43644)  (seat 1)
+
+Half 1: 1000 deals, seed 29a673f360dccb502c65e7e5dc065892
+Chips: agent1 +92 (+0.046 bb/deal), agent2 -92
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.00s of 8s (wall 2.97s), calls 2056, errors 0
+  agent2: thinking 0.43s of 8s (wall 2.40s), calls 2441, errors 0
+Speed: 1000 hands in 5.72s (175 hands/s)
+RESULT: HALF_DONE
+saved match 578 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:51455 ...
+waiting for agent2 at http://127.0.0.1:41028 ...
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:51455)  (seat 1)
+agent2 = TeamPolaris / PolarisAgent (http://127.0.0.1:41028)  (seat 0)
+
+Half 2: 1000 deals, seed 0c376bb48dc0e5d5071e714863363184
+Chips: agent1 -1279 (-0.639 bb/deal), agent2 +1279
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.00s of 8s (wall 0.80s), calls 1316, errors 0
+  agent2: thinking 0.33s of 8s (wall 0.98s), calls 747, errors 0
+Speed: 1000 hands in 1.92s (520 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:44909)
+agent2 = TeamPolaris / PolarisAgent (http://127.0.0.1:39267)
+
+Duplicate match: 1000 deals (2000 hands), seed 0c376bb48dc0e5d5071e714863363184
+agent1: -1.260 bb/deal  (std 0.57, stderr 0.018)
+Confidence interval (z=1.96): [-1.295, -1.225] bb/deal
+Reason: interval [-1.295, -1.225] is entirely below 0
+half1: agent1 -1241 chips, agent2 +1241 chips
+half2: agent1 -1279 chips, agent2 +1279 chips
+Faults:
+  agent1 half1: thinking 0.00s of 8s (wall 0.81s), calls 1284, errors 0
+  agent1 half2: thinking 0.00s of 8s (wall 0.80s), calls 1316, errors 0
+  agent2 half1: thinking 0.29s of 8s (wall 0.92s), calls 737, errors 0
+  agent2 half2: thinking 0.33s of 8s (wall 0.98s), calls 747, errors 0
+Speed: 2000 hands in 3.80s (526 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (TeamPolaris / PolarisAgent (http://127.0.0.1:39267))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

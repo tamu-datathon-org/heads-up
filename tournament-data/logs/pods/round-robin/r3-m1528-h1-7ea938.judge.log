@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27207 ...
+waiting for agent2 at http://127.0.0.1:44634 ...
+agent1 = Razor / ShortStackSolver (http://127.0.0.1:27207)  (seat 0)
+agent2 = TeamPolaris / PolarisAgent (http://127.0.0.1:44634)  (seat 1)
+
+Half 1: 1000 deals, seed 4ec1d0bcf48c534da4bcd0cf725a1df3
+Chips: agent1 -162 (-0.081 bb/deal), agent2 +162
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.69s of 8s (wall 3.04s), calls 2687, errors 0
+  agent2: thinking 2.08s of 8s (wall 4.54s), calls 2636, errors 0
+Speed: 1000 hands in 7.97s (125 hands/s)
+RESULT: HALF_DONE
+saved match 1528 half 1; waiting for the other half
+RESULT: HALF_DONE

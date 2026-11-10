@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:50679 ...
+waiting for agent2 at http://127.0.0.1:41029 ...
+agent1 = green-fn / fn-bot (http://127.0.0.1:50679)  (seat 1)
+agent2 = The Conductors / ShortDeckShark (http://127.0.0.1:41029)  (seat 0)
+
+Half 2: 1000 deals, seed 63b36ea55ab186f329f23cd59eaa13ac
+Chips: agent1 +42 (+0.021 bb/deal), agent2 -42
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.56s of 8s (wall 4.91s), calls 2605, errors 0
+  agent2: thinking 5.87s of 8s (wall 8.20s), calls 2529, errors 0
+Speed: 1000 hands in 13.52s (74 hands/s)
+RESULT: HALF_DONE
+
+agent1 = green-fn / fn-bot (http://127.0.0.1:55995)
+agent2 = The Conductors / ShortDeckShark (http://127.0.0.1:21928)
+
+Duplicate match: 1000 deals (2000 hands), seed 63b36ea55ab186f329f23cd59eaa13ac
+agent1: -0.693 bb/deal  (std 8.15, stderr 0.258)
+Confidence interval (z=1.96): [-1.198, -0.188] bb/deal
+Reason: interval [-1.198, -0.188] is entirely below 0
+half1: agent1 -1428 chips, agent2 +1428 chips
+half2: agent1 +42 chips, agent2 -42 chips
+Faults:
+  agent1 half1: thinking 2.66s of 8s (wall 5.08s), calls 2649, errors 0
+  agent1 half2: thinking 2.56s of 8s (wall 4.91s), calls 2605, errors 0
+  agent2 half1: thinking 6.19s of 8s (wall 8.65s), calls 2634, errors 0
+  agent2 half2: thinking 5.87s of 8s (wall 8.20s), calls 2529, errors 0
+Speed: 2000 hands in 27.66s (72 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (The Conductors / ShortDeckShark (http://127.0.0.1:21928))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

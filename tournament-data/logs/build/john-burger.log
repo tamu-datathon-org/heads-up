@@ -1,0 +1,95 @@
+[build] team:   John Burger  (slug: john-burger)
+[build] repo:   https://github.com/zuhairrr07/Poker-Bot
+[build] commit: 16965ebd30dbc7a79bcbcc6f695b4c65fceaf727
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/john-burger:16965ebd30dbc7a79bcbcc6f695b4c65fceaf727
+[build] downloading repository history...
+[build] checking out 16965ebd30dbc7a79bcbcc6f695b4c65fceaf727...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 DONE 0.6s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#4 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 462.12kB 0.0s done
+#5 DONE 0.0s
+
+#6 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#6 CACHED
+
+#7 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#7 CACHED
+
+#8 [stage-0 5/7] COPY . /app
+#8 CACHED
+
+#9 [stage-0 2/7] WORKDIR /app
+#9 CACHED
+
+#10 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:09464f43178b255f356460847ba2a9a54d60c8b7652bbc85eed0a49cdded3b58 done
+#12 exporting config sha256:1d6654032b8c5bff42863e3cb27ae602fb4bec44095c2fe5047878d1805ebbf7 0.0s done
+#12 exporting attestation manifest sha256:1dbbe893295272fe758d2e1a8e46a155f00fadf331b79154ec47ff28ac0fe16d
+#12 exporting attestation manifest sha256:1dbbe893295272fe758d2e1a8e46a155f00fadf331b79154ec47ff28ac0fe16d 0.0s done
+#12 exporting manifest list sha256:20fafccf84707ddb39229b6e6b49bd57aad8e0edf59f9fcde3b624165d1693fb 0.0s done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/john-burger:16965ebd30dbc7a79bcbcc6f695b4c65fceaf727 0.0s done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/john-burger:16965ebd30dbc7a79bcbcc6f695b4c65fceaf727
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/john-burger:16965ebd30dbc7a79bcbcc6f695b4c65fceaf727 0.2s done
+#12 DONE 0.3s
+[build] size added on top of the base: 1 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 2.3 s: JohnBurger / MiniBurger
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: CHECK_CALL in 4 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 3 ms
+  ok  /act flop, first to act: CHECK_CALL in 2 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 2 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 3 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/john-burger]
+37fb86c2a767: Waiting
+37fb86c2a767: Layer already exists
+68bced9e0afa: Layer already exists
+2dc99d2d0a39: Layer already exists
+05e0eee5572e: Layer already exists
+67167d1e1025: Waiting
+0b79f4116d0b: Waiting
+67167d1e1025: Layer already exists
+dc0256ae6e41: Layer already exists
+0e35a4bbd339: Layer already exists
+b1b5682bc339: Layer already exists
+e0cfe501a320: Layer already exists
+4f4fb700ef54: Layer already exists
+b56b46b39f97: Waiting
+e5e92786b429: Waiting
+0b79f4116d0b: Layer already exists
+c10f966ea67e: Layer already exists
+4f4fb700ef54: Layer already exists
+b56b46b39f97: Layer already exists
+e5e92786b429: Layer already exists
+44136fa355b3: Already exists
+2c87d5edcc41: Pushed
+16965ebd30dbc7a79bcbcc6f695b4c65fceaf727: digest: sha256:20fafccf84707ddb39229b6e6b49bd57aad8e0edf59f9fcde3b624165d1693fb size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/john-burger@sha256:20fafccf84707ddb39229b6e6b49bd57aad8e0edf59f9fcde3b624165d1693fb
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "john-burger", "commit_sha": "16965ebd30dbc7a79bcbcc6f695b4c65fceaf727", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/john-burger:16965ebd30dbc7a79bcbcc6f695b4c65fceaf727", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/john-burger@sha256:20fafccf84707ddb39229b6e6b49bd57aad8e0edf59f9fcde3b624165d1693fb", "added_bytes": 1477321}

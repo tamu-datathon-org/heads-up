@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:53951 ...
+waiting for agent2 at http://127.0.0.1:23551 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:53951)  (seat 1)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:23551)  (seat 0)
+
+Half 2: 1000 deals, seed aa2b04670c77b13079cbee9da85705f9
+Chips: agent1 -1407 (-0.704 bb/deal), agent2 +1407
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.30s of 8s (wall 5.01s), calls 3000, errors 0
+  agent2: thinking 1.29s of 8s (wall 3.89s), calls 2600, errors 0
+Speed: 1000 hands in 9.30s (108 hands/s)
+RESULT: HALF_DONE
+
+agent1 = outliers / outliers-bot (http://127.0.0.1:22359)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:27213)
+
+Duplicate match: 1000 deals (2000 hands), seed aa2b04670c77b13079cbee9da85705f9
+agent1: -0.097 bb/deal  (std 18.99, stderr 0.600)
+Confidence interval (z=1.96): [-1.274, +1.080] bb/deal
+Reason: interval [-1.274, +1.080] includes 0
+half1: agent1 +1213 chips, agent2 -1213 chips
+half2: agent1 -1407 chips, agent2 +1407 chips
+Faults:
+  agent1 half1: thinking 2.32s of 8s (wall 5.05s), calls 2998, errors 0
+  agent1 half2: thinking 2.30s of 8s (wall 5.01s), calls 3000, errors 0
+  agent2 half1: thinking 1.36s of 8s (wall 3.91s), calls 2544, errors 0
+  agent2 half2: thinking 1.29s of 8s (wall 3.89s), calls 2600, errors 0
+Speed: 2000 hands in 18.66s (107 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:58374 ...
+waiting for agent2 at http://127.0.0.1:23805 ...
+agent1 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:58374)  (seat 1)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:23805)  (seat 0)
+
+Half 2: 1000 deals, seed bfc13e1bf9e436e250d6e28ff8c51309
+Chips: agent1 +1495 (+0.748 bb/deal), agent2 -1495
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.14s of 8s (wall 5.78s), calls 2790, errors 0
+  agent2: thinking 4.61s of 8s (wall 7.46s), calls 3203, errors 0
+Speed: 1000 hands in 13.68s (73 hands/s)
+RESULT: HALF_DONE
+saved match 1797 half 2; waiting for the other half
+RESULT: HALF_DONE

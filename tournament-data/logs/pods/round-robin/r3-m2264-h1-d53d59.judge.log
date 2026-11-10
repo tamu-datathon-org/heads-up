@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:50338 ...
+waiting for agent2 at http://127.0.0.1:55893 ...
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:50338)  (seat 0)
+agent2 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:55893)  (seat 1)
+
+Half 1: 1000 deals, seed ac651607b613bd981e6a161d96f153c6
+Chips: agent1 +738 (+0.369 bb/deal), agent2 -738
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.24s of 8s (wall 5.34s), calls 3356, errors 0
+  agent2: thinking 1.40s of 8s (wall 4.43s), calls 3208, errors 0
+Speed: 1000 hands in 10.26s (97 hands/s)
+RESULT: HALF_DONE
+saved match 2264 half 1; waiting for the other half
+RESULT: HALF_DONE

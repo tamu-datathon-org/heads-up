@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:55217 ...
+waiting for agent2 at http://127.0.0.1:45568 ...
+agent1 = PokerKing / PokerKing (http://127.0.0.1:55217)  (seat 1)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:45568)  (seat 0)
+
+Half 2: 1000 deals, seed 2d987b5bdd0b0be91a58d89f09b09b29
+Chips: agent1 +283 (+0.141 bb/deal), agent2 -283
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.46s of 8s (wall 5.33s), calls 2871, errors 0
+  agent2: thinking 0.82s of 8s (wall 3.56s), calls 3164, errors 0
+Speed: 1000 hands in 9.34s (107 hands/s)
+RESULT: HALF_DONE
+
+agent1 = PokerKing / PokerKing (http://127.0.0.1:37402)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:41675)
+
+Duplicate match: 1000 deals (2000 hands), seed 2d987b5bdd0b0be91a58d89f09b09b29
+agent1: +0.625 bb/deal  (std 12.27, stderr 0.388)
+Confidence interval (z=1.96): [-0.135, +1.385] bb/deal
+Reason: interval [-0.135, +1.385] includes 0
+half1: agent1 +967 chips, agent2 -967 chips
+half2: agent1 +283 chips, agent2 -283 chips
+Faults:
+  agent1 half1: thinking 2.41s of 8s (wall 5.36s), calls 2955, errors 0
+  agent1 half2: thinking 2.46s of 8s (wall 5.33s), calls 2871, errors 0
+  agent2 half1: thinking 0.64s of 8s (wall 3.35s), calls 3205, errors 0
+  agent2 half2: thinking 0.82s of 8s (wall 3.56s), calls 3164, errors 0
+Speed: 2000 hands in 18.45s (108 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:41455 ...
+waiting for agent2 at http://127.0.0.1:29793 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:41455)  (seat 0)
+agent2 = outliers / outliers-bot (http://127.0.0.1:29793)  (seat 1)
+
+Half 1: 1000 deals, seed 30f7aed2a0f95fc1cd08a10a2a65df7b
+Chips: agent1 -1056 (-0.528 bb/deal), agent2 +1056
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.12s of 8s (wall 5.52s), calls 2629, errors 0
+  agent2: thinking 2.35s of 8s (wall 4.87s), calls 2742, errors 0
+Speed: 1000 hands in 10.79s (93 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:41455)
+agent2 = outliers / outliers-bot (http://127.0.0.1:29793)
+
+Duplicate match: 1000 deals (2000 hands), seed 30f7aed2a0f95fc1cd08a10a2a65df7b
+agent1: -1.425 bb/deal  (std 12.18, stderr 0.385)
+Confidence interval (z=1.96): [-2.180, -0.671] bb/deal
+Reason: interval [-2.180, -0.671] is entirely below 0
+half1: agent1 -1056 chips, agent2 +1056 chips
+half2: agent1 -1795 chips, agent2 +1795 chips
+Faults:
+  agent1 half1: thinking 3.12s of 8s (wall 5.52s), calls 2629, errors 0
+  agent1 half2: thinking 3.02s of 8s (wall 5.34s), calls 2543, errors 0
+  agent2 half1: thinking 2.35s of 8s (wall 4.87s), calls 2742, errors 0
+  agent2 half2: thinking 2.29s of 8s (wall 4.77s), calls 2726, errors 0
+Speed: 2000 hands in 21.30s (94 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (outliers / outliers-bot (http://127.0.0.1:29793))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

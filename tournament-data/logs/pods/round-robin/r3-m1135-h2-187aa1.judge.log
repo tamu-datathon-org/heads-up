@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46511 ...
+waiting for agent2 at http://127.0.0.1:28593 ...
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:46511)  (seat 1)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:28593)  (seat 0)
+
+Half 2: 1000 deals, seed 6c4e1856d56ee031c1215996e0283b1f
+Chips: agent1 -1500 (-0.750 bb/deal), agent2 +1500
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.00s of 8s (wall 0.67s), calls 1002, errors 0
+  agent2: thinking 1.27s of 8s (wall 1.78s), calls 502, errors 0
+Speed: 1000 hands in 2.56s (390 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:40530)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:36251)
+
+Duplicate match: 1000 deals (2000 hands), seed 6c4e1856d56ee031c1215996e0283b1f
+agent1: -1.500 bb/deal  (std 0.00, stderr 0.000)
+Confidence interval (z=1.96): [-1.500, -1.500] bb/deal
+Reason: interval [-1.500, -1.500] is entirely below 0
+half1: agent1 -1500 chips, agent2 +1500 chips
+half2: agent1 -1500 chips, agent2 +1500 chips
+Faults:
+  agent1 half1: thinking 0.01s of 8s (wall 0.64s), calls 1008, errors 0
+  agent1 half2: thinking 0.00s of 8s (wall 0.67s), calls 1002, errors 0
+  agent2 half1: thinking 1.25s of 8s (wall 1.76s), calls 507, errors 0
+  agent2 half2: thinking 1.27s of 8s (wall 1.78s), calls 502, errors 0
+Speed: 2000 hands in 5.07s (395 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (SSD / ShortStackSage (http://127.0.0.1:36251))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

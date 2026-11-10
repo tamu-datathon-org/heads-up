@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:47590 ...
+waiting for agent2 at http://127.0.0.1:38532 ...
+agent1 = Team AURA / Aura-Farmer (http://127.0.0.1:47590)  (seat 0)
+agent2 = green-fn / fn-bot (http://127.0.0.1:38532)  (seat 1)
+
+Half 1: 1000 deals, seed 23aeb1ab050a9c0d5eac7c463298a1fc
+Chips: agent1 +1884 (+0.942 bb/deal), agent2 -1884
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.87s of 8s (wall 4.24s), calls 2567, errors 0
+  agent2: thinking 2.71s of 8s (wall 5.38s), calls 3068, errors 0
+Speed: 1000 hands in 10.02s (100 hands/s)
+RESULT: HALF_DONE
+saved match 990 half 1; waiting for the other half
+RESULT: HALF_DONE

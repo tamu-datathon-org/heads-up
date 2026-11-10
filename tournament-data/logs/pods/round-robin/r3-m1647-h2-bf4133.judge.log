@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31800 ...
+waiting for agent2 at http://127.0.0.1:22568 ...
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:31800)  (seat 1)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:22568)  (seat 0)
+
+Half 2: 1000 deals, seed f9b31cb8da03f1f831a0a2899e643d07
+Chips: agent1 -2499 (-1.250 bb/deal), agent2 +2499
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.23s of 8s (wall 3.11s), calls 2033, errors 0
+  agent2: thinking 1.06s of 8s (wall 3.23s), calls 2402, errors 0
+Speed: 1000 hands in 6.69s (149 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:38247)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:24533)
+
+Duplicate match: 1000 deals (2000 hands), seed f9b31cb8da03f1f831a0a2899e643d07
+agent1: -2.432 bb/deal  (std 16.85, stderr 0.533)
+Confidence interval (z=1.96): [-3.477, -1.387] bb/deal
+Reason: interval [-3.477, -1.387] is entirely below 0
+half1: agent1 -2365 chips, agent2 +2365 chips
+half2: agent1 -2499 chips, agent2 +2499 chips
+Faults:
+  agent1 half1: thinking 0.93s of 8s (wall 2.91s), calls 2135, errors 0
+  agent1 half2: thinking 1.23s of 8s (wall 3.11s), calls 2033, errors 0
+  agent2 half1: thinking 1.06s of 8s (wall 3.28s), calls 2432, errors 0
+  agent2 half2: thinking 1.06s of 8s (wall 3.23s), calls 2402, errors 0
+Speed: 2000 hands in 13.22s (151 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Stacklords / Bot_bot (http://127.0.0.1:24533))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

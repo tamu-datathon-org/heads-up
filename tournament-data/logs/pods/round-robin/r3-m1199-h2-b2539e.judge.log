@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:39564 ...
+waiting for agent2 at http://127.0.0.1:35262 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:39564)  (seat 1)
+agent2 = Team AURA / Aura-Farmer (http://127.0.0.1:35262)  (seat 0)
+
+Half 2: 1000 deals, seed 5542931d909b5c2bd970933b8a9485a0
+Chips: agent1 +1376 (+0.688 bb/deal), agent2 -1376
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.82s of 8s (wall 5.88s), calls 3334, errors 0
+  agent2: thinking 3.06s of 8s (wall 6.23s), calls 3356, errors 0
+Speed: 1000 hands in 12.61s (79 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:21765)
+agent2 = Team AURA / Aura-Farmer (http://127.0.0.1:27866)
+
+Duplicate match: 1000 deals (2000 hands), seed 5542931d909b5c2bd970933b8a9485a0
+agent1: +0.370 bb/deal  (std 12.96, stderr 0.410)
+Confidence interval (z=1.96): [-0.433, +1.174] bb/deal
+Reason: interval [-0.433, +1.174] includes 0
+half1: agent1 -635 chips, agent2 +635 chips
+half2: agent1 +1376 chips, agent2 -1376 chips
+Faults:
+  agent1 half1: thinking 2.73s of 8s (wall 5.76s), calls 3268, errors 0
+  agent1 half2: thinking 2.82s of 8s (wall 5.88s), calls 3334, errors 0
+  agent2 half1: thinking 3.03s of 8s (wall 6.17s), calls 3310, errors 0
+  agent2 half2: thinking 3.06s of 8s (wall 6.23s), calls 3356, errors 0
+Speed: 2000 hands in 25.02s (80 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

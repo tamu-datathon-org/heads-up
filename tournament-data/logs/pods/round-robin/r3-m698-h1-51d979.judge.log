@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:53973 ...
+waiting for agent2 at http://127.0.0.1:27051 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:53973)  (seat 0)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:27051)  (seat 1)
+
+Half 1: 1000 deals, seed 1cd084bc41a937f2a87d6d0d45f56a0e
+Chips: agent1 -897 (-0.449 bb/deal), agent2 +897
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.55s of 8s (wall 3.55s), calls 3337, errors 0
+  agent2: thinking 3.39s of 8s (wall 6.61s), calls 3228, errors 0
+Speed: 1000 hands in 10.68s (94 hands/s)
+RESULT: HALF_DONE
+saved match 698 half 1; waiting for the other half
+RESULT: HALF_DONE

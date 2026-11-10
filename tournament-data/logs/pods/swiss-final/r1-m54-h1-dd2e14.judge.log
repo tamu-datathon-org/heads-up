@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:48042 ...
+waiting for agent2 at http://127.0.0.1:22065 ...
+agent1 = green-fn / fn-bot (http://127.0.0.1:48042)  (seat 0)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:22065)  (seat 1)
+
+Half 1: 1000 deals, seed 79a2f8a3e639c8ceaa12964888bc567a
+Chips: agent1 -1180 (-0.590 bb/deal), agent2 +1180
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.61s of 8s (wall 4.84s), calls 2513, errors 0
+  agent2: thinking 1.18s of 8s (wall 3.14s), calls 2096, errors 0
+Speed: 1000 hands in 8.33s (120 hands/s)
+RESULT: HALF_DONE
+saved match 54 half 1; waiting for the other half
+RESULT: HALF_DONE

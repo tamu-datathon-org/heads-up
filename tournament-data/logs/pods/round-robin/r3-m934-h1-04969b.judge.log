@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49412 ...
+waiting for agent2 at http://127.0.0.1:45597 ...
+agent1 = green-fn / fn-bot (http://127.0.0.1:49412)  (seat 0)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:45597)  (seat 1)
+
+Half 1: 1000 deals, seed 6c4aa16096cdbe741155aa0c0d83ddc1
+Chips: agent1 -488 (-0.244 bb/deal), agent2 +488
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.46s of 8s (wall 4.93s), calls 2855, errors 0
+  agent2: thinking 0.01s of 8s (wall 1.31s), calls 2657, errors 0
+Speed: 1000 hands in 6.60s (152 hands/s)
+RESULT: HALF_DONE
+
+agent1 = green-fn / fn-bot (http://127.0.0.1:49412)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:45597)
+
+Duplicate match: 1000 deals (2000 hands), seed 6c4aa16096cdbe741155aa0c0d83ddc1
+agent1: -0.693 bb/deal  (std 9.10, stderr 0.288)
+Confidence interval (z=1.96): [-1.257, -0.129] bb/deal
+Reason: interval [-1.257, -0.129] is entirely below 0
+half1: agent1 -488 chips, agent2 +488 chips
+half2: agent1 -898 chips, agent2 +898 chips
+Faults:
+  agent1 half1: thinking 2.46s of 8s (wall 4.93s), calls 2855, errors 0
+  agent1 half2: thinking 2.30s of 8s (wall 4.67s), calls 2769, errors 0
+  agent2 half1: thinking 0.01s of 8s (wall 1.31s), calls 2657, errors 0
+  agent2 half2: thinking 0.03s of 8s (wall 1.27s), calls 2558, errors 0
+Speed: 2000 hands in 12.88s (155 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (5-Points / Tulip v3 (http://127.0.0.1:45597))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

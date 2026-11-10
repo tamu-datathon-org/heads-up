@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:51079 ...
+waiting for agent2 at http://127.0.0.1:37090 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:51079)  (seat 1)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:37090)  (seat 0)
+
+Half 2: 1000 deals, seed 983247435d05afe5d66f2b583431dc97
+Chips: agent1 -929 (-0.465 bb/deal), agent2 +929
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.44s of 8s (wall 3.46s), calls 2372, errors 0
+  agent2: thinking 5.00s of 8s (wall 7.17s), calls 2363, errors 0
+Speed: 1000 hands in 10.90s (92 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:37714)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:25975)
+
+Duplicate match: 1000 deals (2000 hands), seed 983247435d05afe5d66f2b583431dc97
+agent1: -0.177 bb/deal  (std 10.17, stderr 0.322)
+Confidence interval (z=1.96): [-0.807, +0.453] bb/deal
+Reason: interval [-0.807, +0.453] includes 0
+half1: agent1 +575 chips, agent2 -575 chips
+half2: agent1 -929 chips, agent2 +929 chips
+Faults:
+  agent1 half1: thinking 1.51s of 8s (wall 3.49s), calls 2241, errors 0
+  agent1 half2: thinking 1.44s of 8s (wall 3.46s), calls 2372, errors 0
+  agent2 half1: thinking 4.78s of 8s (wall 6.84s), calls 2240, errors 0
+  agent2 half2: thinking 5.00s of 8s (wall 7.17s), calls 2363, errors 0
+Speed: 2000 hands in 21.55s (93 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

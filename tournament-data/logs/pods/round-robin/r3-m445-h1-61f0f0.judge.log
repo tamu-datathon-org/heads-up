@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38917 ...
+waiting for agent2 at http://127.0.0.1:48004 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:38917)  (seat 0)
+agent2 = sooz / sooz-hunter (http://127.0.0.1:48004)  (seat 1)
+
+Half 1: 1000 deals, seed d7044ae2697c475512693631cfb3cce1
+Chips: agent1 -2607 (-1.304 bb/deal), agent2 +2607
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 9.90s), calls 1896, errors 0  TIME BANK EMPTY (484 calls skipped)
+  agent2: thinking 0.92s of 8s (wall 2.69s), calls 1869, errors 0
+Speed: 1000 hands in 12.95s (77 hands/s)
+RESULT: HALF_DONE
+saved match 445 half 1; waiting for the other half
+RESULT: HALF_DONE

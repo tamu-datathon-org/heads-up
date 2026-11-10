@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31480 ...
+waiting for agent2 at http://127.0.0.1:52857 ...
+agent1 = The Conductors / ShortDeckShark (http://127.0.0.1:31480)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:52857)  (seat 0)
+
+Half 2: 1000 deals, seed 019a286868929dd108d6cae567ddcaee
+Chips: agent1 +2057 (+1.028 bb/deal), agent2 -2057
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.49s of 8s (wall 5.45s), calls 2109, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.04s), calls 2037, errors 0  TIME BANK EMPTY (446 calls skipped)
+Speed: 1000 hands in 15.83s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = The Conductors / ShortDeckShark (http://127.0.0.1:47583)
+agent2 = vsm / vsmBOT (http://127.0.0.1:31933)
+
+Duplicate match: 1000 deals (2000 hands), seed 019a286868929dd108d6cae567ddcaee
+agent1: +2.103 bb/deal  (std 9.90, stderr 0.313)
+Confidence interval (z=1.96): [+1.489, +2.716] bb/deal
+Reason: interval [+1.489, +2.716] is entirely above 0
+half1: agent1 +2148 chips, agent2 -2148 chips
+half2: agent1 +2057 chips, agent2 -2057 chips
+Faults:
+  agent1 half1: thinking 3.55s of 8s (wall 5.59s), calls 2141, errors 0
+  agent1 half2: thinking 3.49s of 8s (wall 5.45s), calls 2109, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.05s), calls 2054, errors 0  TIME BANK EMPTY (458 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.04s), calls 2037, errors 0  TIME BANK EMPTY (446 calls skipped)
+Speed: 2000 hands in 31.82s (63 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (The Conductors / ShortDeckShark (http://127.0.0.1:47583))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

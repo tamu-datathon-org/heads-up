@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26432 ...
+waiting for agent2 at http://127.0.0.1:25644 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:26432)  (seat 1)
+agent2 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:25644)  (seat 0)
+
+Half 2: 1000 deals, seed 0b06494d57058b7975ea3e99718fe760
+Chips: agent1 +1743 (+0.872 bb/deal), agent2 -1743
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.85s of 8s (wall 5.62s), calls 3033, errors 0
+  agent2: thinking 1.84s of 8s (wall 4.67s), calls 3015, errors 0
+Speed: 1000 hands in 10.73s (93 hands/s)
+RESULT: HALF_DONE
+
+agent1 = datajohn / EquityNet (http://127.0.0.1:50653)
+agent2 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:50005)
+
+Duplicate match: 1000 deals (2000 hands), seed 0b06494d57058b7975ea3e99718fe760
+agent1: +0.924 bb/deal  (std 14.52, stderr 0.459)
+Confidence interval (z=1.96): [+0.024, +1.824] bb/deal
+Reason: interval [+0.024, +1.824] is entirely above 0
+half1: agent1 +105 chips, agent2 -105 chips
+half2: agent1 +1743 chips, agent2 -1743 chips
+Faults:
+  agent1 half1: thinking 2.97s of 8s (wall 5.79s), calls 3106, errors 0
+  agent1 half2: thinking 2.85s of 8s (wall 5.62s), calls 3033, errors 0
+  agent2 half1: thinking 1.70s of 8s (wall 4.53s), calls 3011, errors 0
+  agent2 half2: thinking 1.84s of 8s (wall 4.67s), calls 3015, errors 0
+Speed: 2000 hands in 21.47s (93 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (datajohn / EquityNet (http://127.0.0.1:50653))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

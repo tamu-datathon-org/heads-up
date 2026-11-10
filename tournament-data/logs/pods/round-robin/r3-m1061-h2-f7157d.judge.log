@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:21991 ...
+waiting for agent2 at http://127.0.0.1:24715 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:21991)  (seat 1)
+agent2 = sooz / sooz-hunter (http://127.0.0.1:24715)  (seat 0)
+
+Half 2: 1000 deals, seed 47e1ff0763ee4b9cf5d7b7c9b2ccc1f9
+Chips: agent1 +633 (+0.317 bb/deal), agent2 -633
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.60s of 8s (wall 6.41s), calls 3094, errors 0
+  agent2: thinking 1.24s of 8s (wall 4.34s), calls 3241, errors 0
+Speed: 1000 hands in 11.22s (89 hands/s)
+RESULT: HALF_DONE
+saved match 1061 half 2; waiting for the other half
+RESULT: HALF_DONE

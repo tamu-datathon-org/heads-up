@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47328 ...
+waiting for agent2 at http://127.0.0.1:50716 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:47328)  (seat 1)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:50716)  (seat 0)
+
+Half 2: 1000 deals, seed 1e116ce376f2692f2d09f9e19a549252
+Chips: agent1 +906 (+0.453 bb/deal), agent2 -906
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.55s of 8s (wall 4.01s), calls 2993, errors 0
+  agent2: thinking 2.68s of 8s (wall 5.82s), calls 3291, errors 0
+Speed: 1000 hands in 10.22s (98 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:59546)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:40504)
+
+Duplicate match: 1000 deals (2000 hands), seed 1e116ce376f2692f2d09f9e19a549252
+agent1: +0.899 bb/deal  (std 8.05, stderr 0.254)
+Confidence interval (z=1.96): [+0.401, +1.398] bb/deal
+Reason: interval [+0.401, +1.398] is entirely above 0
+half1: agent1 +893 chips, agent2 -893 chips
+half2: agent1 +906 chips, agent2 -906 chips
+Faults:
+  agent1 half1: thinking 1.49s of 8s (wall 4.00s), calls 2976, errors 0
+  agent1 half2: thinking 1.55s of 8s (wall 4.01s), calls 2993, errors 0
+  agent2 half1: thinking 2.79s of 8s (wall 5.94s), calls 3297, errors 0
+  agent2 half2: thinking 2.68s of 8s (wall 5.82s), calls 3291, errors 0
+Speed: 2000 hands in 20.55s (97 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:59546))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

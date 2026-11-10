@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:37563 ...
+waiting for agent2 at http://127.0.0.1:57888 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:37563)  (seat 0)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:57888)  (seat 1)
+
+Half 1: 1000 deals, seed ca2b43ea75c9fb620c4f59893129c2f9
+Chips: agent1 -217 (-0.108 bb/deal), agent2 +217
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.29s of 8s (wall 6.85s), calls 3715, errors 0
+  agent2: thinking 0.19s of 8s (wall 3.18s), calls 3417, errors 0
+Speed: 1000 hands in 10.56s (95 hands/s)
+RESULT: HALF_DONE
+
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:37563)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:57888)
+
+Duplicate match: 1000 deals (2000 hands), seed ca2b43ea75c9fb620c4f59893129c2f9
+agent1: -1.062 bb/deal  (std 9.98, stderr 0.316)
+Confidence interval (z=1.96): [-1.681, -0.444] bb/deal
+Reason: interval [-1.681, -0.444] is entirely below 0
+half1: agent1 -217 chips, agent2 +217 chips
+half2: agent1 -1908 chips, agent2 +1908 chips
+Faults:
+  agent1 half1: thinking 3.29s of 8s (wall 6.85s), calls 3715, errors 0
+  agent1 half2: thinking 3.25s of 8s (wall 6.81s), calls 3731, errors 0
+  agent2 half1: thinking 0.19s of 8s (wall 3.18s), calls 3417, errors 0
+  agent2 half2: thinking 0.18s of 8s (wall 3.03s), calls 3395, errors 0
+Speed: 2000 hands in 20.91s (96 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:57888))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

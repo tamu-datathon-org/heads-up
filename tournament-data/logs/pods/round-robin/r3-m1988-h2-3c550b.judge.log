@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:59245 ...
+waiting for agent2 at http://127.0.0.1:41511 ...
+agent1 = byte_me / Blueprint (http://127.0.0.1:59245)  (seat 1)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:41511)  (seat 0)
+
+Half 2: 1000 deals, seed 00f732d17dff60fce99ccf050bcf4a30
+Chips: agent1 +911 (+0.456 bb/deal), agent2 -911
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.06s of 8s (wall 1.89s), calls 2346, errors 0
+  agent2: thinking 1.25s of 8s (wall 3.17s), calls 2315, errors 0
+Speed: 1000 hands in 5.35s (187 hands/s)
+RESULT: HALF_DONE
+saved match 1988 half 2; waiting for the other half
+RESULT: HALF_DONE

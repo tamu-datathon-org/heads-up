@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:43718 ...
+waiting for agent2 at http://127.0.0.1:28213 ...
+agent1 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:43718)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:28213)  (seat 1)
+
+Half 1: 1000 deals, seed 987833780b1b0050e8a8dd4c15e7242a
+Chips: agent1 +974 (+0.487 bb/deal), agent2 -974
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.76s of 8s (wall 5.77s), calls 3183, errors 0
+  agent2: thinking 1.84s of 8s (wall 4.84s), calls 3420, errors 0
+Speed: 1000 hands in 11.06s (90 hands/s)
+RESULT: HALF_DONE
+saved match 12 half 1; waiting for the other half
+RESULT: HALF_DONE

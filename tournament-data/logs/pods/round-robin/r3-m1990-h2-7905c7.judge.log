@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47893 ...
+waiting for agent2 at http://127.0.0.1:45590 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:47893)  (seat 1)
+agent2 = gcc / Po (http://127.0.0.1:45590)  (seat 0)
+
+Half 2: 1000 deals, seed 2555ab541a2fa0df0684029a70681ee4
+Chips: agent1 -766 (-0.383 bb/deal), agent2 +766
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.14s of 8s (wall 3.22s), calls 2498, errors 0
+  agent2: thinking 1.42s of 8s (wall 3.52s), calls 2350, errors 0
+Speed: 1000 hands in 7.06s (142 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:57359)
+agent2 = gcc / Po (http://127.0.0.1:30619)
+
+Duplicate match: 1000 deals (2000 hands), seed 2555ab541a2fa0df0684029a70681ee4
+agent1: -1.679 bb/deal  (std 10.75, stderr 0.340)
+Confidence interval (z=1.96): [-2.345, -1.013] bb/deal
+Reason: interval [-2.345, -1.013] is entirely below 0
+half1: agent1 -2592 chips, agent2 +2592 chips
+half2: agent1 -766 chips, agent2 +766 chips
+Faults:
+  agent1 half1: thinking 1.16s of 8s (wall 3.19s), calls 2519, errors 0
+  agent1 half2: thinking 1.14s of 8s (wall 3.22s), calls 2498, errors 0
+  agent2 half1: thinking 1.33s of 8s (wall 3.38s), calls 2330, errors 0
+  agent2 half2: thinking 1.42s of 8s (wall 3.52s), calls 2350, errors 0
+Speed: 2000 hands in 13.90s (144 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (gcc / Po (http://127.0.0.1:30619))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

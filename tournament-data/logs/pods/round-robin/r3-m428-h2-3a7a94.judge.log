@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26224 ...
+waiting for agent2 at http://127.0.0.1:51516 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:26224)  (seat 1)
+agent2 = Rayha Manam / RangeReader (http://127.0.0.1:51516)  (seat 0)
+
+Half 2: 1000 deals, seed b4493656c4e9d17418c42b651f96f8aa
+Chips: agent1 -1707 (-0.854 bb/deal), agent2 +1707
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.08s), calls 2083, errors 0  TIME BANK EMPTY (885 calls skipped)
+  agent2: thinking 3.33s of 8s (wall 5.96s), calls 2629, errors 0
+Speed: 1000 hands in 16.47s (61 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:33707)
+agent2 = Rayha Manam / RangeReader (http://127.0.0.1:40670)
+
+Duplicate match: 1000 deals (2000 hands), seed b4493656c4e9d17418c42b651f96f8aa
+agent1: -1.456 bb/deal  (std 6.64, stderr 0.210)
+Confidence interval (z=1.96): [-1.868, -1.044] bb/deal
+Reason: interval [-1.868, -1.044] is entirely below 0
+half1: agent1 -1205 chips, agent2 +1205 chips
+half2: agent1 -1707 chips, agent2 +1707 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.05s), calls 2048, errors 0  TIME BANK EMPTY (899 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.08s), calls 2083, errors 0  TIME BANK EMPTY (885 calls skipped)
+  agent2 half1: thinking 3.25s of 8s (wall 5.81s), calls 2559, errors 0
+  agent2 half2: thinking 3.33s of 8s (wall 5.96s), calls 2629, errors 0
+Speed: 2000 hands in 32.73s (61 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Rayha Manam / RangeReader (http://127.0.0.1:40670))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

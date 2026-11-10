@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:58916 ...
+waiting for agent2 at http://127.0.0.1:55681 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:58916)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:55681)  (seat 1)
+
+Half 1: 1000 deals, seed 65e7e2337320138add17f2f8d52bedec
+Chips: agent1 +596 (+0.298 bb/deal), agent2 -596
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.45s of 8s (wall 5.10s), calls 2965, errors 0
+  agent2: thinking 0.64s of 8s (wall 3.28s), calls 3065, errors 0
+Speed: 1000 hands in 8.75s (114 hands/s)
+RESULT: HALF_DONE
+saved match 1682 half 1; waiting for the other half
+RESULT: HALF_DONE

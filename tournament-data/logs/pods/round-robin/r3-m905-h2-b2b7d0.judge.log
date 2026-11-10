@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:35138 ...
+waiting for agent2 at http://127.0.0.1:35792 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:35138)  (seat 1)
+agent2 = sooz / sooz-hunter (http://127.0.0.1:35792)  (seat 0)
+
+Half 2: 1000 deals, seed 58c1120411c65597f688652224e15e30
+Chips: agent1 +1179 (+0.590 bb/deal), agent2 -1179
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.13s of 8s (wall 6.14s), calls 3356, errors 0
+  agent2: thinking 1.19s of 8s (wall 4.30s), calls 3225, errors 0
+Speed: 1000 hands in 10.92s (92 hands/s)
+RESULT: HALF_DONE
+
+agent1 = datajohn / EquityNet (http://127.0.0.1:57149)
+agent2 = sooz / sooz-hunter (http://127.0.0.1:42056)
+
+Duplicate match: 1000 deals (2000 hands), seed 58c1120411c65597f688652224e15e30
+agent1: -0.133 bb/deal  (std 12.46, stderr 0.394)
+Confidence interval (z=1.96): [-0.905, +0.640] bb/deal
+Reason: interval [-0.905, +0.640] includes 0
+half1: agent1 -1444 chips, agent2 +1444 chips
+half2: agent1 +1179 chips, agent2 -1179 chips
+Faults:
+  agent1 half1: thinking 2.93s of 8s (wall 5.86s), calls 3308, errors 0
+  agent1 half2: thinking 3.13s of 8s (wall 6.14s), calls 3356, errors 0
+  agent2 half1: thinking 1.07s of 8s (wall 4.02s), calls 3045, errors 0
+  agent2 half2: thinking 1.19s of 8s (wall 4.30s), calls 3225, errors 0
+Speed: 2000 hands in 21.23s (94 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43976 ...
+waiting for agent2 at http://127.0.0.1:50121 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:43976)  (seat 1)
+agent2 = Goop / PokerStink (http://127.0.0.1:50121)  (seat 0)
+
+Half 2: 1000 deals, seed b815b0fffbcc122903b29f412fedccc6
+Chips: agent1 +4734 (+2.367 bb/deal), agent2 -4734
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.30s of 8s (wall 7.46s), calls 3656, errors 0
+  agent2: thinking 4.37s of 8s (wall 7.88s), calls 3937, errors 0
+Speed: 1000 hands in 15.93s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:21402)
+agent2 = Goop / PokerStink (http://127.0.0.1:25770)
+
+Duplicate match: 1000 deals (2000 hands), seed b815b0fffbcc122903b29f412fedccc6
+agent1: +4.589 bb/deal  (std 11.25, stderr 0.356)
+Confidence interval (z=1.96): [+3.892, +5.286] bb/deal
+Reason: interval [+3.892, +5.286] is entirely above 0
+half1: agent1 +4444 chips, agent2 -4444 chips
+half2: agent1 +4734 chips, agent2 -4734 chips
+Faults:
+  agent1 half1: thinking 4.37s of 8s (wall 7.56s), calls 3701, errors 0
+  agent1 half2: thinking 4.30s of 8s (wall 7.46s), calls 3656, errors 0
+  agent2 half1: thinking 4.43s of 8s (wall 7.90s), calls 3892, errors 0
+  agent2 half2: thinking 4.37s of 8s (wall 7.88s), calls 3937, errors 0
+Speed: 2000 hands in 31.95s (63 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (AFK / AFK-Adaptive (http://127.0.0.1:21402))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

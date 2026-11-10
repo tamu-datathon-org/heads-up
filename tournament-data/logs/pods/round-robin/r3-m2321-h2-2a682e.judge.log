@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32169 ...
+waiting for agent2 at http://127.0.0.1:40945 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:32169)  (seat 1)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:40945)  (seat 0)
+
+Half 2: 1000 deals, seed fb592ac750d47ad4dea813d63da6b190
+Chips: agent1 -534 (-0.267 bb/deal), agent2 +534
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.94s of 8s (wall 3.83s), calls 3366, errors 0
+  agent2: thinking 2.26s of 8s (wall 5.14s), calls 3155, errors 0
+Speed: 1000 hands in 9.39s (106 hands/s)
+RESULT: HALF_DONE
+saved match 2321 half 2; waiting for the other half
+RESULT: HALF_DONE

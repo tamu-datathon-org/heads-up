@@ -1,0 +1,93 @@
+[build] team:   bruhx4  (slug: bruhx4)
+[build] repo:   https://github.com/GrantGallun/plo5-heads-up-bot
+[build] commit: ec6acbcaf135c7920ec858b5baf4756c28ed089e
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bruhx4:ec6acbcaf135c7920ec858b5baf4756c28ed089e
+[build] downloading repository history...
+[build] checking out ec6acbcaf135c7920ec858b5baf4756c28ed089e...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 DONE 0.1s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 90B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#4 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 742.11MB 3.8s done
+#5 DONE 4.3s
+
+#6 [stage-0 2/7] WORKDIR /app
+#6 CACHED
+
+#7 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#7 CACHED
+
+#8 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#8 CACHED
+
+#9 [stage-0 5/7] COPY . /app
+#9 CACHED
+
+#10 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:2e4c266cc42b91ef6e6c059556f75c53c0d977d64a1624c0c22e9fe790a72a47 0.0s done
+#12 exporting config sha256:c47a24ca288f128442eb683a4ea3864adff05b39ec124f18dda0bc0a7bfc2efa 0.0s done
+#12 exporting attestation manifest sha256:f4f1db15c568322f1b71d067af8978c1d12bed4097082e9640f9dc7e0635d7db done
+#12 exporting manifest list sha256:4dfca2299a29de12a4d4180ef47716ad2e8cdf597bf54ab250da8d273485da9c
+#12 exporting manifest list sha256:4dfca2299a29de12a4d4180ef47716ad2e8cdf597bf54ab250da8d273485da9c done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bruhx4:ec6acbcaf135c7920ec858b5baf4756c28ed089e done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bruhx4:ec6acbcaf135c7920ec858b5baf4756c28ed089e
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bruhx4:ec6acbcaf135c7920ec858b5baf4756c28ed089e 10.0s done
+#12 DONE 10.1s
+[build] size added on top of the base: 1566 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 2.8 s: bruhx4 / RangeRider
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: RAISE_HALF in 2 ms
+  ok  /act preflop, facing a pot raise: FOLD in 1 ms
+  ok  /act flop, first to act: CHECK_CALL in 3 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 5 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 5 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bruhx4]
+37fb86c2a767: Waiting
+37fb86c2a767: Layer already exists
+05e0eee5572e: Layer already exists
+c10f966ea67e: Layer already exists
+dc0256ae6e41: Layer already exists
+68bced9e0afa: Layer already exists
+2dc99d2d0a39: Layer already exists
+67167d1e1025: Layer already exists
+0b79f4116d0b: Layer already exists
+0e35a4bbd339: Layer already exists
+b1b5682bc339: Waiting
+4f4fb700ef54: Waiting
+e0cfe501a320: Layer already exists
+e54005e27cde: Waiting
+b1b5682bc339: Layer already exists
+4f4fb700ef54: Layer already exists
+494bf58b4381: Layer already exists
+93c9af8dd236: Layer already exists
+44136fa355b3: Already exists
+e54005e27cde: Pushed
+ec6acbcaf135c7920ec858b5baf4756c28ed089e: digest: sha256:4dfca2299a29de12a4d4180ef47716ad2e8cdf597bf54ab250da8d273485da9c size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bruhx4@sha256:4dfca2299a29de12a4d4180ef47716ad2e8cdf597bf54ab250da8d273485da9c
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "bruhx4", "commit_sha": "ec6acbcaf135c7920ec858b5baf4756c28ed089e", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bruhx4:ec6acbcaf135c7920ec858b5baf4756c28ed089e", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bruhx4@sha256:4dfca2299a29de12a4d4180ef47716ad2e8cdf597bf54ab250da8d273485da9c", "added_bytes": 1642237036}

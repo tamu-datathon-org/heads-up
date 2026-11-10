@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:48244 ...
+waiting for agent2 at http://127.0.0.1:41024 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:48244)  (seat 1)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:41024)  (seat 0)
+
+Half 2: 1000 deals, seed 52bc7363ac39fbaecaaa85c831451784
+Chips: agent1 -1642 (-0.821 bb/deal), agent2 +1642
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.66s of 8s (wall 8.52s), calls 3196, errors 0
+  agent2: thinking 4.11s of 8s (wall 7.01s), calls 2897, errors 0
+Speed: 1000 hands in 15.91s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Xplore / XploreBot (http://127.0.0.1:57983)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:47755)
+
+Duplicate match: 1000 deals (2000 hands), seed 52bc7363ac39fbaecaaa85c831451784
+agent1: -1.888 bb/deal  (std 12.12, stderr 0.383)
+Confidence interval (z=1.96): [-2.639, -1.137] bb/deal
+Reason: interval [-2.639, -1.137] is entirely below 0
+half1: agent1 -2134 chips, agent2 +2134 chips
+half2: agent1 -1642 chips, agent2 +1642 chips
+Faults:
+  agent1 half1: thinking 5.68s of 8s (wall 8.54s), calls 3183, errors 0
+  agent1 half2: thinking 5.66s of 8s (wall 8.52s), calls 3196, errors 0
+  agent2 half1: thinking 4.08s of 8s (wall 6.98s), calls 2904, errors 0
+  agent2 half2: thinking 4.11s of 8s (wall 7.01s), calls 2897, errors 0
+Speed: 2000 hands in 31.83s (63 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (3LSahur / The Larpinator (http://127.0.0.1:47755))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

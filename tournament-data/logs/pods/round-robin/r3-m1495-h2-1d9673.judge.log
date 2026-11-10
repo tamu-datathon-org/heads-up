@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:30794 ...
+waiting for agent2 at http://127.0.0.1:20483 ...
+agent1 = sonion airlines / MainBot (http://127.0.0.1:30794)  (seat 1)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:20483)  (seat 0)
+
+Half 2: 1000 deals, seed 80be7cc74940d461825560f1ab14a588
+Chips: agent1 +1912 (+0.956 bb/deal), agent2 -1912
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.00s of 8s (wall 6.88s), calls 2910, errors 0
+  agent2: thinking 3.00s of 8s (wall 6.05s), calls 3167, errors 0
+Speed: 1000 hands in 13.32s (75 hands/s)
+RESULT: HALF_DONE
+
+agent1 = sonion airlines / MainBot (http://127.0.0.1:21112)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:26811)
+
+Duplicate match: 1000 deals (2000 hands), seed 80be7cc74940d461825560f1ab14a588
+agent1: +1.225 bb/deal  (std 11.06, stderr 0.350)
+Confidence interval (z=1.96): [+0.540, +1.910] bb/deal
+Reason: interval [+0.540, +1.910] is entirely above 0
+half1: agent1 +538 chips, agent2 -538 chips
+half2: agent1 +1912 chips, agent2 -1912 chips
+Faults:
+  agent1 half1: thinking 3.97s of 8s (wall 6.90s), calls 2975, errors 0
+  agent1 half2: thinking 4.00s of 8s (wall 6.88s), calls 2910, errors 0
+  agent2 half1: thinking 2.98s of 8s (wall 5.94s), calls 3088, errors 0
+  agent2 half2: thinking 3.00s of 8s (wall 6.05s), calls 3167, errors 0
+Speed: 2000 hands in 26.57s (75 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (sonion airlines / MainBot (http://127.0.0.1:21112))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

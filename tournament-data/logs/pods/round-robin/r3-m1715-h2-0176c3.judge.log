@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:26236 ...
+waiting for agent2 at http://127.0.0.1:20137 ...
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:26236)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:20137)  (seat 0)
+
+Half 2: 1000 deals, seed 00a6dc6886f55898888361983daf033a
+Chips: agent1 +4830 (+2.415 bb/deal), agent2 -4830
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.95s of 8s (wall 5.32s), calls 3372, errors 0
+  agent2: thinking 1.43s of 8s (wall 4.91s), calls 3954, errors 0
+Speed: 1000 hands in 10.79s (93 hands/s)
+RESULT: HALF_DONE
+saved match 1715 half 2; waiting for the other half
+RESULT: HALF_DONE

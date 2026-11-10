@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:59267 ...
+waiting for agent2 at http://127.0.0.1:52081 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:59267)  (seat 0)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:52081)  (seat 1)
+
+Half 1: 1000 deals, seed eb5802edc470d8848c1428de016fd303
+Chips: agent1 +424 (+0.212 bb/deal), agent2 -424
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.50s of 8s (wall 3.58s), calls 2411, errors 0
+  agent2: thinking 4.92s of 8s (wall 7.08s), calls 2339, errors 0
+Speed: 1000 hands in 10.97s (91 hands/s)
+RESULT: HALF_DONE
+saved match 1596 half 1; waiting for the other half
+RESULT: HALF_DONE

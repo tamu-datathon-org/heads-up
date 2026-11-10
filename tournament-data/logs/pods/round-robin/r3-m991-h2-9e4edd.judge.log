@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:50898 ...
+waiting for agent2 at http://127.0.0.1:53977 ...
+agent1 = team-gorillas / g0072c16 (http://127.0.0.1:50898)  (seat 1)
+agent2 = green-fn / fn-bot (http://127.0.0.1:53977)  (seat 0)
+
+Half 2: 1000 deals, seed 56846608c77a11a866f063ced946e315
+Chips: agent1 +329 (+0.165 bb/deal), agent2 -329
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.50s of 8s (wall 6.30s), calls 2880, errors 0
+  agent2: thinking 3.20s of 8s (wall 6.20s), calls 3316, errors 0
+Speed: 1000 hands in 12.95s (77 hands/s)
+RESULT: HALF_DONE
+saved match 991 half 2; waiting for the other half
+RESULT: HALF_DONE

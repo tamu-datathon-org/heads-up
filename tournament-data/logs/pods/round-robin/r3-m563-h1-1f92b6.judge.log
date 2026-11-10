@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:50098 ...
+waiting for agent2 at http://127.0.0.1:32815 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:50098)  (seat 0)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:32815)  (seat 1)
+
+Half 1: 1000 deals, seed 73033f1032f8d4dfb2ef28d17e4ee298
+Chips: agent1 +318 (+0.159 bb/deal), agent2 -318
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.49s of 8s (wall 3.99s), calls 2613, errors 0
+  agent2: thinking 1.70s of 8s (wall 4.35s), calls 2791, errors 0
+Speed: 1000 hands in 8.76s (114 hands/s)
+RESULT: HALF_DONE
+saved match 563 half 1; waiting for the other half
+RESULT: HALF_DONE

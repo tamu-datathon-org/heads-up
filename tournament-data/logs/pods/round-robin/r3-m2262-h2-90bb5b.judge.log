@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:34458 ...
+waiting for agent2 at http://127.0.0.1:51403 ...
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:34458)  (seat 1)
+agent2 = big-cheese / PocketPilot (http://127.0.0.1:51403)  (seat 0)
+
+Half 2: 1000 deals, seed c3eedcf3b8fc2f6f7cfc6c1e38384b4c
+Chips: agent1 -1714 (-0.857 bb/deal), agent2 +1714
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.50s of 8s (wall 4.13s), calls 2856, errors 0
+  agent2: thinking 0.76s of 8s (wall 3.35s), calls 2730, errors 0
+Speed: 1000 hands in 7.93s (126 hands/s)
+RESULT: HALF_DONE
+saved match 2262 half 2; waiting for the other half
+RESULT: HALF_DONE

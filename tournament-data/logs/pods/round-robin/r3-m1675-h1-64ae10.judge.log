@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:37556 ...
+waiting for agent2 at http://127.0.0.1:54523 ...
+agent1 = gcc / Po (http://127.0.0.1:37556)  (seat 0)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:54523)  (seat 1)
+
+Half 1: 1000 deals, seed c16a217ecf85aa3d7fe73661738da3c0
+Chips: agent1 +1440 (+0.720 bb/deal), agent2 -1440
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.92s of 8s (wall 4.47s), calls 2850, errors 0
+  agent2: thinking 2.30s of 8s (wall 4.85s), calls 2850, errors 0
+Speed: 1000 hands in 9.69s (103 hands/s)
+RESULT: HALF_DONE
+saved match 1675 half 1; waiting for the other half
+RESULT: HALF_DONE

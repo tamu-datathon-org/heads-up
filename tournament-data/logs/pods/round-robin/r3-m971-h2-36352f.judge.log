@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:32033 ...
+waiting for agent2 at http://127.0.0.1:53470 ...
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:32033)  (seat 1)
+agent2 = Team Mustangs / Sixplus (http://127.0.0.1:53470)  (seat 0)
+
+Half 2: 1000 deals, seed 437c0b7133672fe2e3fc35174a0bfe24
+Chips: agent1 +499 (+0.249 bb/deal), agent2 -499
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.02s of 8s (wall 1.43s), calls 2771, errors 0
+  agent2: thinking 3.29s of 8s (wall 6.03s), calls 2740, errors 0
+Speed: 1000 hands in 7.85s (127 hands/s)
+RESULT: HALF_DONE
+
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:59125)
+agent2 = Team Mustangs / Sixplus (http://127.0.0.1:34095)
+
+Duplicate match: 1000 deals (2000 hands), seed 437c0b7133672fe2e3fc35174a0bfe24
+agent1: +0.672 bb/deal  (std 11.80, stderr 0.373)
+Confidence interval (z=1.96): [-0.059, +1.403] bb/deal
+Reason: interval [-0.059, +1.403] includes 0
+half1: agent1 +845 chips, agent2 -845 chips
+half2: agent1 +499 chips, agent2 -499 chips
+Faults:
+  agent1 half1: thinking 0.04s of 8s (wall 1.41s), calls 2687, errors 0
+  agent1 half2: thinking 0.02s of 8s (wall 1.43s), calls 2771, errors 0
+  agent2 half1: thinking 3.21s of 8s (wall 5.93s), calls 2718, errors 0
+  agent2 half2: thinking 3.29s of 8s (wall 6.03s), calls 2740, errors 0
+Speed: 2000 hands in 15.55s (129 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

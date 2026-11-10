@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:56922 ...
+waiting for agent2 at http://127.0.0.1:30692 ...
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:56922)  (seat 0)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:30692)  (seat 1)
+
+Half 1: 1000 deals, seed 6cb7ce36436c1c6ec4675a4843fcb05d
+Chips: agent1 +1060 (+0.530 bb/deal), agent2 -1060
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.47s of 8s (wall 3.79s), calls 2468, errors 0
+  agent2: thinking 0.08s of 8s (wall 2.36s), calls 2941, errors 0
+Speed: 1000 hands in 6.52s (153 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:56922)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:30692)
+
+Duplicate match: 1000 deals (2000 hands), seed 6cb7ce36436c1c6ec4675a4843fcb05d
+agent1: -0.777 bb/deal  (std 18.21, stderr 0.576)
+Confidence interval (z=1.96): [-1.906, +0.351] bb/deal
+Reason: interval [-1.906, +0.351] includes 0
+half1: agent1 +1060 chips, agent2 -1060 chips
+half2: agent1 -2615 chips, agent2 +2615 chips
+Faults:
+  agent1 half1: thinking 1.47s of 8s (wall 3.79s), calls 2468, errors 0
+  agent1 half2: thinking 1.23s of 8s (wall 3.35s), calls 2283, errors 0
+  agent2 half1: thinking 0.08s of 8s (wall 2.36s), calls 2941, errors 0
+  agent2 half2: thinking 0.06s of 8s (wall 2.25s), calls 2874, errors 0
+Speed: 2000 hands in 12.47s (160 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

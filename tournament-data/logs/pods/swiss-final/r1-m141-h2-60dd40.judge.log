@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:55698 ...
+waiting for agent2 at http://127.0.0.1:58059 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:55698)  (seat 1)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:58059)  (seat 0)
+
+Half 2: 1000 deals, seed 1aa265a52964a18fd899d9cb848e757b
+Chips: agent1 +747 (+0.373 bb/deal), agent2 -747
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.25s of 8s (wall 2.83s), calls 2996, errors 0
+  agent2: thinking 0.02s of 8s (wall 1.45s), calls 2952, errors 0
+Speed: 1000 hands in 4.68s (214 hands/s)
+RESULT: HALF_DONE
+saved match 141 half 2; waiting for the other half
+RESULT: HALF_DONE

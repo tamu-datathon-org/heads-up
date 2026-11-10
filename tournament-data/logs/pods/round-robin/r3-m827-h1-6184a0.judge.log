@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:34838 ...
+waiting for agent2 at http://127.0.0.1:44636 ...
+agent1 = green-fn / fn-bot (http://127.0.0.1:34838)  (seat 0)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:44636)  (seat 1)
+
+Half 1: 1000 deals, seed 602f8eca23d25c68720af0cc8dd0ee3a
+Chips: agent1 +1457 (+0.729 bb/deal), agent2 -1457
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.16s of 8s (wall 6.33s), calls 3396, errors 0
+  agent2: thinking 3.59s of 8s (wall 7.00s), calls 3485, errors 0
+Speed: 1000 hands in 13.84s (72 hands/s)
+RESULT: HALF_DONE
+saved match 827 half 1; waiting for the other half
+RESULT: HALF_DONE

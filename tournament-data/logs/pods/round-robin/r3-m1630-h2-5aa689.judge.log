@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:41844 ...
+waiting for agent2 at http://127.0.0.1:57069 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:41844)  (seat 1)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:57069)  (seat 0)
+
+Half 2: 1000 deals, seed 15314f6ad2cc32ab1e5695dbf0fde051
+Chips: agent1 +1732 (+0.866 bb/deal), agent2 -1732
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.31s of 8s (wall 3.97s), calls 2929, errors 0
+  agent2: thinking 1.62s of 8s (wall 3.96s), calls 2437, errors 0
+Speed: 1000 hands in 8.32s (120 hands/s)
+RESULT: HALF_DONE
+saved match 1630 half 2; waiting for the other half
+RESULT: HALF_DONE

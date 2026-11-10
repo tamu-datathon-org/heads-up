@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:48557 ...
+waiting for agent2 at http://127.0.0.1:20158 ...
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:48557)  (seat 0)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:20158)  (seat 1)
+
+Half 1: 1000 deals, seed 8d3f624ee4ee5253fcabf05b96f5fc1c
+Chips: agent1 +86 (+0.043 bb/deal), agent2 -86
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.75s of 8s (wall 4.49s), calls 2731, errors 0
+  agent2: thinking 1.66s of 8s (wall 4.66s), calls 3198, errors 0
+Speed: 1000 hands in 9.58s (104 hands/s)
+RESULT: HALF_DONE
+saved match 1642 half 1; waiting for the other half
+RESULT: HALF_DONE

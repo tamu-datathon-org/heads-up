@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:51497 ...
+waiting for agent2 at http://127.0.0.1:58054 ...
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:51497)  (seat 1)
+agent2 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:58054)  (seat 0)
+
+Half 2: 1000 deals, seed 3dd9574629af5c2cf92e22ce8ad1622e
+Chips: agent1 +4255 (+2.127 bb/deal), agent2 -4255
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 6.83s of 8s (wall 10.17s), calls 3343, errors 0
+  agent2: thinking 4.50s of 8s (wall 7.89s), calls 3876, errors 0
+Speed: 1000 hands in 18.69s (54 hands/s)
+RESULT: HALF_DONE
+
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:24532)
+agent2 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:34835)
+
+Duplicate match: 1000 deals (2000 hands), seed 3dd9574629af5c2cf92e22ce8ad1622e
+agent1: +3.737 bb/deal  (std 17.36, stderr 0.549)
+Confidence interval (z=1.96): [+2.661, +4.814] bb/deal
+Reason: interval [+2.661, +4.814] is entirely above 0
+half1: agent1 +3220 chips, agent2 -3220 chips
+half2: agent1 +4255 chips, agent2 -4255 chips
+Faults:
+  agent1 half1: thinking 6.77s of 8s (wall 10.06s), calls 3295, errors 0
+  agent1 half2: thinking 6.83s of 8s (wall 10.17s), calls 3343, errors 0
+  agent2 half1: thinking 4.54s of 8s (wall 7.96s), calls 3820, errors 0
+  agent2 half2: thinking 4.50s of 8s (wall 7.89s), calls 3876, errors 0
+Speed: 2000 hands in 37.30s (54 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (the piggy 🐷 / FlushOverBoat (http://127.0.0.1:24532))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

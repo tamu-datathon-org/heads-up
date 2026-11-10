@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:34389 ...
+waiting for agent2 at http://127.0.0.1:37484 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:34389)  (seat 0)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:37484)  (seat 1)
+
+Half 1: 1000 deals, seed 314865bab406816bf041b57e7e3f60fc
+Chips: agent1 -1257 (-0.628 bb/deal), agent2 +1257
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.29s of 8s (wall 4.45s), calls 3267, errors 0
+  agent2: thinking 2.38s of 8s (wall 5.37s), calls 3254, errors 0
+Speed: 1000 hands in 10.26s (97 hands/s)
+RESULT: HALF_DONE
+saved match 585 half 1; waiting for the other half
+RESULT: HALF_DONE

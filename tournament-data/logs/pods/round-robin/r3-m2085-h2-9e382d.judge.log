@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:22471 ...
+waiting for agent2 at http://127.0.0.1:50783 ...
+agent1 = jram / joker (http://127.0.0.1:22471)  (seat 1)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:50783)  (seat 0)
+
+Half 2: 1000 deals, seed 86060191f0e658ff229e80445ffe7a2f
+Chips: agent1 +742 (+0.371 bb/deal), agent2 -742
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.17s of 8s (wall 5.98s), calls 2983, errors 0
+  agent2: thinking 3.46s of 8s (wall 6.36s), calls 3255, errors 0
+Speed: 1000 hands in 12.82s (78 hands/s)
+RESULT: HALF_DONE
+
+agent1 = jram / joker (http://127.0.0.1:40831)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:24702)
+
+Duplicate match: 1000 deals (2000 hands), seed 86060191f0e658ff229e80445ffe7a2f
+agent1: +0.552 bb/deal  (std 9.87, stderr 0.312)
+Confidence interval (z=1.96): [-0.060, +1.164] bb/deal
+Reason: interval [-0.060, +1.164] includes 0
+half1: agent1 +362 chips, agent2 -362 chips
+half2: agent1 +742 chips, agent2 -742 chips
+Faults:
+  agent1 half1: thinking 3.06s of 8s (wall 5.84s), calls 2979, errors 0
+  agent1 half2: thinking 3.17s of 8s (wall 5.98s), calls 2983, errors 0
+  agent2 half1: thinking 3.32s of 8s (wall 6.17s), calls 3224, errors 0
+  agent2 half2: thinking 3.46s of 8s (wall 6.36s), calls 3255, errors 0
+Speed: 2000 hands in 25.30s (79 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

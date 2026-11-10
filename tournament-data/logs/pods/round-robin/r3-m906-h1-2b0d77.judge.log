@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:35220 ...
+waiting for agent2 at http://127.0.0.1:54507 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:35220)  (seat 0)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:54507)  (seat 1)
+
+Half 1: 1000 deals, seed f29f79aed8171df258d2ece1a86ff683
+Chips: agent1 +757 (+0.379 bb/deal), agent2 -757
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.32s of 8s (wall 6.03s), calls 2922, errors 0
+  agent2: thinking 1.67s of 8s (wall 4.19s), calls 3052, errors 0
+Speed: 1000 hands in 10.60s (94 hands/s)
+RESULT: HALF_DONE
+saved match 906 half 1; waiting for the other half
+RESULT: HALF_DONE

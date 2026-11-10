@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:29296 ...
+waiting for agent2 at http://127.0.0.1:30961 ...
+agent1 = bongo / reallybadagent (http://127.0.0.1:29296)  (seat 0)
+agent2 = outliers / outliers-bot (http://127.0.0.1:30961)  (seat 1)
+
+Half 1: 1000 deals, seed 32f3a5b4c10e4dd28f336a07938cc6be
+Chips: agent1 -9957 (-4.979 bb/deal), agent2 +9957
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.86s), calls 2917, errors 0  TIME BANK EMPTY (235 calls skipped)
+  agent2: thinking 1.76s of 8s (wall 4.34s), calls 2659, errors 0
+Speed: 1000 hands in 15.70s (64 hands/s)
+RESULT: HALF_DONE
+saved match 1392 half 1; waiting for the other half
+RESULT: HALF_DONE

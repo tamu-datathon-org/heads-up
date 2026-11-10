@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:26121 ...
+waiting for agent2 at http://127.0.0.1:59272 ...
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:26121)  (seat 1)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:59272)  (seat 0)
+
+Half 2: 1000 deals, seed 99249bc33e24d2d76cb29901020964d0
+Chips: agent1 +3179 (+1.589 bb/deal), agent2 -3179
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.23s of 8s (wall 5.61s), calls 2384, errors 0
+  agent2: thinking 5.17s of 8s (wall 7.83s), calls 2756, errors 0
+Speed: 1000 hands in 13.80s (72 hands/s)
+RESULT: HALF_DONE
+saved match 1622 half 2; waiting for the other half
+RESULT: HALF_DONE

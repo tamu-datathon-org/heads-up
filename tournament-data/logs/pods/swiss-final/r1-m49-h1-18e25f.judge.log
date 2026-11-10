@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:20704 ...
+waiting for agent2 at http://127.0.0.1:28918 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:20704)  (seat 0)
+agent2 = Rayha Manam / RangeReader (http://127.0.0.1:28918)  (seat 1)
+
+Half 1: 1000 deals, seed d218e449ac606dd7e1d28d6b5c982d40
+Chips: agent1 +1329 (+0.664 bb/deal), agent2 -1329
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.16s of 8s (wall 2.52s), calls 2714, errors 0
+  agent2: thinking 3.51s of 8s (wall 6.48s), calls 2971, errors 0
+Speed: 1000 hands in 9.41s (106 hands/s)
+RESULT: HALF_DONE
+saved match 49 half 1; waiting for the other half
+RESULT: HALF_DONE

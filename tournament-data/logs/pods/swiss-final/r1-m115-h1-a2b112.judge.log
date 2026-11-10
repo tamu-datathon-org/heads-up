@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:54764 ...
+waiting for agent2 at http://127.0.0.1:49008 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:54764)  (seat 0)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:49008)  (seat 1)
+
+Half 1: 1000 deals, seed b956924bdc049ded81ccc5918e030dee
+Chips: agent1 -920 (-0.460 bb/deal), agent2 +920
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.97s of 8s (wall 4.71s), calls 3264, errors 0
+  agent2: thinking 2.54s of 8s (wall 5.53s), calls 3254, errors 0
+Speed: 1000 hands in 10.69s (94 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:54764)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:49008)
+
+Duplicate match: 1000 deals (2000 hands), seed b956924bdc049ded81ccc5918e030dee
+agent1: -0.190 bb/deal  (std 8.94, stderr 0.283)
+Confidence interval (z=1.96): [-0.744, +0.364] bb/deal
+Reason: interval [-0.744, +0.364] includes 0
+half1: agent1 -920 chips, agent2 +920 chips
+half2: agent1 +540 chips, agent2 -540 chips
+Faults:
+  agent1 half1: thinking 1.97s of 8s (wall 4.71s), calls 3264, errors 0
+  agent1 half2: thinking 1.87s of 8s (wall 4.52s), calls 3175, errors 0
+  agent2 half1: thinking 2.54s of 8s (wall 5.53s), calls 3254, errors 0
+  agent2 half2: thinking 2.42s of 8s (wall 5.33s), calls 3205, errors 0
+Speed: 2000 hands in 20.98s (95 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

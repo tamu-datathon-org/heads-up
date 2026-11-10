@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:39808 ...
+waiting for agent2 at http://127.0.0.1:27491 ...
+agent1 = byte_me / Blueprint (http://127.0.0.1:39808)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:27491)  (seat 0)
+
+Half 2: 1000 deals, seed 15335549a86e80c7b28f7b9fe438a5e3
+Chips: agent1 +3145 (+1.573 bb/deal), agent2 -3145
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.29s of 8s (wall 2.83s), calls 2884, errors 0
+  agent2: thinking 8.00s of 8s (wall 11.07s), calls 3143, errors 0  TIME BANK EMPTY (357 calls skipped)
+Speed: 1000 hands in 14.42s (69 hands/s)
+RESULT: HALF_DONE
+saved match 2014 half 2; waiting for the other half
+RESULT: HALF_DONE

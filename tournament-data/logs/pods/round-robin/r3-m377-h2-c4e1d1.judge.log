@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:41617 ...
+waiting for agent2 at http://127.0.0.1:36525 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:41617)  (seat 1)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:36525)  (seat 0)
+
+Half 2: 1000 deals, seed ded9f0cfc4f55cff532b433cc28199e5
+Chips: agent1 +2507 (+1.254 bb/deal), agent2 -2507
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.39s of 8s (wall 5.07s), calls 2788, errors 0
+  agent2: thinking 4.66s of 8s (wall 7.50s), calls 3131, errors 0
+Speed: 1000 hands in 13.01s (77 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:32806)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:30316)
+
+Duplicate match: 1000 deals (2000 hands), seed ded9f0cfc4f55cff532b433cc28199e5
+agent1: +1.726 bb/deal  (std 10.75, stderr 0.340)
+Confidence interval (z=1.96): [+1.060, +2.392] bb/deal
+Reason: interval [+1.060, +2.392] is entirely above 0
+half1: agent1 +945 chips, agent2 -945 chips
+half2: agent1 +2507 chips, agent2 -2507 chips
+Faults:
+  agent1 half1: thinking 2.21s of 8s (wall 4.89s), calls 2846, errors 0
+  agent1 half2: thinking 2.39s of 8s (wall 5.07s), calls 2788, errors 0
+  agent2 half1: thinking 4.44s of 8s (wall 7.25s), calls 3184, errors 0
+  agent2 half2: thinking 4.66s of 8s (wall 7.50s), calls 3131, errors 0
+Speed: 2000 hands in 25.60s (78 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (TwoStack / DoubleStack (http://127.0.0.1:32806))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38898 ...
+waiting for agent2 at http://127.0.0.1:28139 ...
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:38898)  (seat 0)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:28139)  (seat 1)
+
+Half 1: 1000 deals, seed de8a037d3538c9488ecdcffc2635d4ea
+Chips: agent1 +651 (+0.326 bb/deal), agent2 -651
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.45s of 8s (wall 3.90s), calls 2561, errors 0
+  agent2: thinking 5.11s of 8s (wall 7.66s), calls 2699, errors 0
+Speed: 1000 hands in 11.92s (84 hands/s)
+RESULT: HALF_DONE
+saved match 1594 half 1; waiting for the other half
+RESULT: HALF_DONE

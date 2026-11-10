@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:32221 ...
+waiting for agent2 at http://127.0.0.1:41850 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:32221)  (seat 1)
+agent2 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:41850)  (seat 0)
+
+Half 2: 1000 deals, seed 1a99b982e6fc2cd0c20d925d6c5ab5e6
+Chips: agent1 +1761 (+0.880 bb/deal), agent2 -1761
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.16s of 8s (wall 3.12s), calls 3461, errors 0
+  agent2: thinking 4.25s of 8s (wall 7.53s), calls 3725, errors 0
+Speed: 1000 hands in 11.17s (89 hands/s)
+RESULT: HALF_DONE
+
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:36642)
+agent2 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:51478)
+
+Duplicate match: 1000 deals (2000 hands), seed 1a99b982e6fc2cd0c20d925d6c5ab5e6
+agent1: +1.612 bb/deal  (std 12.19, stderr 0.386)
+Confidence interval (z=1.96): [+0.856, +2.368] bb/deal
+Reason: interval [+0.856, +2.368] is entirely above 0
+half1: agent1 +1463 chips, agent2 -1463 chips
+half2: agent1 +1761 chips, agent2 -1761 chips
+Faults:
+  agent1 half1: thinking 0.12s of 8s (wall 2.92s), calls 3394, errors 0
+  agent1 half2: thinking 0.16s of 8s (wall 3.12s), calls 3461, errors 0
+  agent2 half1: thinking 4.23s of 8s (wall 7.39s), calls 3645, errors 0
+  agent2 half2: thinking 4.25s of 8s (wall 7.53s), calls 3725, errors 0
+Speed: 2000 hands in 21.98s (91 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:36642))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

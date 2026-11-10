@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49417 ...
+waiting for agent2 at http://127.0.0.1:59060 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:49417)  (seat 0)
+agent2 = sonion airlines / MainBot (http://127.0.0.1:59060)  (seat 1)
+
+Half 1: 1000 deals, seed b4e56769c62baef06669d2dab90c636c
+Chips: agent1 -1404 (-0.702 bb/deal), agent2 +1404
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.02s of 8s (wall 4.15s), calls 3604, errors 0
+  agent2: thinking 3.69s of 8s (wall 6.87s), calls 3235, errors 0
+Speed: 1000 hands in 11.46s (87 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:49417)
+agent2 = sonion airlines / MainBot (http://127.0.0.1:59060)
+
+Duplicate match: 1000 deals (2000 hands), seed b4e56769c62baef06669d2dab90c636c
+agent1: -1.456 bb/deal  (std 11.25, stderr 0.356)
+Confidence interval (z=1.96): [-2.153, -0.758] bb/deal
+Reason: interval [-2.153, -0.758] is entirely below 0
+half1: agent1 -1404 chips, agent2 +1404 chips
+half2: agent1 -1507 chips, agent2 +1507 chips
+Faults:
+  agent1 half1: thinking 1.02s of 8s (wall 4.15s), calls 3604, errors 0
+  agent1 half2: thinking 1.04s of 8s (wall 4.15s), calls 3572, errors 0
+  agent2 half1: thinking 3.69s of 8s (wall 6.87s), calls 3235, errors 0
+  agent2 half2: thinking 3.56s of 8s (wall 6.77s), calls 3274, errors 0
+Speed: 2000 hands in 22.81s (88 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (sonion airlines / MainBot (http://127.0.0.1:59060))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

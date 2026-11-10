@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32838 ...
+waiting for agent2 at http://127.0.0.1:30441 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:32838)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:30441)  (seat 0)
+
+Half 2: 1000 deals, seed 7364b9fbfccef3d4b12c63b74cc322cc
+Chips: agent1 -170 (-0.085 bb/deal), agent2 +170
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.41s of 8s (wall 7.17s), calls 3073, errors 0
+  agent2: thinking 1.87s of 8s (wall 4.63s), calls 3092, errors 0
+Speed: 1000 hands in 12.25s (82 hands/s)
+RESULT: HALF_DONE
+saved match 1700 half 2; waiting for the other half
+RESULT: HALF_DONE

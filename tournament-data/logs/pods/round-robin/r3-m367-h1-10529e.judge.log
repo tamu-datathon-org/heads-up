@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:59155 ...
+waiting for agent2 at http://127.0.0.1:38078 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:59155)  (seat 0)
+agent2 = outliers / outliers-bot (http://127.0.0.1:38078)  (seat 1)
+
+Half 1: 1000 deals, seed 67df7058d76d644eade3f95ae21e69c8
+Chips: agent1 +36 (+0.018 bb/deal), agent2 -36
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.42s of 8s (wall 4.95s), calls 2662, errors 0
+  agent2: thinking 2.30s of 8s (wall 4.80s), calls 2673, errors 0
+Speed: 1000 hands in 10.18s (98 hands/s)
+RESULT: HALF_DONE
+saved match 367 half 1; waiting for the other half
+RESULT: HALF_DONE

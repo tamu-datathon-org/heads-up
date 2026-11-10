@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:23584 ...
+waiting for agent2 at http://127.0.0.1:50709 ...
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:23584)  (seat 0)
+agent2 = hack the hackers / hack ag (http://127.0.0.1:50709)  (seat 1)
+
+Half 1: 1000 deals, seed e3c1e4b7db96c258f6207ad39fc2b473
+Chips: agent1 -7957 (-3.978 bb/deal), agent2 +7957
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.53s of 8s (wall 7.97s), calls 4084, errors 0
+  agent2: thinking 1.62s of 8s (wall 5.25s), calls 3680, errors 0
+Speed: 1000 hands in 13.83s (72 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:23584)
+agent2 = hack the hackers / hack ag (http://127.0.0.1:50709)
+
+Duplicate match: 1000 deals (2000 hands), seed e3c1e4b7db96c258f6207ad39fc2b473
+agent1: -5.599 bb/deal  (std 14.98, stderr 0.474)
+Confidence interval (z=1.96): [-6.527, -4.671] bb/deal
+Reason: interval [-6.527, -4.671] is entirely below 0
+half1: agent1 -7957 chips, agent2 +7957 chips
+half2: agent1 -3241 chips, agent2 +3241 chips
+Faults:
+  agent1 half1: thinking 4.53s of 8s (wall 7.97s), calls 4084, errors 0
+  agent1 half2: thinking 4.42s of 8s (wall 7.80s), calls 3755, errors 0
+  agent2 half1: thinking 1.62s of 8s (wall 5.25s), calls 3680, errors 0
+  agent2 half2: thinking 1.72s of 8s (wall 5.17s), calls 3495, errors 0
+Speed: 2000 hands in 27.36s (73 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (hack the hackers / hack ag (http://127.0.0.1:50709))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

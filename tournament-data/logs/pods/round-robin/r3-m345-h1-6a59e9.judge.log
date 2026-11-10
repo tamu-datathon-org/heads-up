@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:58799 ...
+waiting for agent2 at http://127.0.0.1:38299 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:58799)  (seat 0)
+agent2 = Goop / PokerStink (http://127.0.0.1:38299)  (seat 1)
+
+Half 1: 1000 deals, seed e657b50ccb466cf15e8f0fccb1c431ea
+Chips: agent1 +4619 (+2.309 bb/deal), agent2 -4619
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.59s of 8s (wall 8.02s), calls 3672, errors 0
+  agent2: thinking 4.48s of 8s (wall 8.21s), calls 4071, errors 0
+Speed: 1000 hands in 16.85s (59 hands/s)
+RESULT: HALF_DONE
+saved match 345 half 1; waiting for the other half
+RESULT: HALF_DONE

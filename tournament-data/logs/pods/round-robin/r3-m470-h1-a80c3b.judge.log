@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47806 ...
+waiting for agent2 at http://127.0.0.1:44782 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:47806)  (seat 0)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:44782)  (seat 1)
+
+Half 1: 1000 deals, seed 9f11ef29e621c2425678d3cd3b491990
+Chips: agent1 -1681 (-0.841 bb/deal), agent2 +1681
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.13s), calls 2126, errors 0  TIME BANK EMPTY (602 calls skipped)
+  agent2: thinking 2.73s of 8s (wall 4.84s), calls 2322, errors 0
+Speed: 1000 hands in 15.36s (65 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:47806)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:44782)
+
+Duplicate match: 1000 deals (2000 hands), seed 9f11ef29e621c2425678d3cd3b491990
+agent1: -2.159 bb/deal  (std 8.43, stderr 0.267)
+Confidence interval (z=1.96): [-2.681, -1.636] bb/deal
+Reason: interval [-2.681, -1.636] is entirely below 0
+half1: agent1 -1681 chips, agent2 +1681 chips
+half2: agent1 -2636 chips, agent2 +2636 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.13s), calls 2126, errors 0  TIME BANK EMPTY (602 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.07s), calls 2066, errors 0  TIME BANK EMPTY (628 calls skipped)
+  agent2 half1: thinking 2.73s of 8s (wall 4.84s), calls 2322, errors 0
+  agent2 half2: thinking 2.68s of 8s (wall 4.78s), calls 2263, errors 0
+Speed: 2000 hands in 30.61s (65 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:44782))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

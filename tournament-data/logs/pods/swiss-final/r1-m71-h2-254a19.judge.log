@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26162 ...
+waiting for agent2 at http://127.0.0.1:20541 ...
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:26162)  (seat 1)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:20541)  (seat 0)
+
+Half 2: 1000 deals, seed 0617eb41a3024e2c275b5952426869ad
+Chips: agent1 -874 (-0.437 bb/deal), agent2 +874
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.92s of 8s (wall 7.24s), calls 3490, errors 0
+  agent2: thinking 1.85s of 8s (wall 4.99s), calls 3247, errors 0
+Speed: 1000 hands in 12.72s (79 hands/s)
+RESULT: HALF_DONE
+
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:26687)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:51811)
+
+Duplicate match: 1000 deals (2000 hands), seed 0617eb41a3024e2c275b5952426869ad
+agent1: -0.915 bb/deal  (std 11.71, stderr 0.370)
+Confidence interval (z=1.96): [-1.641, -0.189] bb/deal
+Reason: interval [-1.641, -0.189] is entirely below 0
+half1: agent1 -956 chips, agent2 +956 chips
+half2: agent1 -874 chips, agent2 +874 chips
+Faults:
+  agent1 half1: thinking 3.73s of 8s (wall 6.61s), calls 3025, errors 0
+  agent1 half2: thinking 3.92s of 8s (wall 7.24s), calls 3490, errors 0
+  agent2 half1: thinking 1.92s of 8s (wall 4.86s), calls 3041, errors 0
+  agent2 half2: thinking 1.85s of 8s (wall 4.99s), calls 3247, errors 0
+Speed: 2000 hands in 24.64s (81 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (HeadsUpBot / hybridX-v8 (http://127.0.0.1:51811))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

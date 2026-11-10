@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:30976 ...
+waiting for agent2 at http://127.0.0.1:57701 ...
+agent1 = Razor / ShortStackSolver (http://127.0.0.1:30976)  (seat 1)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:57701)  (seat 0)
+
+Half 2: 1000 deals, seed f378b2952a70b11cc258554999378995
+Chips: agent1 +1373 (+0.686 bb/deal), agent2 -1373
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.54s of 8s (wall 2.89s), calls 2779, errors 0
+  agent2: thinking 2.92s of 8s (wall 5.35s), calls 2423, errors 0
+Speed: 1000 hands in 8.60s (116 hands/s)
+RESULT: HALF_DONE
+saved match 695 half 2; waiting for the other half
+RESULT: HALF_DONE

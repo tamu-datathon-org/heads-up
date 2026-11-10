@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:59810 ...
+waiting for agent2 at http://127.0.0.1:54513 ...
+agent1 = team_max / DeepRL_pop3 (http://127.0.0.1:59810)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:54513)  (seat 0)
+
+Half 2: 1000 deals, seed 190df10655460c6b08a5ca03b6161649
+Chips: agent1 -51 (-0.025 bb/deal), agent2 +51
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.88s of 8s (wall 4.78s), calls 2975, errors 0
+  agent2: thinking 2.78s of 8s (wall 5.56s), calls 3000, errors 0
+Speed: 1000 hands in 10.78s (93 hands/s)
+RESULT: HALF_DONE
+saved match 2127 half 2; waiting for the other half
+RESULT: HALF_DONE

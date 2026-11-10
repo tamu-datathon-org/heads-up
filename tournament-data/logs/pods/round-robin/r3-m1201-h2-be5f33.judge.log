@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43607 ...
+waiting for agent2 at http://127.0.0.1:49336 ...
+agent1 = Team AURA / Aura-Farmer (http://127.0.0.1:43607)  (seat 1)
+agent2 = Minsky / SDBot (http://127.0.0.1:49336)  (seat 0)
+
+Half 2: 1000 deals, seed fabe0f4dc93d9c7dc66db40f4369a912
+Chips: agent1 -4260 (-2.130 bb/deal), agent2 +4260
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.35s of 8s (wall 5.04s), calls 2910, errors 0
+  agent2: thinking 3.25s of 8s (wall 6.01s), calls 2799, errors 0
+Speed: 1000 hands in 11.46s (87 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team AURA / Aura-Farmer (http://127.0.0.1:28016)
+agent2 = Minsky / SDBot (http://127.0.0.1:33691)
+
+Duplicate match: 1000 deals (2000 hands), seed fabe0f4dc93d9c7dc66db40f4369a912
+agent1: -3.911 bb/deal  (std 18.96, stderr 0.599)
+Confidence interval (z=1.96): [-5.086, -2.736] bb/deal
+Reason: interval [-5.086, -2.736] is entirely below 0
+half1: agent1 -3562 chips, agent2 +3562 chips
+half2: agent1 -4260 chips, agent2 +4260 chips
+Faults:
+  agent1 half1: thinking 2.24s of 8s (wall 4.86s), calls 2841, errors 0
+  agent1 half2: thinking 2.35s of 8s (wall 5.04s), calls 2910, errors 0
+  agent2 half1: thinking 3.05s of 8s (wall 5.75s), calls 2726, errors 0
+  agent2 half2: thinking 3.25s of 8s (wall 6.01s), calls 2799, errors 0
+Speed: 2000 hands in 22.50s (89 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Minsky / SDBot (http://127.0.0.1:33691))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

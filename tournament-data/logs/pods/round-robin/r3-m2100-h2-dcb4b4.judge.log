@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:50893 ...
+waiting for agent2 at http://127.0.0.1:39458 ...
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:50893)  (seat 1)
+agent2 = gcc / Po (http://127.0.0.1:39458)  (seat 0)
+
+Half 2: 1000 deals, seed 7eae20639d19c2eab66819cecd7c9f92
+Chips: agent1 -571 (-0.285 bb/deal), agent2 +571
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.06s of 8s (wall 4.20s), calls 3310, errors 0
+  agent2: thinking 2.22s of 8s (wall 5.05s), calls 3135, errors 0
+Speed: 1000 hands in 9.74s (103 hands/s)
+RESULT: HALF_DONE
+
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:57118)
+agent2 = gcc / Po (http://127.0.0.1:43144)
+
+Duplicate match: 1000 deals (2000 hands), seed 7eae20639d19c2eab66819cecd7c9f92
+agent1: -2.624 bb/deal  (std 15.72, stderr 0.497)
+Confidence interval (z=1.96): [-3.599, -1.649] bb/deal
+Reason: interval [-3.599, -1.649] is entirely below 0
+half1: agent1 -4677 chips, agent2 +4677 chips
+half2: agent1 -571 chips, agent2 +571 chips
+Faults:
+  agent1 half1: thinking 0.92s of 8s (wall 4.11s), calls 3389, errors 0
+  agent1 half2: thinking 1.06s of 8s (wall 4.20s), calls 3310, errors 0
+  agent2 half1: thinking 2.30s of 8s (wall 5.16s), calls 3180, errors 0
+  agent2 half2: thinking 2.22s of 8s (wall 5.05s), calls 3135, errors 0
+Speed: 2000 hands in 19.48s (103 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (gcc / Po (http://127.0.0.1:43144))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

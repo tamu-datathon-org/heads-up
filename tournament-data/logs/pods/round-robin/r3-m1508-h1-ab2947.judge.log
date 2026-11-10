@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:31007 ...
+waiting for agent2 at http://127.0.0.1:22960 ...
+agent1 = TeamPolaris / PolarisAgent (http://127.0.0.1:31007)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:22960)  (seat 1)
+
+Half 1: 1000 deals, seed 62b0aaee483686251046d792deda7e56
+Chips: agent1 +315 (+0.158 bb/deal), agent2 -315
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.69s of 8s (wall 6.89s), calls 3334, errors 0
+  agent2: thinking 1.88s of 8s (wall 5.05s), calls 3561, errors 0
+Speed: 1000 hands in 12.44s (80 hands/s)
+RESULT: HALF_DONE
+saved match 1508 half 1; waiting for the other half
+RESULT: HALF_DONE

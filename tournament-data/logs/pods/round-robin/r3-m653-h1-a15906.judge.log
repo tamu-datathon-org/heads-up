@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:20568 ...
+waiting for agent2 at http://127.0.0.1:32324 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:20568)  (seat 0)
+agent2 = Starfish / Starfish (http://127.0.0.1:32324)  (seat 1)
+
+Half 1: 1000 deals, seed d1f9e3074996f05e86c2462653de2894
+Chips: agent1 -1488 (-0.744 bb/deal), agent2 +1488
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 7.54s of 8s (wall 10.47s), calls 2933, errors 0
+  agent2: thinking 3.37s of 8s (wall 5.99s), calls 2761, errors 0
+Speed: 1000 hands in 16.92s (59 hands/s)
+RESULT: HALF_DONE
+saved match 653 half 1; waiting for the other half
+RESULT: HALF_DONE

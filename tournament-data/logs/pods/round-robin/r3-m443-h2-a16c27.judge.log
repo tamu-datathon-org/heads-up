@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:57833 ...
+waiting for agent2 at http://127.0.0.1:22580 ...
+agent1 = Team Ace / RangeHunter (http://127.0.0.1:57833)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:22580)  (seat 0)
+
+Half 2: 1000 deals, seed 78a68270324c1e95255fbb77cde0fc2a
+Chips: agent1 +2896 (+1.448 bb/deal), agent2 -2896
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.64s of 8s (wall 3.37s), calls 1850, errors 0
+  agent2: thinking 8.00s of 8s (wall 9.97s), calls 1967, errors 0  TIME BANK EMPTY (502 calls skipped)
+Speed: 1000 hands in 13.65s (73 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team Ace / RangeHunter (http://127.0.0.1:54703)
+agent2 = vsm / vsmBOT (http://127.0.0.1:30433)
+
+Duplicate match: 1000 deals (2000 hands), seed 78a68270324c1e95255fbb77cde0fc2a
+agent1: +2.214 bb/deal  (std 10.29, stderr 0.325)
+Confidence interval (z=1.96): [+1.576, +2.852] bb/deal
+Reason: interval [+1.576, +2.852] is entirely above 0
+half1: agent1 +1532 chips, agent2 -1532 chips
+half2: agent1 +2896 chips, agent2 -2896 chips
+Faults:
+  agent1 half1: thinking 1.77s of 8s (wall 3.46s), calls 1816, errors 0
+  agent1 half2: thinking 1.64s of 8s (wall 3.37s), calls 1850, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 9.91s), calls 1906, errors 0  TIME BANK EMPTY (495 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 9.97s), calls 1967, errors 0  TIME BANK EMPTY (502 calls skipped)
+Speed: 2000 hands in 27.33s (73 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Team Ace / RangeHunter (http://127.0.0.1:54703))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

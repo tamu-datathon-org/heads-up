@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:43480 ...
+waiting for agent2 at http://127.0.0.1:50377 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:43480)  (seat 1)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:50377)  (seat 0)
+
+Half 2: 1000 deals, seed f7748a19578bf2d261c960c6239959e3
+Chips: agent1 -849 (-0.424 bb/deal), agent2 +849
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.89s of 8s (wall 6.07s), calls 3326, errors 0
+  agent2: thinking 1.42s of 8s (wall 3.96s), calls 3000, errors 0
+Speed: 1000 hands in 10.43s (96 hands/s)
+RESULT: HALF_DONE
+saved match 852 half 2; waiting for the other half
+RESULT: HALF_DONE

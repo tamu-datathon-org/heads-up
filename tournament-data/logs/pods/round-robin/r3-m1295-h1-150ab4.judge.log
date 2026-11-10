@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27481 ...
+waiting for agent2 at http://127.0.0.1:26912 ...
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:27481)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:26912)  (seat 1)
+
+Half 1: 1000 deals, seed 282def41169ea67b0d7aff8cef943d63
+Chips: agent1 +1707 (+0.854 bb/deal), agent2 -1707
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.35s of 8s (wall 6.10s), calls 2922, errors 0
+  agent2: thinking 4.50s of 8s (wall 7.44s), calls 3283, errors 0
+Speed: 1000 hands in 13.98s (72 hands/s)
+RESULT: HALF_DONE
+saved match 1295 half 1; waiting for the other half
+RESULT: HALF_DONE

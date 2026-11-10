@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:56903 ...
+waiting for agent2 at http://127.0.0.1:34908 ...
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:56903)  (seat 1)
+agent2 = Minsky / SDBot (http://127.0.0.1:34908)  (seat 0)
+
+Half 2: 1000 deals, seed e5e24d3c021c90ac8c3abcd18ca4e6e6
+Chips: agent1 -1737 (-0.869 bb/deal), agent2 +1737
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.59s of 8s (wall 4.42s), calls 2834, errors 0
+  agent2: thinking 3.15s of 8s (wall 5.94s), calls 2821, errors 0
+Speed: 1000 hands in 10.79s (93 hands/s)
+RESULT: HALF_DONE
+
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:41789)
+agent2 = Minsky / SDBot (http://127.0.0.1:23863)
+
+Duplicate match: 1000 deals (2000 hands), seed e5e24d3c021c90ac8c3abcd18ca4e6e6
+agent1: -1.386 bb/deal  (std 17.48, stderr 0.553)
+Confidence interval (z=1.96): [-2.469, -0.303] bb/deal
+Reason: interval [-2.469, -0.303] is entirely below 0
+half1: agent1 -1035 chips, agent2 +1035 chips
+half2: agent1 -1737 chips, agent2 +1737 chips
+Faults:
+  agent1 half1: thinking 1.37s of 8s (wall 3.74s), calls 2370, errors 0
+  agent1 half2: thinking 1.59s of 8s (wall 4.42s), calls 2834, errors 0
+  agent2 half1: thinking 2.60s of 8s (wall 5.04s), calls 2521, errors 0
+  agent2 half2: thinking 3.15s of 8s (wall 5.94s), calls 2821, errors 0
+Speed: 2000 hands in 19.96s (100 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Minsky / SDBot (http://127.0.0.1:23863))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:26365 ...
+waiting for agent2 at http://127.0.0.1:29352 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:26365)  (seat 0)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:29352)  (seat 1)
+
+Half 1: 1000 deals, seed 6f6b23f6483e80f3ecc40d4ec03b0760
+Chips: agent1 -133 (-0.067 bb/deal), agent2 +133
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.59s of 8s (wall 6.66s), calls 3587, errors 0
+  agent2: thinking 0.46s of 8s (wall 3.38s), calls 3243, errors 0
+Speed: 1000 hands in 10.53s (95 hands/s)
+RESULT: HALF_DONE
+saved match 2283 half 1; waiting for the other half
+RESULT: HALF_DONE

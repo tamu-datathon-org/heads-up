@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:36252 ...
+waiting for agent2 at http://127.0.0.1:34216 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:36252)  (seat 0)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:34216)  (seat 1)
+
+Half 1: 1000 deals, seed 04fc06dfe3051b1e3172e93edde31297
+Chips: agent1 -1876 (-0.938 bb/deal), agent2 +1876
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.20s), calls 3201, errors 0  TIME BANK EMPTY (12 calls skipped)
+  agent2: thinking 4.74s of 8s (wall 7.61s), calls 2870, errors 0
+Speed: 1000 hands in 19.31s (52 hands/s)
+RESULT: HALF_DONE
+saved match 613 half 1; waiting for the other half
+RESULT: HALF_DONE

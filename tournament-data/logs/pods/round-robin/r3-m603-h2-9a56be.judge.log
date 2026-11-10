@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46440 ...
+waiting for agent2 at http://127.0.0.1:34738 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:46440)  (seat 1)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:34738)  (seat 0)
+
+Half 2: 1000 deals, seed 37e7083662359a2cd147bced7f608ba1
+Chips: agent1 -909 (-0.455 bb/deal), agent2 +909
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 7.78s of 8s (wall 11.04s), calls 3264, errors 0
+  agent2: thinking 4.13s of 8s (wall 7.01s), calls 3062, errors 0
+Speed: 1000 hands in 18.51s (54 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:43204)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:32995)
+
+Duplicate match: 1000 deals (2000 hands), seed 37e7083662359a2cd147bced7f608ba1
+agent1: -0.822 bb/deal  (std 13.12, stderr 0.415)
+Confidence interval (z=1.96): [-1.634, -0.009] bb/deal
+Reason: interval [-1.634, -0.009] is entirely below 0
+half1: agent1 -734 chips, agent2 +734 chips
+half2: agent1 -909 chips, agent2 +909 chips
+Faults:
+  agent1 half1: thinking 7.85s of 8s (wall 11.17s), calls 3321, errors 0
+  agent1 half2: thinking 7.78s of 8s (wall 11.04s), calls 3264, errors 0
+  agent2 half1: thinking 4.10s of 8s (wall 6.95s), calls 3074, errors 0
+  agent2 half2: thinking 4.13s of 8s (wall 7.01s), calls 3062, errors 0
+Speed: 2000 hands in 37.15s (54 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (SSD / ShortStackSage (http://127.0.0.1:32995))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,14 @@
+[build] team:   Dead Man's Hand  (slug: dead-man-s-hand)
+[build] repo:   https://github.com/jonathansilberstein3-coder/Datathon2026
+[build] commit: c83d08c3765f569ce515258c337ac46747c8b3ef
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/dead-man-s-hand:c83d08c3765f569ce515258c337ac46747c8b3ef
+[build] downloading repository history...
+[build] checking out c83d08c3765f569ce515258c337ac46747c8b3ef...
+Files in the repo root:
+total 16
+drwxrwxr-x 3 rishabjadhav rishabjadhav 4096 Nov  8 19:06 .
+drwx------ 3 rishabjadhav rishabjadhav 4096 Nov  8 19:06 ..
+drwxrwxr-x 3 rishabjadhav rishabjadhav 4096 Nov  8 19:06 PokerBot
+-rw-rw-r-- 1 rishabjadhav rishabjadhav   39 Nov  8 19:06 README.md
+ERROR: agent.py is missing from the repo root (it must be a regular file there)
+RESULT_JSON {"status": "failed", "exit_code": 7, "message": "agent.py is missing from the repo root (it must be a regular file there)", "team_slug": "dead-man-s-hand", "commit_sha": "c83d08c3765f569ce515258c337ac46747c8b3ef", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/dead-man-s-hand:c83d08c3765f569ce515258c337ac46747c8b3ef", "image_digest": "", "added_bytes": null}

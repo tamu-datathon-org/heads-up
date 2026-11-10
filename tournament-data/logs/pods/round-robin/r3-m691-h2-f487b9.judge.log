@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:24145 ...
+waiting for agent2 at http://127.0.0.1:24013 ...
+agent1 = 3XKO / ShortDeckHybrid (http://127.0.0.1:24145)  (seat 1)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:24013)  (seat 0)
+
+Half 2: 1000 deals, seed 20db16709ca1ff5793235bd9f310ab57
+Chips: agent1 +1773 (+0.886 bb/deal), agent2 -1773
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.03s of 8s (wall 3.74s), calls 2919, errors 0
+  agent2: thinking 3.42s of 8s (wall 6.06s), calls 2635, errors 0
+Speed: 1000 hands in 10.19s (98 hands/s)
+RESULT: HALF_DONE
+saved match 691 half 2; waiting for the other half
+RESULT: HALF_DONE

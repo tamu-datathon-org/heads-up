@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:26345 ...
+waiting for agent2 at http://127.0.0.1:49010 ...
+agent1 = bongo / reallybadagent (http://127.0.0.1:26345)  (seat 0)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:49010)  (seat 1)
+
+Half 1: 1000 deals, seed 3992f0fb3e174d95dae5d32ddddefddd
+Chips: agent1 -7485 (-3.743 bb/deal), agent2 +7485
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.20s), calls 3254, errors 0  TIME BANK EMPTY (462 calls skipped)
+  agent2: thinking 4.07s of 8s (wall 7.18s), calls 3109, errors 0
+Speed: 1000 hands in 18.88s (53 hands/s)
+RESULT: HALF_DONE
+saved match 1842 half 1; waiting for the other half
+RESULT: HALF_DONE

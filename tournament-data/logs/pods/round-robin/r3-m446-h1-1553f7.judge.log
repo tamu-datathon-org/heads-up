@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:35940 ...
+waiting for agent2 at http://127.0.0.1:43223 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:35940)  (seat 0)
+agent2 = vsm / vsmBOT (http://127.0.0.1:43223)  (seat 1)
+
+Half 1: 1000 deals, seed 405407373407521633416e1f6ea8dd16
+Chips: agent1 +1497 (+0.749 bb/deal), agent2 -1497
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.53s of 8s (wall 3.48s), calls 2203, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.11s), calls 2107, errors 0  TIME BANK EMPTY (647 calls skipped)
+Speed: 1000 hands in 13.92s (72 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:35940)
+agent2 = vsm / vsmBOT (http://127.0.0.1:43223)
+
+Duplicate match: 1000 deals (2000 hands), seed 405407373407521633416e1f6ea8dd16
+agent1: +1.452 bb/deal  (std 6.58, stderr 0.208)
+Confidence interval (z=1.96): [+1.043, +1.860] bb/deal
+Reason: interval [+1.043, +1.860] is entirely above 0
+half1: agent1 +1497 chips, agent2 -1497 chips
+half2: agent1 +1406 chips, agent2 -1406 chips
+Faults:
+  agent1 half1: thinking 1.53s of 8s (wall 3.48s), calls 2203, errors 0
+  agent1 half2: thinking 1.72s of 8s (wall 3.48s), calls 1996, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.11s), calls 2107, errors 0  TIME BANK EMPTY (647 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 9.74s), calls 1743, errors 0  TIME BANK EMPTY (848 calls skipped)
+Speed: 2000 hands in 27.43s (73 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:35940))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

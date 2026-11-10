@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:45830 ...
+waiting for agent2 at http://127.0.0.1:28188 ...
+agent1 = sonion airlines / MainBot (http://127.0.0.1:45830)  (seat 1)
+agent2 = green-fn / fn-bot (http://127.0.0.1:28188)  (seat 0)
+
+Half 2: 1000 deals, seed 89c49b303738225c6db36705570c50b8
+Chips: agent1 +67 (+0.034 bb/deal), agent2 -67
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.87s of 8s (wall 6.92s), calls 3099, errors 0
+  agent2: thinking 3.43s of 8s (wall 6.43s), calls 3309, errors 0
+Speed: 1000 hands in 13.83s (72 hands/s)
+RESULT: HALF_DONE
+
+agent1 = sonion airlines / MainBot (http://127.0.0.1:55094)
+agent2 = green-fn / fn-bot (http://127.0.0.1:49777)
+
+Duplicate match: 1000 deals (2000 hands), seed 89c49b303738225c6db36705570c50b8
+agent1: +1.006 bb/deal  (std 11.73, stderr 0.371)
+Confidence interval (z=1.96): [+0.279, +1.732] bb/deal
+Reason: interval [+0.279, +1.732] is entirely above 0
+half1: agent1 +1944 chips, agent2 -1944 chips
+half2: agent1 +67 chips, agent2 -67 chips
+Faults:
+  agent1 half1: thinking 3.87s of 8s (wall 6.88s), calls 3054, errors 0
+  agent1 half2: thinking 3.87s of 8s (wall 6.92s), calls 3099, errors 0
+  agent2 half1: thinking 3.49s of 8s (wall 6.53s), calls 3337, errors 0
+  agent2 half2: thinking 3.43s of 8s (wall 6.43s), calls 3309, errors 0
+Speed: 2000 hands in 27.71s (72 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (sonion airlines / MainBot (http://127.0.0.1:55094))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

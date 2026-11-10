@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:53752 ...
+waiting for agent2 at http://127.0.0.1:43823 ...
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:53752)  (seat 1)
+agent2 = Starfish / Starfish (http://127.0.0.1:43823)  (seat 0)
+
+Half 2: 1000 deals, seed baee1495be0d93fc55ca36f32a6d89d2
+Chips: agent1 -9 (-0.004 bb/deal), agent2 +9
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.33s of 8s (wall 3.84s), calls 2652, errors 0
+  agent2: thinking 3.13s of 8s (wall 5.62s), calls 2736, errors 0
+Speed: 1000 hands in 9.84s (102 hands/s)
+RESULT: HALF_DONE
+
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:58675)
+agent2 = Starfish / Starfish (http://127.0.0.1:26455)
+
+Duplicate match: 1000 deals (2000 hands), seed baee1495be0d93fc55ca36f32a6d89d2
+agent1: -0.041 bb/deal  (std 11.63, stderr 0.368)
+Confidence interval (z=1.96): [-0.762, +0.680] bb/deal
+Reason: interval [-0.762, +0.680] includes 0
+half1: agent1 -73 chips, agent2 +73 chips
+half2: agent1 -9 chips, agent2 +9 chips
+Faults:
+  agent1 half1: thinking 1.32s of 8s (wall 3.83s), calls 2665, errors 0
+  agent1 half2: thinking 1.33s of 8s (wall 3.84s), calls 2652, errors 0
+  agent2 half1: thinking 3.14s of 8s (wall 5.61s), calls 2717, errors 0
+  agent2 half2: thinking 3.13s of 8s (wall 5.62s), calls 2736, errors 0
+Speed: 2000 hands in 19.65s (102 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:22037 ...
+waiting for agent2 at http://127.0.0.1:55467 ...
+agent1 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:22037)  (seat 0)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:55467)  (seat 1)
+
+Half 1: 1000 deals, seed 80a64ad4cddeaeb4cddf7f0bce040fb2
+Chips: agent1 -391 (-0.196 bb/deal), agent2 +391
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.96s of 8s (wall 5.72s), calls 2892, errors 0
+  agent2: thinking 1.71s of 8s (wall 4.07s), calls 2432, errors 0
+Speed: 1000 hands in 10.12s (99 hands/s)
+RESULT: HALF_DONE
+saved match 1891 half 1; waiting for the other half
+RESULT: HALF_DONE

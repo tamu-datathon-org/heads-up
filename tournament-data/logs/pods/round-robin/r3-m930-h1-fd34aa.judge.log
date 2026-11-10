@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:55021 ...
+waiting for agent2 at http://127.0.0.1:52844 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:55021)  (seat 0)
+agent2 = datajohn / EquityNet (http://127.0.0.1:52844)  (seat 1)
+
+Half 1: 1000 deals, seed 0297d65871ad6f742f3436bea7f6ce7e
+Chips: agent1 +204 (+0.102 bb/deal), agent2 -204
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.14s of 8s (wall 6.97s), calls 3126, errors 0
+  agent2: thinking 3.25s of 8s (wall 6.10s), calls 3072, errors 0
+Speed: 1000 hands in 13.54s (74 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:55021)
+agent2 = datajohn / EquityNet (http://127.0.0.1:52844)
+
+Duplicate match: 1000 deals (2000 hands), seed 0297d65871ad6f742f3436bea7f6ce7e
+agent1: +0.183 bb/deal  (std 8.26, stderr 0.261)
+Confidence interval (z=1.96): [-0.328, +0.695] bb/deal
+Reason: interval [-0.328, +0.695] includes 0
+half1: agent1 +204 chips, agent2 -204 chips
+half2: agent1 +163 chips, agent2 -163 chips
+Faults:
+  agent1 half1: thinking 4.14s of 8s (wall 6.97s), calls 3126, errors 0
+  agent1 half2: thinking 3.87s of 8s (wall 6.64s), calls 3108, errors 0
+  agent2 half1: thinking 3.25s of 8s (wall 6.10s), calls 3072, errors 0
+  agent2 half2: thinking 3.01s of 8s (wall 5.86s), calls 3122, errors 0
+Speed: 2000 hands in 26.45s (76 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

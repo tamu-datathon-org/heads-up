@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:42532 ...
+waiting for agent2 at http://127.0.0.1:49427 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:42532)  (seat 1)
+agent2 = datajohn / EquityNet (http://127.0.0.1:49427)  (seat 0)
+
+Half 2: 1000 deals, seed 7bd59c018afe427e061059500d9ae12f
+Chips: agent1 -1121 (-0.560 bb/deal), agent2 +1121
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.50s of 8s (wall 7.49s), calls 3391, errors 0
+  agent2: thinking 3.32s of 8s (wall 6.18s), calls 3045, errors 0
+Speed: 1000 hands in 14.15s (71 hands/s)
+RESULT: HALF_DONE
+saved match 899 half 2; waiting for the other half
+RESULT: HALF_DONE

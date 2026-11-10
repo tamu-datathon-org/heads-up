@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32673 ...
+waiting for agent2 at http://127.0.0.1:48454 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:32673)  (seat 1)
+agent2 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:48454)  (seat 0)
+
+Half 2: 1000 deals, seed c80bc36d4954f3ac71b6ecba285e928b
+Chips: agent1 +1292 (+0.646 bb/deal), agent2 -1292
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.95s of 8s (wall 4.27s), calls 2601, errors 0
+  agent2: thinking 5.15s of 8s (wall 7.56s), calls 2418, errors 0
+Speed: 1000 hands in 12.18s (82 hands/s)
+RESULT: HALF_DONE
+saved match 780 half 2; waiting for the other half
+RESULT: HALF_DONE

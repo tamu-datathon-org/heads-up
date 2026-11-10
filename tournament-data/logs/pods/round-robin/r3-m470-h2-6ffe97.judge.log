@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38798 ...
+waiting for agent2 at http://127.0.0.1:28300 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:38798)  (seat 1)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:28300)  (seat 0)
+
+Half 2: 1000 deals, seed 9f11ef29e621c2425678d3cd3b491990
+Chips: agent1 -2636 (-1.318 bb/deal), agent2 +2636
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.07s), calls 2066, errors 0  TIME BANK EMPTY (628 calls skipped)
+  agent2: thinking 2.68s of 8s (wall 4.78s), calls 2263, errors 0
+Speed: 1000 hands in 15.25s (66 hands/s)
+RESULT: HALF_DONE
+saved match 470 half 2; waiting for the other half
+RESULT: HALF_DONE

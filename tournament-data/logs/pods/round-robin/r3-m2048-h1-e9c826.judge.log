@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:33140 ...
+waiting for agent2 at http://127.0.0.1:31368 ...
+agent1 = byte_me / Blueprint (http://127.0.0.1:33140)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:31368)  (seat 1)
+
+Half 1: 1000 deals, seed 3685b5b9201e4f799f9e4c25ef63eb58
+Chips: agent1 -607 (-0.303 bb/deal), agent2 +607
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.06s of 8s (wall 2.03s), calls 2606, errors 0
+  agent2: thinking 0.51s of 8s (wall 2.72s), calls 2618, errors 0
+Speed: 1000 hands in 5.09s (196 hands/s)
+RESULT: HALF_DONE
+saved match 2048 half 1; waiting for the other half
+RESULT: HALF_DONE

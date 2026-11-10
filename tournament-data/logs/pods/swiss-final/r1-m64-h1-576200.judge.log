@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:40864 ...
+waiting for agent2 at http://127.0.0.1:55237 ...
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:40864)  (seat 0)
+agent2 = Goop / PokerStink (http://127.0.0.1:55237)  (seat 1)
+
+Half 1: 1000 deals, seed fa680919c3bac31a113c9dc4fc1ba10c
+Chips: agent1 +545 (+0.273 bb/deal), agent2 -545
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.11s of 8s (wall 7.27s), calls 4000, errors 0
+  agent2: thinking 3.87s of 8s (wall 7.44s), calls 4065, errors 0
+Speed: 1000 hands in 15.21s (66 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:40864)
+agent2 = Goop / PokerStink (http://127.0.0.1:55237)
+
+Duplicate match: 1000 deals (2000 hands), seed fa680919c3bac31a113c9dc4fc1ba10c
+agent1: +0.417 bb/deal  (std 9.75, stderr 0.308)
+Confidence interval (z=1.96): [-0.187, +1.022] bb/deal
+Reason: interval [-0.187, +1.022] includes 0
+half1: agent1 +545 chips, agent2 -545 chips
+half2: agent1 +290 chips, agent2 -290 chips
+Faults:
+  agent1 half1: thinking 4.11s of 8s (wall 7.27s), calls 4000, errors 0
+  agent1 half2: thinking 3.95s of 8s (wall 7.25s), calls 3998, errors 0
+  agent2 half1: thinking 3.87s of 8s (wall 7.44s), calls 4065, errors 0
+  agent2 half2: thinking 3.53s of 8s (wall 7.24s), calls 4120, errors 0
+Speed: 2000 hands in 30.26s (66 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

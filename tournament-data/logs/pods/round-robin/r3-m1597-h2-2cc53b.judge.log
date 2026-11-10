@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:40890 ...
+waiting for agent2 at http://127.0.0.1:48343 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:40890)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:48343)  (seat 0)
+
+Half 2: 1000 deals, seed a99f407b60d14e10b7b81e6d841bb5ee
+Chips: agent1 +8707 (+4.354 bb/deal), agent2 -8707
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.90s of 8s (wall 5.33s), calls 2613, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.84s), calls 2865, errors 0  TIME BANK EMPTY (480 calls skipped)
+Speed: 1000 hands in 16.66s (60 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:38202)
+agent2 = bongo / reallybadagent (http://127.0.0.1:41449)
+
+Duplicate match: 1000 deals (2000 hands), seed a99f407b60d14e10b7b81e6d841bb5ee
+agent1: +8.971 bb/deal  (std 15.82, stderr 0.500)
+Confidence interval (z=1.96): [+7.991, +9.951] bb/deal
+Reason: interval [+7.991, +9.951] is entirely above 0
+half1: agent1 +9235 chips, agent2 -9235 chips
+half2: agent1 +8707 chips, agent2 -8707 chips
+Faults:
+  agent1 half1: thinking 3.36s of 8s (wall 6.12s), calls 2879, errors 0
+  agent1 half2: thinking 2.90s of 8s (wall 5.33s), calls 2613, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 11.18s), calls 3208, errors 0  TIME BANK EMPTY (379 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.84s), calls 2865, errors 0  TIME BANK EMPTY (480 calls skipped)
+Speed: 2000 hands in 34.55s (58 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:38202))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

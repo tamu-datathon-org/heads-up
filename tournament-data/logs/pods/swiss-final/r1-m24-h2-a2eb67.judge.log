@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27584 ...
+waiting for agent2 at http://127.0.0.1:51261 ...
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:27584)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:51261)  (seat 0)
+
+Half 2: 1000 deals, seed 95a9655d2277e081787c546088bde295
+Chips: agent1 +2079 (+1.040 bb/deal), agent2 -2079
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.05s of 8s (wall 3.17s), calls 2136, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.12s), calls 2117, errors 0  TIME BANK EMPTY (527 calls skipped)
+Speed: 1000 hands in 13.66s (73 hands/s)
+RESULT: HALF_DONE
+saved match 24 half 2; waiting for the other half
+RESULT: HALF_DONE

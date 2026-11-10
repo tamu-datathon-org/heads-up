@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31545 ...
+waiting for agent2 at http://127.0.0.1:44198 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:31545)  (seat 1)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:44198)  (seat 0)
+
+Half 2: 1000 deals, seed c605cd844d9e53d3702d6a7004b9ea92
+Chips: agent1 +1500 (+0.750 bb/deal), agent2 -1500
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.01s of 8s (wall 0.40s), calls 507, errors 0
+  agent2: thinking 0.00s of 8s (wall 0.62s), calls 1011, errors 0
+Speed: 1000 hands in 1.13s (884 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:55987)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:55692)
+
+Duplicate match: 1000 deals (2000 hands), seed c605cd844d9e53d3702d6a7004b9ea92
+agent1: +1.498 bb/deal  (std 0.06, stderr 0.002)
+Confidence interval (z=1.96): [+1.494, +1.502] bb/deal
+Reason: interval [+1.494, +1.502] is entirely above 0
+half1: agent1 +1496 chips, agent2 -1496 chips
+half2: agent1 +1500 chips, agent2 -1500 chips
+Faults:
+  agent1 half1: thinking 0.02s of 8s (wall 0.38s), calls 508, errors 0
+  agent1 half2: thinking 0.01s of 8s (wall 0.40s), calls 507, errors 0
+  agent2 half1: thinking 0.00s of 8s (wall 0.61s), calls 1011, errors 0
+  agent2 half2: thinking 0.00s of 8s (wall 0.62s), calls 1011, errors 0
+Speed: 2000 hands in 2.23s (898 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Stacklords / Bot_bot (http://127.0.0.1:55987))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

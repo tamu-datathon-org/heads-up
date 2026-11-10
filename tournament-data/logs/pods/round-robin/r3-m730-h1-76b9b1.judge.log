@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47655 ...
+waiting for agent2 at http://127.0.0.1:37406 ...
+agent1 = JohnBurger / MiniBurger (http://127.0.0.1:47655)  (seat 0)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:37406)  (seat 1)
+
+Half 1: 1000 deals, seed 085b619c524c6a33dd2a038aa5ac2ac7
+Chips: agent1 -229 (-0.115 bb/deal), agent2 +229
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.30s of 8s (wall 5.94s), calls 2640, errors 0
+  agent2: thinking 1.57s of 8s (wall 4.15s), calls 2709, errors 0
+Speed: 1000 hands in 10.50s (95 hands/s)
+RESULT: HALF_DONE
+
+agent1 = JohnBurger / MiniBurger (http://127.0.0.1:47655)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:37406)
+
+Duplicate match: 1000 deals (2000 hands), seed 085b619c524c6a33dd2a038aa5ac2ac7
+agent1: +0.308 bb/deal  (std 13.08, stderr 0.414)
+Confidence interval (z=1.96): [-0.503, +1.119] bb/deal
+Reason: interval [-0.503, +1.119] includes 0
+half1: agent1 -229 chips, agent2 +229 chips
+half2: agent1 +845 chips, agent2 -845 chips
+Faults:
+  agent1 half1: thinking 3.30s of 8s (wall 5.94s), calls 2640, errors 0
+  agent1 half2: thinking 3.44s of 8s (wall 5.76s), calls 2316, errors 0
+  agent2 half1: thinking 1.57s of 8s (wall 4.15s), calls 2709, errors 0
+  agent2 half2: thinking 1.51s of 8s (wall 3.87s), calls 2475, errors 0
+Speed: 2000 hands in 20.52s (97 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

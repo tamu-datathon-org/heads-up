@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:38367 ...
+waiting for agent2 at http://127.0.0.1:35455 ...
+agent1 = SSD / ShortStackSage (http://127.0.0.1:38367)  (seat 1)
+agent2 = Minsky / SDBot (http://127.0.0.1:35455)  (seat 0)
+
+Half 2: 1000 deals, seed 94f541503a718415f242b1b08e1706eb
+Chips: agent1 -1483 (-0.742 bb/deal), agent2 +1483
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.97s of 8s (wall 6.62s), calls 2745, errors 0
+  agent2: thinking 3.38s of 8s (wall 6.04s), calls 2664, errors 0
+Speed: 1000 hands in 13.08s (76 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SSD / ShortStackSage (http://127.0.0.1:48328)
+agent2 = Minsky / SDBot (http://127.0.0.1:20980)
+
+Duplicate match: 1000 deals (2000 hands), seed 94f541503a718415f242b1b08e1706eb
+agent1: -1.226 bb/deal  (std 14.86, stderr 0.470)
+Confidence interval (z=1.96): [-2.147, -0.305] bb/deal
+Reason: interval [-2.147, -0.305] is entirely below 0
+half1: agent1 -969 chips, agent2 +969 chips
+half2: agent1 -1483 chips, agent2 +1483 chips
+Faults:
+  agent1 half1: thinking 3.87s of 8s (wall 6.40s), calls 2556, errors 0
+  agent1 half2: thinking 3.97s of 8s (wall 6.62s), calls 2745, errors 0
+  agent2 half1: thinking 3.06s of 8s (wall 5.52s), calls 2482, errors 0
+  agent2 half2: thinking 3.38s of 8s (wall 6.04s), calls 2664, errors 0
+Speed: 2000 hands in 25.41s (79 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Minsky / SDBot (http://127.0.0.1:20980))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

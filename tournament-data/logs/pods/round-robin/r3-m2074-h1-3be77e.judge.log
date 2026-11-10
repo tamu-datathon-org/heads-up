@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33281 ...
+waiting for agent2 at http://127.0.0.1:24336 ...
+agent1 = jram / joker (http://127.0.0.1:33281)  (seat 0)
+agent2 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:24336)  (seat 1)
+
+Half 1: 1000 deals, seed 221e8b57f5e850ea232325d2e7ec27df
+Chips: agent1 +1709 (+0.855 bb/deal), agent2 -1709
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.98s of 8s (wall 5.77s), calls 3010, errors 0
+  agent2: thinking 1.92s of 8s (wall 4.72s), calls 2984, errors 0
+Speed: 1000 hands in 10.94s (91 hands/s)
+RESULT: HALF_DONE
+
+agent1 = jram / joker (http://127.0.0.1:33281)
+agent2 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:24336)
+
+Duplicate match: 1000 deals (2000 hands), seed 221e8b57f5e850ea232325d2e7ec27df
+agent1: +1.202 bb/deal  (std 14.76, stderr 0.467)
+Confidence interval (z=1.96): [+0.287, +2.116] bb/deal
+Reason: interval [+0.287, +2.116] is entirely above 0
+half1: agent1 +1709 chips, agent2 -1709 chips
+half2: agent1 +694 chips, agent2 -694 chips
+Faults:
+  agent1 half1: thinking 2.98s of 8s (wall 5.77s), calls 3010, errors 0
+  agent1 half2: thinking 3.02s of 8s (wall 5.67s), calls 2868, errors 0
+  agent2 half1: thinking 1.92s of 8s (wall 4.72s), calls 2984, errors 0
+  agent2 half2: thinking 1.34s of 8s (wall 4.07s), calls 2944, errors 0
+Speed: 2000 hands in 21.10s (95 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (jram / joker (http://127.0.0.1:33281))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

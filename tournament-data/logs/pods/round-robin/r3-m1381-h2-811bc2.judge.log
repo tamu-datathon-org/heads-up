@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:52302 ...
+waiting for agent2 at http://127.0.0.1:28023 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:52302)  (seat 1)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:28023)  (seat 0)
+
+Half 2: 1000 deals, seed e6a9990407fe02f832b295f4ead5d4ee
+Chips: agent1 +935 (+0.468 bb/deal), agent2 -935
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.28s of 8s (wall 4.72s), calls 2662, errors 0
+  agent2: thinking 2.28s of 8s (wall 4.60s), calls 2532, errors 0
+Speed: 1000 hands in 9.71s (103 hands/s)
+RESULT: HALF_DONE
+
+agent1 = outliers / outliers-bot (http://127.0.0.1:28655)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:26698)
+
+Duplicate match: 1000 deals (2000 hands), seed e6a9990407fe02f832b295f4ead5d4ee
+agent1: +0.584 bb/deal  (std 13.68, stderr 0.432)
+Confidence interval (z=1.96): [-0.264, +1.431] bb/deal
+Reason: interval [-0.264, +1.431] includes 0
+half1: agent1 +232 chips, agent2 -232 chips
+half2: agent1 +935 chips, agent2 -935 chips
+Faults:
+  agent1 half1: thinking 2.08s of 8s (wall 4.45s), calls 2646, errors 0
+  agent1 half2: thinking 2.28s of 8s (wall 4.72s), calls 2662, errors 0
+  agent2 half1: thinking 1.92s of 8s (wall 4.20s), calls 2563, errors 0
+  agent2 half2: thinking 2.28s of 8s (wall 4.60s), calls 2532, errors 0
+Speed: 2000 hands in 18.72s (107 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

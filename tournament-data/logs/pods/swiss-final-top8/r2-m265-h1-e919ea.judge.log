@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:23846 ...
+waiting for agent2 at http://127.0.0.1:25361 ...
+agent1 = gcc / Po (http://127.0.0.1:23846)  (seat 0)
+agent2 = hanuman / jai_poker (http://127.0.0.1:25361)  (seat 1)
+
+Half 1: 1000 deals, seed 209fc9217dfd9cbbf4dbb1d027e21530
+Chips: agent1 -231 (-0.116 bb/deal), agent2 +231
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.81s of 8s (wall 4.24s), calls 2677, errors 0
+  agent2: thinking 1.95s of 8s (wall 4.61s), calls 2758, errors 0
+Speed: 1000 hands in 9.22s (108 hands/s)
+RESULT: HALF_DONE
+saved match 265 half 1; waiting for the other half
+RESULT: HALF_DONE

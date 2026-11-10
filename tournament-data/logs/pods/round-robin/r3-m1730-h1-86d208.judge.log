@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:59836 ...
+waiting for agent2 at http://127.0.0.1:34900 ...
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:59836)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:34900)  (seat 1)
+
+Half 1: 1000 deals, seed 97e6f575534e162d6a3342b73a0a1c26
+Chips: agent1 -1090 (-0.545 bb/deal), agent2 +1090
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.02s of 8s (wall 1.62s), calls 2317, errors 0
+  agent2: thinking 1.13s of 8s (wall 2.51s), calls 1498, errors 0
+Speed: 1000 hands in 4.43s (226 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:59836)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:34900)
+
+Duplicate match: 1000 deals (2000 hands), seed 97e6f575534e162d6a3342b73a0a1c26
+agent1: -1.052 bb/deal  (std 0.82, stderr 0.026)
+Confidence interval (z=1.96): [-1.103, -1.001] bb/deal
+Reason: interval [-1.103, -1.001] is entirely below 0
+half1: agent1 -1090 chips, agent2 +1090 chips
+half2: agent1 -1014 chips, agent2 +1014 chips
+Faults:
+  agent1 half1: thinking 0.02s of 8s (wall 1.62s), calls 2317, errors 0
+  agent1 half2: thinking 0.00s of 8s (wall 1.47s), calls 2294, errors 0
+  agent2 half1: thinking 1.13s of 8s (wall 2.51s), calls 1498, errors 0
+  agent2 half2: thinking 1.07s of 8s (wall 2.42s), calls 1485, errors 0
+Speed: 2000 hands in 8.61s (232 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (YAK / YAK-Winner (http://127.0.0.1:34900))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:25274 ...
+waiting for agent2 at http://127.0.0.1:23074 ...
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:25274)  (seat 0)
+agent2 = Starfish / Starfish (http://127.0.0.1:23074)  (seat 1)
+
+Half 1: 1000 deals, seed 17c191e3a6ffca6a40d588e4330130be
+Chips: agent1 +132 (+0.066 bb/deal), agent2 -132
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.26s of 8s (wall 5.64s), calls 3614, errors 0
+  agent2: thinking 3.80s of 8s (wall 7.05s), calls 3438, errors 0
+Speed: 1000 hands in 13.21s (76 hands/s)
+RESULT: HALF_DONE
+saved match 2328 half 1; waiting for the other half
+RESULT: HALF_DONE

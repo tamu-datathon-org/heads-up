@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:34942 ...
+waiting for agent2 at http://127.0.0.1:29443 ...
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:34942)  (seat 1)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:29443)  (seat 0)
+
+Half 2: 1000 deals, seed 7f8370d57f16ce2408566ea1e01ae589
+Chips: agent1 +1766 (+0.883 bb/deal), agent2 -1766
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.12s of 8s (wall 6.07s), calls 3007, errors 0
+  agent2: thinking 3.00s of 8s (wall 6.18s), calls 3303, errors 0
+Speed: 1000 hands in 12.70s (79 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:27107)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:23153)
+
+Duplicate match: 1000 deals (2000 hands), seed 7f8370d57f16ce2408566ea1e01ae589
+agent1: +2.469 bb/deal  (std 11.28, stderr 0.357)
+Confidence interval (z=1.96): [+1.770, +3.168] bb/deal
+Reason: interval [+1.770, +3.168] is entirely above 0
+half1: agent1 +3172 chips, agent2 -3172 chips
+half2: agent1 +1766 chips, agent2 -1766 chips
+Faults:
+  agent1 half1: thinking 2.90s of 8s (wall 5.94s), calls 3115, errors 0
+  agent1 half2: thinking 3.12s of 8s (wall 6.07s), calls 3007, errors 0
+  agent2 half1: thinking 2.97s of 8s (wall 6.32s), calls 3519, errors 0
+  agent2 half2: thinking 3.00s of 8s (wall 6.18s), calls 3303, errors 0
+Speed: 2000 hands in 25.44s (79 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:27107))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

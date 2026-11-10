@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:27766 ...
+waiting for agent2 at http://127.0.0.1:41192 ...
+agent1 = byte_me / Blueprint (http://127.0.0.1:27766)  (seat 0)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:41192)  (seat 1)
+
+Half 1: 1000 deals, seed 8ce8a3421a073efb6f91ed5580924f6c
+Chips: agent1 -114 (-0.057 bb/deal), agent2 +114
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.13s of 8s (wall 2.70s), calls 3215, errors 0
+  agent2: thinking 1.55s of 8s (wall 4.43s), calls 3100, errors 0
+Speed: 1000 hands in 7.57s (132 hands/s)
+RESULT: HALF_DONE
+
+agent1 = byte_me / Blueprint (http://127.0.0.1:27766)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:41192)
+
+Duplicate match: 1000 deals (2000 hands), seed 8ce8a3421a073efb6f91ed5580924f6c
+agent1: +0.705 bb/deal  (std 11.83, stderr 0.374)
+Confidence interval (z=1.96): [-0.028, +1.438] bb/deal
+Reason: interval [-0.028, +1.438] includes 0
+half1: agent1 -114 chips, agent2 +114 chips
+half2: agent1 +1524 chips, agent2 -1524 chips
+Faults:
+  agent1 half1: thinking 0.13s of 8s (wall 2.70s), calls 3215, errors 0
+  agent1 half2: thinking 0.09s of 8s (wall 2.57s), calls 3160, errors 0
+  agent2 half1: thinking 1.55s of 8s (wall 4.43s), calls 3100, errors 0
+  agent2 half2: thinking 1.41s of 8s (wall 4.25s), calls 3096, errors 0
+Speed: 2000 hands in 14.81s (135 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26254 ...
+waiting for agent2 at http://127.0.0.1:52568 ...
+agent1 = SSD / ShortStackSage (http://127.0.0.1:26254)  (seat 1)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:52568)  (seat 0)
+
+Half 2: 1000 deals, seed 5cb2f4f238542709c83ffbd1e4ae1ca8
+Chips: agent1 -1413 (-0.707 bb/deal), agent2 +1413
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.85s of 8s (wall 6.96s), calls 3401, errors 0
+  agent2: thinking 2.03s of 8s (wall 5.12s), calls 3219, errors 0
+Speed: 1000 hands in 12.56s (80 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SSD / ShortStackSage (http://127.0.0.1:49795)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:43859)
+
+Duplicate match: 1000 deals (2000 hands), seed 5cb2f4f238542709c83ffbd1e4ae1ca8
+agent1: -1.039 bb/deal  (std 12.97, stderr 0.410)
+Confidence interval (z=1.96): [-1.843, -0.235] bb/deal
+Reason: interval [-1.843, -0.235] is entirely below 0
+half1: agent1 -665 chips, agent2 +665 chips
+half2: agent1 -1413 chips, agent2 +1413 chips
+Faults:
+  agent1 half1: thinking 3.84s of 8s (wall 6.46s), calls 2670, errors 0
+  agent1 half2: thinking 3.85s of 8s (wall 6.96s), calls 3401, errors 0
+  agent2 half1: thinking 1.63s of 8s (wall 4.09s), calls 2591, errors 0
+  agent2 half2: thinking 2.03s of 8s (wall 5.12s), calls 3219, errors 0
+Speed: 2000 hands in 23.54s (85 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Stacklords / Bot_bot (http://127.0.0.1:43859))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

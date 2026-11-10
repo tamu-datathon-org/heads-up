@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:21883 ...
+waiting for agent2 at http://127.0.0.1:28431 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:21883)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:28431)  (seat 0)
+
+Half 2: 1000 deals, seed 754144ac62084c292654e00f8314ed69
+Chips: agent1 -891 (-0.446 bb/deal), agent2 +891
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.58s of 8s (wall 7.07s), calls 3598, errors 0
+  agent2: thinking 3.90s of 8s (wall 7.09s), calls 3343, errors 0
+Speed: 1000 hands in 14.69s (68 hands/s)
+RESULT: HALF_DONE
+
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:54534)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:20679)
+
+Duplicate match: 1000 deals (2000 hands), seed 754144ac62084c292654e00f8314ed69
+agent1: -1.317 bb/deal  (std 8.99, stderr 0.284)
+Confidence interval (z=1.96): [-1.874, -0.760] bb/deal
+Reason: interval [-1.874, -0.760] is entirely below 0
+half1: agent1 -1743 chips, agent2 +1743 chips
+half2: agent1 -891 chips, agent2 +891 chips
+Faults:
+  agent1 half1: thinking 3.41s of 8s (wall 6.90s), calls 3618, errors 0
+  agent1 half2: thinking 3.58s of 8s (wall 7.07s), calls 3598, errors 0
+  agent2 half1: thinking 3.79s of 8s (wall 6.95s), calls 3321, errors 0
+  agent2 half2: thinking 3.90s of 8s (wall 7.09s), calls 3343, errors 0
+Speed: 2000 hands in 29.04s (69 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Timecasters / Adaptive Equity BB Late (http://127.0.0.1:20679))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

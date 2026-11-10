@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:51172 ...
+waiting for agent2 at http://127.0.0.1:28288 ...
+agent1 = green-fn / fn-bot (http://127.0.0.1:51172)  (seat 0)
+agent2 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:28288)  (seat 1)
+
+Half 1: 1000 deals, seed c39345fc5e05a4db250335e644effada
+Chips: agent1 +4012 (+2.006 bb/deal), agent2 -4012
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.00s of 8s (wall 6.11s), calls 3423, errors 0
+  agent2: thinking 4.27s of 8s (wall 7.36s), calls 3479, errors 0
+Speed: 1000 hands in 13.97s (72 hands/s)
+RESULT: HALF_DONE
+saved match 995 half 1; waiting for the other half
+RESULT: HALF_DONE

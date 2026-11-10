@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:57896 ...
+waiting for agent2 at http://127.0.0.1:29216 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:57896)  (seat 0)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:29216)  (seat 1)
+
+Half 1: 1000 deals, seed 9980fd89b4cfdfc60ba0402eddc269e1
+Chips: agent1 +521 (+0.261 bb/deal), agent2 -521
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.79s of 8s (wall 5.04s), calls 2497, errors 0
+  agent2: thinking 1.71s of 8s (wall 4.04s), calls 2737, errors 0
+Speed: 1000 hands in 9.40s (106 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:57896)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:29216)
+
+Duplicate match: 1000 deals (2000 hands), seed 9980fd89b4cfdfc60ba0402eddc269e1
+agent1: +0.598 bb/deal  (std 12.13, stderr 0.384)
+Confidence interval (z=1.96): [-0.154, +1.350] bb/deal
+Reason: interval [-0.154, +1.350] includes 0
+half1: agent1 +521 chips, agent2 -521 chips
+half2: agent1 +675 chips, agent2 -675 chips
+Faults:
+  agent1 half1: thinking 2.79s of 8s (wall 5.04s), calls 2497, errors 0
+  agent1 half2: thinking 2.73s of 8s (wall 4.95s), calls 2484, errors 0
+  agent2 half1: thinking 1.71s of 8s (wall 4.04s), calls 2737, errors 0
+  agent2 half2: thinking 1.65s of 8s (wall 3.94s), calls 2724, errors 0
+Speed: 2000 hands in 18.63s (107 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

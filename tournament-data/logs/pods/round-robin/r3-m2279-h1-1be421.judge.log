@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:35990 ...
+waiting for agent2 at http://127.0.0.1:36294 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:35990)  (seat 0)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:36294)  (seat 1)
+
+Half 1: 1000 deals, seed fcedd8c8260d7293f4f0350d80cb5e92
+Chips: agent1 -26 (-0.013 bb/deal), agent2 +26
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.34s of 8s (wall 3.29s), calls 3338, errors 0
+  agent2: thinking 0.92s of 8s (wall 4.01s), calls 3586, errors 0
+Speed: 1000 hands in 7.80s (128 hands/s)
+RESULT: HALF_DONE
+saved match 2279 half 1; waiting for the other half
+RESULT: HALF_DONE

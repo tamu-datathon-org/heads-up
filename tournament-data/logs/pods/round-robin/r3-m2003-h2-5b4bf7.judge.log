@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:23311 ...
+waiting for agent2 at http://127.0.0.1:29487 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:23311)  (seat 1)
+agent2 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:29487)  (seat 0)
+
+Half 2: 1000 deals, seed a40cdc447a8954261dc895ddf8f12a70
+Chips: agent1 +295 (+0.147 bb/deal), agent2 -295
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.51s of 8s (wall 3.94s), calls 2989, errors 0
+  agent2: thinking 2.88s of 8s (wall 5.49s), calls 2886, errors 0
+Speed: 1000 hands in 9.82s (102 hands/s)
+RESULT: HALF_DONE
+saved match 2003 half 2; waiting for the other half
+RESULT: HALF_DONE

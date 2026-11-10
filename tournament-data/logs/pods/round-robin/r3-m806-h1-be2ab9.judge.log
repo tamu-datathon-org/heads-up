@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:40384 ...
+waiting for agent2 at http://127.0.0.1:55494 ...
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:40384)  (seat 0)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:55494)  (seat 1)
+
+Half 1: 1000 deals, seed d1a08a39a6e4a8e556bbdfd39776e3c8
+Chips: agent1 +698 (+0.349 bb/deal), agent2 -698
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 6.42s of 8s (wall 9.53s), calls 3128, errors 0
+  agent2: thinking 2.72s of 8s (wall 5.95s), calls 3233, errors 0
+Speed: 1000 hands in 15.98s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:40384)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:55494)
+
+Duplicate match: 1000 deals (2000 hands), seed d1a08a39a6e4a8e556bbdfd39776e3c8
+agent1: -0.393 bb/deal  (std 18.01, stderr 0.569)
+Confidence interval (z=1.96): [-1.509, +0.723] bb/deal
+Reason: interval [-1.509, +0.723] includes 0
+half1: agent1 +698 chips, agent2 -698 chips
+half2: agent1 -1484 chips, agent2 +1484 chips
+Faults:
+  agent1 half1: thinking 6.42s of 8s (wall 9.53s), calls 3128, errors 0
+  agent1 half2: thinking 6.32s of 8s (wall 9.53s), calls 3221, errors 0
+  agent2 half1: thinking 2.72s of 8s (wall 5.95s), calls 3233, errors 0
+  agent2 half2: thinking 2.74s of 8s (wall 6.05s), calls 3310, errors 0
+Speed: 2000 hands in 32.05s (62 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

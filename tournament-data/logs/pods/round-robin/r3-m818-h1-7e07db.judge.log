@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:24151 ...
+waiting for agent2 at http://127.0.0.1:27994 ...
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:24151)  (seat 0)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:27994)  (seat 1)
+
+Half 1: 1000 deals, seed 492343ba81a3c9cf38fb2ede6ca9d714
+Chips: agent1 -1030 (-0.515 bb/deal), agent2 +1030
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.59s of 8s (wall 8.31s), calls 2720, errors 0
+  agent2: thinking 2.16s of 8s (wall 4.82s), calls 2889, errors 0
+Speed: 1000 hands in 13.55s (74 hands/s)
+RESULT: HALF_DONE
+saved match 818 half 1; waiting for the other half
+RESULT: HALF_DONE

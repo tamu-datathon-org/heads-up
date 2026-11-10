@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:55641 ...
+waiting for agent2 at http://127.0.0.1:35752 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:55641)  (seat 0)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:35752)  (seat 1)
+
+Half 1: 1000 deals, seed 0bd98743f553b8c99f44da554c501d75
+Chips: agent1 +306 (+0.153 bb/deal), agent2 -306
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.04s of 8s (wall 3.97s), calls 3074, errors 0
+  agent2: thinking 3.36s of 8s (wall 6.04s), calls 2992, errors 0
+Speed: 1000 hands in 10.45s (96 hands/s)
+RESULT: HALF_DONE
+
+agent1 = hack the hackers / hack ag (http://127.0.0.1:55641)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:35752)
+
+Duplicate match: 1000 deals (2000 hands), seed 0bd98743f553b8c99f44da554c501d75
+agent1: -0.973 bb/deal  (std 16.32, stderr 0.516)
+Confidence interval (z=1.96): [-1.984, +0.039] bb/deal
+Reason: interval [-1.984, +0.039] includes 0
+half1: agent1 +306 chips, agent2 -306 chips
+half2: agent1 -2251 chips, agent2 +2251 chips
+Faults:
+  agent1 half1: thinking 1.04s of 8s (wall 3.97s), calls 3074, errors 0
+  agent1 half2: thinking 1.10s of 8s (wall 4.03s), calls 3058, errors 0
+  agent2 half1: thinking 3.36s of 8s (wall 6.04s), calls 2992, errors 0
+  agent2 half2: thinking 3.49s of 8s (wall 6.21s), calls 3013, errors 0
+Speed: 2000 hands in 21.11s (95 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

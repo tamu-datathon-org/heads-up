@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:34453 ...
+waiting for agent2 at http://127.0.0.1:44201 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:34453)  (seat 0)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:44201)  (seat 1)
+
+Half 1: 1000 deals, seed f04c602765ae4b61f3f042b710c5238c
+Chips: agent1 -6403 (-3.201 bb/deal), agent2 +6403
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.29s of 8s (wall 8.42s), calls 4745, errors 0
+  agent2: thinking 4.97s of 8s (wall 8.51s), calls 3792, errors 0
+Speed: 1000 hands in 17.55s (57 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Goop / PokerStink (http://127.0.0.1:34453)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:44201)
+
+Duplicate match: 1000 deals (2000 hands), seed f04c602765ae4b61f3f042b710c5238c
+agent1: -6.727 bb/deal  (std 15.14, stderr 0.479)
+Confidence interval (z=1.96): [-7.665, -5.789] bb/deal
+Reason: interval [-7.665, -5.789] is entirely below 0
+half1: agent1 -6403 chips, agent2 +6403 chips
+half2: agent1 -7051 chips, agent2 +7051 chips
+Faults:
+  agent1 half1: thinking 4.29s of 8s (wall 8.42s), calls 4745, errors 0
+  agent1 half2: thinking 4.28s of 8s (wall 8.31s), calls 4630, errors 0
+  agent2 half1: thinking 4.97s of 8s (wall 8.51s), calls 3792, errors 0
+  agent2 half2: thinking 4.86s of 8s (wall 8.41s), calls 3826, errors 0
+Speed: 2000 hands in 34.91s (57 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (TeamAntigravity / Counterplay_v3 (http://127.0.0.1:44201))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

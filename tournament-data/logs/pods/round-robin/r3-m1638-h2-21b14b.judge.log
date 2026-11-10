@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:20101 ...
+waiting for agent2 at http://127.0.0.1:21837 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:20101)  (seat 1)
+agent2 = gcc / Po (http://127.0.0.1:21837)  (seat 0)
+
+Half 2: 1000 deals, seed 4eeec0891752b80330d8147e8a6af3e2
+Chips: agent1 +487 (+0.243 bb/deal), agent2 -487
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.78s of 8s (wall 4.58s), calls 2937, errors 0
+  agent2: thinking 2.02s of 8s (wall 4.54s), calls 2721, errors 0
+Speed: 1000 hands in 9.55s (105 hands/s)
+RESULT: HALF_DONE
+saved match 1638 half 2; waiting for the other half
+RESULT: HALF_DONE

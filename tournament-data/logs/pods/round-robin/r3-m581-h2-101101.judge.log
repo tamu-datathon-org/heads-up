@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:47279 ...
+waiting for agent2 at http://127.0.0.1:34049 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:47279)  (seat 1)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:34049)  (seat 0)
+
+Half 2: 1000 deals, seed a9780b33e354c5bafcc3dd484c79b662
+Chips: agent1 +264 (+0.132 bb/deal), agent2 -264
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.22s of 8s (wall 4.29s), calls 3200, errors 0
+  agent2: thinking 0.39s of 8s (wall 3.30s), calls 3280, errors 0
+Speed: 1000 hands in 8.05s (124 hands/s)
+RESULT: HALF_DONE
+saved match 581 half 2; waiting for the other half
+RESULT: HALF_DONE

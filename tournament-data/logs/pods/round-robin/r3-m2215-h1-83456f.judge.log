@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:44288 ...
+waiting for agent2 at http://127.0.0.1:27180 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:44288)  (seat 0)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:27180)  (seat 1)
+
+Half 1: 1000 deals, seed 5e3dc4121c44747bb482f97c66edb595
+Chips: agent1 -1450 (-0.725 bb/deal), agent2 +1450
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.54s of 8s (wall 3.71s), calls 3508, errors 0
+  agent2: thinking 5.96s of 8s (wall 9.31s), calls 3460, errors 0
+Speed: 1000 hands in 13.58s (74 hands/s)
+RESULT: HALF_DONE
+
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:44288)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:27180)
+
+Duplicate match: 1000 deals (2000 hands), seed 5e3dc4121c44747bb482f97c66edb595
+agent1: -1.272 bb/deal  (std 17.34, stderr 0.548)
+Confidence interval (z=1.96): [-2.347, -0.197] bb/deal
+Reason: interval [-2.347, -0.197] is entirely below 0
+half1: agent1 -1450 chips, agent2 +1450 chips
+half2: agent1 -1094 chips, agent2 +1094 chips
+Faults:
+  agent1 half1: thinking 0.54s of 8s (wall 3.71s), calls 3508, errors 0
+  agent1 half2: thinking 0.52s of 8s (wall 3.64s), calls 3479, errors 0
+  agent2 half1: thinking 5.96s of 8s (wall 9.31s), calls 3460, errors 0
+  agent2 half2: thinking 5.76s of 8s (wall 9.09s), calls 3395, errors 0
+Speed: 2000 hands in 26.87s (74 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (bruhx4 / RangeRider (http://127.0.0.1:27180))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

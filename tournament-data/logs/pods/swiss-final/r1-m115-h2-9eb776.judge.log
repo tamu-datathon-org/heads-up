@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:46005 ...
+waiting for agent2 at http://127.0.0.1:29919 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:46005)  (seat 1)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:29919)  (seat 0)
+
+Half 2: 1000 deals, seed b956924bdc049ded81ccc5918e030dee
+Chips: agent1 +540 (+0.270 bb/deal), agent2 -540
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.87s of 8s (wall 4.52s), calls 3175, errors 0
+  agent2: thinking 2.42s of 8s (wall 5.33s), calls 3205, errors 0
+Speed: 1000 hands in 10.29s (97 hands/s)
+RESULT: HALF_DONE
+saved match 115 half 2; waiting for the other half
+RESULT: HALF_DONE

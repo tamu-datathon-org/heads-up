@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:41413 ...
+waiting for agent2 at http://127.0.0.1:28256 ...
+agent1 = outliers / outliers-bot (http://127.0.0.1:41413)  (seat 0)
+agent2 = Team Ace / RangeHunter (http://127.0.0.1:28256)  (seat 1)
+
+Half 1: 1000 deals, seed 76045ea08bd4e5ebefb2f7eaf088fec8
+Chips: agent1 -810 (-0.405 bb/deal), agent2 +810
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.23s of 8s (wall 4.79s), calls 2846, errors 0
+  agent2: thinking 1.77s of 8s (wall 4.16s), calls 2557, errors 0
+Speed: 1000 hands in 9.30s (107 hands/s)
+RESULT: HALF_DONE
+
+agent1 = outliers / outliers-bot (http://127.0.0.1:41413)
+agent2 = Team Ace / RangeHunter (http://127.0.0.1:28256)
+
+Duplicate match: 1000 deals (2000 hands), seed 76045ea08bd4e5ebefb2f7eaf088fec8
+agent1: +0.247 bb/deal  (std 15.44, stderr 0.488)
+Confidence interval (z=1.96): [-0.710, +1.204] bb/deal
+Reason: interval [-0.710, +1.204] includes 0
+half1: agent1 -810 chips, agent2 +810 chips
+half2: agent1 +1304 chips, agent2 -1304 chips
+Faults:
+  agent1 half1: thinking 2.23s of 8s (wall 4.79s), calls 2846, errors 0
+  agent1 half2: thinking 2.19s of 8s (wall 4.71s), calls 2795, errors 0
+  agent2 half1: thinking 1.77s of 8s (wall 4.16s), calls 2557, errors 0
+  agent2 half2: thinking 1.69s of 8s (wall 3.98s), calls 2481, errors 0
+Speed: 2000 hands in 18.37s (109 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

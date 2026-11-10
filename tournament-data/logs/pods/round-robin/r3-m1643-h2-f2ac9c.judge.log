@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:42182 ...
+waiting for agent2 at http://127.0.0.1:58877 ...
+agent1 = PokerKing / PokerKing (http://127.0.0.1:42182)  (seat 1)
+agent2 = Stacklords / Bot_bot (http://127.0.0.1:58877)  (seat 0)
+
+Half 2: 1000 deals, seed 809879ee7d7b7b24e174558c8b9166fa
+Chips: agent1 -7 (-0.004 bb/deal), agent2 +7
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.49s of 8s (wall 5.51s), calls 3020, errors 0
+  agent2: thinking 1.53s of 8s (wall 4.35s), calls 2992, errors 0
+Speed: 1000 hands in 10.27s (97 hands/s)
+RESULT: HALF_DONE
+saved match 1643 half 2; waiting for the other half
+RESULT: HALF_DONE

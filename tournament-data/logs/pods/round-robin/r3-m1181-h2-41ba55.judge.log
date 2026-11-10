@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:42203 ...
+waiting for agent2 at http://127.0.0.1:33204 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:42203)  (seat 1)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:33204)  (seat 0)
+
+Half 2: 1000 deals, seed cd2f894a51c9416bbe3bae4863afe405
+Chips: agent1 -1396 (-0.698 bb/deal), agent2 +1396
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.75s of 8s (wall 3.52s), calls 3273, errors 0
+  agent2: thinking 0.06s of 8s (wall 2.42s), calls 2998, errors 0
+Speed: 1000 hands in 6.36s (157 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:22846)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:24571)
+
+Duplicate match: 1000 deals (2000 hands), seed cd2f894a51c9416bbe3bae4863afe405
+agent1: -0.533 bb/deal  (std 10.23, stderr 0.324)
+Confidence interval (z=1.96): [-1.167, +0.101] bb/deal
+Reason: interval [-1.167, +0.101] includes 0
+half1: agent1 +330 chips, agent2 -330 chips
+half2: agent1 -1396 chips, agent2 +1396 chips
+Faults:
+  agent1 half1: thinking 0.71s of 8s (wall 3.37s), calls 3150, errors 0
+  agent1 half2: thinking 0.75s of 8s (wall 3.52s), calls 3273, errors 0
+  agent2 half1: thinking 0.09s of 8s (wall 2.47s), calls 2944, errors 0
+  agent2 half2: thinking 0.06s of 8s (wall 2.42s), calls 2998, errors 0
+Speed: 2000 hands in 12.60s (159 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

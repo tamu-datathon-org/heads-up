@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:46155 ...
+waiting for agent2 at http://127.0.0.1:40141 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:46155)  (seat 1)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:40141)  (seat 0)
+
+Half 2: 1000 deals, seed 021171b090e785fb1e66b79491c35211
+Chips: agent1 -7061 (-3.530 bb/deal), agent2 +7061
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.33s of 8s (wall 8.05s), calls 4136, errors 0
+  agent2: thinking 4.79s of 8s (wall 8.24s), calls 3679, errors 0
+Speed: 1000 hands in 16.85s (59 hands/s)
+RESULT: HALF_DONE
+saved match 309 half 2; waiting for the other half
+RESULT: HALF_DONE

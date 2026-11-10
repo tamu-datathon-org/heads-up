@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:59747 ...
+waiting for agent2 at http://127.0.0.1:37333 ...
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:59747)  (seat 1)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:37333)  (seat 0)
+
+Half 2: 1000 deals, seed 7689e645abe0cdc3ba5127d45cf3c25c
+Chips: agent1 -2137 (-1.069 bb/deal), agent2 +2137
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.19s of 8s (wall 4.88s), calls 2927, errors 0
+  agent2: thinking 3.00s of 8s (wall 5.57s), calls 3055, errors 0
+Speed: 1000 hands in 10.87s (92 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:30089)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:33805)
+
+Duplicate match: 1000 deals (2000 hands), seed 7689e645abe0cdc3ba5127d45cf3c25c
+agent1: -2.759 bb/deal  (std 16.75, stderr 0.530)
+Confidence interval (z=1.96): [-3.797, -1.721] bb/deal
+Reason: interval [-3.797, -1.721] is entirely below 0
+half1: agent1 -3381 chips, agent2 +3381 chips
+half2: agent1 -2137 chips, agent2 +2137 chips
+Faults:
+  agent1 half1: thinking 1.48s of 8s (wall 4.03s), calls 2838, errors 0
+  agent1 half2: thinking 2.19s of 8s (wall 4.88s), calls 2927, errors 0
+  agent2 half1: thinking 2.69s of 8s (wall 5.16s), calls 2958, errors 0
+  agent2 half2: thinking 3.00s of 8s (wall 5.57s), calls 3055, errors 0
+Speed: 2000 hands in 20.50s (98 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:33805))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

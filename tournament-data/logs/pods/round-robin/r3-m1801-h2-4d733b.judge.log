@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26514 ...
+waiting for agent2 at http://127.0.0.1:46560 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:26514)  (seat 1)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:46560)  (seat 0)
+
+Half 2: 1000 deals, seed 002eebf044819fc5c9c65cf641d5d3e4
+Chips: agent1 -1654 (-0.827 bb/deal), agent2 +1654
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.54s of 8s (wall 7.59s), calls 3451, errors 0
+  agent2: thinking 2.61s of 8s (wall 5.45s), calls 3088, errors 0
+Speed: 1000 hands in 13.53s (74 hands/s)
+RESULT: HALF_DONE
+
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:38337)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:34613)
+
+Duplicate match: 1000 deals (2000 hands), seed 002eebf044819fc5c9c65cf641d5d3e4
+agent1: -1.452 bb/deal  (std 10.09, stderr 0.319)
+Confidence interval (z=1.96): [-2.078, -0.827] bb/deal
+Reason: interval [-2.078, -0.827] is entirely below 0
+half1: agent1 -1251 chips, agent2 +1251 chips
+half2: agent1 -1654 chips, agent2 +1654 chips
+Faults:
+  agent1 half1: thinking 4.65s of 8s (wall 7.53s), calls 3228, errors 0
+  agent1 half2: thinking 4.54s of 8s (wall 7.59s), calls 3451, errors 0
+  agent2 half1: thinking 2.22s of 8s (wall 4.93s), calls 2976, errors 0
+  agent2 half2: thinking 2.61s of 8s (wall 5.45s), calls 3088, errors 0
+Speed: 2000 hands in 26.44s (76 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (pokerMAKK / MAKK (http://127.0.0.1:34613))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

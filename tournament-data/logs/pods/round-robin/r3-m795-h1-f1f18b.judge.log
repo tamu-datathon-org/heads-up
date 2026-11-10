@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:55310 ...
+waiting for agent2 at http://127.0.0.1:46361 ...
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:55310)  (seat 0)
+agent2 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:46361)  (seat 1)
+
+Half 1: 1000 deals, seed b0fd4456cc47839da0a5aeb9d4314be6
+Chips: agent1 -314 (-0.157 bb/deal), agent2 +314
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.66s of 8s (wall 4.55s), calls 3011, errors 0
+  agent2: thinking 5.98s of 8s (wall 8.65s), calls 2673, errors 0
+Speed: 1000 hands in 13.64s (73 hands/s)
+RESULT: HALF_DONE
+saved match 795 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:37677 ...
+waiting for agent2 at http://127.0.0.1:49712 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:37677)  (seat 0)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:49712)  (seat 1)
+
+Half 1: 1000 deals, seed 35506752a815d7add125e8ca8a1c831c
+Chips: agent1 -2063 (-1.032 bb/deal), agent2 +2063
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.61s of 8s (wall 8.74s), calls 3482, errors 0
+  agent2: thinking 3.98s of 8s (wall 6.80s), calls 3045, errors 0
+Speed: 1000 hands in 16.03s (62 hands/s)
+RESULT: HALF_DONE
+saved match 483 half 1; waiting for the other half
+RESULT: HALF_DONE

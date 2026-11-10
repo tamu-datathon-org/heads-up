@@ -1,0 +1,91 @@
+[build] team:   Blackjack  (slug: blackjack)
+[build] repo:   https://github.com/ambavane-ayush/team_blackjack_final_repo_datathon_26
+[build] commit: adb07ae526ffedc11397b6cffb60e644a731ff6d
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/blackjack:adb07ae526ffedc11397b6cffb60e644a731ff6d
+[build] downloading repository history...
+[build] checking out adb07ae526ffedc11397b6cffb60e644a731ff6d...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#4 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 300.57kB done
+#5 DONE 0.0s
+
+#6 [stage-0 5/7] COPY . /app
+#6 CACHED
+
+#7 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#7 CACHED
+
+#8 [stage-0 2/7] WORKDIR /app
+#8 CACHED
+
+#9 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#9 CACHED
+
+#10 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:1c62258e36960959f40571f95b56876c508df906446e2c0fe0cdf60faf4be47b done
+#12 exporting config sha256:72b397fe46da7761e7d5530d22b059893ae087088f330e2210257ade6fa54477 done
+#12 exporting attestation manifest sha256:0b0349c495ec4b889debd383b70354a18b015caf1bb79f18d1fbcb0fb786c08d done
+#12 exporting manifest list sha256:219f4d43af0ecf4fa02312692a6f8915715a07d20e60eb19e767f3777f434750 done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/blackjack:adb07ae526ffedc11397b6cffb60e644a731ff6d done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/blackjack:adb07ae526ffedc11397b6cffb60e644a731ff6d 0.0s done
+#12 DONE 0.1s
+[build] size added on top of the base: 0 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.0 s: TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: FOLD in 1 ms
+  ok  /act preflop, facing a pot raise: FOLD in 1 ms
+  ok  /act flop, first to act: CHECK_CALL in 1 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): FOLD in 1 ms
+  ok  /act river, facing a half-pot bet: FOLD in 1 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/blackjack]
+44136fa355b3: Already exists
+132b40d446b1: Waiting
+37fb86c2a767: Layer already exists
+132b40d446b1: Pushed
+68bced9e0afa: Layer already exists
+2dc99d2d0a39: Waiting
+05e0eee5572e: Layer already exists
+67167d1e1025: Layer already exists
+0b79f4116d0b: Layer already exists
+2dc99d2d0a39: Layer already exists
+c10f966ea67e: Layer already exists
+dc0256ae6e41: Waiting
+4f4fb700ef54: Layer already exists
+2a185169891c: Layer already exists
+77f500e597ee: Layer already exists
+dc0256ae6e41: Layer already exists
+1d74938cc417: Waiting
+0e35a4bbd339: Layer already exists
+b1b5682bc339: Layer already exists
+1d74938cc417: Layer already exists
+adb07ae526ffedc11397b6cffb60e644a731ff6d: digest: sha256:219f4d43af0ecf4fa02312692a6f8915715a07d20e60eb19e767f3777f434750 size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/blackjack@sha256:219f4d43af0ecf4fa02312692a6f8915715a07d20e60eb19e767f3777f434750
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "blackjack", "commit_sha": "adb07ae526ffedc11397b6cffb60e644a731ff6d", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/blackjack:adb07ae526ffedc11397b6cffb60e644a731ff6d", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/blackjack@sha256:219f4d43af0ecf4fa02312692a6f8915715a07d20e60eb19e767f3777f434750", "added_bytes": 1017371}

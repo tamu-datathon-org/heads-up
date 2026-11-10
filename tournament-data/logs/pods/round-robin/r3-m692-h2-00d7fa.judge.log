@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:32220 ...
+waiting for agent2 at http://127.0.0.1:20257 ...
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:32220)  (seat 1)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:20257)  (seat 0)
+
+Half 2: 1000 deals, seed 568e0933ceb025c874b808646c2b150c
+Chips: agent1 +766 (+0.383 bb/deal), agent2 -766
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.85s of 8s (wall 5.02s), calls 3173, errors 0
+  agent2: thinking 3.80s of 8s (wall 7.12s), calls 3317, errors 0
+Speed: 1000 hands in 12.66s (79 hands/s)
+RESULT: HALF_DONE
+
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:58224)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:21444)
+
+Duplicate match: 1000 deals (2000 hands), seed 568e0933ceb025c874b808646c2b150c
+agent1: +1.081 bb/deal  (std 17.72, stderr 0.560)
+Confidence interval (z=1.96): [-0.017, +2.179] bb/deal
+Reason: interval [-0.017, +2.179] includes 0
+half1: agent1 +1396 chips, agent2 -1396 chips
+half2: agent1 +766 chips, agent2 -766 chips
+Faults:
+  agent1 half1: thinking 1.94s of 8s (wall 5.10s), calls 3152, errors 0
+  agent1 half2: thinking 1.85s of 8s (wall 5.02s), calls 3173, errors 0
+  agent2 half1: thinking 3.45s of 8s (wall 6.84s), calls 3391, errors 0
+  agent2 half2: thinking 3.80s of 8s (wall 7.12s), calls 3317, errors 0
+Speed: 2000 hands in 25.09s (80 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

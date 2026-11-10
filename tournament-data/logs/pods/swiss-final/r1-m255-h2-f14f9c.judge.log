@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:31535 ...
+waiting for agent2 at http://127.0.0.1:57527 ...
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:31535)  (seat 1)
+agent2 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:57527)  (seat 0)
+
+Half 2: 1000 deals, seed 0061d4b786be579f4d4927ec6e62208f
+Chips: agent1 -1066 (-0.533 bb/deal), agent2 +1066
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.00s of 8s (wall 1.19s), calls 2020, errors 0
+  agent2: thinking 0.96s of 8s (wall 2.08s), calls 1281, errors 0
+Speed: 1000 hands in 3.50s (286 hands/s)
+RESULT: HALF_DONE
+saved match 255 half 2; waiting for the other half
+RESULT: HALF_DONE

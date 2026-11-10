@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47192 ...
+waiting for agent2 at http://127.0.0.1:57039 ...
+agent1 = Razor / ShortStackSolver (http://127.0.0.1:47192)  (seat 1)
+agent2 = TeamPolaris / PolarisAgent (http://127.0.0.1:57039)  (seat 0)
+
+Half 2: 1000 deals, seed 81747add5ff1d9395502b5e6653d88d7
+Chips: agent1 +500 (+0.250 bb/deal), agent2 -500
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.75s of 8s (wall 3.10s), calls 2634, errors 0
+  agent2: thinking 2.15s of 8s (wall 4.65s), calls 2652, errors 0
+Speed: 1000 hands in 8.14s (123 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Razor / ShortStackSolver (http://127.0.0.1:36682)
+agent2 = TeamPolaris / PolarisAgent (http://127.0.0.1:30026)
+
+Duplicate match: 1000 deals (2000 hands), seed 81747add5ff1d9395502b5e6653d88d7
+agent1: +0.340 bb/deal  (std 9.44, stderr 0.298)
+Confidence interval (z=1.96): [-0.245, +0.924] bb/deal
+Reason: interval [-0.245, +0.924] includes 0
+half1: agent1 +179 chips, agent2 -179 chips
+half2: agent1 +500 chips, agent2 -500 chips
+Faults:
+  agent1 half1: thinking 0.60s of 8s (wall 2.98s), calls 2720, errors 0
+  agent1 half2: thinking 0.75s of 8s (wall 3.10s), calls 2634, errors 0
+  agent2 half1: thinking 2.01s of 8s (wall 4.49s), calls 2655, errors 0
+  agent2 half2: thinking 2.15s of 8s (wall 4.65s), calls 2652, errors 0
+Speed: 2000 hands in 16.01s (125 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

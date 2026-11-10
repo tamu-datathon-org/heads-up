@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:53704 ...
+waiting for agent2 at http://127.0.0.1:55734 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:53704)  (seat 1)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:55734)  (seat 0)
+
+Half 2: 1000 deals, seed 77a9f8ae254ec120af4c2f0aba7636ea
+Chips: agent1 +1026 (+0.513 bb/deal), agent2 -1026
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.15s of 8s (wall 2.89s), calls 3274, errors 0
+  agent2: thinking 2.48s of 8s (wall 5.52s), calls 3042, errors 0
+Speed: 1000 hands in 8.85s (113 hands/s)
+RESULT: HALF_DONE
+
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:53062)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:25604)
+
+Duplicate match: 1000 deals (2000 hands), seed 77a9f8ae254ec120af4c2f0aba7636ea
+agent1: +1.038 bb/deal  (std 10.90, stderr 0.345)
+Confidence interval (z=1.96): [+0.363, +1.714] bb/deal
+Reason: interval [+0.363, +1.714] is entirely above 0
+half1: agent1 +1051 chips, agent2 -1051 chips
+half2: agent1 +1026 chips, agent2 -1026 chips
+Faults:
+  agent1 half1: thinking 0.11s of 8s (wall 2.75s), calls 3205, errors 0
+  agent1 half2: thinking 0.15s of 8s (wall 2.89s), calls 3274, errors 0
+  agent2 half1: thinking 2.56s of 8s (wall 5.57s), calls 3009, errors 0
+  agent2 half2: thinking 2.48s of 8s (wall 5.52s), calls 3042, errors 0
+Speed: 2000 hands in 17.59s (114 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:53062))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:50241 ...
+waiting for agent2 at http://127.0.0.1:44675 ...
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:50241)  (seat 0)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:44675)  (seat 1)
+
+Half 1: 1000 deals, seed 9a67e9375ebcad63f0d31b42823d2872
+Chips: agent1 +832 (+0.416 bb/deal), agent2 -832
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.02s of 8s (wall 1.69s), calls 3410, errors 0
+  agent2: thinking 2.91s of 8s (wall 6.43s), calls 3711, errors 0
+Speed: 1000 hands in 8.61s (116 hands/s)
+RESULT: HALF_DONE
+saved match 826 half 1; waiting for the other half
+RESULT: HALF_DONE

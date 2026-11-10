@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:35838 ...
+waiting for agent2 at http://127.0.0.1:45216 ...
+agent1 = sonion airlines / MainBot (http://127.0.0.1:35838)  (seat 1)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:45216)  (seat 0)
+
+Half 2: 1000 deals, seed bf8902f2b2527057af71ce049a0a7eda
+Chips: agent1 +508 (+0.254 bb/deal), agent2 -508
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.68s of 8s (wall 7.01s), calls 3384, errors 0
+  agent2: thinking 3.18s of 8s (wall 6.87s), calls 3888, errors 0
+Speed: 1000 hands in 14.40s (69 hands/s)
+RESULT: HALF_DONE
+
+agent1 = sonion airlines / MainBot (http://127.0.0.1:37293)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:37363)
+
+Duplicate match: 1000 deals (2000 hands), seed bf8902f2b2527057af71ce049a0a7eda
+agent1: +1.031 bb/deal  (std 10.27, stderr 0.325)
+Confidence interval (z=1.96): [+0.394, +1.668] bb/deal
+Reason: interval [+0.394, +1.668] is entirely above 0
+half1: agent1 +1554 chips, agent2 -1554 chips
+half2: agent1 +508 chips, agent2 -508 chips
+Faults:
+  agent1 half1: thinking 4.02s of 8s (wall 7.35s), calls 3407, errors 0
+  agent1 half2: thinking 3.68s of 8s (wall 7.01s), calls 3384, errors 0
+  agent2 half1: thinking 3.17s of 8s (wall 6.82s), calls 3843, errors 0
+  agent2 half2: thinking 3.18s of 8s (wall 6.87s), calls 3888, errors 0
+Speed: 2000 hands in 29.06s (69 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (sonion airlines / MainBot (http://127.0.0.1:37293))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

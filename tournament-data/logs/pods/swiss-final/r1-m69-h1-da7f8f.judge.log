@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:48412 ...
+waiting for agent2 at http://127.0.0.1:27550 ...
+agent1 = team_max / DeepRL_pop3 (http://127.0.0.1:48412)  (seat 0)
+agent2 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:27550)  (seat 1)
+
+Half 1: 1000 deals, seed a400561cc70ae4535f3eb9b48316c9e7
+Chips: agent1 +1368 (+0.684 bb/deal), agent2 -1368
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.99s of 8s (wall 4.78s), calls 2849, errors 0
+  agent2: thinking 5.52s of 8s (wall 8.08s), calls 2572, errors 0
+Speed: 1000 hands in 13.26s (75 hands/s)
+RESULT: HALF_DONE
+saved match 69 half 1; waiting for the other half
+RESULT: HALF_DONE

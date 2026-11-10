@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:36993 ...
+waiting for agent2 at http://127.0.0.1:43155 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:36993)  (seat 0)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:43155)  (seat 1)
+
+Half 1: 1000 deals, seed b1e2c4f7d49bc67caff8e75ff3e96726
+Chips: agent1 +477 (+0.238 bb/deal), agent2 -477
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.17s of 8s (wall 3.42s), calls 2476, errors 0
+  agent2: thinking 1.53s of 8s (wall 3.84s), calls 2806, errors 0
+Speed: 1000 hands in 7.56s (132 hands/s)
+RESULT: HALF_DONE
+saved match 1634 half 1; waiting for the other half
+RESULT: HALF_DONE

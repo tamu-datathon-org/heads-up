@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46271 ...
+waiting for agent2 at http://127.0.0.1:33091 ...
+agent1 = Minsky / SDBot (http://127.0.0.1:46271)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:33091)  (seat 0)
+
+Half 2: 1000 deals, seed 553c984df4d7f80e4f0029cbd1c8f170
+Chips: agent1 +7239 (+3.619 bb/deal), agent2 -7239
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.94s of 8s (wall 4.67s), calls 2778, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.90s), calls 2949, errors 0  TIME BANK EMPTY (380 calls skipped)
+Speed: 1000 hands in 16.11s (62 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Minsky / SDBot (http://127.0.0.1:32724)
+agent2 = bongo / reallybadagent (http://127.0.0.1:40654)
+
+Duplicate match: 1000 deals (2000 hands), seed 553c984df4d7f80e4f0029cbd1c8f170
+agent1: +7.223 bb/deal  (std 13.69, stderr 0.433)
+Confidence interval (z=1.96): [+6.375, +8.071] bb/deal
+Reason: interval [+6.375, +8.071] is entirely above 0
+half1: agent1 +7207 chips, agent2 -7207 chips
+half2: agent1 +7239 chips, agent2 -7239 chips
+Faults:
+  agent1 half1: thinking 1.74s of 8s (wall 4.39s), calls 2740, errors 0
+  agent1 half2: thinking 1.94s of 8s (wall 4.67s), calls 2778, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.85s), calls 2906, errors 0  TIME BANK EMPTY (398 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.90s), calls 2949, errors 0  TIME BANK EMPTY (380 calls skipped)
+Speed: 2000 hands in 31.85s (63 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Minsky / SDBot (http://127.0.0.1:32724))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

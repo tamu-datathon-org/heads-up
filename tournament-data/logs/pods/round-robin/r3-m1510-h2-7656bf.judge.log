@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:22407 ...
+waiting for agent2 at http://127.0.0.1:47029 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:22407)  (seat 1)
+agent2 = TeamPolaris / PolarisAgent (http://127.0.0.1:47029)  (seat 0)
+
+Half 2: 1000 deals, seed 05f83213d9432f5f429b150ec493475d
+Chips: agent1 +943 (+0.471 bb/deal), agent2 -943
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.51s of 8s (wall 7.16s), calls 2937, errors 0
+  agent2: thinking 2.42s of 8s (wall 5.01s), calls 2707, errors 0
+Speed: 1000 hands in 12.60s (79 hands/s)
+RESULT: HALF_DONE
+saved match 1510 half 2; waiting for the other half
+RESULT: HALF_DONE

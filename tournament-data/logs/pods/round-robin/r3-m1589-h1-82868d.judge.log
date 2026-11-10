@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:33191 ...
+waiting for agent2 at http://127.0.0.1:55743 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:33191)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:55743)  (seat 1)
+
+Half 1: 1000 deals, seed 7f38b65b31bb940400257e8d016f7778
+Chips: agent1 +234 (+0.117 bb/deal), agent2 -234
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.09s of 8s (wall 7.88s), calls 2912, errors 0
+  agent2: thinking 4.63s of 8s (wall 7.44s), calls 3041, errors 0
+Speed: 1000 hands in 15.74s (64 hands/s)
+RESULT: HALF_DONE
+saved match 1589 half 1; waiting for the other half
+RESULT: HALF_DONE

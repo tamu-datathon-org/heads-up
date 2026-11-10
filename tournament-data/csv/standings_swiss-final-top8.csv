@@ -1,0 +1,9 @@
+rank,agent_id,team_slug,team_name,points,avg_bb_per_deal,matches_played,wins,chops,losses
+1,44,ctrl-alt-defeat,CTRL_ALT_DEFEAT,4.0,0.394,7,1,6,0
+2,45,3xko,3XKO,4.0,0.308,7,1,6,0
+3,30,minsky,Minsky,4.0,-0.049,7,1,6,0
+4,43,team-max,team_max,3.5,0.18,7,0,7,0
+5,48,bruhx4,bruhx4,3.5,0.154,7,0,7,0
+6,42,gcc,gcc,3.5,0.048,7,0,7,0
+7,64,solosquad-kr,SoloSquad_KR,3.0,-0.259,7,0,6,1
+8,46,nailong,nailong,2.5,-0.775,7,0,5,2

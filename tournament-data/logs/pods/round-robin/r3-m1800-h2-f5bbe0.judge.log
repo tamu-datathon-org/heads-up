@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:57470 ...
+waiting for agent2 at http://127.0.0.1:30668 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:57470)  (seat 1)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:30668)  (seat 0)
+
+Half 2: 1000 deals, seed b1e8c97ea78a068e703bd8922dfe934e
+Chips: agent1 +74 (+0.037 bb/deal), agent2 -74
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.06s of 8s (wall 5.42s), calls 2702, errors 0
+  agent2: thinking 4.67s of 8s (wall 7.05s), calls 2632, errors 0
+Speed: 1000 hands in 12.89s (78 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:46481)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:50337)
+
+Duplicate match: 1000 deals (2000 hands), seed b1e8c97ea78a068e703bd8922dfe934e
+agent1: +0.413 bb/deal  (std 9.85, stderr 0.312)
+Confidence interval (z=1.96): [-0.197, +1.024] bb/deal
+Reason: interval [-0.197, +1.024] includes 0
+half1: agent1 +753 chips, agent2 -753 chips
+half2: agent1 +74 chips, agent2 -74 chips
+Faults:
+  agent1 half1: thinking 2.87s of 8s (wall 5.10s), calls 2558, errors 0
+  agent1 half2: thinking 3.06s of 8s (wall 5.42s), calls 2702, errors 0
+  agent2 half1: thinking 4.62s of 8s (wall 6.85s), calls 2554, errors 0
+  agent2 half2: thinking 4.67s of 8s (wall 7.05s), calls 2632, errors 0
+Speed: 2000 hands in 25.24s (79 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:23266 ...
+waiting for agent2 at http://127.0.0.1:44411 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:23266)  (seat 0)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:44411)  (seat 1)
+
+Half 1: 1000 deals, seed 9544fee28a7cd819c504eb109c39b7f6
+Chips: agent1 +660 (+0.330 bb/deal), agent2 -660
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.56s of 8s (wall 3.16s), calls 1793, errors 0
+  agent2: thinking 0.00s of 8s (wall 1.28s), calls 2447, errors 0
+Speed: 1000 hands in 4.70s (213 hands/s)
+RESULT: HALF_DONE
+saved match 128 half 1; waiting for the other half
+RESULT: HALF_DONE

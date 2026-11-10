@@ -1,0 +1,16 @@
+[build] team:   AlphaZero  (slug: alphazero)
+[build] repo:   https://github.com/Mekala07/Datathon2026
+[build] commit: 049a439208eaa17d075aa027af24620725d8e78f
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/alphazero:049a439208eaa17d075aa027af24620725d8e78f
+[build] downloading repository history...
+[build] checking out 049a439208eaa17d075aa027af24620725d8e78f...
+Files in the repo root:
+total 24
+drwxrwxr-x 5 rishabjadhav rishabjadhav 4096 Nov  8 19:06 .
+drwx------ 3 rishabjadhav rishabjadhav 4096 Nov  8 19:06 ..
+drwxrwxr-x 3 rishabjadhav rishabjadhav 4096 Nov  8 19:06 Hitachi
+drwxrwxr-x 2 rishabjadhav rishabjadhav 4096 Nov  8 19:06 HouseEdge
+-rw-rw-r-- 1 rishabjadhav rishabjadhav   33 Nov  8 19:06 README.md
+drwxrwxr-x 5 rishabjadhav rishabjadhav 4096 Nov  8 19:06 poker-bot
+ERROR: agent.py is missing from the repo root (it must be a regular file there)
+RESULT_JSON {"status": "failed", "exit_code": 7, "message": "agent.py is missing from the repo root (it must be a regular file there)", "team_slug": "alphazero", "commit_sha": "049a439208eaa17d075aa027af24620725d8e78f", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/alphazero:049a439208eaa17d075aa027af24620725d8e78f", "image_digest": "", "added_bytes": null}

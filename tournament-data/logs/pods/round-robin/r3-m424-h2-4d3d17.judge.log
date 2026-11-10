@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:55763 ...
+waiting for agent2 at http://127.0.0.1:40500 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:55763)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:40500)  (seat 0)
+
+Half 2: 1000 deals, seed c1e20bae612928caefeb9146ace2b7c4
+Chips: agent1 +3338 (+1.669 bb/deal), agent2 -3338
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.14s of 8s (wall 1.94s), calls 2080, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.28s), calls 2275, errors 0  TIME BANK EMPTY (436 calls skipped)
+Speed: 1000 hands in 12.56s (80 hands/s)
+RESULT: HALF_DONE
+
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:36053)
+agent2 = vsm / vsmBOT (http://127.0.0.1:23538)
+
+Duplicate match: 1000 deals (2000 hands), seed c1e20bae612928caefeb9146ace2b7c4
+agent1: +2.276 bb/deal  (std 10.09, stderr 0.319)
+Confidence interval (z=1.96): [+1.651, +2.902] bb/deal
+Reason: interval [+1.651, +2.902] is entirely above 0
+half1: agent1 +1215 chips, agent2 -1215 chips
+half2: agent1 +3338 chips, agent2 -3338 chips
+Faults:
+  agent1 half1: thinking 0.20s of 8s (wall 1.99s), calls 2028, errors 0
+  agent1 half2: thinking 0.14s of 8s (wall 1.94s), calls 2080, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.26s), calls 2262, errors 0  TIME BANK EMPTY (419 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.28s), calls 2275, errors 0  TIME BANK EMPTY (436 calls skipped)
+Speed: 2000 hands in 25.16s (79 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:36053))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

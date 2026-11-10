@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:50249 ...
+waiting for agent2 at http://127.0.0.1:44254 ...
+agent1 = jram / joker (http://127.0.0.1:50249)  (seat 0)
+agent2 = 3XKO / ShortDeckHybrid (http://127.0.0.1:44254)  (seat 1)
+
+Half 1: 1000 deals, seed cc74a652ebd4e372cf6d98725e73036c
+Chips: agent1 -795 (-0.398 bb/deal), agent2 +795
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.93s of 8s (wall 5.60s), calls 2831, errors 0
+  agent2: thinking 1.23s of 8s (wall 4.03s), calls 2992, errors 0
+Speed: 1000 hands in 10.06s (99 hands/s)
+RESULT: HALF_DONE
+
+agent1 = jram / joker (http://127.0.0.1:50249)
+agent2 = 3XKO / ShortDeckHybrid (http://127.0.0.1:44254)
+
+Duplicate match: 1000 deals (2000 hands), seed cc74a652ebd4e372cf6d98725e73036c
+agent1: -1.244 bb/deal  (std 9.88, stderr 0.312)
+Confidence interval (z=1.96): [-1.856, -0.632] bb/deal
+Reason: interval [-1.856, -0.632] is entirely below 0
+half1: agent1 -795 chips, agent2 +795 chips
+half2: agent1 -1693 chips, agent2 +1693 chips
+Faults:
+  agent1 half1: thinking 2.93s of 8s (wall 5.60s), calls 2831, errors 0
+  agent1 half2: thinking 2.79s of 8s (wall 5.47s), calls 2855, errors 0
+  agent2 half1: thinking 1.23s of 8s (wall 4.03s), calls 2992, errors 0
+  agent2 half2: thinking 1.19s of 8s (wall 4.04s), calls 3020, errors 0
+Speed: 2000 hands in 20.00s (100 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (3XKO / ShortDeckHybrid (http://127.0.0.1:44254))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

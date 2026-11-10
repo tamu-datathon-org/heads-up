@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:45635 ...
+waiting for agent2 at http://127.0.0.1:27985 ...
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:45635)  (seat 0)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:27985)  (seat 1)
+
+Half 1: 1000 deals, seed 806d65f5b6b49025dbf9756c8f16e16d
+Chips: agent1 -1752 (-0.876 bb/deal), agent2 +1752
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.64s of 8s (wall 6.68s), calls 3309, errors 0
+  agent2: thinking 1.86s of 8s (wall 4.97s), calls 3535, errors 0
+Speed: 1000 hands in 12.18s (82 hands/s)
+RESULT: HALF_DONE
+saved match 1724 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:54844 ...
+waiting for agent2 at http://127.0.0.1:27664 ...
+agent1 = Donut Embezzler / Holey Donut (http://127.0.0.1:54844)  (seat 0)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:27664)  (seat 1)
+
+Half 1: 1000 deals, seed 52cb6d12c23880b3e582166633a97b58
+Chips: agent1 +808 (+0.404 bb/deal), agent2 -808
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.89s of 8s (wall 6.59s), calls 2705, errors 0
+  agent2: thinking 5.05s of 8s (wall 7.96s), calls 3024, errors 0
+Speed: 1000 hands in 14.93s (67 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Donut Embezzler / Holey Donut (http://127.0.0.1:54844)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:27664)
+
+Duplicate match: 1000 deals (2000 hands), seed 52cb6d12c23880b3e582166633a97b58
+agent1: -0.014 bb/deal  (std 14.59, stderr 0.462)
+Confidence interval (z=1.96): [-0.919, +0.891] bb/deal
+Reason: interval [-0.919, +0.891] includes 0
+half1: agent1 +808 chips, agent2 -808 chips
+half2: agent1 -836 chips, agent2 +836 chips
+Faults:
+  agent1 half1: thinking 3.89s of 8s (wall 6.59s), calls 2705, errors 0
+  agent1 half2: thinking 3.89s of 8s (wall 6.63s), calls 2744, errors 0
+  agent2 half1: thinking 5.05s of 8s (wall 7.96s), calls 3024, errors 0
+  agent2 half2: thinking 5.00s of 8s (wall 7.89s), calls 3028, errors 0
+Speed: 2000 hands in 29.89s (67 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

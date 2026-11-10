@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31051 ...
+waiting for agent2 at http://127.0.0.1:47447 ...
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:31051)  (seat 1)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:47447)  (seat 0)
+
+Half 2: 1000 deals, seed 05f7ea2e316352bdadfa4ec670928e69
+Chips: agent1 +2241 (+1.121 bb/deal), agent2 -2241
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.41s of 8s (wall 3.75s), calls 2338, errors 0
+  agent2: thinking 3.07s of 8s (wall 5.65s), calls 2677, errors 0
+Speed: 1000 hands in 9.77s (102 hands/s)
+RESULT: HALF_DONE
+
+agent1 = nailong / ShortDeckOracle (http://127.0.0.1:57570)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:49398)
+
+Duplicate match: 1000 deals (2000 hands), seed 05f7ea2e316352bdadfa4ec670928e69
+agent1: +1.889 bb/deal  (std 12.83, stderr 0.406)
+Confidence interval (z=1.96): [+1.093, +2.684] bb/deal
+Reason: interval [+1.093, +2.684] is entirely above 0
+half1: agent1 +1536 chips, agent2 -1536 chips
+half2: agent1 +2241 chips, agent2 -2241 chips
+Faults:
+  agent1 half1: thinking 1.36s of 8s (wall 3.66s), calls 2308, errors 0
+  agent1 half2: thinking 1.41s of 8s (wall 3.75s), calls 2338, errors 0
+  agent2 half1: thinking 3.03s of 8s (wall 5.61s), calls 2687, errors 0
+  agent2 half2: thinking 3.07s of 8s (wall 5.65s), calls 2677, errors 0
+Speed: 2000 hands in 19.40s (103 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (nailong / ShortDeckOracle (http://127.0.0.1:57570))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

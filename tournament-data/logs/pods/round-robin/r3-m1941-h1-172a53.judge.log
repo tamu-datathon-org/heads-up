@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46331 ...
+waiting for agent2 at http://127.0.0.1:43134 ...
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:46331)  (seat 0)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:43134)  (seat 1)
+
+Half 1: 1000 deals, seed 5b12fb2785d41a344b558dd88411f13f
+Chips: agent1 -378 (-0.189 bb/deal), agent2 +378
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 6.00s of 8s (wall 9.00s), calls 3049, errors 0
+  agent2: thinking 1.71s of 8s (wall 4.59s), calls 3005, errors 0
+Speed: 1000 hands in 14.06s (71 hands/s)
+RESULT: HALF_DONE
+
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:46331)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:43134)
+
+Duplicate match: 1000 deals (2000 hands), seed 5b12fb2785d41a344b558dd88411f13f
+agent1: -0.291 bb/deal  (std 9.66, stderr 0.306)
+Confidence interval (z=1.96): [-0.890, +0.308] bb/deal
+Reason: interval [-0.890, +0.308] includes 0
+half1: agent1 -378 chips, agent2 +378 chips
+half2: agent1 -204 chips, agent2 +204 chips
+Faults:
+  agent1 half1: thinking 6.00s of 8s (wall 9.00s), calls 3049, errors 0
+  agent1 half2: thinking 5.92s of 8s (wall 8.80s), calls 2885, errors 0
+  agent2 half1: thinking 1.71s of 8s (wall 4.59s), calls 3005, errors 0
+  agent2 half2: thinking 1.50s of 8s (wall 4.24s), calls 2881, errors 0
+Speed: 2000 hands in 27.53s (73 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

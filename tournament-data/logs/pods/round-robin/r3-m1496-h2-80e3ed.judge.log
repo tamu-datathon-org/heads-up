@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38413 ...
+waiting for agent2 at http://127.0.0.1:58344 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:38413)  (seat 1)
+agent2 = sonion airlines / MainBot (http://127.0.0.1:58344)  (seat 0)
+
+Half 2: 1000 deals, seed b4e56769c62baef06669d2dab90c636c
+Chips: agent1 -1507 (-0.753 bb/deal), agent2 +1507
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.04s of 8s (wall 4.15s), calls 3572, errors 0
+  agent2: thinking 3.56s of 8s (wall 6.77s), calls 3274, errors 0
+Speed: 1000 hands in 11.35s (88 hands/s)
+RESULT: HALF_DONE
+saved match 1496 half 2; waiting for the other half
+RESULT: HALF_DONE

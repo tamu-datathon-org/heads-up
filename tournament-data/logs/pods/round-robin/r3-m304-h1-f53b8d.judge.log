@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:52469 ...
+waiting for agent2 at http://127.0.0.1:26391 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:52469)  (seat 0)
+agent2 = outliers / outliers-bot (http://127.0.0.1:26391)  (seat 1)
+
+Half 1: 1000 deals, seed a7a4a70c59efbb79d80130420251fecd
+Chips: agent1 -5117 (-2.558 bb/deal), agent2 +5117
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.15s of 8s (wall 7.42s), calls 3585, errors 0
+  agent2: thinking 2.28s of 8s (wall 5.46s), calls 3328, errors 0
+Speed: 1000 hands in 13.40s (75 hands/s)
+RESULT: HALF_DONE
+saved match 304 half 1; waiting for the other half
+RESULT: HALF_DONE

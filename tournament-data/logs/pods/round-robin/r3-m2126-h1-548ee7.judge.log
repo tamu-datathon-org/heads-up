@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:22651 ...
+waiting for agent2 at http://127.0.0.1:21994 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:22651)  (seat 0)
+agent2 = team_max / DeepRL_pop3 (http://127.0.0.1:21994)  (seat 1)
+
+Half 1: 1000 deals, seed 24445df56f2775f0da0bd82ab1b1b4ab
+Chips: agent1 -1141 (-0.571 bb/deal), agent2 +1141
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.01s of 8s (wall 3.89s), calls 3286, errors 0
+  agent2: thinking 1.79s of 8s (wall 4.75s), calls 3043, errors 0
+Speed: 1000 hands in 9.08s (110 hands/s)
+RESULT: HALF_DONE
+saved match 2126 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:44101 ...
+waiting for agent2 at http://127.0.0.1:57728 ...
+agent1 = TeamPolaris / PolarisAgent (http://127.0.0.1:44101)  (seat 0)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:57728)  (seat 1)
+
+Half 1: 1000 deals, seed 669fdee7d78f2d77df801fd14e4e990f
+Chips: agent1 -111 (-0.056 bb/deal), agent2 +111
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.93s of 8s (wall 5.78s), calls 3009, errors 0
+  agent2: thinking 0.94s of 8s (wall 3.80s), calls 3254, errors 0
+Speed: 1000 hands in 10.06s (99 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TeamPolaris / PolarisAgent (http://127.0.0.1:44101)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:57728)
+
+Duplicate match: 1000 deals (2000 hands), seed 669fdee7d78f2d77df801fd14e4e990f
+agent1: +0.232 bb/deal  (std 10.41, stderr 0.329)
+Confidence interval (z=1.96): [-0.413, +0.877] bb/deal
+Reason: interval [-0.413, +0.877] includes 0
+half1: agent1 -111 chips, agent2 +111 chips
+half2: agent1 +575 chips, agent2 -575 chips
+Faults:
+  agent1 half1: thinking 2.93s of 8s (wall 5.78s), calls 3009, errors 0
+  agent1 half2: thinking 2.60s of 8s (wall 5.33s), calls 2901, errors 0
+  agent2 half1: thinking 0.94s of 8s (wall 3.80s), calls 3254, errors 0
+  agent2 half2: thinking 1.03s of 8s (wall 3.77s), calls 3107, errors 0
+Speed: 2000 hands in 19.64s (102 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

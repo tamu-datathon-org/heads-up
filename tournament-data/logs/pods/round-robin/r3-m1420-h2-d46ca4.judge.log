@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:57546 ...
+waiting for agent2 at http://127.0.0.1:28347 ...
+agent1 = TeamPolaris / PolarisAgent (http://127.0.0.1:57546)  (seat 1)
+agent2 = SquidwardJoeBiden / Jonkler (http://127.0.0.1:28347)  (seat 0)
+
+Half 2: 1000 deals, seed 603de5ab1f690c2e8f9a26d8d0389b5d
+Chips: agent1 +207 (+0.103 bb/deal), agent2 -207
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.00s of 8s (wall 7.20s), calls 3324, errors 0
+  agent2: thinking 4.47s of 8s (wall 7.67s), calls 3596, errors 0
+Speed: 1000 hands in 15.47s (65 hands/s)
+RESULT: HALF_DONE
+saved match 1420 half 2; waiting for the other half
+RESULT: HALF_DONE

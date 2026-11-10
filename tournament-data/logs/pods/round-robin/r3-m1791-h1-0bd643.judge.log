@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:52114 ...
+waiting for agent2 at http://127.0.0.1:55078 ...
+agent1 = team-alpha / alphabot (http://127.0.0.1:52114)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:55078)  (seat 1)
+
+Half 1: 1000 deals, seed cf5558d07e492f7b2d9fa1e4b3e3228a
+Chips: agent1 +68 (+0.034 bb/deal), agent2 -68
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.45s of 8s (wall 6.04s), calls 2847, errors 0
+  agent2: thinking 4.47s of 8s (wall 7.27s), calls 3147, errors 0
+Speed: 1000 hands in 13.76s (73 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team-alpha / alphabot (http://127.0.0.1:52114)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:55078)
+
+Duplicate match: 1000 deals (2000 hands), seed cf5558d07e492f7b2d9fa1e4b3e3228a
+agent1: +0.616 bb/deal  (std 10.24, stderr 0.324)
+Confidence interval (z=1.96): [-0.019, +1.250] bb/deal
+Reason: interval [-0.019, +1.250] includes 0
+half1: agent1 +68 chips, agent2 -68 chips
+half2: agent1 +1163 chips, agent2 -1163 chips
+Faults:
+  agent1 half1: thinking 3.45s of 8s (wall 6.04s), calls 2847, errors 0
+  agent1 half2: thinking 3.22s of 8s (wall 5.73s), calls 2781, errors 0
+  agent2 half1: thinking 4.47s of 8s (wall 7.27s), calls 3147, errors 0
+  agent2 half2: thinking 4.38s of 8s (wall 7.12s), calls 3091, errors 0
+Speed: 2000 hands in 27.04s (74 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

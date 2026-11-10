@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31101 ...
+waiting for agent2 at http://127.0.0.1:57731 ...
+agent1 = Calypso / Coderot Verity (http://127.0.0.1:31101)  (seat 1)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:57731)  (seat 0)
+
+Half 2: 1000 deals, seed f19dd667a4089943130359c1bb1bd6ec
+Chips: agent1 +521 (+0.261 bb/deal), agent2 -521
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.26s of 8s (wall 9.02s), calls 3764, errors 0
+  agent2: thinking 3.73s of 8s (wall 6.90s), calls 3165, errors 0
+Speed: 1000 hands in 16.50s (61 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Calypso / Coderot Verity (http://127.0.0.1:42821)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:33585)
+
+Duplicate match: 1000 deals (2000 hands), seed f19dd667a4089943130359c1bb1bd6ec
+agent1: -0.075 bb/deal  (std 12.33, stderr 0.390)
+Confidence interval (z=1.96): [-0.840, +0.689] bb/deal
+Reason: interval [-0.840, +0.689] includes 0
+half1: agent1 -672 chips, agent2 +672 chips
+half2: agent1 +521 chips, agent2 -521 chips
+Faults:
+  agent1 half1: thinking 4.99s of 8s (wall 8.39s), calls 3400, errors 0
+  agent1 half2: thinking 5.26s of 8s (wall 9.02s), calls 3764, errors 0
+  agent2 half1: thinking 3.32s of 8s (wall 6.30s), calls 2984, errors 0
+  agent2 half2: thinking 3.73s of 8s (wall 6.90s), calls 3165, errors 0
+Speed: 2000 hands in 31.70s (63 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:55740 ...
+waiting for agent2 at http://127.0.0.1:30136 ...
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:55740)  (seat 0)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:30136)  (seat 1)
+
+Half 1: 1000 deals, seed 06284c790a1fbe1d7d20fb63d1aecc81
+Chips: agent1 -232 (-0.116 bb/deal), agent2 +232
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.60s of 8s (wall 5.57s), calls 3094, errors 0
+  agent2: thinking 4.94s of 8s (wall 7.94s), calls 3205, errors 0
+Speed: 1000 hands in 13.97s (72 hands/s)
+RESULT: HALF_DONE
+saved match 1614 half 1; waiting for the other half
+RESULT: HALF_DONE

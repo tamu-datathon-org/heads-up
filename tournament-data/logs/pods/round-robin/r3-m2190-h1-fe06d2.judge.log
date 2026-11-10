@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:47143 ...
+waiting for agent2 at http://127.0.0.1:55189 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:47143)  (seat 0)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:55189)  (seat 1)
+
+Half 1: 1000 deals, seed 87b0f85894cb94726f9e65ce8dc356dd
+Chips: agent1 -2278 (-1.139 bb/deal), agent2 +2278
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.69s of 8s (wall 5.23s), calls 2980, errors 0
+  agent2: thinking 1.54s of 8s (wall 4.19s), calls 2653, errors 0
+Speed: 1000 hands in 9.86s (101 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:47143)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:55189)
+
+Duplicate match: 1000 deals (2000 hands), seed 87b0f85894cb94726f9e65ce8dc356dd
+agent1: -1.749 bb/deal  (std 14.22, stderr 0.450)
+Confidence interval (z=1.96): [-2.631, -0.867] bb/deal
+Reason: interval [-2.631, -0.867] is entirely below 0
+half1: agent1 -2278 chips, agent2 +2278 chips
+half2: agent1 -1220 chips, agent2 +1220 chips
+Faults:
+  agent1 half1: thinking 2.69s of 8s (wall 5.23s), calls 2980, errors 0
+  agent1 half2: thinking 2.72s of 8s (wall 5.24s), calls 2959, errors 0
+  agent2 half1: thinking 1.54s of 8s (wall 4.19s), calls 2653, errors 0
+  agent2 half2: thinking 1.35s of 8s (wall 4.02s), calls 2668, errors 0
+Speed: 2000 hands in 19.51s (102 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (nailong / ShortDeckOracle (http://127.0.0.1:55189))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

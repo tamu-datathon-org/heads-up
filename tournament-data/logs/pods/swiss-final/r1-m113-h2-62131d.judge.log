@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:56657 ...
+waiting for agent2 at http://127.0.0.1:52780 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:56657)  (seat 1)
+agent2 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:52780)  (seat 0)
+
+Half 2: 1000 deals, seed a63d8ab94b1d141fd3b7e3f47d97319b
+Chips: agent1 +199 (+0.100 bb/deal), agent2 -199
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.83s of 8s (wall 4.37s), calls 2657, errors 0
+  agent2: thinking 4.76s of 8s (wall 7.11s), calls 2546, errors 0
+Speed: 1000 hands in 11.88s (84 hands/s)
+RESULT: HALF_DONE
+saved match 113 half 2; waiting for the other half
+RESULT: HALF_DONE

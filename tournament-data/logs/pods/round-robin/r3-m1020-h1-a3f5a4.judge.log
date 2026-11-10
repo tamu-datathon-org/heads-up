@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:31097 ...
+waiting for agent2 at http://127.0.0.1:42612 ...
+agent1 = green-fn / fn-bot (http://127.0.0.1:31097)  (seat 0)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:42612)  (seat 1)
+
+Half 1: 1000 deals, seed ea3e7409223a22d5d61bfed4f2f5ecd1
+Chips: agent1 -2258 (-1.129 bb/deal), agent2 +2258
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.34s of 8s (wall 6.61s), calls 3534, errors 0
+  agent2: thinking 2.93s of 8s (wall 6.02s), calls 3087, errors 0
+Speed: 1000 hands in 13.12s (76 hands/s)
+RESULT: HALF_DONE
+saved match 1020 half 1; waiting for the other half
+RESULT: HALF_DONE

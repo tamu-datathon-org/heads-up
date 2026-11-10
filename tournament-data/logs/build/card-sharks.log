@@ -1,0 +1,97 @@
+[build] team:   Card Sharks  (slug: card-sharks)
+[build] repo:   https://github.com/rjlopez8-rgb/HeadsUpBot
+[build] commit: da5922bc0e3c156f8b9d7fe66a7de1c7e7290010
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/card-sharks:da5922bc0e3c156f8b9d7fe66a7de1c7e7290010
+[build] downloading repository history...
+[build] checking out da5922bc0e3c156f8b9d7fe66a7de1c7e7290010...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#4 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 22.78MB 0.1s done
+#5 DONE 0.1s
+
+#6 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#6 CACHED
+
+#7 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#7 CACHED
+
+#8 [stage-0 5/7] COPY . /app
+#8 CACHED
+
+#9 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#9 CACHED
+
+#10 [stage-0 2/7] WORKDIR /app
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:d08cbac4f9dbd2bce152b851b764b9866dc32dbd9885de596cbda23d6adf3a69 done
+#12 exporting config sha256:3d1deba4f5d5fe5e8387ff884fea52e7f392fe2a58dbb5abbf26840c78054133 done
+#12 exporting attestation manifest sha256:0afe6074f89abc382f2513d2eb93f0589dbf940648fa5032f0e18f6f9991210d done
+#12 exporting manifest list sha256:22fb852bf0c917c970aaa5c730ff05274d50c09192d67a0d4aa3f3653c08886a done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/card-sharks:da5922bc0e3c156f8b9d7fe66a7de1c7e7290010 done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/card-sharks:da5922bc0e3c156f8b9d7fe66a7de1c7e7290010 0.1s done
+#12 DONE 0.2s
+[build] size added on top of the base: 51 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.0 s: HeadsUpBot / hybridX-v8
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: RAISE_HALF in 1 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 1 ms
+  ok  /act flop, first to act: CHECK_CALL in 3 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 2 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 1 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/card-sharks]
+68bced9e0afa: Waiting
+44136fa355b3: Waiting
+37fb86c2a767: Waiting
+6329b762e910: Waiting
+68bced9e0afa: Layer already exists
+44136fa355b3: Already exists
+37fb86c2a767: Layer already exists
+6329b762e910: Waiting
+2dc99d2d0a39: Waiting
+05e0eee5572e: Waiting
+67167d1e1025: Waiting
+0b79f4116d0b: Waiting
+0b79f4116d0b: Layer already exists
+4f4fb700ef54: Layer already exists
+2a185169891c: Layer already exists
+36956dab3436: Layer already exists
+c10f966ea67e: Layer already exists
+dc0256ae6e41: Layer already exists
+0e35a4bbd339: Layer already exists
+2dc99d2d0a39: Layer already exists
+67167d1e1025: Layer already exists
+b1b5682bc339: Layer already exists
+df75bb917301: Waiting
+05e0eee5572e: Layer already exists
+6329b762e910: Pushed
+df75bb917301: Layer already exists
+da5922bc0e3c156f8b9d7fe66a7de1c7e7290010: digest: sha256:22fb852bf0c917c970aaa5c730ff05274d50c09192d67a0d4aa3f3653c08886a size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/card-sharks@sha256:22fb852bf0c917c970aaa5c730ff05274d50c09192d67a0d4aa3f3653c08886a
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "card-sharks", "commit_sha": "da5922bc0e3c156f8b9d7fe66a7de1c7e7290010", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/card-sharks:da5922bc0e3c156f8b9d7fe66a7de1c7e7290010", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/card-sharks@sha256:22fb852bf0c917c970aaa5c730ff05274d50c09192d67a0d4aa3f3653c08886a", "added_bytes": 53591551}

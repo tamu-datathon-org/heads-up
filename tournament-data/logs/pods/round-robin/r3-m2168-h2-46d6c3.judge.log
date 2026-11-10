@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:42808 ...
+waiting for agent2 at http://127.0.0.1:21155 ...
+agent1 = 3XKO / ShortDeckHybrid (http://127.0.0.1:42808)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:21155)  (seat 0)
+
+Half 2: 1000 deals, seed b03b1567590327407fec6747126bf831
+Chips: agent1 -820 (-0.410 bb/deal), agent2 +820
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.38s of 8s (wall 4.27s), calls 3058, errors 0
+  agent2: thinking 3.20s of 8s (wall 6.02s), calls 2970, errors 0
+Speed: 1000 hands in 10.77s (93 hands/s)
+RESULT: HALF_DONE
+
+agent1 = 3XKO / ShortDeckHybrid (http://127.0.0.1:22085)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:40095)
+
+Duplicate match: 1000 deals (2000 hands), seed b03b1567590327407fec6747126bf831
+agent1: +0.318 bb/deal  (std 11.67, stderr 0.369)
+Confidence interval (z=1.96): [-0.406, +1.041] bb/deal
+Reason: interval [-0.406, +1.041] includes 0
+half1: agent1 +1455 chips, agent2 -1455 chips
+half2: agent1 -820 chips, agent2 +820 chips
+Faults:
+  agent1 half1: thinking 1.39s of 8s (wall 4.31s), calls 3102, errors 0
+  agent1 half2: thinking 1.38s of 8s (wall 4.27s), calls 3058, errors 0
+  agent2 half1: thinking 3.08s of 8s (wall 5.97s), calls 3096, errors 0
+  agent2 half2: thinking 3.20s of 8s (wall 6.02s), calls 2970, errors 0
+Speed: 2000 hands in 21.52s (93 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

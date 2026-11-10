@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:40098 ...
+waiting for agent2 at http://127.0.0.1:41040 ...
+agent1 = Razor / ShortStackSolver (http://127.0.0.1:40098)  (seat 0)
+agent2 = team-gorillas / g0072c16 (http://127.0.0.1:41040)  (seat 1)
+
+Half 1: 1000 deals, seed f3f1d5f80505bdf6d54a2b518524ae4a
+Chips: agent1 +1116 (+0.558 bb/deal), agent2 -1116
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.71s of 8s (wall 3.36s), calls 2978, errors 0
+  agent2: thinking 3.44s of 8s (wall 6.60s), calls 3395, errors 0
+Speed: 1000 hands in 10.40s (96 hands/s)
+RESULT: HALF_DONE
+saved match 1267 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43852 ...
+waiting for agent2 at http://127.0.0.1:41820 ...
+agent1 = team-alpha / alphabot (http://127.0.0.1:43852)  (seat 1)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:41820)  (seat 0)
+
+Half 2: 1000 deals, seed e1e542a8a554db95904b03141952b464
+Chips: agent1 +688 (+0.344 bb/deal), agent2 -688
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.43s of 8s (wall 6.14s), calls 2954, errors 0
+  agent2: thinking 3.52s of 8s (wall 6.18s), calls 2867, errors 0
+Speed: 1000 hands in 12.81s (78 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team-alpha / alphabot (http://127.0.0.1:45190)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:37621)
+
+Duplicate match: 1000 deals (2000 hands), seed e1e542a8a554db95904b03141952b464
+agent1: -0.058 bb/deal  (std 11.95, stderr 0.378)
+Confidence interval (z=1.96): [-0.798, +0.683] bb/deal
+Reason: interval [-0.798, +0.683] includes 0
+half1: agent1 -803 chips, agent2 +803 chips
+half2: agent1 +688 chips, agent2 -688 chips
+Faults:
+  agent1 half1: thinking 3.10s of 8s (wall 5.64s), calls 2784, errors 0
+  agent1 half2: thinking 3.43s of 8s (wall 6.14s), calls 2954, errors 0
+  agent2 half1: thinking 3.48s of 8s (wall 6.05s), calls 2772, errors 0
+  agent2 half2: thinking 3.52s of 8s (wall 6.18s), calls 2867, errors 0
+Speed: 2000 hands in 24.94s (80 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

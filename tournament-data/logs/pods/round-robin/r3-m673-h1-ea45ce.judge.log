@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:44405 ...
+waiting for agent2 at http://127.0.0.1:32936 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:44405)  (seat 0)
+agent2 = Donut Embezzler / Holey Donut (http://127.0.0.1:32936)  (seat 1)
+
+Half 1: 1000 deals, seed 30f221d9203ad1d0f5077c7872424929
+Chips: agent1 -247 (-0.123 bb/deal), agent2 +247
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.30s of 8s (wall 3.59s), calls 2451, errors 0
+  agent2: thinking 2.95s of 8s (wall 5.06s), calls 2111, errors 0
+Speed: 1000 hands in 9.02s (111 hands/s)
+RESULT: HALF_DONE
+saved match 673 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:24568 ...
+waiting for agent2 at http://127.0.0.1:45996 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:24568)  (seat 1)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:45996)  (seat 0)
+
+Half 2: 1000 deals, seed f45519e32171a17afef833bddb392f34
+Chips: agent1 -1018 (-0.509 bb/deal), agent2 +1018
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.06s of 8s (wall 7.57s), calls 2646, errors 0
+  agent2: thinking 3.30s of 8s (wall 5.67s), calls 2622, errors 0
+Speed: 1000 hands in 13.58s (74 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:47923)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:45433)
+
+Duplicate match: 1000 deals (2000 hands), seed f45519e32171a17afef833bddb392f34
+agent1: -0.753 bb/deal  (std 9.05, stderr 0.286)
+Confidence interval (z=1.96): [-1.314, -0.193] bb/deal
+Reason: interval [-1.314, -0.193] is entirely below 0
+half1: agent1 -489 chips, agent2 +489 chips
+half2: agent1 -1018 chips, agent2 +1018 chips
+Faults:
+  agent1 half1: thinking 5.15s of 8s (wall 7.63s), calls 2606, errors 0
+  agent1 half2: thinking 5.06s of 8s (wall 7.57s), calls 2646, errors 0
+  agent2 half1: thinking 3.28s of 8s (wall 5.55s), calls 2509, errors 0
+  agent2 half2: thinking 3.30s of 8s (wall 5.67s), calls 2622, errors 0
+Speed: 2000 hands in 27.17s (74 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:45433))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

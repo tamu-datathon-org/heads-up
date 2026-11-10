@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27793 ...
+waiting for agent2 at http://127.0.0.1:36275 ...
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:27793)  (seat 0)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:36275)  (seat 1)
+
+Half 1: 1000 deals, seed e2af48aafafb81f3566ec5d33900633e
+Chips: agent1 -3034 (-1.517 bb/deal), agent2 +3034
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.54s of 8s (wall 4.28s), calls 2961, errors 0
+  agent2: thinking 0.81s of 8s (wall 3.44s), calls 3078, errors 0
+Speed: 1000 hands in 8.18s (122 hands/s)
+RESULT: HALF_DONE
+saved match 251 half 1; waiting for the other half
+RESULT: HALF_DONE

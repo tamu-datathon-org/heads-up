@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:40392 ...
+waiting for agent2 at http://127.0.0.1:44060 ...
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:40392)  (seat 0)
+agent2 = Starfish / Starfish (http://127.0.0.1:44060)  (seat 1)
+
+Half 1: 1000 deals, seed e0c109dbea6523688cf7cd47dbc601e4
+Chips: agent1 -138 (-0.069 bb/deal), agent2 +138
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.75s of 8s (wall 6.80s), calls 3209, errors 0
+  agent2: thinking 3.61s of 8s (wall 6.37s), calls 2950, errors 0
+Speed: 1000 hands in 13.62s (73 hands/s)
+RESULT: HALF_DONE
+
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:40392)
+agent2 = Starfish / Starfish (http://127.0.0.1:44060)
+
+Duplicate match: 1000 deals (2000 hands), seed e0c109dbea6523688cf7cd47dbc601e4
+agent1: -0.773 bb/deal  (std 10.55, stderr 0.334)
+Confidence interval (z=1.96): [-1.427, -0.120] bb/deal
+Reason: interval [-1.427, -0.120] is entirely below 0
+half1: agent1 -138 chips, agent2 +138 chips
+half2: agent1 -1409 chips, agent2 +1409 chips
+Faults:
+  agent1 half1: thinking 3.75s of 8s (wall 6.80s), calls 3209, errors 0
+  agent1 half2: thinking 3.73s of 8s (wall 6.80s), calls 3214, errors 0
+  agent2 half1: thinking 3.61s of 8s (wall 6.37s), calls 2950, errors 0
+  agent2 half2: thinking 3.46s of 8s (wall 6.22s), calls 2933, errors 0
+Speed: 2000 hands in 27.13s (74 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Starfish / Starfish (http://127.0.0.1:44060))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

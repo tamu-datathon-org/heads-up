@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27347 ...
+waiting for agent2 at http://127.0.0.1:27056 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:27347)  (seat 1)
+agent2 = SSD / ShortStackSage (http://127.0.0.1:27056)  (seat 0)
+
+Half 2: 1000 deals, seed fe796eed87d3dc6e6c9ae5adfe1edac4
+Chips: agent1 -282 (-0.141 bb/deal), agent2 +282
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.13s of 8s (wall 4.99s), calls 3225, errors 0
+  agent2: thinking 3.73s of 8s (wall 6.58s), calls 3048, errors 0
+Speed: 1000 hands in 12.01s (83 hands/s)
+RESULT: HALF_DONE
+saved match 1137 half 2; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:36176 ...
+waiting for agent2 at http://127.0.0.1:50193 ...
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:36176)  (seat 0)
+agent2 = Goop / PokerStink (http://127.0.0.1:50193)  (seat 1)
+
+Half 1: 1000 deals, seed 7c142eff300ec78a18480c8cb1882fba
+Chips: agent1 +1305 (+0.652 bb/deal), agent2 -1305
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.01s of 8s (wall 2.06s), calls 3782, errors 0
+  agent2: thinking 4.18s of 8s (wall 8.00s), calls 4343, errors 0
+Speed: 1000 hands in 10.66s (94 hands/s)
+RESULT: HALF_DONE
+saved match 295 half 1; waiting for the other half
+RESULT: HALF_DONE

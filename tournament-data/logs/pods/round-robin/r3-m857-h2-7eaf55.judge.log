@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:58702 ...
+waiting for agent2 at http://127.0.0.1:36660 ...
+agent1 = team_max / DeepRL_pop3 (http://127.0.0.1:58702)  (seat 1)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:36660)  (seat 0)
+
+Half 2: 1000 deals, seed dae458b40d7ea147eb2af2ce74785e08
+Chips: agent1 +1360 (+0.680 bb/deal), agent2 -1360
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.95s of 8s (wall 5.26s), calls 3347, errors 0
+  agent2: thinking 3.57s of 8s (wall 7.25s), calls 3828, errors 0
+Speed: 1000 hands in 13.04s (77 hands/s)
+RESULT: HALF_DONE
+saved match 857 half 2; waiting for the other half
+RESULT: HALF_DONE

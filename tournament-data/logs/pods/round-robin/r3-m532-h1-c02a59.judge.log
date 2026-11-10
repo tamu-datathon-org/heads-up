@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:32445 ...
+waiting for agent2 at http://127.0.0.1:21061 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:32445)  (seat 0)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:21061)  (seat 1)
+
+Half 1: 1000 deals, seed 97036eaaefd9e2b4e1315b3ef31c9648
+Chips: agent1 -720 (-0.360 bb/deal), agent2 +720
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.64s of 8s (wall 8.55s), calls 3181, errors 0
+  agent2: thinking 2.43s of 8s (wall 5.34s), calls 3186, errors 0
+Speed: 1000 hands in 14.37s (70 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Xplore / XploreBot (http://127.0.0.1:32445)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:21061)
+
+Duplicate match: 1000 deals (2000 hands), seed 97036eaaefd9e2b4e1315b3ef31c9648
+agent1: -0.775 bb/deal  (std 9.67, stderr 0.306)
+Confidence interval (z=1.96): [-1.375, -0.176] bb/deal
+Reason: interval [-1.375, -0.176] is entirely below 0
+half1: agent1 -720 chips, agent2 +720 chips
+half2: agent1 -831 chips, agent2 +831 chips
+Faults:
+  agent1 half1: thinking 5.64s of 8s (wall 8.55s), calls 3181, errors 0
+  agent1 half2: thinking 5.62s of 8s (wall 8.45s), calls 3099, errors 0
+  agent2 half1: thinking 2.43s of 8s (wall 5.34s), calls 3186, errors 0
+  agent2 half2: thinking 2.39s of 8s (wall 5.26s), calls 3163, errors 0
+Speed: 2000 hands in 28.54s (70 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (pokerMAKK / MAKK (http://127.0.0.1:21061))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

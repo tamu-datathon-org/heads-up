@@ -52,6 +52,15 @@ additive migration, which keeps all data:
 psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f ../build-pipeline/migrate_001_forfeits.sql
 ```
 
+A database created before Swiss support needs `migrate_swiss.sql` (also
+additive; safe to run twice). Never re-run `schema.sql` on a live database:
+it drops every table.
+
+```bash
+pg_dump "$DATABASE_URL" > backup_before_swiss.sql
+psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f ../build-pipeline/migrate_swiss.sql
+```
+
 ## 4. Cluster objects (once)
 
 ```bash
@@ -77,8 +86,35 @@ python scheduler.py standings practice-1
 - `--parallel` (default 30): each pod reserves 3 CPUs (1 per bot, 1 judge),
   so 30 uses 90 of the VM's 96.
 - `--deadline` (default 900 s): a half's pod is killed after this long.
+- `--poll` (default 2 s): time between checks. Saving logs and deleting
+  finished Jobs happens in background threads, so launching never waits on it.
 - Logs of every pod (judge in full, last 300 lines of each bot) are saved in
   `match-logs/<run>/<job>.{judge,agent1,agent2}.log` before the Job is deleted.
+
+## 6. A Swiss tournament
+
+8 Swiss rounds, then a round robin final for the top 8 in a separate run.
+The rules are in `swiss.py` (ranking: points, then average bb/deal, then a
+random draw; the bye goes to the lowest-ranked agent without one; no rematches).
+
+```bash
+python scheduler.py swiss-pairings swiss-final --dry-run   # preview round 1 (writes nothing)
+python scheduler.py swiss swiss-final --num-deals 1000     # freeze the field, then pair + play 8 rounds
+python scheduler.py swiss-standings swiss-final            # the Swiss table, any time
+```
+
+- The field is frozen (agents AND images) when `swiss` first runs; later
+  changes to `is_active` or rebuilds don't affect the Swiss.
+- `swiss` is resumable: after Ctrl-C or a crash, run the same command again.
+  It plays the latest round to the end, then pairs the next. A round is
+  saved in one transaction, so it is never half-paired or paired twice.
+- Round barrier: if a match can't be decided (a half failed `--max-attempts`
+  times with no bot to blame), `swiss` stops before pairing the next round.
+  Fix the cause, then `swiss <name> --max-attempts 5`.
+- At the end it prints the final standings (saying so if a random draw decided
+  8th place) and the exact `create <name>-top8 --teams ...` and `run` commands.
+- `--rounds` and `--num-deals` are fixed when the run is created.
+- Tests for the pairing rules: `python -m unittest test_swiss -v`.
 
 ## What happens when things go wrong
 

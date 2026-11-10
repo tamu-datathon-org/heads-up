@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31746 ...
+waiting for agent2 at http://127.0.0.1:52790 ...
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:31746)  (seat 1)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:52790)  (seat 0)
+
+Half 2: 1000 deals, seed 8343cf53eab448eff829d273bd19e1f3
+Chips: agent1 -600 (-0.300 bb/deal), agent2 +600
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.01s of 8s (wall 2.77s), calls 2249, errors 0
+  agent2: thinking 2.15s of 8s (wall 3.82s), calls 1964, errors 0
+Speed: 1000 hands in 6.82s (147 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:49386)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:50143)
+
+Duplicate match: 1000 deals (2000 hands), seed 8343cf53eab448eff829d273bd19e1f3
+agent1: -0.666 bb/deal  (std 8.22, stderr 0.260)
+Confidence interval (z=1.96): [-1.175, -0.157] bb/deal
+Reason: interval [-1.175, -0.157] is entirely below 0
+half1: agent1 -732 chips, agent2 +732 chips
+half2: agent1 -600 chips, agent2 +600 chips
+Faults:
+  agent1 half1: thinking 1.14s of 8s (wall 2.93s), calls 2183, errors 0
+  agent1 half2: thinking 1.01s of 8s (wall 2.77s), calls 2249, errors 0
+  agent2 half1: thinking 1.79s of 8s (wall 3.42s), calls 1952, errors 0
+  agent2 half2: thinking 2.15s of 8s (wall 3.82s), calls 1964, errors 0
+Speed: 2000 hands in 13.44s (149 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:50143))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:25890 ...
+waiting for agent2 at http://127.0.0.1:39881 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:25890)  (seat 0)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:39881)  (seat 1)
+
+Half 1: 1000 deals, seed 219f1b0da40a5ed8714e429f0ae6bdc0
+Chips: agent1 -149 (-0.074 bb/deal), agent2 +149
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.51s of 8s (wall 7.14s), calls 3762, errors 0
+  agent2: thinking 2.37s of 8s (wall 5.59s), calls 3483, errors 0
+Speed: 1000 hands in 13.27s (75 hands/s)
+RESULT: HALF_DONE
+saved match 870 half 1; waiting for the other half
+RESULT: HALF_DONE

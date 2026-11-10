@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:39893 ...
+waiting for agent2 at http://127.0.0.1:29524 ...
+agent1 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:39893)  (seat 0)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:29524)  (seat 1)
+
+Half 1: 1000 deals, seed 1f52241ce8e9766b86ddb87d407e146f
+Chips: agent1 -428 (-0.214 bb/deal), agent2 +428
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.08s of 8s (wall 7.49s), calls 3775, errors 0
+  agent2: thinking 2.88s of 8s (wall 5.80s), calls 3151, errors 0
+Speed: 1000 hands in 13.80s (72 hands/s)
+RESULT: HALF_DONE
+saved match 1688 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33099 ...
+waiting for agent2 at http://127.0.0.1:30634 ...
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:33099)  (seat 1)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:30634)  (seat 0)
+
+Half 2: 1000 deals, seed e2af48aafafb81f3566ec5d33900633e
+Chips: agent1 -1958 (-0.979 bb/deal), agent2 +1958
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.01s of 8s (wall 4.69s), calls 2929, errors 0
+  agent2: thinking 0.82s of 8s (wall 3.46s), calls 3076, errors 0
+Speed: 1000 hands in 8.57s (117 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TEAM_NAME_HERE / ManiacAdaptive (http://127.0.0.1:27793)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:36275)
+
+Duplicate match: 1000 deals (2000 hands), seed e2af48aafafb81f3566ec5d33900633e
+agent1: -2.496 bb/deal  (std 14.81, stderr 0.468)
+Confidence interval (z=1.96): [-3.414, -1.578] bb/deal
+Reason: interval [-3.414, -1.578] is entirely below 0
+half1: agent1 -3034 chips, agent2 +3034 chips
+half2: agent1 -1958 chips, agent2 +1958 chips
+Faults:
+  agent1 half1: thinking 1.54s of 8s (wall 4.28s), calls 2961, errors 0
+  agent1 half2: thinking 2.01s of 8s (wall 4.69s), calls 2929, errors 0
+  agent2 half1: thinking 0.81s of 8s (wall 3.44s), calls 3078, errors 0
+  agent2 half2: thinking 0.82s of 8s (wall 3.46s), calls 3076, errors 0
+Speed: 2000 hands in 16.75s (119 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Heads Up Ledger / Range Ledger (http://127.0.0.1:36275))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

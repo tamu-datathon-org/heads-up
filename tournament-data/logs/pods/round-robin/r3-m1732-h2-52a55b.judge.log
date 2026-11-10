@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:58534 ...
+waiting for agent2 at http://127.0.0.1:56767 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:58534)  (seat 1)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:56767)  (seat 0)
+
+Half 2: 1000 deals, seed 8f8263c6b9cb45801b11fbd6e2623e82
+Chips: agent1 -261 (-0.131 bb/deal), agent2 +261
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.71s of 8s (wall 4.96s), calls 3652, errors 0
+  agent2: thinking 2.45s of 8s (wall 5.55s), calls 3389, errors 0
+Speed: 1000 hands in 11.01s (91 hands/s)
+RESULT: HALF_DONE
+
+agent1 = YAK / YAK-Winner (http://127.0.0.1:49804)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:32211)
+
+Duplicate match: 1000 deals (2000 hands), seed 8f8263c6b9cb45801b11fbd6e2623e82
+agent1: -0.799 bb/deal  (std 8.29, stderr 0.262)
+Confidence interval (z=1.96): [-1.314, -0.285] bb/deal
+Reason: interval [-1.314, -0.285] is entirely below 0
+half1: agent1 -1338 chips, agent2 +1338 chips
+half2: agent1 -261 chips, agent2 +261 chips
+Faults:
+  agent1 half1: thinking 1.73s of 8s (wall 4.93s), calls 3629, errors 0
+  agent1 half2: thinking 1.71s of 8s (wall 4.96s), calls 3652, errors 0
+  agent2 half1: thinking 2.37s of 8s (wall 5.42s), calls 3364, errors 0
+  agent2 half2: thinking 2.45s of 8s (wall 5.55s), calls 3389, errors 0
+Speed: 2000 hands in 21.85s (92 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (pokerMAKK / MAKK (http://127.0.0.1:32211))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

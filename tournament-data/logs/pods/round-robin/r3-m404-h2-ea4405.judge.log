@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:41007 ...
+waiting for agent2 at http://127.0.0.1:35816 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:41007)  (seat 1)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:35816)  (seat 0)
+
+Half 2: 1000 deals, seed 616ef528046c14cf2409ce03336ced2e
+Chips: agent1 +1705 (+0.853 bb/deal), agent2 -1705
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.13s of 8s (wall 5.06s), calls 3060, errors 0
+  agent2: thinking 1.23s of 8s (wall 4.18s), calls 3251, errors 0
+Speed: 1000 hands in 9.74s (103 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:23978)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:45894)
+
+Duplicate match: 1000 deals (2000 hands), seed 616ef528046c14cf2409ce03336ced2e
+agent1: +1.386 bb/deal  (std 9.61, stderr 0.304)
+Confidence interval (z=1.96): [+0.790, +1.982] bb/deal
+Reason: interval [+0.790, +1.982] is entirely above 0
+half1: agent1 +1067 chips, agent2 -1067 chips
+half2: agent1 +1705 chips, agent2 -1705 chips
+Faults:
+  agent1 half1: thinking 1.98s of 8s (wall 4.86s), calls 3118, errors 0
+  agent1 half2: thinking 2.13s of 8s (wall 5.06s), calls 3060, errors 0
+  agent2 half1: thinking 0.97s of 8s (wall 3.83s), calls 3287, errors 0
+  agent2 half2: thinking 1.23s of 8s (wall 4.18s), calls 3251, errors 0
+Speed: 2000 hands in 18.86s (106 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (TwoStack / DoubleStack (http://127.0.0.1:23978))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

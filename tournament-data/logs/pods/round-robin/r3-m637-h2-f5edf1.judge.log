@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:53058 ...
+waiting for agent2 at http://127.0.0.1:39363 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:53058)  (seat 1)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:39363)  (seat 0)
+
+Half 2: 1000 deals, seed 747a512f3a261bfc69ec260dd94190dd
+Chips: agent1 -277 (-0.139 bb/deal), agent2 +277
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 7.11s of 8s (wall 10.03s), calls 2917, errors 0
+  agent2: thinking 0.87s of 8s (wall 3.47s), calls 2851, errors 0
+Speed: 1000 hands in 13.93s (72 hands/s)
+RESULT: HALF_DONE
+saved match 637 half 2; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38661 ...
+waiting for agent2 at http://127.0.0.1:28328 ...
+agent1 = bongo / reallybadagent (http://127.0.0.1:38661)  (seat 0)
+agent2 = sonion airlines / MainBot (http://127.0.0.1:28328)  (seat 1)
+
+Half 1: 1000 deals, seed e44b68b52a0bb4a1090f9df4ab2f4eb1
+Chips: agent1 -7852 (-3.926 bb/deal), agent2 +7852
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.36s), calls 3460, errors 0  TIME BANK EMPTY (459 calls skipped)
+  agent2: thinking 3.85s of 8s (wall 7.00s), calls 3217, errors 0
+Speed: 1000 hands in 18.89s (53 hands/s)
+RESULT: HALF_DONE
+saved match 87 half 1; waiting for the other half
+RESULT: HALF_DONE

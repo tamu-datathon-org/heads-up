@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:38781 ...
+waiting for agent2 at http://127.0.0.1:55200 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:38781)  (seat 0)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:55200)  (seat 1)
+
+Half 1: 1000 deals, seed 0372773b50e4ba1519ba277a5583dfb4
+Chips: agent1 +1896 (+0.948 bb/deal), agent2 -1896
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.63s of 8s (wall 4.30s), calls 2746, errors 0
+  agent2: thinking 2.98s of 8s (wall 5.64s), calls 3057, errors 0
+Speed: 1000 hands in 10.37s (96 hands/s)
+RESULT: HALF_DONE
+
+agent1 = hack the hackers / hack ag (http://127.0.0.1:38781)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:55200)
+
+Duplicate match: 1000 deals (2000 hands), seed 0372773b50e4ba1519ba277a5583dfb4
+agent1: +0.057 bb/deal  (std 16.48, stderr 0.521)
+Confidence interval (z=1.96): [-0.965, +1.079] bb/deal
+Reason: interval [-0.965, +1.079] includes 0
+half1: agent1 +1896 chips, agent2 -1896 chips
+half2: agent1 -1782 chips, agent2 +1782 chips
+Faults:
+  agent1 half1: thinking 1.63s of 8s (wall 4.30s), calls 2746, errors 0
+  agent1 half2: thinking 1.57s of 8s (wall 4.23s), calls 2733, errors 0
+  agent2 half1: thinking 2.98s of 8s (wall 5.64s), calls 3057, errors 0
+  agent2 half2: thinking 2.80s of 8s (wall 5.37s), calls 3006, errors 0
+Speed: 2000 hands in 20.37s (98 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

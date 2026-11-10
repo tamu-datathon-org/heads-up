@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:25609 ...
+waiting for agent2 at http://127.0.0.1:57068 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:25609)  (seat 0)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:57068)  (seat 1)
+
+Half 1: 1000 deals, seed d15402ca3313624b1146fd17b9100af1
+Chips: agent1 -1672 (-0.836 bb/deal), agent2 +1672
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.50s of 8s (wall 4.26s), calls 2815, errors 0
+  agent2: thinking 4.43s of 8s (wall 7.53s), calls 3092, errors 0
+Speed: 1000 hands in 12.21s (82 hands/s)
+RESULT: HALF_DONE
+saved match 554 half 1; waiting for the other half
+RESULT: HALF_DONE

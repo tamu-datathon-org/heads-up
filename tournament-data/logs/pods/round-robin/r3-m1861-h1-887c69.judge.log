@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:52812 ...
+waiting for agent2 at http://127.0.0.1:58101 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:52812)  (seat 0)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:58101)  (seat 1)
+
+Half 1: 1000 deals, seed 34afbd6c435221742248bae02b0cb2ee
+Chips: agent1 -1424 (-0.712 bb/deal), agent2 +1424
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.18s of 8s (wall 4.02s), calls 3224, errors 0
+  agent2: thinking 3.92s of 8s (wall 6.73s), calls 2817, errors 0
+Speed: 1000 hands in 11.12s (90 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:52812)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:58101)
+
+Duplicate match: 1000 deals (2000 hands), seed 34afbd6c435221742248bae02b0cb2ee
+agent1: -2.255 bb/deal  (std 12.04, stderr 0.381)
+Confidence interval (z=1.96): [-3.001, -1.509] bb/deal
+Reason: interval [-3.001, -1.509] is entirely below 0
+half1: agent1 -1424 chips, agent2 +1424 chips
+half2: agent1 -3086 chips, agent2 +3086 chips
+Faults:
+  agent1 half1: thinking 1.18s of 8s (wall 4.02s), calls 3224, errors 0
+  agent1 half2: thinking 1.05s of 8s (wall 3.88s), calls 3242, errors 0
+  agent2 half1: thinking 3.92s of 8s (wall 6.73s), calls 2817, errors 0
+  agent2 half2: thinking 3.87s of 8s (wall 6.71s), calls 2841, errors 0
+Speed: 2000 hands in 22.06s (91 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (3LSahur / The Larpinator (http://127.0.0.1:58101))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:29202 ...
+waiting for agent2 at http://127.0.0.1:48347 ...
+agent1 = jram / joker (http://127.0.0.1:29202)  (seat 1)
+agent2 = Team Ace / RangeHunter (http://127.0.0.1:48347)  (seat 0)
+
+Half 2: 1000 deals, seed 54b0bc3aec94117c60da124d60eae1eb
+Chips: agent1 +215 (+0.107 bb/deal), agent2 -215
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.10s of 8s (wall 5.90s), calls 3028, errors 0
+  agent2: thinking 1.98s of 8s (wall 4.57s), calls 2748, errors 0
+Speed: 1000 hands in 10.87s (92 hands/s)
+RESULT: HALF_DONE
+
+agent1 = jram / joker (http://127.0.0.1:58274)
+agent2 = Team Ace / RangeHunter (http://127.0.0.1:33324)
+
+Duplicate match: 1000 deals (2000 hands), seed 54b0bc3aec94117c60da124d60eae1eb
+agent1: -0.637 bb/deal  (std 13.95, stderr 0.441)
+Confidence interval (z=1.96): [-1.502, +0.227] bb/deal
+Reason: interval [-1.502, +0.227] includes 0
+half1: agent1 -1490 chips, agent2 +1490 chips
+half2: agent1 +215 chips, agent2 -215 chips
+Faults:
+  agent1 half1: thinking 2.85s of 8s (wall 5.91s), calls 3339, errors 0
+  agent1 half2: thinking 3.10s of 8s (wall 5.90s), calls 3028, errors 0
+  agent2 half1: thinking 1.88s of 8s (wall 4.67s), calls 3005, errors 0
+  agent2 half2: thinking 1.98s of 8s (wall 4.57s), calls 2748, errors 0
+Speed: 2000 hands in 21.89s (91 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

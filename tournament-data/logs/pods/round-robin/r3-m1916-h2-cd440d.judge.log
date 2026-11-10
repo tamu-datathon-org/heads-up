@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:24085 ...
+waiting for agent2 at http://127.0.0.1:59871 ...
+agent1 = Team Ace / RangeHunter (http://127.0.0.1:24085)  (seat 1)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:59871)  (seat 0)
+
+Half 2: 1000 deals, seed 39d933e03626aaf101112ba3fd2eda7f
+Chips: agent1 +1166 (+0.583 bb/deal), agent2 -1166
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.01s of 8s (wall 5.13s), calls 3412, errors 0
+  agent2: thinking 0.51s of 8s (wall 3.62s), calls 3488, errors 0
+Speed: 1000 hands in 9.26s (108 hands/s)
+RESULT: HALF_DONE
+saved match 1916 half 2; waiting for the other half
+RESULT: HALF_DONE

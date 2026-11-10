@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:28808 ...
+waiting for agent2 at http://127.0.0.1:41590 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:28808)  (seat 0)
+agent2 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:41590)  (seat 1)
+
+Half 1: 1000 deals, seed 5b604b89735443ead0eb8f145a9f55e6
+Chips: agent1 -717 (-0.358 bb/deal), agent2 +717
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.19s), calls 3190, errors 0  TIME BANK EMPTY (36 calls skipped)
+  agent2: thinking 2.69s of 8s (wall 5.69s), calls 3114, errors 0
+Speed: 1000 hands in 17.38s (58 hands/s)
+RESULT: HALF_DONE
+saved match 644 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:55987 ...
+waiting for agent2 at http://127.0.0.1:55692 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:55987)  (seat 0)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:55692)  (seat 1)
+
+Half 1: 1000 deals, seed c605cd844d9e53d3702d6a7004b9ea92
+Chips: agent1 +1496 (+0.748 bb/deal), agent2 -1496
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.02s of 8s (wall 0.38s), calls 508, errors 0
+  agent2: thinking 0.00s of 8s (wall 0.61s), calls 1011, errors 0
+Speed: 1000 hands in 1.10s (912 hands/s)
+RESULT: HALF_DONE
+saved match 1657 half 1; waiting for the other half
+RESULT: HALF_DONE

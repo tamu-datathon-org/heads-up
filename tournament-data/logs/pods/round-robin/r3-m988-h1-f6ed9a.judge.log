@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:47064 ...
+waiting for agent2 at http://127.0.0.1:47697 ...
+agent1 = SSD / ShortStackSage (http://127.0.0.1:47064)  (seat 0)
+agent2 = green-fn / fn-bot (http://127.0.0.1:47697)  (seat 1)
+
+Half 1: 1000 deals, seed a9448edb2bd6894210ef93bbf0ad9e39
+Chips: agent1 +1301 (+0.650 bb/deal), agent2 -1301
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.94s of 8s (wall 6.80s), calls 3135, errors 0
+  agent2: thinking 2.98s of 8s (wall 6.17s), calls 3473, errors 0
+Speed: 1000 hands in 13.47s (74 hands/s)
+RESULT: HALF_DONE
+saved match 988 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:30242 ...
+waiting for agent2 at http://127.0.0.1:41915 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:30242)  (seat 0)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:41915)  (seat 1)
+
+Half 1: 1000 deals, seed 720c134069b0adf168fada2651d6f6e9
+Chips: agent1 +1247 (+0.624 bb/deal), agent2 -1247
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.01s of 8s (wall 0.45s), calls 579, errors 0
+  agent2: thinking 0.00s of 8s (wall 0.65s), calls 1043, errors 0
+Speed: 1000 hands in 1.23s (815 hands/s)
+RESULT: HALF_DONE
+
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:30242)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:41915)
+
+Duplicate match: 1000 deals (2000 hands), seed 720c134069b0adf168fada2651d6f6e9
+agent1: +1.251 bb/deal  (std 0.56, stderr 0.018)
+Confidence interval (z=1.96): [+1.216, +1.286] bb/deal
+Reason: interval [+1.216, +1.286] is entirely above 0
+half1: agent1 +1247 chips, agent2 -1247 chips
+half2: agent1 +1255 chips, agent2 -1255 chips
+Faults:
+  agent1 half1: thinking 0.01s of 8s (wall 0.45s), calls 579, errors 0
+  agent1 half2: thinking 0.01s of 8s (wall 0.46s), calls 589, errors 0
+  agent2 half1: thinking 0.00s of 8s (wall 0.65s), calls 1043, errors 0
+  agent2 half2: thinking 0.00s of 8s (wall 0.65s), calls 1062, errors 0
+Speed: 2000 hands in 2.46s (814 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:30242))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

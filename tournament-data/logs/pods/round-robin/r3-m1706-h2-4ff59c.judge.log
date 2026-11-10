@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43162 ...
+waiting for agent2 at http://127.0.0.1:58508 ...
+agent1 = sooz / sooz-hunter (http://127.0.0.1:43162)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:58508)  (seat 0)
+
+Half 2: 1000 deals, seed 1658c50d7b59b40ea241f304df9bf229
+Chips: agent1 +1546 (+0.773 bb/deal), agent2 -1546
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.12s of 8s (wall 4.28s), calls 3272, errors 0
+  agent2: thinking 1.71s of 8s (wall 4.83s), calls 3609, errors 0
+Speed: 1000 hands in 9.63s (104 hands/s)
+RESULT: HALF_DONE
+
+agent1 = sooz / sooz-hunter (http://127.0.0.1:51177)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:26432)
+
+Duplicate match: 1000 deals (2000 hands), seed 1658c50d7b59b40ea241f304df9bf229
+agent1: +0.124 bb/deal  (std 10.92, stderr 0.345)
+Confidence interval (z=1.96): [-0.553, +0.801] bb/deal
+Reason: interval [-0.553, +0.801] includes 0
+half1: agent1 -1298 chips, agent2 +1298 chips
+half2: agent1 +1546 chips, agent2 -1546 chips
+Faults:
+  agent1 half1: thinking 1.22s of 8s (wall 4.41s), calls 3316, errors 0
+  agent1 half2: thinking 1.12s of 8s (wall 4.28s), calls 3272, errors 0
+  agent2 half1: thinking 1.76s of 8s (wall 4.86s), calls 3579, errors 0
+  agent2 half2: thinking 1.71s of 8s (wall 4.83s), calls 3609, errors 0
+Speed: 2000 hands in 19.39s (103 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

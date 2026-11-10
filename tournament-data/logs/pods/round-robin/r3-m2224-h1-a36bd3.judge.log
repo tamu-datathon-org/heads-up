@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:46851 ...
+waiting for agent2 at http://127.0.0.1:40030 ...
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:46851)  (seat 0)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:40030)  (seat 1)
+
+Half 1: 1000 deals, seed e4dc2b74e305a107ac196940d1f40a50
+Chips: agent1 +1497 (+0.749 bb/deal), agent2 -1497
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.46s of 8s (wall 0.96s), calls 502, errors 0
+  agent2: thinking 0.00s of 8s (wall 0.61s), calls 1001, errors 0
+Speed: 1000 hands in 1.68s (597 hands/s)
+RESULT: HALF_DONE
+
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:46851)
+agent2 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:40030)
+
+Duplicate match: 1000 deals (2000 hands), seed e4dc2b74e305a107ac196940d1f40a50
+agent1: +1.498 bb/deal  (std 0.05, stderr 0.002)
+Confidence interval (z=1.96): [+1.496, +1.501] bb/deal
+Reason: interval [+1.496, +1.501] is entirely above 0
+half1: agent1 +1497 chips, agent2 -1497 chips
+half2: agent1 +1500 chips, agent2 -1500 chips
+Faults:
+  agent1 half1: thinking 0.46s of 8s (wall 0.96s), calls 502, errors 0
+  agent1 half2: thinking 0.36s of 8s (wall 0.86s), calls 502, errors 0
+  agent2 half1: thinking 0.00s of 8s (wall 0.61s), calls 1001, errors 0
+  agent2 half2: thinking 0.01s of 8s (wall 0.61s), calls 1002, errors 0
+Speed: 2000 hands in 3.25s (615 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (bruhx4 / RangeRider (http://127.0.0.1:46851))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

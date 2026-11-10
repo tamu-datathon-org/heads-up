@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43806 ...
+waiting for agent2 at http://127.0.0.1:24877 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:43806)  (seat 1)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:24877)  (seat 0)
+
+Half 2: 1000 deals, seed ee4eeed933d92f36eaff40cf61724dfd
+Chips: agent1 -1870 (-0.935 bb/deal), agent2 +1870
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.89s of 8s (wall 4.10s), calls 3384, errors 0
+  agent2: thinking 7.72s of 8s (wall 11.32s), calls 3601, errors 0
+Speed: 1000 hands in 15.92s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:55081)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:49154)
+
+Duplicate match: 1000 deals (2000 hands), seed ee4eeed933d92f36eaff40cf61724dfd
+agent1: -1.298 bb/deal  (std 18.58, stderr 0.588)
+Confidence interval (z=1.96): [-2.450, -0.147] bb/deal
+Reason: interval [-2.450, -0.147] is entirely below 0
+half1: agent1 -727 chips, agent2 +727 chips
+half2: agent1 -1870 chips, agent2 +1870 chips
+Faults:
+  agent1 half1: thinking 0.86s of 8s (wall 4.01s), calls 3313, errors 0
+  agent1 half2: thinking 0.89s of 8s (wall 4.10s), calls 3384, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 11.51s), calls 3509, errors 0  TIME BANK EMPTY (20 calls skipped)
+  agent2 half2: thinking 7.72s of 8s (wall 11.32s), calls 3601, errors 0
+Speed: 2000 hands in 31.96s (63 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (team_montecarlo / MonteCarloAgent (http://127.0.0.1:49154))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

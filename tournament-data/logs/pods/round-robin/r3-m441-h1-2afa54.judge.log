@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:24911 ...
+waiting for agent2 at http://127.0.0.1:31198 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:24911)  (seat 0)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:31198)  (seat 1)
+
+Half 1: 1000 deals, seed 0a9fa89171510ca1eadf0cd18cd95d57
+Chips: agent1 -2858 (-1.429 bb/deal), agent2 +2858
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.14s), calls 2143, errors 0  TIME BANK EMPTY (435 calls skipped)
+  agent2: thinking 3.17s of 8s (wall 5.31s), calls 2149, errors 0
+Speed: 1000 hands in 15.78s (63 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:24911)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:31198)
+
+Duplicate match: 1000 deals (2000 hands), seed 0a9fa89171510ca1eadf0cd18cd95d57
+agent1: -2.826 bb/deal  (std 8.83, stderr 0.279)
+Confidence interval (z=1.96): [-3.374, -2.278] bb/deal
+Reason: interval [-3.374, -2.278] is entirely below 0
+half1: agent1 -2858 chips, agent2 +2858 chips
+half2: agent1 -2794 chips, agent2 +2794 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.14s), calls 2143, errors 0  TIME BANK EMPTY (435 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.01s), calls 2011, errors 0  TIME BANK EMPTY (489 calls skipped)
+  agent2 half1: thinking 3.17s of 8s (wall 5.31s), calls 2149, errors 0
+  agent2 half2: thinking 3.06s of 8s (wall 5.05s), calls 1985, errors 0
+Speed: 2000 hands in 31.12s (64 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (3LSahur / The Larpinator (http://127.0.0.1:31198))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

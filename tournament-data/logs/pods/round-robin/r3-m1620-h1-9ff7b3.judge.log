@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:47923 ...
+waiting for agent2 at http://127.0.0.1:45433 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:47923)  (seat 0)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:45433)  (seat 1)
+
+Half 1: 1000 deals, seed f45519e32171a17afef833bddb392f34
+Chips: agent1 -489 (-0.244 bb/deal), agent2 +489
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.15s of 8s (wall 7.63s), calls 2606, errors 0
+  agent2: thinking 3.28s of 8s (wall 5.55s), calls 2509, errors 0
+Speed: 1000 hands in 13.59s (74 hands/s)
+RESULT: HALF_DONE
+saved match 1620 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:40730 ...
+waiting for agent2 at http://127.0.0.1:49539 ...
+agent1 = 3LSahur / The Larpinator (http://127.0.0.1:40730)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:49539)  (seat 0)
+
+Half 2: 1000 deals, seed d99a4bed067456defddb209195ec87e1
+Chips: agent1 +1954 (+0.977 bb/deal), agent2 -1954
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.93s of 8s (wall 7.09s), calls 3163, errors 0
+  agent2: thinking 1.84s of 8s (wall 4.98s), calls 3582, errors 0
+Speed: 1000 hands in 12.49s (80 hands/s)
+RESULT: HALF_DONE
+saved match 1702 half 2; waiting for the other half
+RESULT: HALF_DONE

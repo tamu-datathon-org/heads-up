@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:23257 ...
+waiting for agent2 at http://127.0.0.1:45868 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:23257)  (seat 0)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:45868)  (seat 1)
+
+Half 1: 1000 deals, seed 31450b11c3b1ee1e1cb108f70a29d241
+Chips: agent1 -234 (-0.117 bb/deal), agent2 +234
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.59s of 8s (wall 4.72s), calls 3646, errors 0
+  agent2: thinking 0.10s of 8s (wall 2.85s), calls 3394, errors 0
+Speed: 1000 hands in 8.02s (125 hands/s)
+RESULT: HALF_DONE
+saved match 1152 half 1; waiting for the other half
+RESULT: HALF_DONE

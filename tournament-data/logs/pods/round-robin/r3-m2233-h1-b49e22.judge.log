@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:37063 ...
+waiting for agent2 at http://127.0.0.1:33779 ...
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:37063)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:33779)  (seat 1)
+
+Half 1: 1000 deals, seed f23977726c8bdcf3fd713ebfa7cfe62a
+Chips: agent1 -1035 (-0.517 bb/deal), agent2 +1035
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.91s of 8s (wall 3.69s), calls 2881, errors 0
+  agent2: thinking 0.79s of 8s (wall 3.49s), calls 3111, errors 0
+Speed: 1000 hands in 7.59s (132 hands/s)
+RESULT: HALF_DONE
+
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:37063)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:33779)
+
+Duplicate match: 1000 deals (2000 hands), seed f23977726c8bdcf3fd713ebfa7cfe62a
+agent1: -0.914 bb/deal  (std 12.44, stderr 0.393)
+Confidence interval (z=1.96): [-1.685, -0.144] bb/deal
+Reason: interval [-1.685, -0.144] is entirely below 0
+half1: agent1 -1035 chips, agent2 +1035 chips
+half2: agent1 -794 chips, agent2 +794 chips
+Faults:
+  agent1 half1: thinking 0.91s of 8s (wall 3.69s), calls 2881, errors 0
+  agent1 half2: thinking 0.81s of 8s (wall 3.59s), calls 2893, errors 0
+  agent2 half1: thinking 0.79s of 8s (wall 3.49s), calls 3111, errors 0
+  agent2 half2: thinking 0.77s of 8s (wall 3.47s), calls 3099, errors 0
+Speed: 2000 hands in 15.07s (133 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Razor / ShortStackSolver (http://127.0.0.1:33779))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

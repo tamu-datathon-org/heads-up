@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:49347 ...
+waiting for agent2 at http://127.0.0.1:35070 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:49347)  (seat 0)
+agent2 = sooz / sooz-hunter (http://127.0.0.1:35070)  (seat 1)
+
+Half 1: 1000 deals, seed 11654b70b2e8e6097a04114428c5cb26
+Chips: agent1 -822 (-0.411 bb/deal), agent2 +822
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.49s of 8s (wall 7.31s), calls 3224, errors 0
+  agent2: thinking 1.07s of 8s (wall 3.72s), calls 2717, errors 0
+Speed: 1000 hands in 11.47s (87 hands/s)
+RESULT: HALF_DONE
+saved match 1775 half 1; waiting for the other half
+RESULT: HALF_DONE

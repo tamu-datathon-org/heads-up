@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:37761 ...
+waiting for agent2 at http://127.0.0.1:36324 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:37761)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:36324)  (seat 0)
+
+Half 2: 1000 deals, seed 1bf1cf2376c446626b20d43db7e796c9
+Chips: agent1 +1152 (+0.576 bb/deal), agent2 -1152
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 9.83s), calls 1834, errors 0  TIME BANK EMPTY (1356 calls skipped)
+  agent2: thinking 7.44s of 8s (wall 10.37s), calls 2991, errors 0
+Speed: 1000 hands in 20.69s (48 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:25665)
+agent2 = bongo / reallybadagent (http://127.0.0.1:51166)
+
+Duplicate match: 1000 deals (2000 hands), seed 1bf1cf2376c446626b20d43db7e796c9
+agent1: +1.522 bb/deal  (std 7.90, stderr 0.250)
+Confidence interval (z=1.96): [+1.033, +2.012] bb/deal
+Reason: interval [+1.033, +2.012] is entirely above 0
+half1: agent1 +1893 chips, agent2 -1893 chips
+half2: agent1 +1152 chips, agent2 -1152 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 9.93s), calls 1929, errors 0  TIME BANK EMPTY (1293 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 9.83s), calls 1834, errors 0  TIME BANK EMPTY (1356 calls skipped)
+  agent2 half1: thinking 7.53s of 8s (wall 10.55s), calls 3064, errors 0
+  agent2 half2: thinking 7.44s of 8s (wall 10.37s), calls 2991, errors 0
+Speed: 2000 hands in 41.77s (48 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (vsm / vsmBOT (http://127.0.0.1:25665))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

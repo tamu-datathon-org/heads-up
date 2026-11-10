@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:46036 ...
+waiting for agent2 at http://127.0.0.1:28926 ...
+agent1 = Donut Embezzler / Holey Donut (http://127.0.0.1:46036)  (seat 0)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:28926)  (seat 1)
+
+Half 1: 1000 deals, seed 21a2a8b2f009cbd1b938ca52c48252e4
+Chips: agent1 +2015 (+1.008 bb/deal), agent2 -2015
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.53s of 8s (wall 6.65s), calls 3120, errors 0
+  agent2: thinking 1.86s of 8s (wall 4.68s), calls 2930, errors 0
+Speed: 1000 hands in 11.82s (85 hands/s)
+RESULT: HALF_DONE
+saved match 680 half 1; waiting for the other half
+RESULT: HALF_DONE

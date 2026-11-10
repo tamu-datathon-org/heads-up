@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:44821 ...
+waiting for agent2 at http://127.0.0.1:40041 ...
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:44821)  (seat 1)
+agent2 = gcc / Po (http://127.0.0.1:40041)  (seat 0)
+
+Half 2: 1000 deals, seed 2cc279587f85e076ec68fef9ed1282ee
+Chips: agent1 -214 (-0.107 bb/deal), agent2 +214
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.11s of 8s (wall 2.29s), calls 2649, errors 0
+  agent2: thinking 1.66s of 8s (wall 4.02s), calls 2691, errors 0
+Speed: 1000 hands in 6.69s (149 hands/s)
+RESULT: HALF_DONE
+
+agent1 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:47391)
+agent2 = gcc / Po (http://127.0.0.1:26499)
+
+Duplicate match: 1000 deals (2000 hands), seed 2cc279587f85e076ec68fef9ed1282ee
+agent1: -0.368 bb/deal  (std 9.71, stderr 0.307)
+Confidence interval (z=1.96): [-0.970, +0.233] bb/deal
+Reason: interval [-0.970, +0.233] includes 0
+half1: agent1 -523 chips, agent2 +523 chips
+half2: agent1 -214 chips, agent2 +214 chips
+Faults:
+  agent1 half1: thinking 0.11s of 8s (wall 2.27s), calls 2675, errors 0
+  agent1 half2: thinking 0.11s of 8s (wall 2.29s), calls 2649, errors 0
+  agent2 half1: thinking 1.69s of 8s (wall 4.06s), calls 2677, errors 0
+  agent2 half2: thinking 1.66s of 8s (wall 4.02s), calls 2691, errors 0
+Speed: 2000 hands in 13.41s (149 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

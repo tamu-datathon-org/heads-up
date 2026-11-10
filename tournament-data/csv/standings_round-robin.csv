@@ -1,0 +1,66 @@
+rank,agent_id,team_slug,team_name,points,avg_bb_per_deal,matches_played,wins,chops,losses
+1,30,minsky,Minsky,55.5,1.861,64,48,15,1
+2,64,solosquad-kr,SoloSquad_KR,55.0,2.013,64,48,14,2
+3,42,gcc,gcc,54.0,1.459,64,45,18,1
+4,44,ctrl-alt-defeat,CTRL_ALT_DEFEAT,53.5,1.158,64,43,21,0
+5,46,nailong,nailong,50.5,1.617,64,39,23,2
+6,49,razor,Razor,48.0,1.095,64,32,32,0
+7,45,3xko,3XKO,47.5,0.789,64,31,33,0
+8,48,bruhx4,bruhx4,47.0,1.076,64,32,30,2
+9,33,3lsahur,3LSahur,46.5,0.98,64,36,21,7
+10,12,5-points,5-Points,46.5,0.708,64,30,33,1
+11,43,team-max,team_max,46.0,0.913,64,29,34,1
+12,25,calypso,Calypso,45.5,1.345,64,35,21,8
+13,40,byte-me,byte-me,45.5,0.979,64,28,35,1
+14,21,outliers,Outliers,45.5,0.914,64,32,27,5
+15,16,team-aurora,team-aurora,45.0,0.966,64,26,38,0
+16,35,team-ace,Team Ace,44.5,0.95,64,30,29,5
+17,36,card-sharks,Card Sharks,44.5,0.716,64,27,35,2
+18,34,straight-flush,Straight Flush,44.0,1.046,64,34,20,10
+19,8,john-burger,John Burger,43.5,0.823,64,28,31,5
+20,53,team-alpha,team-alpha,43.5,0.678,64,24,39,1
+21,47,pokerking,PokerKing,42.5,0.836,64,31,23,10
+22,59,timecasters,Timecasters,39.5,0.497,64,23,33,8
+23,14,bums,Bums,39.0,0.658,64,25,28,11
+24,37,sooz,sooz,37.0,0.454,64,19,36,9
+25,24,polaris,Polaris,36.0,0.309,64,11,50,3
+26,54,big-cheese,big-cheese,35.5,0.424,64,17,37,10
+27,28,team-quad-j,Team-quad-j,35.5,0.35,64,20,31,13
+28,23,sonion-airlines,sonion airlines,35.0,0.274,64,22,26,16
+29,17,team-aura,team-AURA,35.0,0.242,64,22,26,16
+30,19,penberthy-pushers,penberthy-pushers,34.5,0.51,64,20,29,15
+31,32,the-conductors,The Conductors,34.5,0.201,64,19,31,14
+32,27,stacklords,Stacklords,34.5,0.194,64,12,45,7
+33,7,donut-embezzlers,Donut Embezzlers,34.0,0.542,64,17,34,13
+34,57,brown-ballers,Brown Ballers,33.5,0.311,64,20,27,17
+35,41,jram,jram,33.5,0.205,64,20,27,17
+36,9,the-piggy,the piggy,33.5,0.124,64,19,29,16
+37,11,datajohn,datajohn,32.5,0.065,64,16,33,15
+38,65,starfish,Starfish,32.0,0.402,64,20,24,20
+39,2,twostack,TwoStack,32.0,0.378,64,21,22,21
+40,26,royal-flush,Royal Flush,32.0,0.176,64,15,34,15
+41,15,ssd,SSD,31.5,0.083,64,17,29,18
+42,52,we-can-be-stupid,We Can Be Stupid,29.0,0.052,64,10,38,16
+43,63,makk,MAKK,29.0,-0.141,64,18,22,24
+44,56,goofy-gamblers,Goofy Gamblers,27.0,-0.244,64,15,24,25
+45,5,hack-the-hackers,hack the hackers,26.5,-0.152,64,11,31,22
+46,50,team-mustangs,team-mustangs,26.0,0.006,64,9,34,21
+47,31,afk,AFK,26.0,-0.137,64,13,26,25
+48,62,fishdragon,FishDragon,25.5,-0.193,64,11,29,24
+49,6,team-montecarlo,team_montecarlo,23.5,-0.222,64,16,15,33
+50,13,green-fn,green-fn,22.0,-0.279,64,9,26,29
+51,20,mattalina-ballerina,Mattalina Ballerina,21.5,-0.228,64,10,23,31
+52,29,yak,YAK,20.0,-0.543,64,11,18,35
+53,38,salz,SALZ,19.5,-0.546,64,9,21,34
+54,18,team-gorillas,team-gorillas,18.0,-0.45,64,11,14,39
+55,58,disco,disco,17.0,-0.544,64,9,16,39
+56,4,xplore,Xplore,14.5,-0.659,64,7,15,42
+57,55,internship-seekers,Internship Seekers,11.5,-0.946,64,7,9,48
+58,10,datalarp,DataLarp,11.5,-1.058,64,7,9,48
+59,51,brootal,brootal,9.5,-1.516,64,3,13,48
+60,60,three-fourths,three-fourths,6.0,-2.756,64,4,4,56
+61,22,squidwardjoebiden,SquidwardJoeBiden,4.5,-3.458,64,3,3,58
+62,3,team-specter,Team Specter,3.5,-1.913,64,2,3,59
+63,1,goop,Goop,3.0,-5.052,64,3,0,61
+64,39,bongo,bongo,1.0,-7.009,64,1,0,63
+65,61,blackjack,Blackjack,0.0,-1.335,64,0,0,64

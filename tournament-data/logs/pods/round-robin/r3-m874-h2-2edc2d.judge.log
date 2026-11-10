@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:41098 ...
+waiting for agent2 at http://127.0.0.1:41981 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:41098)  (seat 1)
+agent2 = three fourths / 3/7 (http://127.0.0.1:41981)  (seat 0)
+
+Half 2: 1000 deals, seed 84a34053bc87fa21ce4e223279da3032
+Chips: agent1 +2442 (+1.221 bb/deal), agent2 -2442
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.89s of 8s (wall 7.52s), calls 3717, errors 0
+  agent2: thinking 2.78s of 8s (wall 6.43s), calls 3723, errors 0
+Speed: 1000 hands in 14.55s (69 hands/s)
+RESULT: HALF_DONE
+
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:25289)
+agent2 = three fourths / 3/7 (http://127.0.0.1:33836)
+
+Duplicate match: 1000 deals (2000 hands), seed 84a34053bc87fa21ce4e223279da3032
+agent1: +2.507 bb/deal  (std 9.89, stderr 0.313)
+Confidence interval (z=1.96): [+1.894, +3.121] bb/deal
+Reason: interval [+1.894, +3.121] is entirely above 0
+half1: agent1 +2573 chips, agent2 -2573 chips
+half2: agent1 +2442 chips, agent2 -2442 chips
+Faults:
+  agent1 half1: thinking 3.82s of 8s (wall 7.47s), calls 3727, errors 0
+  agent1 half2: thinking 3.89s of 8s (wall 7.52s), calls 3717, errors 0
+  agent2 half1: thinking 2.45s of 8s (wall 6.13s), calls 3762, errors 0
+  agent2 half2: thinking 2.78s of 8s (wall 6.43s), calls 3723, errors 0
+Speed: 2000 hands in 28.73s (70 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (DataLarp / SteadyAce (http://127.0.0.1:25289))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

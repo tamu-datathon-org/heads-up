@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:37650 ...
+waiting for agent2 at http://127.0.0.1:57835 ...
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:37650)  (seat 1)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:57835)  (seat 0)
+
+Half 2: 1000 deals, seed d5a319471ce6eb0f421c774ecba063e2
+Chips: agent1 -1284 (-0.642 bb/deal), agent2 +1284
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.55s of 8s (wall 3.88s), calls 2450, errors 0
+  agent2: thinking 2.85s of 8s (wall 5.39s), calls 2659, errors 0
+Speed: 1000 hands in 9.62s (104 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Stacklords / Bot_bot (http://127.0.0.1:33562)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:37422)
+
+Duplicate match: 1000 deals (2000 hands), seed d5a319471ce6eb0f421c774ecba063e2
+agent1: -0.696 bb/deal  (std 11.88, stderr 0.376)
+Confidence interval (z=1.96): [-1.432, +0.040] bb/deal
+Reason: interval [-1.432, +0.040] includes 0
+half1: agent1 -108 chips, agent2 +108 chips
+half2: agent1 -1284 chips, agent2 +1284 chips
+Faults:
+  agent1 half1: thinking 1.19s of 8s (wall 3.20s), calls 2200, errors 0
+  agent1 half2: thinking 1.55s of 8s (wall 3.88s), calls 2450, errors 0
+  agent2 half1: thinking 2.79s of 8s (wall 4.97s), calls 2331, errors 0
+  agent2 half2: thinking 2.85s of 8s (wall 5.39s), calls 2659, errors 0
+Speed: 2000 hands in 18.11s (110 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

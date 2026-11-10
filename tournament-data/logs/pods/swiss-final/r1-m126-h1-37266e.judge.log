@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:41141 ...
+waiting for agent2 at http://127.0.0.1:34926 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:41141)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:34926)  (seat 1)
+
+Half 1: 1000 deals, seed 8adbafd8d16f401cdf3767496ddca5e7
+Chips: agent1 -1040 (-0.520 bb/deal), agent2 +1040
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.96s of 8s (wall 3.76s), calls 3162, errors 0
+  agent2: thinking 4.30s of 8s (wall 7.12s), calls 3196, errors 0
+Speed: 1000 hands in 11.35s (88 hands/s)
+RESULT: HALF_DONE
+saved match 126 half 1; waiting for the other half
+RESULT: HALF_DONE

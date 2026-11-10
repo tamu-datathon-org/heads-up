@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:58528 ...
+waiting for agent2 at http://127.0.0.1:33217 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:58528)  (seat 0)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:33217)  (seat 1)
+
+Half 1: 1000 deals, seed 403ca8e5f8a63444d54f9079fa3f1973
+Chips: agent1 -1054 (-0.527 bb/deal), agent2 +1054
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.01s of 8s (wall 5.95s), calls 3257, errors 0
+  agent2: thinking 2.95s of 8s (wall 5.80s), calls 3078, errors 0
+Speed: 1000 hands in 12.18s (82 hands/s)
+RESULT: HALF_DONE
+
+agent1 = datajohn / EquityNet (http://127.0.0.1:58528)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:33217)
+
+Duplicate match: 1000 deals (2000 hands), seed 403ca8e5f8a63444d54f9079fa3f1973
+agent1: -0.702 bb/deal  (std 10.17, stderr 0.322)
+Confidence interval (z=1.96): [-1.332, -0.072] bb/deal
+Reason: interval [-1.332, -0.072] is entirely below 0
+half1: agent1 -1054 chips, agent2 +1054 chips
+half2: agent1 -350 chips, agent2 +350 chips
+Faults:
+  agent1 half1: thinking 3.01s of 8s (wall 5.95s), calls 3257, errors 0
+  agent1 half2: thinking 2.72s of 8s (wall 5.53s), calls 3168, errors 0
+  agent2 half1: thinking 2.95s of 8s (wall 5.80s), calls 3078, errors 0
+  agent2 half2: thinking 2.69s of 8s (wall 5.45s), calls 2999, errors 0
+Speed: 2000 hands in 23.56s (85 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Timecasters / Adaptive Equity BB Late (http://127.0.0.1:33217))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

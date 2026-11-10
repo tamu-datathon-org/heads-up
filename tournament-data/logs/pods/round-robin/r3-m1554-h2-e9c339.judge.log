@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:24787 ...
+waiting for agent2 at http://127.0.0.1:38407 ...
+agent1 = Team Ace / RangeHunter (http://127.0.0.1:24787)  (seat 1)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:38407)  (seat 0)
+
+Half 2: 1000 deals, seed b400e53f18af060fa722d00967fd0990
+Chips: agent1 +2500 (+1.250 bb/deal), agent2 -2500
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.09s of 8s (wall 4.89s), calls 2998, errors 0
+  agent2: thinking 4.59s of 8s (wall 7.64s), calls 3053, errors 0
+Speed: 1000 hands in 12.95s (77 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team Ace / RangeHunter (http://127.0.0.1:47136)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:49539)
+
+Duplicate match: 1000 deals (2000 hands), seed b400e53f18af060fa722d00967fd0990
+agent1: +1.470 bb/deal  (std 17.23, stderr 0.545)
+Confidence interval (z=1.96): [+0.402, +2.539] bb/deal
+Reason: interval [+0.402, +2.539] is entirely above 0
+half1: agent1 +441 chips, agent2 -441 chips
+half2: agent1 +2500 chips, agent2 -2500 chips
+Faults:
+  agent1 half1: thinking 1.99s of 8s (wall 4.60s), calls 2803, errors 0
+  agent1 half2: thinking 2.09s of 8s (wall 4.89s), calls 2998, errors 0
+  agent2 half1: thinking 4.57s of 8s (wall 7.40s), calls 2838, errors 0
+  agent2 half2: thinking 4.59s of 8s (wall 7.64s), calls 3053, errors 0
+Speed: 2000 hands in 25.32s (79 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Team Ace / RangeHunter (http://127.0.0.1:47136))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

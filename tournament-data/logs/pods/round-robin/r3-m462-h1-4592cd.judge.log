@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:35576 ...
+waiting for agent2 at http://127.0.0.1:57677 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:35576)  (seat 0)
+agent2 = big-cheese / PocketPilot (http://127.0.0.1:57677)  (seat 1)
+
+Half 1: 1000 deals, seed b5d9d56e1cbb64d7e1697292a4285e4c
+Chips: agent1 -1752 (-0.876 bb/deal), agent2 +1752
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.23s), calls 2233, errors 0  TIME BANK EMPTY (490 calls skipped)
+  agent2: thinking 1.10s of 8s (wall 3.27s), calls 2184, errors 0
+Speed: 1000 hands in 13.88s (72 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:35576)
+agent2 = big-cheese / PocketPilot (http://127.0.0.1:57677)
+
+Duplicate match: 1000 deals (2000 hands), seed b5d9d56e1cbb64d7e1697292a4285e4c
+agent1: -1.708 bb/deal  (std 6.67, stderr 0.211)
+Confidence interval (z=1.96): [-2.122, -1.295] bb/deal
+Reason: interval [-2.122, -1.295] is entirely below 0
+half1: agent1 -1752 chips, agent2 +1752 chips
+half2: agent1 -1665 chips, agent2 +1665 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.23s), calls 2233, errors 0  TIME BANK EMPTY (490 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.14s), calls 2141, errors 0  TIME BANK EMPTY (518 calls skipped)
+  agent2 half1: thinking 1.10s of 8s (wall 3.27s), calls 2184, errors 0
+  agent2 half2: thinking 1.04s of 8s (wall 3.16s), calls 2139, errors 0
+Speed: 2000 hands in 27.59s (72 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (big-cheese / PocketPilot (http://127.0.0.1:57677))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49785 ...
+waiting for agent2 at http://127.0.0.1:47953 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:49785)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:47953)  (seat 0)
+
+Half 2: 1000 deals, seed 38b7d5620ab973482c9a39714b1b5970
+Chips: agent1 +6008 (+3.004 bb/deal), agent2 -6008
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.13s of 8s (wall 7.18s), calls 3202, errors 0
+  agent2: thinking 8.00s of 8s (wall 11.00s), calls 3048, errors 0  TIME BANK EMPTY (684 calls skipped)
+Speed: 1000 hands in 18.81s (53 hands/s)
+RESULT: HALF_DONE
+
+agent1 = datajohn / EquityNet (http://127.0.0.1:33022)
+agent2 = bongo / reallybadagent (http://127.0.0.1:54017)
+
+Duplicate match: 1000 deals (2000 hands), seed 38b7d5620ab973482c9a39714b1b5970
+agent1: +6.787 bb/deal  (std 12.18, stderr 0.385)
+Confidence interval (z=1.96): [+6.032, +7.541] bb/deal
+Reason: interval [+6.032, +7.541] is entirely above 0
+half1: agent1 +7565 chips, agent2 -7565 chips
+half2: agent1 +6008 chips, agent2 -6008 chips
+Faults:
+  agent1 half1: thinking 4.18s of 8s (wall 7.30s), calls 3238, errors 0
+  agent1 half2: thinking 4.13s of 8s (wall 7.18s), calls 3202, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 11.17s), calls 3212, errors 0  TIME BANK EMPTY (582 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 11.00s), calls 3048, errors 0  TIME BANK EMPTY (684 calls skipped)
+Speed: 2000 hands in 37.90s (53 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (datajohn / EquityNet (http://127.0.0.1:33022))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

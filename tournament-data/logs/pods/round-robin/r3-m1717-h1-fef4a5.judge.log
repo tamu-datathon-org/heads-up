@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31794 ...
+waiting for agent2 at http://127.0.0.1:56910 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:31794)  (seat 0)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:56910)  (seat 1)
+
+Half 1: 1000 deals, seed d9c5a0cd1e685cad35047dd0c4e1ee61
+Chips: agent1 -2407 (-1.204 bb/deal), agent2 +2407
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.51s of 8s (wall 5.01s), calls 3910, errors 0
+  agent2: thinking 6.03s of 8s (wall 9.44s), calls 3565, errors 0
+Speed: 1000 hands in 15.04s (66 hands/s)
+RESULT: HALF_DONE
+
+agent1 = YAK / YAK-Winner (http://127.0.0.1:31794)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:56910)
+
+Duplicate match: 1000 deals (2000 hands), seed d9c5a0cd1e685cad35047dd0c4e1ee61
+agent1: -2.280 bb/deal  (std 13.54, stderr 0.428)
+Confidence interval (z=1.96): [-3.119, -1.441] bb/deal
+Reason: interval [-3.119, -1.441] is entirely below 0
+half1: agent1 -2407 chips, agent2 +2407 chips
+half2: agent1 -2153 chips, agent2 +2153 chips
+Faults:
+  agent1 half1: thinking 1.51s of 8s (wall 5.01s), calls 3910, errors 0
+  agent1 half2: thinking 1.48s of 8s (wall 5.00s), calls 3921, errors 0
+  agent2 half1: thinking 6.03s of 8s (wall 9.44s), calls 3565, errors 0
+  agent2 half2: thinking 6.16s of 8s (wall 9.57s), calls 3605, errors 0
+Speed: 2000 hands in 30.16s (66 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (bruhx4 / RangeRider (http://127.0.0.1:56910))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

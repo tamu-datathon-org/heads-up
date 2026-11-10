@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26856 ...
+waiting for agent2 at http://127.0.0.1:56154 ...
+agent1 = bongo / reallybadagent (http://127.0.0.1:26856)  (seat 1)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:56154)  (seat 0)
+
+Half 2: 1000 deals, seed 237d333194c20dffdf412fdb13023bfc
+Chips: agent1 -9549 (-4.774 bb/deal), agent2 +9549
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.63s), calls 3743, errors 0  TIME BANK EMPTY (285 calls skipped)
+  agent2: thinking 3.54s of 8s (wall 6.72s), calls 3455, errors 0
+Speed: 1000 hands in 18.92s (53 hands/s)
+RESULT: HALF_DONE
+
+agent1 = bongo / reallybadagent (http://127.0.0.1:57556)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:26740)
+
+Duplicate match: 1000 deals (2000 hands), seed 237d333194c20dffdf412fdb13023bfc
+agent1: -9.430 bb/deal  (std 15.88, stderr 0.502)
+Confidence interval (z=1.96): [-10.414, -8.445] bb/deal
+Reason: interval [-10.414, -8.445] is entirely below 0
+half1: agent1 -9310 chips, agent2 +9310 chips
+half2: agent1 -9549 chips, agent2 +9549 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 11.73s), calls 3861, errors 0  TIME BANK EMPTY (255 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 11.63s), calls 3743, errors 0  TIME BANK EMPTY (285 calls skipped)
+  agent2 half1: thinking 3.66s of 8s (wall 6.90s), calls 3532, errors 0
+  agent2 half2: thinking 3.54s of 8s (wall 6.72s), calls 3455, errors 0
+Speed: 2000 hands in 38.07s (53 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:26740))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:27068 ...
+waiting for agent2 at http://127.0.0.1:47373 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:27068)  (seat 0)
+agent2 = vsm / vsmBOT (http://127.0.0.1:47373)  (seat 1)
+
+Half 1: 1000 deals, seed 6b42048b9381a08bb920b5b05c943bb8
+Chips: agent1 +602 (+0.301 bb/deal), agent2 -602
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.99s of 8s (wall 5.75s), calls 2785, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.11s), calls 2113, errors 0  TIME BANK EMPTY (1009 calls skipped)
+Speed: 1000 hands in 16.29s (61 hands/s)
+RESULT: HALF_DONE
+saved match 418 half 1; waiting for the other half
+RESULT: HALF_DONE

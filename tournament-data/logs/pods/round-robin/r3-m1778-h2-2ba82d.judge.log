@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:21625 ...
+waiting for agent2 at http://127.0.0.1:46945 ...
+agent1 = byte_me / Blueprint (http://127.0.0.1:21625)  (seat 1)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:46945)  (seat 0)
+
+Half 2: 1000 deals, seed 4bf91019da95b2fd0483ae4be7f91529
+Chips: agent1 +181 (+0.090 bb/deal), agent2 -181
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.16s of 8s (wall 2.48s), calls 2795, errors 0
+  agent2: thinking 4.29s of 8s (wall 6.93s), calls 2996, errors 0
+Speed: 1000 hands in 9.81s (102 hands/s)
+RESULT: HALF_DONE
+
+agent1 = byte_me / Blueprint (http://127.0.0.1:42804)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:57607)
+
+Duplicate match: 1000 deals (2000 hands), seed 4bf91019da95b2fd0483ae4be7f91529
+agent1: +0.612 bb/deal  (std 8.71, stderr 0.275)
+Confidence interval (z=1.96): [+0.072, +1.151] bb/deal
+Reason: interval [+0.072, +1.151] is entirely above 0
+half1: agent1 +1042 chips, agent2 -1042 chips
+half2: agent1 +181 chips, agent2 -181 chips
+Faults:
+  agent1 half1: thinking 0.18s of 8s (wall 2.54s), calls 2751, errors 0
+  agent1 half2: thinking 0.16s of 8s (wall 2.48s), calls 2795, errors 0
+  agent2 half1: thinking 4.31s of 8s (wall 6.92s), calls 2944, errors 0
+  agent2 half2: thinking 4.29s of 8s (wall 6.93s), calls 2996, errors 0
+Speed: 2000 hands in 19.68s (102 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (byte_me / Blueprint (http://127.0.0.1:42804))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

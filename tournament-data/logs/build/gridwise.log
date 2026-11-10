@@ -1,0 +1,42 @@
+[build] team:   GridWise  (slug: gridwise)
+[build] repo:   https://github.com/AymanM7/gridwise
+[build] commit: e1003afe6ec563a1a109de3bae370872d99ca403
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/gridwise:e1003afe6ec563a1a109de3bae370872d99ca403
+[build] downloading repository history...
+[build] checking out e1003afe6ec563a1a109de3bae370872d99ca403...
+Files in the repo root:
+total 352
+drwxrwxr-x 13 rishabjadhav rishabjadhav  4096 Nov  8 19:07 .
+drwx------  3 rishabjadhav rishabjadhav  4096 Nov  8 19:07 ..
+-rw-rw-r--  1 rishabjadhav rishabjadhav   122 Nov  8 19:07 .dockerignore
+-rw-rw-r--  1 rishabjadhav rishabjadhav  2859 Nov  8 19:07 .env.example
+-rw-rw-r--  1 rishabjadhav rishabjadhav    39 Nov  8 19:07 .gitattributes
+drwxrwxr-x  3 rishabjadhav rishabjadhav  4096 Nov  8 19:07 .github
+-rw-rw-r--  1 rishabjadhav rishabjadhav   139 Nov  8 19:07 .gitignore
+-rw-rw-r--  1 rishabjadhav rishabjadhav  1527 Nov  8 19:07 .gitleaks.toml
+-rw-rw-r--  1 rishabjadhav rishabjadhav   232 Nov  8 19:07 .vercelignore
+-rw-rw-r--  1 rishabjadhav rishabjadhav 58406 Nov  8 19:07 ARCHITECTURE.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav  7614 Nov  8 19:07 CUSTOMERS.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav 14650 Nov  8 19:07 DASHBOARD.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav 15067 Nov  8 19:07 DASHBOARD_V2.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav 89087 Nov  8 19:07 DASHBOARD_V3.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav 13088 Nov  8 19:07 JUDGES.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav 18747 Nov  8 19:07 PHASES.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav 10483 Nov  8 19:07 PIPELINE.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav  9284 Nov  8 19:07 PROJECT_SCOPE.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav 12265 Nov  8 19:07 README.md
+-rw-rw-r--  1 rishabjadhav rishabjadhav  4813 Nov  8 19:07 TECH_STACK.md
+drwxrwxr-x  2 rishabjadhav rishabjadhav  4096 Nov  8 19:07 api
+drwxrwxr-x  3 rishabjadhav rishabjadhav  4096 Nov  8 19:07 backend
+drwxrwxr-x  2 rishabjadhav rishabjadhav  4096 Nov  8 19:07 db
+drwxrwxr-x  4 rishabjadhav rishabjadhav  4096 Nov  8 19:07 docs
+drwxrwxr-x  6 rishabjadhav rishabjadhav  4096 Nov  8 19:07 frontend
+drwxrwxr-x  2 rishabjadhav rishabjadhav  4096 Nov  8 19:07 infra
+drwxrwxr-x  3 rishabjadhav rishabjadhav  4096 Nov  8 19:07 ingestion
+drwxrwxr-x  2 rishabjadhav rishabjadhav  4096 Nov  8 19:07 ml
+drwxrwxr-x  2 rishabjadhav rishabjadhav  4096 Nov  8 19:07 pipeline
+-rw-rw-r--  1 rishabjadhav rishabjadhav   313 Nov  8 19:07 requirements.txt
+drwxrwxr-x  2 rishabjadhav rishabjadhav  4096 Nov  8 19:07 tools
+-rw-rw-r--  1 rishabjadhav rishabjadhav   277 Nov  8 19:07 vercel.json
+ERROR: agent.py is missing from the repo root (it must be a regular file there)
+RESULT_JSON {"status": "failed", "exit_code": 7, "message": "agent.py is missing from the repo root (it must be a regular file there)", "team_slug": "gridwise", "commit_sha": "e1003afe6ec563a1a109de3bae370872d99ca403", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/gridwise:e1003afe6ec563a1a109de3bae370872d99ca403", "image_digest": "", "added_bytes": null}

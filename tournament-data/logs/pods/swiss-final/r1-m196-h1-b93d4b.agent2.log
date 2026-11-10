@@ -1,0 +1,13 @@
+INFO:     Started server process [1]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:27025 (Press CTRL+C to quit)
+[v7] half start mode=scan table=brh
+[v7] lz off at hand 51 llr=-21.3 sd=13 fit=0.08 offh=14
+[v7] lock at hand 177 (impossible x4) llr=125.9 llr_sd=34.0 sd=34 n=302 imp=4 z=-6.69 tn=0 bad=0
+[v7] hand 499 mode=lock llr=125.9 sd=34 n=302 imp=4 z=-6.69 on_at=-1 net=-1121 tnet=0 tn=0 bad=0 est=0.00
+[v7] hand 999 mode=lock llr=125.9 sd=34 n=302 imp=4 z=-6.69 on_at=-1 net=-1297 tnet=0 tn=0 bad=0 est=0.00
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1]

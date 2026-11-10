@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:56394 ...
+waiting for agent2 at http://127.0.0.1:33608 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:56394)  (seat 0)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:33608)  (seat 1)
+
+Half 1: 1000 deals, seed f09be6ae421cbe2a7c98d0c0c5bbf908
+Chips: agent1 +2871 (+1.435 bb/deal), agent2 -2871
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.99s of 8s (wall 6.84s), calls 3012, errors 0
+  agent2: thinking 7.67s of 8s (wall 11.03s), calls 3357, errors 0
+Speed: 1000 hands in 18.36s (54 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:56394)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:33608)
+
+Duplicate match: 1000 deals (2000 hands), seed f09be6ae421cbe2a7c98d0c0c5bbf908
+agent1: +2.955 bb/deal  (std 12.05, stderr 0.381)
+Confidence interval (z=1.96): [+2.208, +3.702] bb/deal
+Reason: interval [+2.208, +3.702] is entirely above 0
+half1: agent1 +2871 chips, agent2 -2871 chips
+half2: agent1 +3039 chips, agent2 -3039 chips
+Faults:
+  agent1 half1: thinking 3.99s of 8s (wall 6.84s), calls 3012, errors 0
+  agent1 half2: thinking 3.87s of 8s (wall 6.66s), calls 2961, errors 0
+  agent2 half1: thinking 7.67s of 8s (wall 11.03s), calls 3357, errors 0
+  agent2 half2: thinking 7.63s of 8s (wall 10.82s), calls 3195, errors 0
+Speed: 2000 hands in 36.34s (55 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (TeamAntigravity / Counterplay_v3 (http://127.0.0.1:56394))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

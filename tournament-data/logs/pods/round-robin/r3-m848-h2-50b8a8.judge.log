@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:22107 ...
+waiting for agent2 at http://127.0.0.1:38529 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:22107)  (seat 1)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:38529)  (seat 0)
+
+Half 2: 1000 deals, seed 0e758fb4cdfff9e08719c9e45b1f6012
+Chips: agent1 -3301 (-1.651 bb/deal), agent2 +3301
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.41s of 8s (wall 7.14s), calls 3916, errors 0
+  agent2: thinking 2.98s of 8s (wall 6.26s), calls 3382, errors 0
+Speed: 1000 hands in 13.94s (72 hands/s)
+RESULT: HALF_DONE
+
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:58935)
+agent2 = Straight Flush / Patrick Jane (http://127.0.0.1:57611)
+
+Duplicate match: 1000 deals (2000 hands), seed 0e758fb4cdfff9e08719c9e45b1f6012
+agent1: -2.822 bb/deal  (std 13.55, stderr 0.428)
+Confidence interval (z=1.96): [-3.662, -1.982] bb/deal
+Reason: interval [-3.662, -1.982] is entirely below 0
+half1: agent1 -2343 chips, agent2 +2343 chips
+half2: agent1 -3301 chips, agent2 +3301 chips
+Faults:
+  agent1 half1: thinking 3.35s of 8s (wall 7.07s), calls 3902, errors 0
+  agent1 half2: thinking 3.41s of 8s (wall 7.14s), calls 3916, errors 0
+  agent2 half1: thinking 2.92s of 8s (wall 6.16s), calls 3327, errors 0
+  agent2 half2: thinking 2.98s of 8s (wall 6.26s), calls 3382, errors 0
+Speed: 2000 hands in 27.68s (72 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Straight Flush / Patrick Jane (http://127.0.0.1:57611))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,94 @@
+[build] team:   Internship Seekers  (slug: internship-seekers)
+[build] repo:   https://github.com/abzf0/heads-up-dt26
+[build] commit: f63ce921aa12a2f1228dfac9fb78059594968556
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/internship-seekers:f63ce921aa12a2f1228dfac9fb78059594968556
+[build] downloading repository history...
+[build] checking out f63ce921aa12a2f1228dfac9fb78059594968556...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#1 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.agent
+#2 transferring dockerfile: 3.12kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 393.47kB done
+#5 DONE 0.0s
+
+#6 [stage-0 2/7] WORKDIR /app
+#6 CACHED
+
+#7 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#7 CACHED
+
+#8 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#8 CACHED
+
+#9 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#9 CACHED
+
+#10 [stage-0 5/7] COPY . /app
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:c8e776c49e7d92cc8c0f37d177fd984601462135e8598835ee314813741d3bca done
+#12 exporting config sha256:1ba445e2793b7e03ff71d8c71af2f9062700f52484ea1432a58a1b3f583322b8 done
+#12 exporting attestation manifest sha256:fcf80c97607a26b53bb5ab0c1c02855b3e114d121c08e357a9c1e45ad8b8157d
+#12 exporting attestation manifest sha256:fcf80c97607a26b53bb5ab0c1c02855b3e114d121c08e357a9c1e45ad8b8157d done
+#12 exporting manifest list sha256:c27645c7ad0652e267f3d698804bf2b3a14571b94b329f1ad603b0212738449e done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/internship-seekers:f63ce921aa12a2f1228dfac9fb78059594968556 done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/internship-seekers:f63ce921aa12a2f1228dfac9fb78059594968556 0.1s done
+#12 DONE 0.2s
+[build] size added on top of the base: 1 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.0 s: Internship Seekers / Gambling Addict v.5
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: CHECK_CALL in 1 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 1 ms
+  ok  /act flop, first to act: CHECK_CALL in 3 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 3 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 2 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/internship-seekers]
+37fb86c2a767: Waiting
+37fb86c2a767: Layer already exists
+68bced9e0afa: Layer already exists
+2dc99d2d0a39: Waiting
+05e0eee5572e: Waiting
+2dc99d2d0a39: Layer already exists
+05e0eee5572e: Layer already exists
+c10f966ea67e: Layer already exists
+dc0256ae6e41: Layer already exists
+0e35a4bbd339: Layer already exists
+67167d1e1025: Layer already exists
+0b79f4116d0b: Layer already exists
+b1b5682bc339: Layer already exists
+4f4fb700ef54: Layer already exists
+2a185169891c: Waiting
+d90e71a990db: Layer already exists
+44136fa355b3: Already exists
+f224b7237106: Waiting
+4f4fb700ef54: Layer already exists
+c2571267556a: Layer already exists
+2a185169891c: Layer already exists
+f224b7237106: Pushed
+f63ce921aa12a2f1228dfac9fb78059594968556: digest: sha256:c27645c7ad0652e267f3d698804bf2b3a14571b94b329f1ad603b0212738449e size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/internship-seekers@sha256:c27645c7ad0652e267f3d698804bf2b3a14571b94b329f1ad603b0212738449e
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "internship-seekers", "commit_sha": "f63ce921aa12a2f1228dfac9fb78059594968556", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/internship-seekers:f63ce921aa12a2f1228dfac9fb78059594968556", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/internship-seekers@sha256:c27645c7ad0652e267f3d698804bf2b3a14571b94b329f1ad603b0212738449e", "added_bytes": 1231273}

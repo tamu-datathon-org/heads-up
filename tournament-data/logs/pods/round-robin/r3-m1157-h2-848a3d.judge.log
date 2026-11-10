@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:47076 ...
+waiting for agent2 at http://127.0.0.1:53891 ...
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:47076)  (seat 1)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:53891)  (seat 0)
+
+Half 2: 1000 deals, seed 6cb7ce36436c1c6ec4675a4843fcb05d
+Chips: agent1 -2615 (-1.308 bb/deal), agent2 +2615
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.23s of 8s (wall 3.35s), calls 2283, errors 0
+  agent2: thinking 0.06s of 8s (wall 2.25s), calls 2874, errors 0
+Speed: 1000 hands in 5.95s (168 hands/s)
+RESULT: HALF_DONE
+saved match 1157 half 2; waiting for the other half
+RESULT: HALF_DONE

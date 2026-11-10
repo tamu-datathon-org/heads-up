@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:20684 ...
+waiting for agent2 at http://127.0.0.1:21104 ...
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:20684)  (seat 1)
+agent2 = JohnBurger / MiniBurger (http://127.0.0.1:21104)  (seat 0)
+
+Half 2: 1000 deals, seed 37bbaf5b25ed19014690a9b7e959f8d9
+Chips: agent1 +492 (+0.246 bb/deal), agent2 -492
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.05s of 8s (wall 4.84s), calls 2873, errors 0
+  agent2: thinking 3.38s of 8s (wall 6.43s), calls 3052, errors 0
+Speed: 1000 hands in 11.73s (85 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Straight Flush / Patrick Jane (http://127.0.0.1:45906)
+agent2 = JohnBurger / MiniBurger (http://127.0.0.1:47157)
+
+Duplicate match: 1000 deals (2000 hands), seed 37bbaf5b25ed19014690a9b7e959f8d9
+agent1: +1.004 bb/deal  (std 16.24, stderr 0.514)
+Confidence interval (z=1.96): [-0.002, +2.010] bb/deal
+Reason: interval [-0.002, +2.010] includes 0
+half1: agent1 +1516 chips, agent2 -1516 chips
+half2: agent1 +492 chips, agent2 -492 chips
+Faults:
+  agent1 half1: thinking 1.97s of 8s (wall 4.65s), calls 2768, errors 0
+  agent1 half2: thinking 2.05s of 8s (wall 4.84s), calls 2873, errors 0
+  agent2 half1: thinking 3.28s of 8s (wall 6.29s), calls 3011, errors 0
+  agent2 half2: thinking 3.38s of 8s (wall 6.43s), calls 3052, errors 0
+Speed: 2000 hands in 23.11s (87 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

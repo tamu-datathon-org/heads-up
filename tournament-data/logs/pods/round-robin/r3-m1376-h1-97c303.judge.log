@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:36054 ...
+waiting for agent2 at http://127.0.0.1:42774 ...
+agent1 = sonion airlines / MainBot (http://127.0.0.1:36054)  (seat 0)
+agent2 = outliers / outliers-bot (http://127.0.0.1:42774)  (seat 1)
+
+Half 1: 1000 deals, seed a9fb4e805dee78b94ce294be23c1b070
+Chips: agent1 -746 (-0.373 bb/deal), agent2 +746
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.06s of 8s (wall 4.74s), calls 2723, errors 0
+  agent2: thinking 2.16s of 8s (wall 4.74s), calls 2879, errors 0
+Speed: 1000 hands in 9.87s (101 hands/s)
+RESULT: HALF_DONE
+saved match 1376 half 1; waiting for the other half
+RESULT: HALF_DONE

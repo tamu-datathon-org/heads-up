@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:25501 ...
+waiting for agent2 at http://127.0.0.1:38883 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:25501)  (seat 1)
+agent2 = penberthy-pushers / ShortStackShark (http://127.0.0.1:38883)  (seat 0)
+
+Half 2: 1000 deals, seed 0a65c9034b99b5b394caf19de5a1dc01
+Chips: agent1 -3096 (-1.548 bb/deal), agent2 +3096
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.92s of 8s (wall 3.58s), calls 3075, errors 0
+  agent2: thinking 3.23s of 8s (wall 5.87s), calls 2820, errors 0
+Speed: 1000 hands in 9.88s (101 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:38608)
+agent2 = penberthy-pushers / ShortStackShark (http://127.0.0.1:56621)
+
+Duplicate match: 1000 deals (2000 hands), seed 0a65c9034b99b5b394caf19de5a1dc01
+agent1: -2.339 bb/deal  (std 10.71, stderr 0.339)
+Confidence interval (z=1.96): [-3.003, -1.675] bb/deal
+Reason: interval [-3.003, -1.675] is entirely below 0
+half1: agent1 -1582 chips, agent2 +1582 chips
+half2: agent1 -3096 chips, agent2 +3096 chips
+Faults:
+  agent1 half1: thinking 0.93s of 8s (wall 3.61s), calls 3086, errors 0
+  agent1 half2: thinking 0.92s of 8s (wall 3.58s), calls 3075, errors 0
+  agent2 half1: thinking 3.02s of 8s (wall 5.69s), calls 2861, errors 0
+  agent2 half2: thinking 3.23s of 8s (wall 5.87s), calls 2820, errors 0
+Speed: 2000 hands in 19.63s (102 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (penberthy-pushers / ShortStackShark (http://127.0.0.1:56621))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:34338 ...
+waiting for agent2 at http://127.0.0.1:48129 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:34338)  (seat 1)
+agent2 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:48129)  (seat 0)
+
+Half 2: 1000 deals, seed 0f03c35e450461c13fe202661043791d
+Chips: agent1 -5492 (-2.746 bb/deal), agent2 +5492
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.47s of 8s (wall 8.25s), calls 4192, errors 0
+  agent2: thinking 7.72s of 8s (wall 11.48s), calls 3760, errors 0
+Speed: 1000 hands in 20.31s (49 hands/s)
+RESULT: HALF_DONE
+saved match 289 half 2; waiting for the other half
+RESULT: HALF_DONE

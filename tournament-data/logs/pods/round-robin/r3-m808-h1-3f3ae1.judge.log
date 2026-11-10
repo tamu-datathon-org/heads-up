@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:32037 ...
+waiting for agent2 at http://127.0.0.1:27076 ...
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:32037)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:27076)  (seat 1)
+
+Half 1: 1000 deals, seed d21eef0e96c8c77718e93a6cb5d27ded
+Chips: agent1 -2001 (-1.000 bb/deal), agent2 +2001
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.98s of 8s (wall 7.22s), calls 2245, errors 0
+  agent2: thinking 0.62s of 8s (wall 2.73s), calls 2430, errors 0
+Speed: 1000 hands in 10.29s (97 hands/s)
+RESULT: HALF_DONE
+saved match 808 half 1; waiting for the other half
+RESULT: HALF_DONE

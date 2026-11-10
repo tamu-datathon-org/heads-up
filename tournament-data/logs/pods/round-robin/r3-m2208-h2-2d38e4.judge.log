@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:49764 ...
+waiting for agent2 at http://127.0.0.1:52946 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:49764)  (seat 1)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:52946)  (seat 0)
+
+Half 2: 1000 deals, seed fd7c39c2a1f8eeea84fdb0bc38b9a0d2
+Chips: agent1 -1738 (-0.869 bb/deal), agent2 +1738
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.14s of 8s (wall 5.87s), calls 3184, errors 0
+  agent2: thinking 2.81s of 8s (wall 5.73s), calls 2915, errors 0
+Speed: 1000 hands in 12.03s (83 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:49599)
+agent2 = PokerKing / PokerKing (http://127.0.0.1:21736)
+
+Duplicate match: 1000 deals (2000 hands), seed fd7c39c2a1f8eeea84fdb0bc38b9a0d2
+agent1: -1.148 bb/deal  (std 8.97, stderr 0.284)
+Confidence interval (z=1.96): [-1.704, -0.592] bb/deal
+Reason: interval [-1.704, -0.592] is entirely below 0
+half1: agent1 -558 chips, agent2 +558 chips
+half2: agent1 -1738 chips, agent2 +1738 chips
+Faults:
+  agent1 half1: thinking 2.92s of 8s (wall 5.50s), calls 2966, errors 0
+  agent1 half2: thinking 3.14s of 8s (wall 5.87s), calls 3184, errors 0
+  agent2 half1: thinking 2.78s of 8s (wall 5.64s), calls 2857, errors 0
+  agent2 half2: thinking 2.81s of 8s (wall 5.73s), calls 2915, errors 0
+Speed: 2000 hands in 23.61s (85 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (PokerKing / PokerKing (http://127.0.0.1:21736))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:26366 ...
+waiting for agent2 at http://127.0.0.1:59029 ...
+agent1 = hanuman / jai_poker (http://127.0.0.1:26366)  (seat 0)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:59029)  (seat 1)
+
+Half 1: 1000 deals, seed 10f7b13cf902ffa7115a6130252a3c97
+Chips: agent1 +635 (+0.318 bb/deal), agent2 -635
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.96s of 8s (wall 4.75s), calls 2852, errors 0
+  agent2: thinking 4.39s of 8s (wall 7.24s), calls 3203, errors 0
+Speed: 1000 hands in 12.38s (81 hands/s)
+RESULT: HALF_DONE
+saved match 1782 half 1; waiting for the other half
+RESULT: HALF_DONE

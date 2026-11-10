@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:58762 ...
+waiting for agent2 at http://127.0.0.1:44556 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:58762)  (seat 1)
+agent2 = Internship Seekers / Gambling Addict v.5 (http://127.0.0.1:44556)  (seat 0)
+
+Half 2: 1000 deals, seed 2a4c0af4eadb61cb8712242a72f8c4cb
+Chips: agent1 +1333 (+0.666 bb/deal), agent2 -1333
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.24s of 8s (wall 5.87s), calls 3099, errors 0
+  agent2: thinking 3.03s of 8s (wall 5.86s), calls 3322, errors 0
+Speed: 1000 hands in 12.09s (83 hands/s)
+RESULT: HALF_DONE
+saved match 191 half 2; waiting for the other half
+RESULT: HALF_DONE

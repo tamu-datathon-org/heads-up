@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:24842 ...
+waiting for agent2 at http://127.0.0.1:39001 ...
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:24842)  (seat 1)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:39001)  (seat 0)
+
+Half 2: 1000 deals, seed f53ed96932893b65ff9bc072ed2f3345
+Chips: agent1 -1057 (-0.528 bb/deal), agent2 +1057
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 6.34s of 8s (wall 9.41s), calls 3107, errors 0
+  agent2: thinking 0.44s of 8s (wall 3.23s), calls 3116, errors 0
+Speed: 1000 hands in 13.15s (76 hands/s)
+RESULT: HALF_DONE
+
+agent1 = the piggy 🐷 / FlushOverBoat (http://127.0.0.1:29601)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:50320)
+
+Duplicate match: 1000 deals (2000 hands), seed f53ed96932893b65ff9bc072ed2f3345
+agent1: +0.060 bb/deal  (std 24.06, stderr 0.761)
+Confidence interval (z=1.96): [-1.431, +1.552] bb/deal
+Reason: interval [-1.431, +1.552] includes 0
+half1: agent1 +1178 chips, agent2 -1178 chips
+half2: agent1 -1057 chips, agent2 +1057 chips
+Faults:
+  agent1 half1: thinking 5.50s of 8s (wall 8.57s), calls 3096, errors 0
+  agent1 half2: thinking 6.34s of 8s (wall 9.41s), calls 3107, errors 0
+  agent2 half1: thinking 0.43s of 8s (wall 3.19s), calls 3142, errors 0
+  agent2 half2: thinking 0.44s of 8s (wall 3.23s), calls 3116, errors 0
+Speed: 2000 hands in 25.37s (79 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

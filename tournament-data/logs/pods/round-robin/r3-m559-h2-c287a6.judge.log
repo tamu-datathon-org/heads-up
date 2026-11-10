@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:21275 ...
+waiting for agent2 at http://127.0.0.1:32145 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:21275)  (seat 1)
+agent2 = Minsky / SDBot (http://127.0.0.1:32145)  (seat 0)
+
+Half 2: 1000 deals, seed 1d8bb73c8ae9da9b612e8c0fa6f2e2fe
+Chips: agent1 -1370 (-0.685 bb/deal), agent2 +1370
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.06s of 8s (wall 3.26s), calls 2338, errors 0
+  agent2: thinking 2.48s of 8s (wall 4.83s), calls 2367, errors 0
+Speed: 1000 hands in 8.45s (118 hands/s)
+RESULT: HALF_DONE
+saved match 559 half 2; waiting for the other half
+RESULT: HALF_DONE

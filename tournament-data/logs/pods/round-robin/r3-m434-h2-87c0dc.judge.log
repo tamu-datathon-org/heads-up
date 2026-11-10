@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:52724 ...
+waiting for agent2 at http://127.0.0.1:41527 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:52724)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:41527)  (seat 0)
+
+Half 2: 1000 deals, seed 08a8962f7de05963fcabce09bfb35f8e
+Chips: agent1 +1679 (+0.840 bb/deal), agent2 -1679
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.60s of 8s (wall 4.62s), calls 2232, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.10s), calls 2099, errors 0  TIME BANK EMPTY (482 calls skipped)
+Speed: 1000 hands in 15.04s (66 hands/s)
+RESULT: HALF_DONE
+saved match 434 half 2; waiting for the other half
+RESULT: HALF_DONE

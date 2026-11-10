@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:44619 ...
+waiting for agent2 at http://127.0.0.1:48949 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:44619)  (seat 0)
+agent2 = TwoStack / DoubleStack (http://127.0.0.1:48949)  (seat 1)
+
+Half 1: 1000 deals, seed fd82299758dcf2d420d68221cda0c71b
+Chips: agent1 -815 (-0.407 bb/deal), agent2 +815
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.10s of 8s (wall 4.88s), calls 3160, errors 0
+  agent2: thinking 2.29s of 8s (wall 5.26s), calls 3142, errors 0
+Speed: 1000 hands in 10.60s (94 hands/s)
+RESULT: HALF_DONE
+
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:44619)
+agent2 = TwoStack / DoubleStack (http://127.0.0.1:48949)
+
+Duplicate match: 1000 deals (2000 hands), seed fd82299758dcf2d420d68221cda0c71b
+agent1: -0.392 bb/deal  (std 9.60, stderr 0.304)
+Confidence interval (z=1.96): [-0.987, +0.204] bb/deal
+Reason: interval [-0.987, +0.204] includes 0
+half1: agent1 -815 chips, agent2 +815 chips
+half2: agent1 +32 chips, agent2 -32 chips
+Faults:
+  agent1 half1: thinking 2.10s of 8s (wall 4.88s), calls 3160, errors 0
+  agent1 half2: thinking 2.07s of 8s (wall 4.68s), calls 2978, errors 0
+  agent2 half1: thinking 2.29s of 8s (wall 5.26s), calls 3142, errors 0
+  agent2 half2: thinking 2.11s of 8s (wall 4.81s), calls 2882, errors 0
+Speed: 2000 hands in 20.46s (98 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

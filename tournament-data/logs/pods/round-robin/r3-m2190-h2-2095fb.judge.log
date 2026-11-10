@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:43673 ...
+waiting for agent2 at http://127.0.0.1:43684 ...
+agent1 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:43673)  (seat 1)
+agent2 = nailong / ShortDeckOracle (http://127.0.0.1:43684)  (seat 0)
+
+Half 2: 1000 deals, seed 87b0f85894cb94726f9e65ce8dc356dd
+Chips: agent1 -1220 (-0.610 bb/deal), agent2 +1220
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.72s of 8s (wall 5.24s), calls 2959, errors 0
+  agent2: thinking 1.35s of 8s (wall 4.02s), calls 2668, errors 0
+Speed: 1000 hands in 9.65s (104 hands/s)
+RESULT: HALF_DONE
+saved match 2190 half 2; waiting for the other half
+RESULT: HALF_DONE

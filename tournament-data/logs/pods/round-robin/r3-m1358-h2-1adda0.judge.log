@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:26155 ...
+waiting for agent2 at http://127.0.0.1:27273 ...
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:26155)  (seat 1)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:27273)  (seat 0)
+
+Half 2: 1000 deals, seed 266f4f4b538de9fe32cd453f2de808af
+Chips: agent1 -757 (-0.379 bb/deal), agent2 +757
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.88s of 8s (wall 7.15s), calls 3273, errors 0
+  agent2: thinking 0.93s of 8s (wall 3.46s), calls 2720, errors 0
+Speed: 1000 hands in 11.09s (90 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:56294)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:28128)
+
+Duplicate match: 1000 deals (2000 hands), seed 266f4f4b538de9fe32cd453f2de808af
+agent1: -0.856 bb/deal  (std 6.87, stderr 0.217)
+Confidence interval (z=1.96): [-1.281, -0.430] bb/deal
+Reason: interval [-1.281, -0.430] is entirely below 0
+half1: agent1 -954 chips, agent2 +954 chips
+half2: agent1 -757 chips, agent2 +757 chips
+Faults:
+  agent1 half1: thinking 4.05s of 8s (wall 7.22s), calls 3174, errors 0
+  agent1 half2: thinking 3.88s of 8s (wall 7.15s), calls 3273, errors 0
+  agent2 half1: thinking 0.80s of 8s (wall 3.24s), calls 2681, errors 0
+  agent2 half2: thinking 0.93s of 8s (wall 3.46s), calls 2720, errors 0
+Speed: 2000 hands in 21.97s (91 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Razor / ShortStackSolver (http://127.0.0.1:28128))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

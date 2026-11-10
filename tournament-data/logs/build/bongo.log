@@ -1,0 +1,98 @@
+[build] team:   bongo  (slug: bongo)
+[build] repo:   https://github.com/for265/tamu
+[build] commit: 5b9a357cc5dc90b9b2f0ba9d654135edfe9dfbb4
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bongo:5b9a357cc5dc90b9b2f0ba9d654135edfe9dfbb4
+[build] downloading repository history...
+[build] checking out 5b9a357cc5dc90b9b2f0ba9d654135edfe9dfbb4...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#4 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 11.60MB 0.0s done
+#5 DONE 0.0s
+
+#6 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#6 CACHED
+
+#7 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#7 CACHED
+
+#8 [stage-0 2/7] WORKDIR /app
+#8 CACHED
+
+#9 [stage-0 5/7] COPY . /app
+#9 CACHED
+
+#10 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:89b43f1078573caf53ca2d96536ddf237447d0eeeca48197a3493fdf3d8ae3db done
+#12 exporting config sha256:c161f53bece7ed11927ab713983a94fe1a37947260d1ecea064c01d6fd3fb1a0 done
+#12 exporting attestation manifest sha256:268b380c2ed2dae3024fbad91ea51def7034c8ececc397001853e01da6782071 done
+#12 exporting manifest list sha256:263300c641f81e4ec6bdb85461d3ba0f34cc86ac491f87230f99dc6f6cd60ed6
+#12 exporting manifest list sha256:263300c641f81e4ec6bdb85461d3ba0f34cc86ac491f87230f99dc6f6cd60ed6 done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bongo:5b9a357cc5dc90b9b2f0ba9d654135edfe9dfbb4 done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bongo:5b9a357cc5dc90b9b2f0ba9d654135edfe9dfbb4
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bongo:5b9a357cc5dc90b9b2f0ba9d654135edfe9dfbb4 0.4s done
+#12 DONE 0.5s
+[build] size added on top of the base: 122 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.1 s: bongo / reallybadagent
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: CHECK_CALL in 5 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 5 ms
+  ok  /act flop, first to act: CHECK_CALL in 3 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 3 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 1 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bongo]
+44136fa355b3: Waiting
+32a243686d63: Waiting
+2dc99d2d0a39: Layer already exists
+05e0eee5572e: Layer already exists
+67167d1e1025: Waiting
+0b79f4116d0b: Waiting
+44136fa355b3: Already exists
+37fb86c2a767: Layer already exists
+68bced9e0afa: Layer already exists
+32a243686d63: Pushed
+b1b5682bc339: Layer already exists
+4f4fb700ef54: Layer already exists
+67167d1e1025: Layer already exists
+9c9296fa8b36: Waiting
+3b96ca8b45a0: Waiting
+dc0256ae6e41: Layer already exists
+0e35a4bbd339: Layer already exists
+0b79f4116d0b: Layer already exists
+9322b1d1f293: Waiting
+5bc0dda39680: Waiting
+c10f966ea67e: Layer already exists
+9c9296fa8b36: Layer already exists
+3b96ca8b45a0: Layer already exists
+9322b1d1f293: Layer already exists
+5bc0dda39680: Layer already exists
+5b9a357cc5dc90b9b2f0ba9d654135edfe9dfbb4: digest: sha256:263300c641f81e4ec6bdb85461d3ba0f34cc86ac491f87230f99dc6f6cd60ed6 size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bongo@sha256:263300c641f81e4ec6bdb85461d3ba0f34cc86ac491f87230f99dc6f6cd60ed6
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "bongo", "commit_sha": "5b9a357cc5dc90b9b2f0ba9d654135edfe9dfbb4", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bongo:5b9a357cc5dc90b9b2f0ba9d654135edfe9dfbb4", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/bongo@sha256:263300c641f81e4ec6bdb85461d3ba0f34cc86ac491f87230f99dc6f6cd60ed6", "added_bytes": 128600545}

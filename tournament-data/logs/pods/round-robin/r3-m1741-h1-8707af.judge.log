@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:57337 ...
+waiting for agent2 at http://127.0.0.1:35672 ...
+agent1 = sooz / sooz-hunter (http://127.0.0.1:57337)  (seat 0)
+agent2 = Minsky / SDBot (http://127.0.0.1:35672)  (seat 1)
+
+Half 1: 1000 deals, seed 6555abc9746fe984d9d63190fe7f562c
+Chips: agent1 -690 (-0.345 bb/deal), agent2 +690
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.13s of 8s (wall 3.64s), calls 2600, errors 0
+  agent2: thinking 3.44s of 8s (wall 5.88s), calls 2443, errors 0
+Speed: 1000 hands in 9.95s (101 hands/s)
+RESULT: HALF_DONE
+
+agent1 = sooz / sooz-hunter (http://127.0.0.1:57337)
+agent2 = Minsky / SDBot (http://127.0.0.1:35672)
+
+Duplicate match: 1000 deals (2000 hands), seed 6555abc9746fe984d9d63190fe7f562c
+agent1: -0.875 bb/deal  (std 15.61, stderr 0.494)
+Confidence interval (z=1.96): [-1.842, +0.093] bb/deal
+Reason: interval [-1.842, +0.093] includes 0
+half1: agent1 -690 chips, agent2 +690 chips
+half2: agent1 -1059 chips, agent2 +1059 chips
+Faults:
+  agent1 half1: thinking 1.13s of 8s (wall 3.64s), calls 2600, errors 0
+  agent1 half2: thinking 1.04s of 8s (wall 3.59s), calls 2649, errors 0
+  agent2 half1: thinking 3.44s of 8s (wall 5.88s), calls 2443, errors 0
+  agent2 half2: thinking 3.20s of 8s (wall 5.67s), calls 2509, errors 0
+Speed: 2000 hands in 19.61s (102 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

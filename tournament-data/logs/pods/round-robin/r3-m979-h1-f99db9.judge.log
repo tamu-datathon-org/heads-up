@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43811 ...
+waiting for agent2 at http://127.0.0.1:38545 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:43811)  (seat 0)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:38545)  (seat 1)
+
+Half 1: 1000 deals, seed b2345017404160482ea4956abe086c21
+Chips: agent1 -1660 (-0.830 bb/deal), agent2 +1660
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.79s of 8s (wall 3.52s), calls 3231, errors 0
+  agent2: thinking 0.03s of 8s (wall 1.51s), calls 3008, errors 0
+Speed: 1000 hands in 5.48s (183 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:43811)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:38545)
+
+Duplicate match: 1000 deals (2000 hands), seed b2345017404160482ea4956abe086c21
+agent1: -0.478 bb/deal  (std 9.61, stderr 0.304)
+Confidence interval (z=1.96): [-1.074, +0.117] bb/deal
+Reason: interval [-1.074, +0.117] includes 0
+half1: agent1 -1660 chips, agent2 +1660 chips
+half2: agent1 +703 chips, agent2 -703 chips
+Faults:
+  agent1 half1: thinking 0.79s of 8s (wall 3.52s), calls 3231, errors 0
+  agent1 half2: thinking 0.75s of 8s (wall 3.43s), calls 3155, errors 0
+  agent2 half1: thinking 0.03s of 8s (wall 1.51s), calls 3008, errors 0
+  agent2 half2: thinking 0.02s of 8s (wall 1.38s), calls 2935, errors 0
+Speed: 2000 hands in 10.68s (187 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

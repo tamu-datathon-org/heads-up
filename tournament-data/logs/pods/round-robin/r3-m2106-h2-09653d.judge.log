@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:30933 ...
+waiting for agent2 at http://127.0.0.1:55284 ...
+agent1 = three fourths / 3/7 (http://127.0.0.1:30933)  (seat 1)
+agent2 = gcc / Po (http://127.0.0.1:55284)  (seat 0)
+
+Half 2: 1000 deals, seed 09967f16d17e1a9fe6d22677a75c8dab
+Chips: agent1 -6026 (-3.013 bb/deal), agent2 +6026
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.25s of 8s (wall 5.67s), calls 3622, errors 0
+  agent2: thinking 2.47s of 8s (wall 5.37s), calls 3106, errors 0
+Speed: 1000 hands in 11.56s (87 hands/s)
+RESULT: HALF_DONE
+
+agent1 = three fourths / 3/7 (http://127.0.0.1:54172)
+agent2 = gcc / Po (http://127.0.0.1:47711)
+
+Duplicate match: 1000 deals (2000 hands), seed 09967f16d17e1a9fe6d22677a75c8dab
+agent1: -2.968 bb/deal  (std 17.14, stderr 0.542)
+Confidence interval (z=1.96): [-4.030, -1.906] bb/deal
+Reason: interval [-4.030, -1.906] is entirely below 0
+half1: agent1 +90 chips, agent2 -90 chips
+half2: agent1 -6026 chips, agent2 +6026 chips
+Faults:
+  agent1 half1: thinking 2.27s of 8s (wall 5.76s), calls 3706, errors 0
+  agent1 half2: thinking 2.25s of 8s (wall 5.67s), calls 3622, errors 0
+  agent2 half1: thinking 2.33s of 8s (wall 5.27s), calls 3194, errors 0
+  agent2 half2: thinking 2.47s of 8s (wall 5.37s), calls 3106, errors 0
+Speed: 2000 hands in 23.08s (87 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (gcc / Po (http://127.0.0.1:47711))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:57813 ...
+waiting for agent2 at http://127.0.0.1:49775 ...
+agent1 = penberthy-pushers / ShortStackShark (http://127.0.0.1:57813)  (seat 1)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:49775)  (seat 0)
+
+Half 2: 1000 deals, seed 35b24b2810c3834d46b304a82eae4348
+Chips: agent1 +846 (+0.423 bb/deal), agent2 -846
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.11s of 8s (wall 5.69s), calls 2721, errors 0
+  agent2: thinking 2.93s of 8s (wall 5.36s), calls 2761, errors 0
+Speed: 1000 hands in 11.48s (87 hands/s)
+RESULT: HALF_DONE
+saved match 1326 half 2; waiting for the other half
+RESULT: HALF_DONE

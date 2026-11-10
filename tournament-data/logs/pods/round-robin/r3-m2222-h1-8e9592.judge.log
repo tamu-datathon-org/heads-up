@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:42985 ...
+waiting for agent2 at http://127.0.0.1:47906 ...
+agent1 = bruhx4 / RangeRider (http://127.0.0.1:42985)  (seat 0)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:47906)  (seat 1)
+
+Half 1: 1000 deals, seed 1878bd5b9adef8530c178c22208fc19b
+Chips: agent1 +252 (+0.126 bb/deal), agent2 -252
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.79s of 8s (wall 8.78s), calls 2988, errors 0
+  agent2: thinking 2.74s of 8s (wall 5.77s), calls 3272, errors 0
+Speed: 1000 hands in 15.00s (67 hands/s)
+RESULT: HALF_DONE
+saved match 2222 half 1; waiting for the other half
+RESULT: HALF_DONE

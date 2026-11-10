@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:39659 ...
+waiting for agent2 at http://127.0.0.1:35522 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:39659)  (seat 1)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:35522)  (seat 0)
+
+Half 2: 1000 deals, seed e8d6b4afa31744327bf5311b9acbe195
+Chips: agent1 -2254 (-1.127 bb/deal), agent2 +2254
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.23s), calls 3229, errors 0  TIME BANK EMPTY (94 calls skipped)
+  agent2: thinking 6.10s of 8s (wall 8.98s), calls 2888, errors 0
+Speed: 1000 hands in 20.71s (48 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:37200)
+agent2 = bruhx4 / RangeRider (http://127.0.0.1:29023)
+
+Duplicate match: 1000 deals (2000 hands), seed e8d6b4afa31744327bf5311b9acbe195
+agent1: -2.461 bb/deal  (std 11.64, stderr 0.368)
+Confidence interval (z=1.96): [-3.182, -1.740] bb/deal
+Reason: interval [-3.182, -1.740] is entirely below 0
+half1: agent1 -2668 chips, agent2 +2668 chips
+half2: agent1 -2254 chips, agent2 +2254 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 11.30s), calls 3296, errors 0  TIME BANK EMPTY (15 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 11.23s), calls 3229, errors 0  TIME BANK EMPTY (94 calls skipped)
+  agent2 half1: thinking 6.27s of 8s (wall 9.18s), calls 2911, errors 0
+  agent2 half2: thinking 6.10s of 8s (wall 8.98s), calls 2888, errors 0
+Speed: 2000 hands in 41.66s (48 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (bruhx4 / RangeRider (http://127.0.0.1:29023))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

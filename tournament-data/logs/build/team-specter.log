@@ -1,0 +1,102 @@
+[build] team:   Team Specter  (slug: team-specter)
+[build] repo:   https://github.com/AdityaVSM/heads-up-bundle
+[build] commit: 22330246ecb2143b9256204b106473bdfdeaa7a1
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-specter:22330246ecb2143b9256204b106473bdfdeaa7a1
+[build] downloading repository history...
+[build] checking out 22330246ecb2143b9256204b106473bdfdeaa7a1...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.agent
+#1 transferring dockerfile: 3.12kB done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#2 DONE 0.8s
+
+#3 [auth] tamu-datathon-26/poker-agents/agent_base:pull token for us-south1-docker.pkg.dev
+#3 DONE 0.0s
+
+#4 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#4 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 2B done
+#5 DONE 0.0s
+
+#6 [internal] load build context
+#6 transferring context: 171.89kB done
+#6 DONE 0.0s
+
+#7 [stage-0 5/7] COPY . /app
+#7 CACHED
+
+#8 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#8 CACHED
+
+#9 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#9 CACHED
+
+#10 [stage-0 2/7] WORKDIR /app
+#10 CACHED
+
+#11 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#11 CACHED
+
+#12 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#12 CACHED
+
+#13 exporting to image
+#13 exporting layers done
+#13 exporting manifest sha256:679de6e7e06416873cc5632a9656ff47922bd5bc5bc6212ef011ca04ff63081c done
+#13 exporting config sha256:2bda2a9308a60ed6c08e1c9117aa68b9d8ed50377b9bb82b341e0a1780a9d0d0 done
+#13 exporting attestation manifest sha256:6bae024cf314790c912bd7a7db97c4ccc14806be1486b7cd8224b62846b1fdd9
+#13 exporting attestation manifest sha256:6bae024cf314790c912bd7a7db97c4ccc14806be1486b7cd8224b62846b1fdd9 0.0s done
+#13 exporting manifest list sha256:826a2e6f112006008a225e2a761645364597c4d65fd410b4470645b72b0ced5c 0.0s done
+#13 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-specter:22330246ecb2143b9256204b106473bdfdeaa7a1 0.0s done
+#13 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-specter:22330246ecb2143b9256204b106473bdfdeaa7a1
+#13 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-specter:22330246ecb2143b9256204b106473bdfdeaa7a1 0.2s done
+#13 DONE 0.3s
+[build] size added on top of the base: 0 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.0 s: vsm / vsmBOT
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: CHECK_CALL in 5 ms
+  ok  /act preflop, facing a pot raise: CHECK_CALL in 5 ms
+  ok  /act flop, first to act: CHECK_CALL in 4 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 3 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 4 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-specter]
+37fb86c2a767: Waiting
+68bced9e0afa: Layer already exists
+2dc99d2d0a39: Waiting
+37fb86c2a767: Layer already exists
+05e0eee5572e: Waiting
+2dc99d2d0a39: Layer already exists
+05e0eee5572e: Layer already exists
+67167d1e1025: Layer already exists
+0b79f4116d0b: Waiting
+c10f966ea67e: Layer already exists
+dc0256ae6e41: Waiting
+0b79f4116d0b: Layer already exists
+0e35a4bbd339: Layer already exists
+dc0256ae6e41: Layer already exists
+b1b5682bc339: Waiting
+b1b5682bc339: Layer already exists
+4f4fb700ef54: Layer already exists
+2a185169891c: Waiting
+4f4fb700ef54: Layer already exists
+2a185169891c: Layer already exists
+63d38921486f: Layer already exists
+9e223b6a288b: Waiting
+44136fa355b3: Already exists
+0552036408b4: Waiting
+9e223b6a288b: Layer already exists
+0552036408b4: Pushed
+22330246ecb2143b9256204b106473bdfdeaa7a1: digest: sha256:826a2e6f112006008a225e2a761645364597c4d65fd410b4470645b72b0ced5c size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-specter@sha256:826a2e6f112006008a225e2a761645364597c4d65fd410b4470645b72b0ced5c
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "team-specter", "commit_sha": "22330246ecb2143b9256204b106473bdfdeaa7a1", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-specter:22330246ecb2143b9256204b106473bdfdeaa7a1", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/team-specter@sha256:826a2e6f112006008a225e2a761645364597c4d65fd410b4470645b72b0ced5c", "added_bytes": 587471}

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:35982 ...
+waiting for agent2 at http://127.0.0.1:27544 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:35982)  (seat 1)
+agent2 = datajohn / EquityNet (http://127.0.0.1:27544)  (seat 0)
+
+Half 2: 1000 deals, seed 8361ba6f5543d5911e9b482adcf681e0
+Chips: agent1 -701 (-0.350 bb/deal), agent2 +701
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.10s of 8s (wall 7.85s), calls 3839, errors 0
+  agent2: thinking 3.88s of 8s (wall 7.28s), calls 3566, errors 0
+Speed: 1000 hands in 15.70s (64 hands/s)
+RESULT: HALF_DONE
+
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:40887)
+agent2 = datajohn / EquityNet (http://127.0.0.1:48289)
+
+Duplicate match: 1000 deals (2000 hands), seed 8361ba6f5543d5911e9b482adcf681e0
+agent1: -1.026 bb/deal  (std 9.90, stderr 0.313)
+Confidence interval (z=1.96): [-1.639, -0.412] bb/deal
+Reason: interval [-1.639, -0.412] is entirely below 0
+half1: agent1 -1350 chips, agent2 +1350 chips
+half2: agent1 -701 chips, agent2 +701 chips
+Faults:
+  agent1 half1: thinking 3.73s of 8s (wall 7.41s), calls 3776, errors 0
+  agent1 half2: thinking 4.10s of 8s (wall 7.85s), calls 3839, errors 0
+  agent2 half1: thinking 3.70s of 8s (wall 7.06s), calls 3554, errors 0
+  agent2 half2: thinking 3.88s of 8s (wall 7.28s), calls 3566, errors 0
+Speed: 2000 hands in 30.72s (65 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (datajohn / EquityNet (http://127.0.0.1:48289))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

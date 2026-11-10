@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:56146 ...
+waiting for agent2 at http://127.0.0.1:43801 ...
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:56146)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:43801)  (seat 0)
+
+Half 2: 1000 deals, seed 8de412817f13d9f58c4e58011a7fafa7
+Chips: agent1 +2216 (+1.108 bb/deal), agent2 -2216
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.09s of 8s (wall 6.66s), calls 2838, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.50s), calls 2504, errors 0  TIME BANK EMPTY (564 calls skipped)
+Speed: 1000 hands in 17.54s (57 hands/s)
+RESULT: HALF_DONE
+
+agent1 = AFK / AFK-Adaptive (http://127.0.0.1:28820)
+agent2 = vsm / vsmBOT (http://127.0.0.1:52871)
+
+Duplicate match: 1000 deals (2000 hands), seed 8de412817f13d9f58c4e58011a7fafa7
+agent1: +2.123 bb/deal  (std 8.19, stderr 0.259)
+Confidence interval (z=1.96): [+1.616, +2.631] bb/deal
+Reason: interval [+1.616, +2.631] is entirely above 0
+half1: agent1 +2031 chips, agent2 -2031 chips
+half2: agent1 +2216 chips, agent2 -2216 chips
+Faults:
+  agent1 half1: thinking 4.24s of 8s (wall 6.64s), calls 2641, errors 0
+  agent1 half2: thinking 4.09s of 8s (wall 6.66s), calls 2838, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.28s), calls 2276, errors 0  TIME BANK EMPTY (664 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.50s), calls 2504, errors 0  TIME BANK EMPTY (564 calls skipped)
+Speed: 2000 hands in 34.85s (57 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (AFK / AFK-Adaptive (http://127.0.0.1:28820))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

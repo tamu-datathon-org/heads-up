@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:22537 ...
+waiting for agent2 at http://127.0.0.1:53117 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:22537)  (seat 1)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:53117)  (seat 0)
+
+Half 2: 1000 deals, seed b013fe57218a272290704cd5ed7f599e
+Chips: agent1 -1602 (-0.801 bb/deal), agent2 +1602
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.85s of 8s (wall 4.88s), calls 3448, errors 0
+  agent2: thinking 3.30s of 8s (wall 6.24s), calls 3128, errors 0
+Speed: 1000 hands in 11.58s (86 hands/s)
+RESULT: HALF_DONE
+saved match 1728 half 2; waiting for the other half
+RESULT: HALF_DONE

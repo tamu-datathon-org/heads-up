@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:51485 ...
+waiting for agent2 at http://127.0.0.1:45424 ...
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:51485)  (seat 1)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:45424)  (seat 0)
+
+Half 2: 1000 deals, seed f68f785f46321d6cc6e0815dac3f5924
+Chips: agent1 -2042 (-1.021 bb/deal), agent2 +2042
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.13s of 8s (wall 4.05s), calls 3313, errors 0
+  agent2: thinking 3.60s of 8s (wall 6.26s), calls 2909, errors 0
+Speed: 1000 hands in 10.76s (93 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Heads Up Ledger / Range Ledger (http://127.0.0.1:46157)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:56477)
+
+Duplicate match: 1000 deals (2000 hands), seed f68f785f46321d6cc6e0815dac3f5924
+agent1: -2.332 bb/deal  (std 11.21, stderr 0.355)
+Confidence interval (z=1.96): [-3.027, -1.637] bb/deal
+Reason: interval [-3.027, -1.637] is entirely below 0
+half1: agent1 -2622 chips, agent2 +2622 chips
+half2: agent1 -2042 chips, agent2 +2042 chips
+Faults:
+  agent1 half1: thinking 1.03s of 8s (wall 3.95s), calls 3356, errors 0
+  agent1 half2: thinking 1.13s of 8s (wall 4.05s), calls 3313, errors 0
+  agent2 half1: thinking 3.48s of 8s (wall 6.12s), calls 2920, errors 0
+  agent2 half2: thinking 3.60s of 8s (wall 6.26s), calls 2909, errors 0
+Speed: 2000 hands in 21.25s (94 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (TeamAntigravity / Counterplay_v3 (http://127.0.0.1:56477))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

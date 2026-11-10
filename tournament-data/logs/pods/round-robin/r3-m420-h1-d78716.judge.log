@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:34452 ...
+waiting for agent2 at http://127.0.0.1:26348 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:34452)  (seat 0)
+agent2 = 5-Points / Tulip v3 (http://127.0.0.1:26348)  (seat 1)
+
+Half 1: 1000 deals, seed 48da290334b3c0e43908339e6b2cca85
+Chips: agent1 -1437 (-0.719 bb/deal), agent2 +1437
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.17s), calls 2168, errors 0  TIME BANK EMPTY (714 calls skipped)
+  agent2: thinking 0.01s of 8s (wall 1.40s), calls 2337, errors 0
+Speed: 1000 hands in 11.92s (84 hands/s)
+RESULT: HALF_DONE
+saved match 420 half 1; waiting for the other half
+RESULT: HALF_DONE

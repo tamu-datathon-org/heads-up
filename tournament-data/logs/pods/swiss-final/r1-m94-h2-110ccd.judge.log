@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:27935 ...
+waiting for agent2 at http://127.0.0.1:53168 ...
+agent1 = green-fn / fn-bot (http://127.0.0.1:27935)  (seat 1)
+agent2 = Goop / PokerStink (http://127.0.0.1:53168)  (seat 0)
+
+Half 2: 1000 deals, seed e99e25d9f9476263e134cbd71df0f2f2
+Chips: agent1 +7500 (+3.750 bb/deal), agent2 -7500
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.65s of 8s (wall 6.14s), calls 3811, errors 0
+  agent2: thinking 4.28s of 8s (wall 7.95s), calls 4224, errors 0
+Speed: 1000 hands in 14.65s (68 hands/s)
+RESULT: HALF_DONE
+
+agent1 = green-fn / fn-bot (http://127.0.0.1:21155)
+agent2 = Goop / PokerStink (http://127.0.0.1:49479)
+
+Duplicate match: 1000 deals (2000 hands), seed e99e25d9f9476263e134cbd71df0f2f2
+agent1: +5.807 bb/deal  (std 12.92, stderr 0.409)
+Confidence interval (z=1.96): [+5.006, +6.608] bb/deal
+Reason: interval [+5.006, +6.608] is entirely above 0
+half1: agent1 +4114 chips, agent2 -4114 chips
+half2: agent1 +7500 chips, agent2 -7500 chips
+Faults:
+  agent1 half1: thinking 2.76s of 8s (wall 6.31s), calls 3845, errors 0
+  agent1 half2: thinking 2.65s of 8s (wall 6.14s), calls 3811, errors 0
+  agent2 half1: thinking 4.32s of 8s (wall 7.92s), calls 4183, errors 0
+  agent2 half2: thinking 4.28s of 8s (wall 7.95s), calls 4224, errors 0
+Speed: 2000 hands in 29.49s (68 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (green-fn / fn-bot (http://127.0.0.1:21155))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

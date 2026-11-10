@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:57482 ...
+waiting for agent2 at http://127.0.0.1:43727 ...
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:57482)  (seat 1)
+agent2 = bongo / reallybadagent (http://127.0.0.1:43727)  (seat 0)
+
+Half 2: 1000 deals, seed 59d3e8fdeaeb4312325777104d7df9c8
+Chips: agent1 +7382 (+3.691 bb/deal), agent2 -7382
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.73s of 8s (wall 4.75s), calls 3087, errors 0
+  agent2: thinking 8.00s of 8s (wall 11.27s), calls 3341, errors 0  TIME BANK EMPTY (318 calls skipped)
+Speed: 1000 hands in 16.56s (60 hands/s)
+RESULT: HALF_DONE
+
+agent1 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:27604)
+agent2 = bongo / reallybadagent (http://127.0.0.1:56870)
+
+Duplicate match: 1000 deals (2000 hands), seed 59d3e8fdeaeb4312325777104d7df9c8
+agent1: +7.200 bb/deal  (std 14.41, stderr 0.456)
+Confidence interval (z=1.96): [+6.307, +8.093] bb/deal
+Reason: interval [+6.307, +8.093] is entirely above 0
+half1: agent1 +7018 chips, agent2 -7018 chips
+half2: agent1 +7382 chips, agent2 -7382 chips
+Faults:
+  agent1 half1: thinking 1.74s of 8s (wall 4.56s), calls 2857, errors 0
+  agent1 half2: thinking 1.73s of 8s (wall 4.75s), calls 3087, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 11.03s), calls 3102, errors 0  TIME BANK EMPTY (318 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 11.27s), calls 3341, errors 0  TIME BANK EMPTY (318 calls skipped)
+Speed: 2000 hands in 32.70s (61 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:27604))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

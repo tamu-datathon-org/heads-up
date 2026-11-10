@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:36605 ...
+waiting for agent2 at http://127.0.0.1:49633 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:36605)  (seat 1)
+agent2 = team-alpha / alphabot (http://127.0.0.1:49633)  (seat 0)
+
+Half 2: 1000 deals, seed 2c297aca00182a77afa7f83d9b14e209
+Chips: agent1 +7 (+0.004 bb/deal), agent2 -7
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.44s of 8s (wall 5.12s), calls 2946, errors 0
+  agent2: thinking 3.25s of 8s (wall 5.97s), calls 3008, errors 0
+Speed: 1000 hands in 11.57s (86 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:51642)
+agent2 = team-alpha / alphabot (http://127.0.0.1:21540)
+
+Duplicate match: 1000 deals (2000 hands), seed 2c297aca00182a77afa7f83d9b14e209
+agent1: -0.866 bb/deal  (std 11.40, stderr 0.361)
+Confidence interval (z=1.96): [-1.572, -0.159] bb/deal
+Reason: interval [-1.572, -0.159] is entirely below 0
+half1: agent1 -1738 chips, agent2 +1738 chips
+half2: agent1 +7 chips, agent2 -7 chips
+Faults:
+  agent1 half1: thinking 2.55s of 8s (wall 5.28s), calls 2979, errors 0
+  agent1 half2: thinking 2.44s of 8s (wall 5.12s), calls 2946, errors 0
+  agent2 half1: thinking 3.34s of 8s (wall 6.09s), calls 3072, errors 0
+  agent2 half2: thinking 3.25s of 8s (wall 5.97s), calls 3008, errors 0
+Speed: 2000 hands in 23.35s (86 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (team-alpha / alphabot (http://127.0.0.1:21540))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

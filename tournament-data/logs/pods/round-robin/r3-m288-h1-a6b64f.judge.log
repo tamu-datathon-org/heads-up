@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:51404 ...
+waiting for agent2 at http://127.0.0.1:25108 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:51404)  (seat 0)
+agent2 = Goop / PokerStink (http://127.0.0.1:25108)  (seat 1)
+
+Half 1: 1000 deals, seed 96a3f6823a1406adc4c70fa0eeecfc3e
+Chips: agent1 +6655 (+3.328 bb/deal), agent2 -6655
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.69s of 8s (wall 5.49s), calls 3827, errors 0
+  agent2: thinking 4.38s of 8s (wall 8.22s), calls 4325, errors 0
+Speed: 1000 hands in 14.37s (70 hands/s)
+RESULT: HALF_DONE
+saved match 288 half 1; waiting for the other half
+RESULT: HALF_DONE

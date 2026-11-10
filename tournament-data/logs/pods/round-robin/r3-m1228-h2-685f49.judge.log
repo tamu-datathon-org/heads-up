@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33002 ...
+waiting for agent2 at http://127.0.0.1:58621 ...
+agent1 = Team AURA / Aura-Farmer (http://127.0.0.1:33002)  (seat 1)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:58621)  (seat 0)
+
+Half 2: 1000 deals, seed 8173af6f39042b84d79003e6f40442db
+Chips: agent1 -118 (-0.059 bb/deal), agent2 +118
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.11s of 8s (wall 4.61s), calls 2682, errors 0
+  agent2: thinking 3.04s of 8s (wall 5.83s), calls 2888, errors 0
+Speed: 1000 hands in 10.82s (92 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team AURA / Aura-Farmer (http://127.0.0.1:45175)
+agent2 = vignesh-nagarajan-vn / ShortStack (http://127.0.0.1:43629)
+
+Duplicate match: 1000 deals (2000 hands), seed 8173af6f39042b84d79003e6f40442db
+agent1: +0.920 bb/deal  (std 11.34, stderr 0.358)
+Confidence interval (z=1.96): [+0.218, +1.623] bb/deal
+Reason: interval [+0.218, +1.623] is entirely above 0
+half1: agent1 +1959 chips, agent2 -1959 chips
+half2: agent1 -118 chips, agent2 +118 chips
+Faults:
+  agent1 half1: thinking 2.02s of 8s (wall 4.56s), calls 2735, errors 0
+  agent1 half2: thinking 2.11s of 8s (wall 4.61s), calls 2682, errors 0
+  agent2 half1: thinking 3.04s of 8s (wall 5.89s), calls 2952, errors 0
+  agent2 half2: thinking 3.04s of 8s (wall 5.83s), calls 2888, errors 0
+Speed: 2000 hands in 21.66s (92 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Team AURA / Aura-Farmer (http://127.0.0.1:45175))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

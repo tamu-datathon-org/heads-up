@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:45710 ...
+waiting for agent2 at http://127.0.0.1:59215 ...
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:45710)  (seat 0)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:59215)  (seat 1)
+
+Half 1: 1000 deals, seed 4acf78e08f08973f8d90ea7fb4f17023
+Chips: agent1 +822 (+0.411 bb/deal), agent2 -822
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.01s of 8s (wall 1.44s), calls 2786, errors 0
+  agent2: thinking 3.33s of 8s (wall 5.83s), calls 2895, errors 0
+Speed: 1000 hands in 7.69s (130 hands/s)
+RESULT: HALF_DONE
+
+agent1 = 5-Points / Tulip v3 (http://127.0.0.1:45710)
+agent2 = Fish Dragon / bot_optim_cache_fast (http://127.0.0.1:59215)
+
+Duplicate match: 1000 deals (2000 hands), seed 4acf78e08f08973f8d90ea7fb4f17023
+agent1: +1.095 bb/deal  (std 9.80, stderr 0.310)
+Confidence interval (z=1.96): [+0.487, +1.702] bb/deal
+Reason: interval [+0.487, +1.702] is entirely above 0
+half1: agent1 +822 chips, agent2 -822 chips
+half2: agent1 +1367 chips, agent2 -1367 chips
+Faults:
+  agent1 half1: thinking 0.01s of 8s (wall 1.44s), calls 2786, errors 0
+  agent1 half2: thinking 0.02s of 8s (wall 1.47s), calls 2732, errors 0
+  agent2 half1: thinking 3.33s of 8s (wall 5.83s), calls 2895, errors 0
+  agent2 half2: thinking 3.25s of 8s (wall 5.69s), calls 2856, errors 0
+Speed: 2000 hands in 15.25s (131 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (5-Points / Tulip v3 (http://127.0.0.1:45710))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

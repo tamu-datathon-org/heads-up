@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:22000 ...
+waiting for agent2 at http://127.0.0.1:29896 ...
+agent1 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:22000)  (seat 1)
+agent2 = aurora-poker-bot / PLO5-MCCFR (http://127.0.0.1:29896)  (seat 0)
+
+Half 2: 1000 deals, seed 5e7e1b4c0b2305c356ab801554277b11
+Chips: agent1 +90 (+0.045 bb/deal), agent2 -90
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.26s of 8s (wall 5.74s), calls 2771, errors 0
+  agent2: thinking 0.10s of 8s (wall 2.49s), calls 2965, errors 0
+Speed: 1000 hands in 8.61s (116 hands/s)
+RESULT: HALF_DONE
+saved match 1040 half 2; waiting for the other half
+RESULT: HALF_DONE

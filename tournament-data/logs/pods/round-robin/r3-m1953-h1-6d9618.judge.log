@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:50179 ...
+waiting for agent2 at http://127.0.0.1:50866 ...
+agent1 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:50179)  (seat 0)
+agent2 = three fourths / 3/7 (http://127.0.0.1:50866)  (seat 1)
+
+Half 1: 1000 deals, seed 1f08025f4b1d2434da616ddf244b80c6
+Chips: agent1 +3123 (+1.562 bb/deal), agent2 -3123
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.97s of 8s (wall 5.19s), calls 3350, errors 0
+  agent2: thinking 2.30s of 8s (wall 5.82s), calls 3657, errors 0
+Speed: 1000 hands in 11.56s (86 hands/s)
+RESULT: HALF_DONE
+saved match 1953 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:42100 ...
+waiting for agent2 at http://127.0.0.1:55123 ...
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:42100)  (seat 0)
+agent2 = team-gorillas / g0072c16 (http://127.0.0.1:55123)  (seat 1)
+
+Half 1: 1000 deals, seed 0b6bb0f28c7abb9fe46212302a8cc9a5
+Chips: agent1 +839 (+0.419 bb/deal), agent2 -839
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.07s of 8s (wall 7.01s), calls 2943, errors 0
+  agent2: thinking 3.68s of 8s (wall 6.15s), calls 2497, errors 0
+Speed: 1000 hands in 13.61s (73 hands/s)
+RESULT: HALF_DONE
+saved match 1238 half 1; waiting for the other half
+RESULT: HALF_DONE

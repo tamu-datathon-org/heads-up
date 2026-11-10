@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:21296 ...
+waiting for agent2 at http://127.0.0.1:45262 ...
+agent1 = bongo / reallybadagent (http://127.0.0.1:21296)  (seat 0)
+agent2 = Goop / PokerStink (http://127.0.0.1:45262)  (seat 1)
+
+Half 1: 1000 deals, seed 3c6b283a395a7f48108a07a51b8df5e2
+Chips: agent1 -2939 (-1.470 bb/deal), agent2 +2939
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.41s), calls 3477, errors 0  TIME BANK EMPTY (453 calls skipped)
+  agent2: thinking 4.55s of 8s (wall 7.99s), calls 3682, errors 0
+Speed: 1000 hands in 20.05s (50 hands/s)
+RESULT: HALF_DONE
+
+agent1 = bongo / reallybadagent (http://127.0.0.1:21296)
+agent2 = Goop / PokerStink (http://127.0.0.1:45262)
+
+Duplicate match: 1000 deals (2000 hands), seed 3c6b283a395a7f48108a07a51b8df5e2
+agent1: -2.007 bb/deal  (std 7.11, stderr 0.225)
+Confidence interval (z=1.96): [-2.448, -1.567] bb/deal
+Reason: interval [-2.448, -1.567] is entirely below 0
+half1: agent1 -2939 chips, agent2 +2939 chips
+half2: agent1 -1076 chips, agent2 +1076 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 11.41s), calls 3477, errors 0  TIME BANK EMPTY (453 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 11.15s), calls 3199, errors 0  TIME BANK EMPTY (566 calls skipped)
+  agent2 half1: thinking 4.55s of 8s (wall 7.99s), calls 3682, errors 0
+  agent2 half2: thinking 4.55s of 8s (wall 7.88s), calls 3575, errors 0
+Speed: 2000 hands in 39.70s (50 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Goop / PokerStink (http://127.0.0.1:45262))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

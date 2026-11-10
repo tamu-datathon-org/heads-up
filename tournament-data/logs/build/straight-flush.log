@@ -1,0 +1,94 @@
+[build] team:   Straight Flush  (slug: straight-flush)
+[build] repo:   https://github.com/ritiknaik/datathon
+[build] commit: e9cc90ac9ab13144c59a2b1072527535d0fc505d
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/straight-flush:e9cc90ac9ab13144c59a2b1072527535d0fc505d
+[build] downloading repository history...
+[build] checking out e9cc90ac9ab13144c59a2b1072527535d0fc505d...
+[build] building image (limit 1800s)...
+#0 building with "default" instance using docker driver
+
+#1 [stage-0 1/7] FROM us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#1 resolve us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1 done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile.agent
+#2 transferring dockerfile: 3.12kB done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/agent_base@sha256:fab09962f728c704b2cc5f84acd78383658a4df010f89c080652d5ff01e955a1
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 101B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 876.62kB 0.0s done
+#5 DONE 0.0s
+
+#6 [stage-0 3/7] COPY requirements.txt /app/requirements.txt
+#6 CACHED
+
+#7 [stage-0 5/7] COPY . /app
+#7 CACHED
+
+#8 [stage-0 4/7] RUN --mount=type=cache,target=/var/cache/pip     PIP_CACHE_DIR=/var/cache/pip pip install         -c /opt/poker/constraints.txt         --extra-index-url https://download.pytorch.org/whl/cpu         -r requirements.txt
+#8 CACHED
+
+#9 [stage-0 2/7] WORKDIR /app
+#9 CACHED
+
+#10 [stage-0 6/7] RUN chown -R root:root /app  && chmod -R a+rX,go-w /app  && find /app /usr/local -xdev -type f -perm /6000 -exec chmod a-s {} +
+#10 CACHED
+
+#11 [stage-0 7/7] RUN if [ ! -f /app/agent.py ]; then         echo "agent.py is missing from the image (check your .dockerignore)" >&2; exit 1;     fi
+#11 CACHED
+
+#12 exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:660b809352d96bafe250bec234a7ed500efd46fb6bace68140fbe600bdc234a2 done
+#12 exporting config sha256:1905ece10729d4dbeff58d50a00a750841eaeb3d124359c6100c2241bfb76ffa done
+#12 exporting attestation manifest sha256:2adfeea5251a1137da4ba457e402e51263554e75ad705af48f3ea2b6dd4923ce done
+#12 exporting manifest list sha256:f6b4e1fabecc73b5fbf81bc47df50ed947726edce1bc5120209e4569cd250f90 done
+#12 naming to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/straight-flush:e9cc90ac9ab13144c59a2b1072527535d0fc505d done
+#12 unpacking to us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/straight-flush:e9cc90ac9ab13144c59a2b1072527535d0fc505d 0.0s done
+#12 DONE 0.1s
+[build] size added on top of the base: 2 MB (cap 3072 MB)
+[build] smoke test: starting the bot...
+  ok  GET / answered after 1.3 s: Straight Flush / Patrick Jane
+  ok  POST /new-half worked
+  ok  /act preflop, button to act: CHECK_CALL in 2 ms
+  ok  /act preflop, facing a pot raise: FOLD in 1 ms
+  ok  /act flop, first to act: CHECK_CALL in 7 ms
+  ok  /act flop, facing an all-in (only FOLD or CHECK_CALL): CHECK_CALL in 2 ms
+  ok  /act river, facing a half-pot bet: CHECK_CALL in 3 ms
+  ok  POST /hand-end worked
+SMOKE TEST PASSED
+[build] pushing to Artifact Registry...
+The push refers to repository [us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/straight-flush]
+37fb86c2a767: Waiting
+68bced9e0afa: Layer already exists
+2dc99d2d0a39: Layer already exists
+05e0eee5572e: Layer already exists
+67167d1e1025: Waiting
+0b79f4116d0b: Waiting
+37fb86c2a767: Layer already exists
+c10f966ea67e: Layer already exists
+dc0256ae6e41: Layer already exists
+0e35a4bbd339: Layer already exists
+67167d1e1025: Layer already exists
+0b79f4116d0b: Layer already exists
+2a185169891c: Waiting
+b1b5682bc339: Layer already exists
+4f4fb700ef54: Layer already exists
+d90a883c766b: Waiting
+32735ecda679: Waiting
+44136fa355b3: Already exists
+2a185169891c: Layer already exists
+4f4fb700ef54: Layer already exists
+d90a883c766b: Layer already exists
+32735ecda679: Layer already exists
+701325ccc420: Pushed
+e9cc90ac9ab13144c59a2b1072527535d0fc505d: digest: sha256:f6b4e1fabecc73b5fbf81bc47df50ed947726edce1bc5120209e4569cd250f90 size: 856
+[build] done: us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/straight-flush@sha256:f6b4e1fabecc73b5fbf81bc47df50ed947726edce1bc5120209e4569cd250f90
+RESULT_JSON {"status": "ok", "exit_code": 0, "message": "built, tested and pushed", "team_slug": "straight-flush", "commit_sha": "e9cc90ac9ab13144c59a2b1072527535d0fc505d", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/straight-flush:e9cc90ac9ab13144c59a2b1072527535d0fc505d", "image_digest": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/straight-flush@sha256:f6b4e1fabecc73b5fbf81bc47df50ed947726edce1bc5120209e4569cd250f90", "added_bytes": 3083360}

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:20790 ...
+waiting for agent2 at http://127.0.0.1:22150 ...
+agent1 = Starfish / Starfish (http://127.0.0.1:20790)  (seat 1)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:22150)  (seat 0)
+
+Half 2: 1000 deals, seed 25aabb5d754776a78dd9b7ac6b0d4828
+Chips: agent1 +383 (+0.192 bb/deal), agent2 -383
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.45s of 8s (wall 6.31s), calls 3064, errors 0
+  agent2: thinking 4.12s of 8s (wall 6.98s), calls 3104, errors 0
+Speed: 1000 hands in 13.73s (73 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Starfish / Starfish (http://127.0.0.1:22310)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:52696)
+
+Duplicate match: 1000 deals (2000 hands), seed 25aabb5d754776a78dd9b7ac6b0d4828
+agent1: -0.750 bb/deal  (std 15.96, stderr 0.505)
+Confidence interval (z=1.96): [-1.739, +0.239] bb/deal
+Reason: interval [-1.739, +0.239] includes 0
+half1: agent1 -1883 chips, agent2 +1883 chips
+half2: agent1 +383 chips, agent2 -383 chips
+Faults:
+  agent1 half1: thinking 3.38s of 8s (wall 6.18s), calls 3020, errors 0
+  agent1 half2: thinking 3.45s of 8s (wall 6.31s), calls 3064, errors 0
+  agent2 half1: thinking 4.07s of 8s (wall 6.88s), calls 3068, errors 0
+  agent2 half2: thinking 4.12s of 8s (wall 6.98s), calls 3104, errors 0
+Speed: 2000 hands in 27.21s (74 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

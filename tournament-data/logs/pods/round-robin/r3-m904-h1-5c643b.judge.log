@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:21823 ...
+waiting for agent2 at http://127.0.0.1:22598 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:21823)  (seat 0)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:22598)  (seat 1)
+
+Half 1: 1000 deals, seed 99f74808f9dbf9ef7300531231fc5f29
+Chips: agent1 -1255 (-0.627 bb/deal), agent2 +1255
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.25s of 8s (wall 6.38s), calls 3383, errors 0
+  agent2: thinking 2.01s of 8s (wall 5.25s), calls 3352, errors 0
+Speed: 1000 hands in 12.14s (82 hands/s)
+RESULT: HALF_DONE
+
+agent1 = datajohn / EquityNet (http://127.0.0.1:21823)
+agent2 = HeadsUpBot / hybridX-v8 (http://127.0.0.1:22598)
+
+Duplicate match: 1000 deals (2000 hands), seed 99f74808f9dbf9ef7300531231fc5f29
+agent1: -1.312 bb/deal  (std 12.44, stderr 0.393)
+Confidence interval (z=1.96): [-2.083, -0.540] bb/deal
+Reason: interval [-2.083, -0.540] is entirely below 0
+half1: agent1 -1255 chips, agent2 +1255 chips
+half2: agent1 -1368 chips, agent2 +1368 chips
+Faults:
+  agent1 half1: thinking 3.25s of 8s (wall 6.38s), calls 3383, errors 0
+  agent1 half2: thinking 3.15s of 8s (wall 6.19s), calls 3273, errors 0
+  agent2 half1: thinking 2.01s of 8s (wall 5.25s), calls 3352, errors 0
+  agent2 half2: thinking 1.90s of 8s (wall 5.06s), calls 3276, errors 0
+Speed: 2000 hands in 23.87s (84 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (HeadsUpBot / hybridX-v8 (http://127.0.0.1:22598))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

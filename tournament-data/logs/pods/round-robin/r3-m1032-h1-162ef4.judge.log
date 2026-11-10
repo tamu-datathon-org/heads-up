@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:57223 ...
+waiting for agent2 at http://127.0.0.1:50855 ...
+agent1 = green-fn / fn-bot (http://127.0.0.1:57223)  (seat 0)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:50855)  (seat 1)
+
+Half 1: 1000 deals, seed 5e5c2656418f757d19bd69115a50afe0
+Chips: agent1 -847 (-0.423 bb/deal), agent2 +847
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.08s of 8s (wall 5.89s), calls 3099, errors 0
+  agent2: thinking 2.93s of 8s (wall 5.65s), calls 2918, errors 0
+Speed: 1000 hands in 11.97s (84 hands/s)
+RESULT: HALF_DONE
+saved match 1032 half 1; waiting for the other half
+RESULT: HALF_DONE

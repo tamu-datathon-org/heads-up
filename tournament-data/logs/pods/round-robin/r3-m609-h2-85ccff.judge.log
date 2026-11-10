@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:55441 ...
+waiting for agent2 at http://127.0.0.1:49256 ...
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:55441)  (seat 1)
+agent2 = outliers / outliers-bot (http://127.0.0.1:49256)  (seat 0)
+
+Half 2: 1000 deals, seed da73b92cbacd5ae3a4ed78b57d459a38
+Chips: agent1 -2870 (-1.435 bb/deal), agent2 +2870
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 7.21s of 8s (wall 9.84s), calls 2631, errors 0
+  agent2: thinking 2.33s of 8s (wall 4.80s), calls 2612, errors 0
+Speed: 1000 hands in 15.05s (66 hands/s)
+RESULT: HALF_DONE
+
+agent1 = team_montecarlo / MonteCarloAgent (http://127.0.0.1:57648)
+agent2 = outliers / outliers-bot (http://127.0.0.1:30249)
+
+Duplicate match: 1000 deals (2000 hands), seed da73b92cbacd5ae3a4ed78b57d459a38
+agent1: -1.974 bb/deal  (std 10.26, stderr 0.324)
+Confidence interval (z=1.96): [-2.610, -1.338] bb/deal
+Reason: interval [-2.610, -1.338] is entirely below 0
+half1: agent1 -1078 chips, agent2 +1078 chips
+half2: agent1 -2870 chips, agent2 +2870 chips
+Faults:
+  agent1 half1: thinking 6.90s of 8s (wall 9.43s), calls 2527, errors 0
+  agent1 half2: thinking 7.21s of 8s (wall 9.84s), calls 2631, errors 0
+  agent2 half1: thinking 2.11s of 8s (wall 4.49s), calls 2541, errors 0
+  agent2 half2: thinking 2.33s of 8s (wall 4.80s), calls 2612, errors 0
+Speed: 2000 hands in 29.35s (68 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (outliers / outliers-bot (http://127.0.0.1:30249))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

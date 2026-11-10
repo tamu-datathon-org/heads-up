@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:46227 ...
+waiting for agent2 at http://127.0.0.1:48047 ...
+agent1 = pokerMAKK / MAKK (http://127.0.0.1:46227)  (seat 1)
+agent2 = DataLarp / SteadyAce (http://127.0.0.1:48047)  (seat 0)
+
+Half 2: 1000 deals, seed 8afd4bcc3fb61eae00cfb3b5c7d84c07
+Chips: agent1 +550 (+0.275 bb/deal), agent2 -550
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.41s of 8s (wall 5.53s), calls 3406, errors 0
+  agent2: thinking 3.25s of 8s (wall 6.88s), calls 3784, errors 0
+Speed: 1000 hands in 12.94s (77 hands/s)
+RESULT: HALF_DONE
+saved match 877 half 2; waiting for the other half
+RESULT: HALF_DONE

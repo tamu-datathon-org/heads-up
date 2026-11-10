@@ -1,0 +1,14 @@
+[build] team:   404 Brain Not Found  (slug: 404-brain-not-found)
+[build] repo:   https://github.com/ssnider-hub/poker-bot-GUS
+[build] commit: 766e036d2e578c795a39936891bbd7d19d8f238b
+[build] image:  us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/404-brain-not-found:766e036d2e578c795a39936891bbd7d19d8f238b
+[build] downloading repository history...
+[build] checking out 766e036d2e578c795a39936891bbd7d19d8f238b...
+Files in the repo root:
+total 28
+drwxrwxr-x 2 rishabjadhav rishabjadhav  4096 Nov  8 19:06 .
+drwx------ 3 rishabjadhav rishabjadhav  4096 Nov  8 19:06 ..
+-rw-rw-r-- 1 rishabjadhav rishabjadhav    15 Nov  8 19:06 README.md
+-rw-rw-r-- 1 rishabjadhav rishabjadhav 15873 Nov  8 19:06 agent.py
+ERROR: requirements.txt is missing from the repo root (it must be a regular file there)
+RESULT_JSON {"status": "failed", "exit_code": 7, "message": "requirements.txt is missing from the repo root (it must be a regular file there)", "team_slug": "404-brain-not-found", "commit_sha": "766e036d2e578c795a39936891bbd7d19d8f238b", "image_ref": "us-south1-docker.pkg.dev/tamu-datathon-26/poker-agents/404-brain-not-found:766e036d2e578c795a39936891bbd7d19d8f238b", "image_digest": "", "added_bytes": null}

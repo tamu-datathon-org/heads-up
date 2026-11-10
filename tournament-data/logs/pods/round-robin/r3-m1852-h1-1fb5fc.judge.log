@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:27504 ...
+waiting for agent2 at http://127.0.0.1:53570 ...
+agent1 = Razor / ShortStackSolver (http://127.0.0.1:27504)  (seat 0)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:53570)  (seat 1)
+
+Half 1: 1000 deals, seed 72be7f634e74640624920e601b011f2c
+Chips: agent1 +1181 (+0.591 bb/deal), agent2 -1181
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.82s of 8s (wall 3.32s), calls 2827, errors 0
+  agent2: thinking 4.06s of 8s (wall 6.69s), calls 2628, errors 0
+Speed: 1000 hands in 10.38s (96 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Razor / ShortStackSolver (http://127.0.0.1:27504)
+agent2 = 3LSahur / The Larpinator (http://127.0.0.1:53570)
+
+Duplicate match: 1000 deals (2000 hands), seed 72be7f634e74640624920e601b011f2c
+agent1: +1.204 bb/deal  (std 15.24, stderr 0.482)
+Confidence interval (z=1.96): [+0.259, +2.149] bb/deal
+Reason: interval [+0.259, +2.149] is entirely above 0
+half1: agent1 +1181 chips, agent2 -1181 chips
+half2: agent1 +1227 chips, agent2 -1227 chips
+Faults:
+  agent1 half1: thinking 0.82s of 8s (wall 3.32s), calls 2827, errors 0
+  agent1 half2: thinking 0.70s of 8s (wall 3.11s), calls 2772, errors 0
+  agent2 half1: thinking 4.06s of 8s (wall 6.69s), calls 2628, errors 0
+  agent2 half2: thinking 3.61s of 8s (wall 6.15s), calls 2541, errors 0
+Speed: 2000 hands in 20.01s (100 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (Razor / ShortStackSolver (http://127.0.0.1:27504))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

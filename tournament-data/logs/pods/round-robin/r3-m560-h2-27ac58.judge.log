@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:37572 ...
+waiting for agent2 at http://127.0.0.1:25362 ...
+agent1 = hack the hackers / hack ag (http://127.0.0.1:37572)  (seat 1)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:25362)  (seat 0)
+
+Half 2: 1000 deals, seed 55ab716032fc2239b3e70e487fbde901
+Chips: agent1 -1445 (-0.723 bb/deal), agent2 +1445
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.72s of 8s (wall 4.36s), calls 2692, errors 0
+  agent2: thinking 4.43s of 8s (wall 7.23s), calls 3156, errors 0
+Speed: 1000 hands in 12.00s (83 hands/s)
+RESULT: HALF_DONE
+
+agent1 = hack the hackers / hack ag (http://127.0.0.1:59362)
+agent2 = AFK / AFK-Adaptive (http://127.0.0.1:32833)
+
+Duplicate match: 1000 deals (2000 hands), seed 55ab716032fc2239b3e70e487fbde901
+agent1: -1.102 bb/deal  (std 15.01, stderr 0.475)
+Confidence interval (z=1.96): [-2.032, -0.172] bb/deal
+Reason: interval [-2.032, -0.172] is entirely below 0
+half1: agent1 -759 chips, agent2 +759 chips
+half2: agent1 -1445 chips, agent2 +1445 chips
+Faults:
+  agent1 half1: thinking 1.75s of 8s (wall 4.31s), calls 2598, errors 0
+  agent1 half2: thinking 1.72s of 8s (wall 4.36s), calls 2692, errors 0
+  agent2 half1: thinking 4.47s of 8s (wall 7.16s), calls 3040, errors 0
+  agent2 half2: thinking 4.43s of 8s (wall 7.23s), calls 3156, errors 0
+Speed: 2000 hands in 23.88s (84 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (AFK / AFK-Adaptive (http://127.0.0.1:32833))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

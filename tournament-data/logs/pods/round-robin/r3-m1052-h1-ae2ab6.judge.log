@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43628 ...
+waiting for agent2 at http://127.0.0.1:43242 ...
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:43628)  (seat 0)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:43242)  (seat 1)
+
+Half 1: 1000 deals, seed e44cc2eb58017d8222e7c2d4baf8387e
+Chips: agent1 +1326 (+0.663 bb/deal), agent2 -1326
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.64s of 8s (wall 5.46s), calls 3052, errors 0
+  agent2: thinking 4.12s of 8s (wall 7.03s), calls 3146, errors 0
+Speed: 1000 hands in 12.94s (77 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:43628)
+agent2 = TeamAntigravity / Counterplay_v3 (http://127.0.0.1:43242)
+
+Duplicate match: 1000 deals (2000 hands), seed e44cc2eb58017d8222e7c2d4baf8387e
+agent1: +0.746 bb/deal  (std 13.82, stderr 0.437)
+Confidence interval (z=1.96): [-0.111, +1.602] bb/deal
+Reason: interval [-0.111, +1.602] includes 0
+half1: agent1 +1326 chips, agent2 -1326 chips
+half2: agent1 +165 chips, agent2 -165 chips
+Faults:
+  agent1 half1: thinking 2.64s of 8s (wall 5.46s), calls 3052, errors 0
+  agent1 half2: thinking 2.55s of 8s (wall 5.32s), calls 3033, errors 0
+  agent2 half1: thinking 4.12s of 8s (wall 7.03s), calls 3146, errors 0
+  agent2 half2: thinking 4.02s of 8s (wall 6.94s), calls 3156, errors 0
+Speed: 2000 hands in 25.68s (78 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:23133 ...
+waiting for agent2 at http://127.0.0.1:32396 ...
+agent1 = Goop / PokerStink (http://127.0.0.1:23133)  (seat 0)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:32396)  (seat 1)
+
+Half 1: 1000 deals, seed 2fa821400e11b797b17009a80f3905f2
+Chips: agent1 -5583 (-2.792 bb/deal), agent2 +5583
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.23s of 8s (wall 8.50s), calls 4939, errors 0
+  agent2: thinking 1.34s of 8s (wall 5.00s), calls 3818, errors 0
+Speed: 1000 hands in 14.12s (71 hands/s)
+RESULT: HALF_DONE
+saved match 332 half 1; waiting for the other half
+RESULT: HALF_DONE

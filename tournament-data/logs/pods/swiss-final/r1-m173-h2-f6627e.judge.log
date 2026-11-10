@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:28132 ...
+waiting for agent2 at http://127.0.0.1:20483 ...
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:28132)  (seat 1)
+agent2 = Team AURA / Aura-Farmer (http://127.0.0.1:20483)  (seat 0)
+
+Half 2: 1000 deals, seed 402f8a9da44d7bbff08e605441af4435
+Chips: agent1 +1140 (+0.570 bb/deal), agent2 -1140
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.09s of 8s (wall 4.51s), calls 3546, errors 0
+  agent2: thinking 2.84s of 8s (wall 6.18s), calls 3555, errors 0
+Speed: 1000 hands in 11.18s (89 hands/s)
+RESULT: HALF_DONE
+
+agent1 = big-cheese / PocketPilot (http://127.0.0.1:50880)
+agent2 = Team AURA / Aura-Farmer (http://127.0.0.1:44836)
+
+Duplicate match: 1000 deals (2000 hands), seed 402f8a9da44d7bbff08e605441af4435
+agent1: +1.427 bb/deal  (std 13.92, stderr 0.440)
+Confidence interval (z=1.96): [+0.564, +2.289] bb/deal
+Reason: interval [+0.564, +2.289] is entirely above 0
+half1: agent1 +1713 chips, agent2 -1713 chips
+half2: agent1 +1140 chips, agent2 -1140 chips
+Faults:
+  agent1 half1: thinking 0.91s of 8s (wall 4.20s), calls 3435, errors 0
+  agent1 half2: thinking 1.09s of 8s (wall 4.51s), calls 3546, errors 0
+  agent2 half1: thinking 2.91s of 8s (wall 6.25s), calls 3561, errors 0
+  agent2 half2: thinking 2.84s of 8s (wall 6.18s), calls 3555, errors 0
+Speed: 2000 hands in 22.10s (91 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (big-cheese / PocketPilot (http://127.0.0.1:50880))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

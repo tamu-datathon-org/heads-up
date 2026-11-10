@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:31881 ...
+waiting for agent2 at http://127.0.0.1:51003 ...
+agent1 = bongo / reallybadagent (http://127.0.0.1:31881)  (seat 0)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:51003)  (seat 1)
+
+Half 1: 1000 deals, seed 31424781471e4316e8af3e349e08fcf3
+Chips: agent1 -7321 (-3.660 bb/deal), agent2 +7321
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 11.07s), calls 3110, errors 0  TIME BANK EMPTY (873 calls skipped)
+  agent2: thinking 3.50s of 8s (wall 6.50s), calls 3055, errors 0
+Speed: 1000 hands in 18.19s (55 hands/s)
+RESULT: HALF_DONE
+
+agent1 = bongo / reallybadagent (http://127.0.0.1:31881)
+agent2 = Team-quad-j / AdaptiveProfit (http://127.0.0.1:51003)
+
+Duplicate match: 1000 deals (2000 hands), seed 31424781471e4316e8af3e349e08fcf3
+agent1: -5.938 bb/deal  (std 14.03, stderr 0.444)
+Confidence interval (z=1.96): [-6.807, -5.068] bb/deal
+Reason: interval [-6.807, -5.068] is entirely below 0
+half1: agent1 -7321 chips, agent2 +7321 chips
+half2: agent1 -4554 chips, agent2 +4554 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 11.07s), calls 3110, errors 0  TIME BANK EMPTY (873 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.86s), calls 2894, errors 0  TIME BANK EMPTY (932 calls skipped)
+  agent2 half1: thinking 3.50s of 8s (wall 6.50s), calls 3055, errors 0
+  agent2 half2: thinking 3.09s of 8s (wall 5.92s), calls 2917, errors 0
+Speed: 2000 hands in 35.48s (56 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Team-quad-j / AdaptiveProfit (http://127.0.0.1:51003))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

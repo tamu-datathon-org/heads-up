@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:33959 ...
+waiting for agent2 at http://127.0.0.1:32225 ...
+agent1 = DataLarp / SteadyAce (http://127.0.0.1:33959)  (seat 0)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:32225)  (seat 1)
+
+Half 1: 1000 deals, seed d8d45f3e7ff58ee709f3bcf59ac67c17
+Chips: agent1 -1145 (-0.573 bb/deal), agent2 +1145
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.43s of 8s (wall 6.96s), calls 3672, errors 0
+  agent2: thinking 3.85s of 8s (wall 7.02s), calls 3334, errors 0
+Speed: 1000 hands in 14.55s (69 hands/s)
+RESULT: HALF_DONE
+saved match 147 half 1; waiting for the other half
+RESULT: HALF_DONE

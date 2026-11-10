@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:43761 ...
+waiting for agent2 at http://127.0.0.1:34757 ...
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:43761)  (seat 1)
+agent2 = hack the hackers / hack ag (http://127.0.0.1:34757)  (seat 0)
+
+Half 2: 1000 deals, seed 9e176c125374fb09b455dd1329ed1f1d
+Chips: agent1 -1664 (-0.832 bb/deal), agent2 +1664
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.50s of 8s (wall 6.15s), calls 2649, errors 0
+  agent2: thinking 1.71s of 8s (wall 3.83s), calls 2136, errors 0
+Speed: 1000 hands in 10.34s (97 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Rayha Manam / RangeReader (http://127.0.0.1:28328)
+agent2 = hack the hackers / hack ag (http://127.0.0.1:39948)
+
+Duplicate match: 1000 deals (2000 hands), seed 9e176c125374fb09b455dd1329ed1f1d
+agent1: -0.571 bb/deal  (std 14.99, stderr 0.474)
+Confidence interval (z=1.96): [-1.499, +0.358] bb/deal
+Reason: interval [-1.499, +0.358] includes 0
+half1: agent1 +523 chips, agent2 -523 chips
+half2: agent1 -1664 chips, agent2 +1664 chips
+Faults:
+  agent1 half1: thinking 3.34s of 8s (wall 6.03s), calls 2694, errors 0
+  agent1 half2: thinking 3.50s of 8s (wall 6.15s), calls 2649, errors 0
+  agent2 half1: thinking 1.64s of 8s (wall 3.82s), calls 2202, errors 0
+  agent2 half2: thinking 1.71s of 8s (wall 3.83s), calls 2136, errors 0
+Speed: 2000 hands in 20.59s (97 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

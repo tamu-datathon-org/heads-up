@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:54383 ...
+waiting for agent2 at http://127.0.0.1:23791 ...
+agent1 = 3LSahur / The Larpinator (http://127.0.0.1:54383)  (seat 1)
+agent2 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:23791)  (seat 0)
+
+Half 2: 1000 deals, seed 544200252274b3a97f91e36a03ba4f64
+Chips: agent1 -2936 (-1.468 bb/deal), agent2 +2936
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 4.03s of 8s (wall 6.88s), calls 2855, errors 0
+  agent2: thinking 3.43s of 8s (wall 6.21s), calls 2811, errors 0
+Speed: 1000 hands in 13.46s (74 hands/s)
+RESULT: HALF_DONE
+
+agent1 = 3LSahur / The Larpinator (http://127.0.0.1:32191)
+agent2 = SoloSquad_KR / SoloSquad_KR (http://127.0.0.1:43643)
+
+Duplicate match: 1000 deals (2000 hands), seed 544200252274b3a97f91e36a03ba4f64
+agent1: -0.911 bb/deal  (std 18.54, stderr 0.586)
+Confidence interval (z=1.96): [-2.060, +0.238] bb/deal
+Reason: interval [-2.060, +0.238] includes 0
+half1: agent1 +1114 chips, agent2 -1114 chips
+half2: agent1 -2936 chips, agent2 +2936 chips
+Faults:
+  agent1 half1: thinking 4.09s of 8s (wall 6.63s), calls 2539, errors 0
+  agent1 half2: thinking 4.03s of 8s (wall 6.88s), calls 2855, errors 0
+  agent2 half1: thinking 3.29s of 8s (wall 5.79s), calls 2510, errors 0
+  agent2 half2: thinking 3.43s of 8s (wall 6.21s), calls 2811, errors 0
+Speed: 2000 hands in 26.21s (76 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

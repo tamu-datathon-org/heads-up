@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:28375 ...
+waiting for agent2 at http://127.0.0.1:58214 ...
+agent1 = green-fn / fn-bot (http://127.0.0.1:28375)  (seat 0)
+agent2 = ChrisC / GTOExploit-v2 (http://127.0.0.1:58214)  (seat 1)
+
+Half 1: 1000 deals, seed 1e96a0f9b4696e547e371f93fe51a11c
+Chips: agent1 -784 (-0.392 bb/deal), agent2 +784
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.62s of 8s (wall 6.98s), calls 3748, errors 0
+  agent2: thinking 0.43s of 8s (wall 3.41s), calls 3321, errors 0
+Speed: 1000 hands in 10.89s (92 hands/s)
+RESULT: HALF_DONE
+saved match 1025 half 1; waiting for the other half
+RESULT: HALF_DONE

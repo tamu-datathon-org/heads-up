@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:38359 ...
+waiting for agent2 at http://127.0.0.1:23846 ...
+agent1 = Team Mustangs / Sixplus (http://127.0.0.1:38359)  (seat 1)
+agent2 = YAK / YAK-Winner (http://127.0.0.1:23846)  (seat 0)
+
+Half 2: 1000 deals, seed ce7a5b0e2454d7124c3e353d960c188a
+Chips: agent1 -592 (-0.296 bb/deal), agent2 +592
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.69s of 8s (wall 7.05s), calls 3359, errors 0
+  agent2: thinking 1.73s of 8s (wall 4.98s), calls 3671, errors 0
+Speed: 1000 hands in 12.51s (80 hands/s)
+RESULT: HALF_DONE
+saved match 1719 half 2; waiting for the other half
+RESULT: HALF_DONE

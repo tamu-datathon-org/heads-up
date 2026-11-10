@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:23094 ...
+waiting for agent2 at http://127.0.0.1:32147 ...
+agent1 = datajohn / EquityNet (http://127.0.0.1:23094)  (seat 0)
+agent2 = vsm / vsmBOT (http://127.0.0.1:32147)  (seat 1)
+
+Half 1: 1000 deals, seed b7a20b0d7fff21243126b5bac799a509
+Chips: agent1 +595 (+0.297 bb/deal), agent2 -595
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.25s of 8s (wall 5.71s), calls 2588, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.18s), calls 2176, errors 0  TIME BANK EMPTY (923 calls skipped)
+Speed: 1000 hands in 16.29s (61 hands/s)
+RESULT: HALF_DONE
+saved match 419 half 1; waiting for the other half
+RESULT: HALF_DONE

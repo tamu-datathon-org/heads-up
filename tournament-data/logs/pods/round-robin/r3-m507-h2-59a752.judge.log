@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:39378 ...
+waiting for agent2 at http://127.0.0.1:49545 ...
+agent1 = Xplore / XploreBot (http://127.0.0.1:39378)  (seat 1)
+agent2 = Solomon Moon, Zach Strong, Anish Yerramsetti / SALZ (http://127.0.0.1:49545)  (seat 0)
+
+Half 2: 1000 deals, seed 5832af7b701a893cad954c8346d8e060
+Chips: agent1 -1041 (-0.520 bb/deal), agent2 +1041
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.56s of 8s (wall 7.97s), calls 2737, errors 0
+  agent2: thinking 1.23s of 8s (wall 3.62s), calls 2936, errors 0
+Speed: 1000 hands in 11.96s (84 hands/s)
+RESULT: HALF_DONE
+saved match 507 half 2; waiting for the other half
+RESULT: HALF_DONE

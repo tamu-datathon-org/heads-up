@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:45849 ...
+waiting for agent2 at http://127.0.0.1:59236 ...
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:45849)  (seat 1)
+agent2 = green-fn / fn-bot (http://127.0.0.1:59236)  (seat 0)
+
+Half 2: 1000 deals, seed 83df726966052364d444e84001db27b0
+Chips: agent1 -1472 (-0.736 bb/deal), agent2 +1472
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.00s of 8s (wall 0.86s), calls 1401, errors 0
+  agent2: thinking 0.21s of 8s (wall 0.80s), calls 754, errors 0
+Speed: 1000 hands in 1.81s (552 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TotallyAwesomeDatathonParticipant / JustAsAwesomeAgent (http://127.0.0.1:58802)
+agent2 = green-fn / fn-bot (http://127.0.0.1:47767)
+
+Duplicate match: 1000 deals (2000 hands), seed 83df726966052364d444e84001db27b0
+agent1: -1.468 bb/deal  (std 0.25, stderr 0.008)
+Confidence interval (z=1.96): [-1.484, -1.452] bb/deal
+Reason: interval [-1.484, -1.452] is entirely below 0
+half1: agent1 -1464 chips, agent2 +1464 chips
+half2: agent1 -1472 chips, agent2 +1472 chips
+Faults:
+  agent1 half1: thinking 0.00s of 8s (wall 0.86s), calls 1381, errors 0
+  agent1 half2: thinking 0.00s of 8s (wall 0.86s), calls 1401, errors 0
+  agent2 half1: thinking 0.19s of 8s (wall 0.76s), calls 736, errors 0
+  agent2 half2: thinking 0.21s of 8s (wall 0.80s), calls 754, errors 0
+Speed: 2000 hands in 3.58s (559 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (green-fn / fn-bot (http://127.0.0.1:47767))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

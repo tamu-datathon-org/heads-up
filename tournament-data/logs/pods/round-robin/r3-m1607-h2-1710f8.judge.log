@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:56048 ...
+waiting for agent2 at http://127.0.0.1:52235 ...
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:56048)  (seat 1)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:52235)  (seat 0)
+
+Half 2: 1000 deals, seed 9445967dadf48c4f6f2476b9c09c02f4
+Chips: agent1 -1809 (-0.904 bb/deal), agent2 +1809
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 5.14s of 8s (wall 7.59s), calls 2565, errors 0
+  agent2: thinking 1.04s of 8s (wall 3.31s), calls 2445, errors 0
+Speed: 1000 hands in 11.26s (89 hands/s)
+RESULT: HALF_DONE
+
+agent1 = Royal Flush / RangeEquityBot-v4 (http://127.0.0.1:48015)
+agent2 = Razor / ShortStackSolver (http://127.0.0.1:46515)
+
+Duplicate match: 1000 deals (2000 hands), seed 9445967dadf48c4f6f2476b9c09c02f4
+agent1: -1.351 bb/deal  (std 13.54, stderr 0.428)
+Confidence interval (z=1.96): [-2.191, -0.512] bb/deal
+Reason: interval [-2.191, -0.512] is entirely below 0
+half1: agent1 -894 chips, agent2 +894 chips
+half2: agent1 -1809 chips, agent2 +1809 chips
+Faults:
+  agent1 half1: thinking 5.17s of 8s (wall 7.60s), calls 2536, errors 0
+  agent1 half2: thinking 5.14s of 8s (wall 7.59s), calls 2565, errors 0
+  agent2 half1: thinking 0.96s of 8s (wall 3.22s), calls 2462, errors 0
+  agent2 half2: thinking 1.04s of 8s (wall 3.31s), calls 2445, errors 0
+Speed: 2000 hands in 22.49s (89 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Razor / ShortStackSolver (http://127.0.0.1:46515))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

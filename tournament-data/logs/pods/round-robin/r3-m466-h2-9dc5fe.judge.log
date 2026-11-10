@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:24023 ...
+waiting for agent2 at http://127.0.0.1:22982 ...
+agent1 = vsm / vsmBOT (http://127.0.0.1:24023)  (seat 1)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:22982)  (seat 0)
+
+Half 2: 1000 deals, seed 5bda08c9f0d860e8870225395d93e8a6
+Chips: agent1 -1912 (-0.956 bb/deal), agent2 +1912
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 8.00s of 8s (wall 10.02s), calls 2017, errors 0  TIME BANK EMPTY (770 calls skipped)
+  agent2: thinking 1.22s of 8s (wall 3.44s), calls 2380, errors 0
+Speed: 1000 hands in 13.84s (72 hands/s)
+RESULT: HALF_DONE
+
+agent1 = vsm / vsmBOT (http://127.0.0.1:57214)
+agent2 = Heads Up Ledger / Range Ledger (http://127.0.0.1:26917)
+
+Duplicate match: 1000 deals (2000 hands), seed 5bda08c9f0d860e8870225395d93e8a6
+agent1: -1.774 bb/deal  (std 7.28, stderr 0.230)
+Confidence interval (z=1.96): [-2.225, -1.322] bb/deal
+Reason: interval [-2.225, -1.322] is entirely below 0
+half1: agent1 -1635 chips, agent2 +1635 chips
+half2: agent1 -1912 chips, agent2 +1912 chips
+Faults:
+  agent1 half1: thinking 8.00s of 8s (wall 10.16s), calls 2164, errors 0  TIME BANK EMPTY (728 calls skipped)
+  agent1 half2: thinking 8.00s of 8s (wall 10.02s), calls 2017, errors 0  TIME BANK EMPTY (770 calls skipped)
+  agent2 half1: thinking 0.95s of 8s (wall 3.25s), calls 2526, errors 0
+  agent2 half2: thinking 1.22s of 8s (wall 3.44s), calls 2380, errors 0
+Speed: 2000 hands in 27.68s (72 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Heads Up Ledger / Range Ledger (http://127.0.0.1:26917))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

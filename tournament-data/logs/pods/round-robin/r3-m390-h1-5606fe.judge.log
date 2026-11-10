@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:23869 ...
+waiting for agent2 at http://127.0.0.1:28067 ...
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:23869)  (seat 0)
+agent2 = hanuman / jai_poker (http://127.0.0.1:28067)  (seat 1)
+
+Half 1: 1000 deals, seed 1fa7017760c921d6552a197747581812
+Chips: agent1 -2103 (-1.052 bb/deal), agent2 +2103
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.17s of 8s (wall 5.01s), calls 3017, errors 0
+  agent2: thinking 2.00s of 8s (wall 4.90s), calls 2973, errors 0
+Speed: 1000 hands in 10.28s (97 hands/s)
+RESULT: HALF_DONE
+
+agent1 = TwoStack / DoubleStack (http://127.0.0.1:23869)
+agent2 = hanuman / jai_poker (http://127.0.0.1:28067)
+
+Duplicate match: 1000 deals (2000 hands), seed 1fa7017760c921d6552a197747581812
+agent1: -1.095 bb/deal  (std 10.31, stderr 0.326)
+Confidence interval (z=1.96): [-1.735, -0.456] bb/deal
+Reason: interval [-1.735, -0.456] is entirely below 0
+half1: agent1 -2103 chips, agent2 +2103 chips
+half2: agent1 -88 chips, agent2 +88 chips
+Faults:
+  agent1 half1: thinking 2.17s of 8s (wall 5.01s), calls 3017, errors 0
+  agent1 half2: thinking 2.01s of 8s (wall 4.73s), calls 2975, errors 0
+  agent2 half1: thinking 2.00s of 8s (wall 4.90s), calls 2973, errors 0
+  agent2 half2: thinking 1.86s of 8s (wall 4.65s), calls 2907, errors 0
+Speed: 2000 hands in 20.04s (100 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (hanuman / jai_poker (http://127.0.0.1:28067))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN

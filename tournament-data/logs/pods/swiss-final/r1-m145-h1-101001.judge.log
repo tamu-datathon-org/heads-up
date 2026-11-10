@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:54957 ...
+waiting for agent2 at http://127.0.0.1:22894 ...
+agent1 = TeamPolaris / PolarisAgent (http://127.0.0.1:54957)  (seat 0)
+agent2 = pokerMAKK / MAKK (http://127.0.0.1:22894)  (seat 1)
+
+Half 1: 1000 deals, seed c66fb62d76a9ea9d3c654ca6914c26b9
+Chips: agent1 +486 (+0.243 bb/deal), agent2 -486
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.41s of 8s (wall 5.31s), calls 3048, errors 0
+  agent2: thinking 2.17s of 8s (wall 4.92s), calls 3052, errors 0
+Speed: 1000 hands in 10.67s (94 hands/s)
+RESULT: HALF_DONE
+saved match 145 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:57945 ...
+waiting for agent2 at http://127.0.0.1:44961 ...
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:57945)  (seat 1)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:44961)  (seat 0)
+
+Half 2: 1000 deals, seed b7f8668816b75d2b56a1c60cd03100bf
+Chips: agent1 -738 (-0.369 bb/deal), agent2 +738
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 2.61s of 8s (wall 5.76s), calls 3276, errors 0
+  agent2: thinking 5.38s of 8s (wall 8.97s), calls 3592, errors 0
+Speed: 1000 hands in 15.29s (65 hands/s)
+RESULT: HALF_DONE
+
+agent1 = GOOFY_GAMBLERS / GoofyPokerBot (http://127.0.0.1:37736)
+agent2 = Calypso / Coderot Verity (http://127.0.0.1:51937)
+
+Duplicate match: 1000 deals (2000 hands), seed b7f8668816b75d2b56a1c60cd03100bf
+agent1: -0.450 bb/deal  (std 11.26, stderr 0.356)
+Confidence interval (z=1.96): [-1.147, +0.248] bb/deal
+Reason: interval [-1.147, +0.248] includes 0
+half1: agent1 -161 chips, agent2 +161 chips
+half2: agent1 -738 chips, agent2 +738 chips
+Faults:
+  agent1 half1: thinking 2.47s of 8s (wall 5.11s), calls 2801, errors 0
+  agent1 half2: thinking 2.61s of 8s (wall 5.76s), calls 3276, errors 0
+  agent2 half1: thinking 4.62s of 8s (wall 8.05s), calls 3435, errors 0
+  agent2 half2: thinking 5.38s of 8s (wall 8.97s), calls 3592, errors 0
+Speed: 2000 hands in 28.95s (69 hands/s)
+
+============================================================
+  VERDICT: CHOP  (too close to call - half a win each)
+  Points: agent1 0.5, agent2 0.5
+============================================================
+RESULT: CHOP

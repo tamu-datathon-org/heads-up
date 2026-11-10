@@ -1,0 +1,15 @@
+waiting for agent1 at http://127.0.0.1:56168 ...
+waiting for agent2 at http://127.0.0.1:59511 ...
+agent1 = Team Mustangs / Sixplus (http://127.0.0.1:56168)  (seat 0)
+agent2 = team-gorillas / g0072c16 (http://127.0.0.1:59511)  (seat 1)
+
+Half 1: 1000 deals, seed ccb47f6f25e1bc159fb331e801a115e9
+Chips: agent1 -11 (-0.005 bb/deal), agent2 +11
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 3.63s of 8s (wall 6.68s), calls 3055, errors 0
+  agent2: thinking 3.64s of 8s (wall 6.59s), calls 3094, errors 0
+Speed: 1000 hands in 13.73s (73 hands/s)
+RESULT: HALF_DONE
+saved match 1268 half 1; waiting for the other half
+RESULT: HALF_DONE

@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:53629 ...
+waiting for agent2 at http://127.0.0.1:32909 ...
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:53629)  (seat 1)
+agent2 = vsm / vsmBOT (http://127.0.0.1:32909)  (seat 0)
+
+Half 2: 1000 deals, seed 41c5670c21699376aac7ad5a196937ec
+Chips: agent1 +1141 (+0.571 bb/deal), agent2 -1141
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 0.69s of 8s (wall 2.55s), calls 1951, errors 0
+  agent2: thinking 8.00s of 8s (wall 10.07s), calls 2065, errors 0  TIME BANK EMPTY (538 calls skipped)
+Speed: 1000 hands in 12.96s (77 hands/s)
+RESULT: HALF_DONE
+
+agent1 = ChrisC / GTOExploit-v2 (http://127.0.0.1:43112)
+agent2 = vsm / vsmBOT (http://127.0.0.1:48462)
+
+Duplicate match: 1000 deals (2000 hands), seed 41c5670c21699376aac7ad5a196937ec
+agent1: +1.718 bb/deal  (std 11.47, stderr 0.363)
+Confidence interval (z=1.96): [+1.007, +2.429] bb/deal
+Reason: interval [+1.007, +2.429] is entirely above 0
+half1: agent1 +2295 chips, agent2 -2295 chips
+half2: agent1 +1141 chips, agent2 -1141 chips
+Faults:
+  agent1 half1: thinking 0.45s of 8s (wall 2.33s), calls 2021, errors 0
+  agent1 half2: thinking 0.69s of 8s (wall 2.55s), calls 1951, errors 0
+  agent2 half1: thinking 8.00s of 8s (wall 10.20s), calls 2199, errors 0  TIME BANK EMPTY (504 calls skipped)
+  agent2 half2: thinking 8.00s of 8s (wall 10.07s), calls 2065, errors 0  TIME BANK EMPTY (538 calls skipped)
+Speed: 2000 hands in 25.83s (77 hands/s)
+
+============================================================
+  VERDICT: AGENT1 WINS  (ChrisC / GTOExploit-v2 (http://127.0.0.1:43112))
+  Points: agent1 1, agent2 0
+============================================================
+RESULT: AGENT1_WIN

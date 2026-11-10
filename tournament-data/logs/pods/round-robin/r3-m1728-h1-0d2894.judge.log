@@ -1,0 +1,35 @@
+waiting for agent1 at http://127.0.0.1:33120 ...
+waiting for agent2 at http://127.0.0.1:24475 ...
+agent1 = YAK / YAK-Winner (http://127.0.0.1:33120)  (seat 0)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:24475)  (seat 1)
+
+Half 1: 1000 deals, seed b013fe57218a272290704cd5ed7f599e
+Chips: agent1 -927 (-0.464 bb/deal), agent2 +927
+(One half is mostly card luck; combine both halves for the verdict.)
+Faults:
+  agent1: thinking 1.87s of 8s (wall 4.91s), calls 3469, errors 0
+  agent2: thinking 3.62s of 8s (wall 6.65s), calls 3206, errors 0
+Speed: 1000 hands in 12.05s (83 hands/s)
+RESULT: HALF_DONE
+
+agent1 = YAK / YAK-Winner (http://127.0.0.1:33120)
+agent2 = Timecasters / Adaptive Equity BB Late (http://127.0.0.1:24475)
+
+Duplicate match: 1000 deals (2000 hands), seed b013fe57218a272290704cd5ed7f599e
+agent1: -1.264 bb/deal  (std 9.26, stderr 0.293)
+Confidence interval (z=1.96): [-1.838, -0.691] bb/deal
+Reason: interval [-1.838, -0.691] is entirely below 0
+half1: agent1 -927 chips, agent2 +927 chips
+half2: agent1 -1602 chips, agent2 +1602 chips
+Faults:
+  agent1 half1: thinking 1.87s of 8s (wall 4.91s), calls 3469, errors 0
+  agent1 half2: thinking 1.85s of 8s (wall 4.88s), calls 3448, errors 0
+  agent2 half1: thinking 3.62s of 8s (wall 6.65s), calls 3206, errors 0
+  agent2 half2: thinking 3.30s of 8s (wall 6.24s), calls 3128, errors 0
+Speed: 2000 hands in 23.63s (85 hands/s)
+
+============================================================
+  VERDICT: AGENT2 WINS  (Timecasters / Adaptive Equity BB Late (http://127.0.0.1:24475))
+  Points: agent1 0, agent2 1
+============================================================
+RESULT: AGENT2_WIN
